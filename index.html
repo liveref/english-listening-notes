@@ -69,7 +69,6 @@ label.btn input{position:absolute;opacity:0;width:1px;height:1px}
    <div class="gem">
     <input id="gKey" type="password" autocomplete="off" placeholder="Gemini API 키 입력 (AIza...)" aria-label="Gemini API 키">
     <button type="button" class="save" id="gSave">저장</button>
-    <button type="button" id="gEye" aria-label="API 키 보기">보기</button>
     <select id="gModel" aria-label="Gemini 모델">
      <option value="gemini-3.5-flash-lite" selected>gemini-3.5-flash-lite (기본)</option>
      <option value="gemini-3.6-flash">gemini-3.6-flash</option>
@@ -286,6 +285,7 @@ function startWorker(){
   else if(d.type==='status'){wready=true;stored=d.stored;canStore=d.canStore;chip();if(!canStore)msg.textContent='이 화면에서는 엔진을 기기에 저장할 수 없어서, 열 때마다 다시 받아요.'}
   else if(d.type==='load'){mt.hidden=false;const p=d.total?d.loaded/d.total:0;bar.style.width=(p*100).toFixed(0)+'%';msg.textContent=`엔진 받는 중 ${(d.loaded/1e6).toFixed(0)} / ${(d.total/1e6).toFixed(0)}MB`}
   else if(d.type==='ready'){stored[d.model]=d.stored;chip();bar.style.width='100%';msg.textContent=d.stored?'엔진이 기기에 저장됐어요. 다음부터는 바로 시작해요.':'엔진 준비 완료';setTimeout(()=>mt.hidden=true,800);waiters.forEach(w=>w.ready&&w.ready());}
+  else if(d.type==='progress'){waiters.forEach(w=>w.progress&&w.progress(d));}
   else if(d.type==='done'){waiters.forEach(w=>w.done&&w.done(d));waiters=[]}
   else if(d.type==='cleared'){stored={tiny:false,base:false};chip();msg.textContent='저장된 엔진을 지웠어요.'}
   else if(d.type==='error'){msg.textContent='오류 : '+d.message;waiters.forEach(w=>w.fail&&w.fail(d.message));waiters=[];mt.hidden=true;busy(false)}
@@ -325,7 +325,34 @@ async function decode(file){
  const src=off.createBufferSource();src.buffer=ab;src.connect(off.destination);src.start();
  const r=await off.startRendering();return {pcm:r.getChannelData(0),dur:ab.duration};
 }
-function transcribe(pcm){return new Promise((ok,no)=>{waiters.push({done:ok,fail:no,ready:()=>{step(2,'on','받아 적는 중…');msg.textContent='받아 적는 중이에요. 1분 파일이면 보통 수십 초 걸려요.'}});worker.postMessage({type:'run',model,pcm},[pcm.buffer])})}
+function transcribe(pcm){
+ return new Promise((ok,no)=>{
+  let timer=null,tStart=0,lastSnippet='';
+  const stopT=()=>{if(timer){clearInterval(timer);timer=null;}};
+  waiters.push({
+   ready:()=>{
+    if(timer)return;
+    tStart=Date.now();
+    step(2,'on','받아 적는 중… 0초');
+    msg.textContent='받아 적는 중이에요. 기기 성능에 따라 20~90초 정도 걸릴 수 있어요.';
+    timer=setInterval(()=>{
+     const s=Math.floor((Date.now()-tStart)/1000);
+     step(2,'on',`받아 적는 중… ${s}초`);
+     if(lastSnippet)msg.textContent=`받아 적는 중 (${s}초 경과) : "${lastSnippet}"`;
+    },1000);
+   },
+   progress:(d)=>{
+    if(d.text)lastSnippet=d.text.slice(-50);
+    const s=Math.floor(d.secs||0);
+    step(2,'on',`받아 적는 중… ${s}초`);
+    if(lastSnippet)msg.textContent=`받아 적는 중 (${s}초 경과) : "${lastSnippet}"`;
+   },
+   done:(d)=>{stopT();ok(d);},
+   fail:(e)=>{stopT();no(e);}
+  });
+  worker.postMessage({type:'run',model,pcm},[pcm.buffer]);
+ });
+}
 
 const GEMINI_KEY_STORAGE='gemini-api-key',GEMINI_MODEL_STORAGE='gemini-model';
 function saveGeminiKey(v){
@@ -346,10 +373,6 @@ if($('gKey'))$('gKey').oninput=()=>saveGeminiKey($('gKey').value);
 if($('gSave'))$('gSave').onclick=()=>{
  const t=saveGeminiKey($('gKey').value);
  msg.textContent=t?'Gemini API 키를 브라우저에 저장했어요. 다음부터는 다시 입력하지 않아도 돼요.':'API 키 입력칸이 비어 있어요.';
-};
-if($('gEye'))$('gEye').onclick=()=>{
- const inp=$('gKey');if(!inp)return;
- const show=inp.type==='password';inp.type=show?'text':'password';$('gEye').textContent=show?'숨김':'보기';
 };
 if($('gModel'))$('gModel').onchange=()=>{
  try{localStorage.setItem(GEMINI_MODEL_STORAGE,$('gModel').value)}catch(e){}
