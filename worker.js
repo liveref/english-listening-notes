@@ -1,5 +1,5 @@
 // 받아쓰기 엔진(Whisper)을 기기 안에서 돌리는 작업자. 화면이 멈추지 않도록 따로 돈다.
-import { pipeline, env } from './tf.js';
+import { pipeline, env, WhisperTextStreamer } from './tf.js';
 
 const BASE = new URL('./', self.location.href).href;
 
@@ -128,7 +128,27 @@ self.onmessage = async ({ data }) => {
       const a = await load(data.model);
       self.postMessage({ type: 'ready', model: data.model, stored: await stored(data.model) });
       const t0 = performance.now();
-      const out = await a(data.pcm, { return_timestamps: true, chunk_length_s: 30, stride_length_s: 5 });
+      let tokens = 0, lastPost = 0;
+      const streamer = new WhisperTextStreamer(a.tokenizer, {
+        skip_prompt: true,
+        skip_special_tokens: true,
+        callback_function: (text) => {
+          const now = performance.now();
+          if (now - lastPost > 400) {
+            lastPost = now;
+            self.postMessage({ type: 'progress', tokens, text: String(text || '').trim(), secs: (now - t0) / 1000 });
+          }
+        },
+        token_callback_function: () => { tokens++; },
+      });
+      const out = await a(data.pcm, {
+        return_timestamps: true,
+        chunk_length_s: 30,
+        stride_length_s: 5,
+        max_new_tokens: 128,
+        no_repeat_ngram_size: 3,
+        streamer,
+      });
       self.postMessage({ type: 'done', chunks: out.chunks.map(c => ({ s: c.timestamp[0] ?? 0, e: c.timestamp[1] ?? c.timestamp[0] ?? 0, t: c.text.trim() })), secs: (performance.now() - t0) / 1000 });
     } else if (data.type === 'clear') {
       if (canStore) await idbDo('readwrite', s => s.clear());
