@@ -3,106 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>영어듣기 받아쓰기</title>
-<meta name="description" content="An English listening practice app: upload a listening-test mp3 and it transcribes the English on the device, then uses Gemini to add Korean translation, speaker labels, and word meanings.">
+<title>영어듣기 교재</title>
+<meta name="description" content="미리 정리된 영어듣기 스크립트·번역·단어장을 터치 한 번으로 바로 학습하는 웹 교재">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a17);--ink:light-dark(#14201c,#e9f2ee);--mute:light-dark(#5b6b66,#9fb3ac);--hero:#00463c;--lime:#e6f5c8;--coral:#ff6f59;--line:light-dark(#e3ebe8,#22332e);--card:light-dark(#f4f8f6,#16241f);--hl:light-dark(#e6f5c8,#2b3f1c)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
-h1,h2{font-family:"Inter Tight","Noto Sans KR",sans-serif;line-height:1.1;margin:0}
+h1,h2{font-family:"Inter Tight","Noto Sans KR",sans-serif;line-height:1.15;margin:0}
 .wrap{max-width:880px;margin:0 auto;padding:0 16px}
-button,label.btn{font:inherit;cursor:pointer}
-button:focus-visible,.w:focus-visible,label.btn:focus-within{outline:3px solid var(--coral);outline-offset:2px}
+button{font:inherit;cursor:pointer}
+button:focus-visible,.w:focus-visible,input:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-</head>
-<body>
 
-<style>
-header{background:var(--hero);color:#fff;padding:24px 0 22px}
-header .sub{margin:6px 0 0;color:var(--lime);font-size:15px}
-h1{font-size:clamp(28px,6vw,44px)}
-.up{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
-label.btn{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 22px;border-radius:26px;background:var(--lime);color:#00463c;font-weight:700;font-size:17px}
-label.btn input{position:absolute;opacity:0;width:1px;height:1px}
-.chip{font-size:14px;color:var(--lime);border:1px solid #ffffff44;border-radius:16px;padding:4px 12px}
-.eng{margin-top:16px;background:#ffffff12;border-radius:14px;padding:14px}
-.eng .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.seg{display:inline-flex;border:1px solid #ffffff55;border-radius:22px;overflow:hidden}
-.seg button{min-height:44px;padding:0 14px;border:0;background:transparent;color:#fff}
-.seg button[aria-pressed=true]{background:var(--lime);color:#00463c;font-weight:600}
-.ghost{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid #ffffff55;background:transparent;color:#fff}
-.meter{height:10px;border-radius:5px;background:#ffffff22;overflow:hidden;margin-top:10px}
-.meter i{display:block;height:100%;width:0;background:var(--lime);transition:width .3s}
-.msg{font-size:14px;margin:8px 0 0;color:#dfeee8}
-.gem{margin-top:10px;padding-top:10px;border-top:1px solid #ffffff22;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.gem input,.gem select{min-height:40px;padding:0 12px;border-radius:20px;border:1px solid #ffffff55;background:#00332b;color:#fff;font:inherit;font-size:14px}
-.gem input{flex:1 1 200px;min-width:160px}
-.gem input::placeholder{color:#b7d1c8}
-.gem button{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid #ffffff55;background:transparent;color:#fff;font-size:14px}
-.gem button.save{background:var(--lime);color:#00463c;border-color:var(--lime);font-weight:600}
-.gem a{color:var(--lime);font-size:13px;text-decoration:underline;white-space:nowrap}
-</style>
-<header>
- <div class="wrap">
-  <h1>영어듣기 받아쓰기</h1>
-  <p class="sub">mp3를 올리면 기기에서 받아쓰고, Gemini가 번역과 단어 뜻을 붙여요</p>
-  <div class="up">
-   <label class="btn"><input id="file" type="file" accept="audio/*,.mp3,.m4a,.wav">듣기 파일 올리기</label>
-   <span class="chip" id="engChip">받아쓰기 엔진 확인 중…</span>
-  </div>
-  <div class="eng">
-   <div class="row">
-    <div class="seg" role="group" aria-label="받아쓰기 엔진">
-     <button id="mTiny" aria-pressed="true">빠르게 · 25MB</button>
-     <button id="mBase" aria-pressed="false">정확하게 · 47MB</button>
-    </div>
-    <button class="ghost" id="dl">엔진 미리 받기</button>
-    <button class="ghost" id="clr">저장된 엔진 지우기</button>
-   </div>
-   <div class="meter" id="meter" hidden><i id="bar"></i></div>
-   <p class="msg" id="msg">엔진은 처음 한 번만 받아요. 와이파이에서 받아 두세요.</p>
-   <div class="gem">
-    <input id="gKey" type="password" autocomplete="off" placeholder="Gemini API 키 입력 (AIza...)" aria-label="Gemini API 키">
-    <button type="button" class="save" id="gSave">저장</button>
-    <select id="gModel" aria-label="Gemini 모델">
-     <option value="gemini-3.5-flash-lite" selected>gemini-3.5-flash-lite (기본)</option>
-     <option value="gemini-3.6-flash">gemini-3.6-flash</option>
-    </select>
-    <span class="chip" id="gChip">API 키 필요</span>
-    <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">무료 키 발급</a>
-   </div>
-  </div>
- </div>
-</header>
+header{background:var(--hero);color:#fff;padding:20px 0 18px}
+header .sub{margin:4px 0 0;color:var(--lime);font-size:14px}
+h1{font-size:clamp(26px,5vw,38px)}
 
-<style>
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:18px 0 0}
-.st{border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px;color:var(--mute)}
-.st b{display:block;color:var(--ink);font-size:15px}
-.st.on{border-color:var(--coral);color:var(--ink)}
-.st.ok{background:var(--hl);border-color:transparent}
-</style>
-<div class="wrap" id="steps" hidden>
- <div class="steps">
-  <div class="st" id="s1"><b>1. 소리 읽기</b><span>파일 열기</span></div>
-  <div class="st" id="s2"><b>2. 받아쓰기</b><span>기기 안에서</span></div>
-  <div class="st" id="s3"><b>3. 번역·단어</b><span>Gemini</span></div>
- </div>
-</div>
+.lib{margin-top:14px;background:#ffffff12;border-radius:14px;padding:12px}
+.libTop{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.libTop input{flex:1 1 200px;min-height:42px;padding:0 14px;border-radius:21px;border:1px solid #ffffff44;background:#00332b;color:#fff;font:inherit;font-size:15px}
+.libTop input::placeholder{color:#b7d1c8}
+.cnt{font-size:13px;color:var(--lime);white-space:nowrap}
+.cats{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.cats button{min-height:34px;padding:0 12px;border-radius:17px;border:1px solid #ffffff44;background:transparent;color:#fff;font-size:13px}
+.cats button[aria-pressed=true]{background:var(--lime);color:#00463c;border-color:var(--lime);font-weight:700}
+.clist{display:grid;gap:6px;margin-top:10px;max-height:240px;overflow-y:auto;padding-right:2px}
+.ci{display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:start;padding:10px 12px;border-radius:10px;border:1px solid #ffffff22;background:#00332b;color:#fff;font-size:14px}
+.ci.cur{border-color:var(--lime);background:#00574a}
+.ci b{display:block;font-weight:600}
+.ci small{color:#b7d1c8;font-size:12px}
+.ci .done{color:var(--lime);font-weight:700;font-size:13px;white-space:nowrap}
 
-<style>
 .lesson{padding:18px 0 6px}
 .lt{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;justify-content:space-between}
-.lt h2{font-size:clamp(22px,4.5vw,32px)}
+.lt h2{font-size:clamp(22px,4.5vw,30px)}
 .lt small{color:var(--mute)}
 audio{width:100%;margin-top:12px;height:44px}
 .tools{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
-.tools button{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.tools button{min-height:42px;padding:0 14px;border-radius:21px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:14px}
 .tools button[aria-pressed=true]{background:var(--hero);color:#fff;border-color:var(--hero);font-weight:600}
 .note{font-size:13px;color:var(--mute);margin:0 0 6px}
 .ln{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;padding:14px 6px;border-bottom:1px solid var(--line)}
@@ -116,32 +57,13 @@ audio{width:100%;margin-top:12px;height:44px}
 .w.say{background:var(--coral);color:#fff}
 .ko{color:var(--mute);margin-top:2px}
 .off .ko{display:none}
-.warn{background:light-dark(#fff1ee,#3a1f1a);border-radius:12px;padding:12px 14px;margin:12px 0;font-size:15px}
-.warn button{margin-top:8px;min-height:44px;padding:0 16px;border-radius:22px;border:0;background:var(--coral);color:#fff;font-weight:600}
-</style>
-<main class="wrap lesson">
- <div class="lt"><h2 id="title"></h2><small id="meta"></small></div>
- <audio id="aud" controls preload="auto"></audio>
- <div class="tools">
-  <button id="bKo" aria-pressed="true">한글 번역 보기</button>
-  <button id="bSlow" aria-pressed="false">천천히 발음</button>
-  <button id="bUs" aria-pressed="false">영국식 발음</button>
- </div>
- <div class="warn" id="warn" hidden><span id="warnT"></span><br><button id="retry">번역 다시 받기</button></div>
- <p class="note">단어를 누르면 발음과 뜻, 동그라미를 누르면 그 문장의 원본 음성이 나와요. 밑줄은 꼭 외울 단어예요.</p>
- <div id="script"></div>
-</main>
 
-<style>
 .pop{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--hero);color:#fff;padding:12px 18px;border-radius:14px;box-shadow:0 8px 30px #0004;max-width:min(92vw,440px);display:none;z-index:9}
 .pop b{font-family:"Inter Tight";font-size:22px;color:var(--lime);margin-right:8px}
 .pop.show{display:block}
-</style>
-<div class="pop" id="pop" role="status"></div>
 
-<style>
-section{padding:24px 0}
-h2.s{font-size:clamp(22px,4vw,28px);margin-bottom:14px}
+section{padding:22px 0}
+h2.s{font-size:clamp(20px,4vw,26px);margin-bottom:12px}
 .voc{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
 .v{display:flex;gap:12px;align-items:center;text-align:start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:60px;color:var(--ink)}
 .v b{font-size:17px}.v span{color:var(--mute);font-size:14px;display:block}
@@ -149,59 +71,78 @@ h2.s{font-size:clamp(22px,4vw,28px);margin-bottom:14px}
 .calc{background:var(--hero);color:#fff;border-radius:16px;padding:8px 20px}
 .calc p{margin:0;padding:10px 0;border-bottom:1px solid #ffffff2a}
 .calc p:last-child{border:0}
-.hist{display:grid;gap:8px}
-.h{display:flex;justify-content:space-between;gap:10px;align-items:center;text-align:start;min-height:56px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
-.h.cur{border-color:var(--coral)}
-.h span{color:var(--mute);font-size:14px}
 footer{color:var(--mute);font-size:13px;padding:10px 0 40px}
 </style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <h1>영어듣기 교재</h1>
+  <p class="sub">문제를 고르면 스크립트·번역·단어장·원본 음성이 바로 열려요</p>
+  <div class="lib">
+   <div class="libTop">
+    <input id="q" type="search" placeholder="제목·파일명 검색..." aria-label="교재 검색">
+    <span class="cnt" id="cnt">불러오는 중…</span>
+   </div>
+   <div class="cats" id="cats"></div>
+   <div class="clist" id="clist"></div>
+  </div>
+ </div>
+</header>
+
+<main class="wrap lesson">
+ <div class="lt"><h2 id="title"></h2><small id="meta"></small></div>
+ <audio id="aud" controls preload="metadata"></audio>
+ <div class="tools">
+  <button id="bKo" aria-pressed="true">한글 번역 보기</button>
+  <button id="bSlow" aria-pressed="false">천천히 발음</button>
+  <button id="bUs" aria-pressed="false">영국식 발음</button>
+  <button id="bDone" aria-pressed="false">학습 완료 표시</button>
+ </div>
+ <p class="note">단어를 누르면 발음과 뜻, 동그라미를 누르면 그 문장의 원본 음성이 나와요. 밑줄은 꼭 외울 단어예요.</p>
+ <div id="script"></div>
+</main>
+
+<div class="pop" id="pop" role="status"></div>
+
 <section class="wrap" id="vocS"><h2 class="s">꼭 알아야 할 단어</h2><div class="voc" id="voc"></div></section>
 <section class="wrap" id="notesS"><h2 class="s">핵심 정리</h2><div class="calc" id="notes"></div></section>
-<section class="wrap"><h2 class="s">지난 듣기</h2><div class="hist" id="hist"></div></section>
-<footer class="wrap">받아쓰기는 기기 안에서 하고, 소리 파일은 밖으로 나가지 않아요. 번역·단어 뜻·화자 구분은 받아 적은 글만 Gemini API로 보내 받아요. 화자(W/M)는 목소리 높이와 문맥으로 추정한 것이라 틀릴 수 있어요. 발음은 기기에 설치된 영어 음성으로 나와요.</footer>
+<footer class="wrap">단어 발음은 기기에 설치된 영어 음성으로 나오며, 학습 완료 표시는 현재 브라우저에 저장됩니다.</footer>
 
 <script>
 {
-// ---------- 기본 예제 : 고1 01_07 (받아쓰기 확인 완료) ----------
-const SAMPLE={id:'sample-0107',name:'H1_edu_01_07.mp3',date:'2026-12-14',src:'H1_edu_01_07.mp3',res:{
- title:'자전거 대여 (고1 01_07)',
- lines:[
- {s:1.0,e:8.0,sp:'N',en:'',ko:'(한국어 문제 안내)'},
- {s:8.0,e:12.4,sp:'W',en:'Welcome to Sunny Bicycle Rental. How can I help you?',ko:'Sunny 자전거 대여점에 오신 걸 환영합니다. 무엇을 도와드릴까요?'},
- {s:12.4,e:16.7,sp:'M',en:'Hi. I want to rent a bicycle for my kid.',ko:'안녕하세요. 아이가 탈 자전거를 빌리고 싶어요.'},
- {s:16.7,e:20.7,sp:'W',en:'Sure. Would you like to rent a helmet, too?',ko:'네. 헬멧도 빌리시겠어요?'},
- {s:20.7,e:25.0,sp:'M',en:'Yes, please. How much does each cost?',ko:'네, 그렇게 해 주세요. 각각 얼마예요?'},
- {s:25.0,e:32.4,sp:'W',en:'A bicycle for children is $8 per hour, and a helmet is $2 per hour.',ko:'어린이용 자전거는 한 시간에 8달러이고, 헬멧은 한 시간에 2달러예요.'},
- {s:32.4,e:42.0,sp:'M',en:"Okay. I'll rent both for two and a half hours. That means I have to pay for three hours, right?",ko:'좋아요. 둘 다 두 시간 반 동안 빌릴게요. 그러면 세 시간 요금을 내야 하는 거죠?'},
- {s:42.0,e:52.1,sp:'W',en:'Yes. The fee is charged hourly. But if you rent for three hours or more, you get 10% off the total cost.',ko:'네. 요금은 시간 단위로 매겨져요. 하지만 세 시간 이상 빌리시면 총 금액에서 10% 할인을 받으세요.'},
- {s:52.1,e:54.5,sp:'M',en:'That sounds great.',ko:'그거 좋네요.'},
- {s:54.5,e:62.0,sp:'W',en:'So let me confirm. One bicycle and one helmet for three hours each, right?',ko:'그럼 확인할게요. 자전거 한 대와 헬멧 하나, 각각 세 시간이죠?'},
- {s:62.0,e:63.6,sp:'M',en:"That's right.",ko:'맞아요.'}],
- glossary:{welcome:'환영하다',sunny:'(가게 이름) 써니',bicycle:'자전거',rental:'대여(점)',how:'어떻게',can:'~할 수 있다',help:'돕다',hi:'안녕',want:'원하다',rent:'빌리다, 대여하다',kid:'아이',sure:'물론이죠',would:'~하시겠어요',like:'원하다',helmet:'헬멧, 안전모',too:'~도',yes:'네',please:'부탁해요',much:'많이 (how much : 얼마)',does:'(의문문 조동사)',each:'각각',cost:'(값이) ~이다',children:'아이들 (child의 복수)',per:'~당, ~마다',hour:'시간',hours:'시간 (hour의 복수)',okay:'좋아요',both:'둘 다',two:'2',half:'절반',that:'그것',means:'의미하다',have:'(have to : ~해야 한다)',pay:'(돈을) 내다',three:'3',right:'맞죠?, 맞아요',fee:'요금',charged:'(요금이) 청구되는, 매겨지는',hourly:'시간 단위로, 한 시간마다',but:'하지만',if:'만약 ~라면',or:'또는',more:'더 (or more : 이상)',get:'받다, 얻다',off:'(가격에서) 할인되어',total:'전체의, 총',sounds:'~하게 들리다',great:'좋은, 멋진',so:'그럼',let:'~하게 하다 (let me : 제가 ~할게요)',confirm:'확인하다',one:'하나',"i'll":'I will (~할게요)',"that's":'that is (그것은 ~이다)'},
- vocab:[{w:'rent',ko:'빌리다, 대여하다'},{w:'rental',ko:'대여(점)'},{w:'helmet',ko:'헬멧, 안전모'},{w:'How much does each cost?',ko:'각각 얼마예요?'},{w:'per hour',ko:'시간당'},{w:'two and a half hours',ko:'두 시간 반'},{w:'fee',ko:'요금'},{w:'be charged hourly',ko:'시간 단위로 요금이 매겨지다'},{w:'10% off',ko:'10% 할인'},{w:'total cost',ko:'총 비용'},{w:'confirm',ko:'확인하다'},{w:'each',ko:'각각'}],
- key:['rental','rent','helmet','cost','each','hourly','fee','charged','total','confirm','off','half','per'],
- notes:['자전거(어린이용) $8 + 헬멧 $2 = 시간당 $10','2시간 반 대여 → 시간 단위 요금이라 3시간 : $10 × 3 = $30','3시간 이상이면 총액 10% 할인 : $30 − $3 = $27 (남자가 낼 금액)']}};
-
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const key=w=>String(w).toLowerCase().replace(/[’]/g,"'").replace(/[^a-z0-9'%$]/g,'').replace(/^'+|'+$/g,'');
 
-// ---------- 지난 듣기 저장 (기기 안 IndexedDB) ----------
-let ldb=null;
-function openL(){return new Promise(ok=>{try{const r=indexedDB.open('listen-lessons',1);r.onupgradeneeded=()=>r.result.createObjectStore('l',{keyPath:'id'});r.onsuccess=()=>ok(r.result);r.onerror=()=>ok(null)}catch(e){ok(null)}})}
-function lAll(){return new Promise(ok=>{if(!ldb)return ok([]);try{const q=ldb.transaction('l').objectStore('l').getAll();q.onsuccess=()=>ok(q.result||[]);q.onerror=()=>ok([])}catch(e){ok([])}})}
-function lPut(x){return new Promise(ok=>{if(!ldb)return ok();try{const t=ldb.transaction('l','readwrite');t.objectStore('l').put(x);t.oncomplete=()=>ok();t.onerror=()=>ok()}catch(e){ok()}})}
-const mem=new Map();
+const DONE_KEY='listening-done-ids';
+let doneSet=new Set();
+try{doneSet=new Set(JSON.parse(localStorage.getItem(DONE_KEY)||'[]'))}catch(e){}
+const saveDone=()=>{try{localStorage.setItem(DONE_KEY,JSON.stringify([...doneSet]))}catch(e){}};
 
-// ---------- 화면 그리기 ----------
-let cur=null,objUrl=null;
+let catalog=[],activeCat='전체',cur=null;
 const aud=$('aud'),sc=$('script');
-function render(L){
- cur=L;const r=L.res||{};
- $('title').textContent=r.title||L.name;
- $('meta').textContent=L.name+' · '+L.date;
- if(objUrl){URL.revokeObjectURL(objUrl);objUrl=null}
- if(L.blob){objUrl=URL.createObjectURL(L.blob);aud.src=objUrl}else aud.src=L.src||'';
+
+function renderCatalog(){
+ const cats=['전체',...new Set(catalog.map(x=>x.category||'기본'))];
+ $('cats').innerHTML=cats.map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===activeCat}">${esc(c)}</button>`).join('');
+ const q=($('q').value||'').trim().toLowerCase();
+ const list=catalog.filter(x=>{
+  if(activeCat!=='전체'&&(x.category||'기본')!==activeCat)return false;
+  if(!q)return true;
+  return (x.title||'').toLowerCase().includes(q)||(x.name||'').toLowerCase().includes(q);
+ });
+ $('cnt').textContent=`${list.length} / ${catalog.length}개`;
+ $('clist').innerHTML=list.slice(0,200).map(x=>`<button type="button" class="ci${cur&&cur.id===x.id?' cur':''}" data-id="${esc(x.id)}"><div><b>${esc(x.title||x.name)}</b><small>${esc(x.category||'기본')} · ${esc(x.name||'')}</small></div>${doneSet.has(x.id)?'<span class="done">완료 ✓</span>':''}</button>`).join('')+(list.length>200?`<div style="font-size:12px;color:#b7d1c8;padding:4px 8px">검색어를 입력하면 더 정확하게 찾을 수 있어요 (상위 200개 표시 중)</div>`:'');
+}
+
+function renderLesson(r){
+ cur=r;
+ $('title').textContent=r.title||r.name||'';
+ $('meta').textContent=[r.category,r.name].filter(Boolean).join(' · ');
+ aud.src=r.src||'';
+ $('bDone').setAttribute('aria-pressed',doneSet.has(r.id));
  const keys=new Set((r.key||[]).map(key));
  const lines=r.lines||[];
  sc.innerHTML=lines.map((l,i)=>`<div class="ln" id="l${i}"><button class="sp ${['W','M'].includes(l.sp)?l.sp:'N'}" data-i="${i}" aria-label="${i+1}번 문장 원본 음성 듣기">${['W','M'].includes(l.sp)?l.sp:'▶'}</button><div><div class="en">${l.en?String(l.en).split(/\s+/).map(t=>{const k=key(t);return `<span class="w${keys.has(k)?' k':''}" tabindex="0" role="button" data-w="${esc(t.replace(/^[^\w$']+|[^\w%']+$/g,''))}">${esc(t)}</span>`}).join(' '):''}</div>${l.ko?`<div class="ko">${esc(l.ko)}</div>`:''}</div></div>`).join('');
@@ -209,17 +150,31 @@ function render(L){
  $('vocS').hidden=!(r.vocab||[]).length;
  $('notes').innerHTML=(r.notes||[]).map(n=>`<p>${esc(n)}</p>`).join('');
  $('notesS').hidden=!(r.notes||[]).length;
- const needMsg=L.needsGemini||L.needsClaude||'';
- $('warn').hidden=!needMsg;
- if(needMsg)$('warnT').textContent=needMsg;
- drawHist();
+ renderCatalog();
 }
-async function drawHist(){
- const list=[...(await lAll()),...mem.values()].filter((x,i,a)=>a.findIndex(y=>y.id===x.id)===i).sort((a,b)=>b.t-a.t);
- const all=[...list,SAMPLE];
- $('hist').innerHTML=all.map(x=>`<button class="h${cur&&cur.id===x.id?' cur':''}" data-h="${esc(x.id)}"><b>${esc((x.res&&x.res.title)||x.name)}</b><span>${esc(x.date)}</span></button>`).join('');
- $('hist').onclick=e=>{const b=e.target.closest('.h');if(!b)return;const x=all.find(y=>y.id===b.dataset.h);if(x){render(x);scrollTo({top:0,behavior:'smooth'})}};
+
+async function openLesson(id){
+ try{
+  const res=await fetch(`data/${encodeURIComponent(id)}.json`);
+  if(!res.ok)throw new Error('HTTP '+res.status);
+  const r=await res.json();
+  renderLesson(r);
+  try{localStorage.setItem('listening-last-id',id)}catch(e){}
+ }catch(e){
+  $('title').textContent='교재를 불러오지 못했어요';
+ }
 }
+
+$('cats').onclick=e=>{const b=e.target.closest('button[data-c]');if(!b)return;activeCat=b.dataset.c;renderCatalog()};
+$('q').oninput=()=>renderCatalog();
+$('clist').onclick=e=>{const b=e.target.closest('.ci');if(!b)return;openLesson(b.dataset.id)};
+$('bDone').onclick=()=>{
+ if(!cur)return;
+ if(doneSet.has(cur.id))doneSet.delete(cur.id);else doneSet.add(cur.id);
+ saveDone();
+ $('bDone').setAttribute('aria-pressed',doneSet.has(cur.id));
+ renderCatalog();
+};
 
 // ---------- 발음 ----------
 let slow=false,uk=false,voices=[];
@@ -237,7 +192,7 @@ function say(w,el){
   if(el){el.classList.add('say');u.onend=()=>el.classList.remove('say');setTimeout(()=>el.classList.remove('say'),1500)}
   speechSynthesis.speak(u);
  }catch(e){}
- const r=(cur&&cur.res)||{};
+ const r=cur||{};
  const m=(r.glossary||{})[key(w)]||((r.vocab||[]).find(x=>x.w===w)||{}).ko||'';
  pop.innerHTML=`<b>${esc(w)}</b>${esc(m)}`;pop.classList.add('show');
  clearTimeout(pt);pt=setTimeout(()=>pop.classList.remove('show'),2600);
@@ -248,220 +203,47 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('w')){e.preventDefault();say(e.target.dataset.w,e.target)}});
 
-// ---------- 문장별 원본 재생 ----------
-let stopAt=null;
-function seg(i){const l=cur.res.lines[i];if(!l)return;try{speechSynthesis.cancel()}catch(e){}aud.currentTime=l.s;stopAt=l.e;aud.play().catch(()=>{})}
-aud.addEventListener('timeupdate',()=>{
+// ---------- 문장별 원본 재생 (고정밀 60fps 싱크) ----------
+let stopAt=null,rafId=null;
+function syncTick(){
  const t=aud.currentTime;
- if(stopAt!==null&&t>=stopAt){aud.pause();stopAt=null}
- ((cur&&cur.res.lines)||[]).forEach((l,i)=>{const el=$('l'+i);if(el)el.classList.toggle('on',t>=l.s&&t<l.e&&!aud.paused)});
+ if(stopAt!==null&&t>=stopAt){aud.pause();stopAt=null;return;}
+ ((cur&&cur.lines)||[]).forEach((l,i)=>{const el=$('l'+i);if(el)el.classList.toggle('on',t>=l.s&&t<l.e&&!aud.paused)});
+ if(!aud.paused)rafId=requestAnimationFrame(syncTick);
+}
+function seg(i){
+ const l=(cur&&cur.lines||[])[i];if(!l)return;
+ try{speechSynthesis.cancel()}catch(e){}
+ aud.currentTime=Math.max(0,l.s-0.05);
+ stopAt=l.e;
+ aud.play().catch(()=>{});
+}
+aud.addEventListener('play',()=>{if(rafId)cancelAnimationFrame(rafId);rafId=requestAnimationFrame(syncTick);});
+aud.addEventListener('seeked',()=>{if(!aud.paused){if(rafId)cancelAnimationFrame(rafId);rafId=requestAnimationFrame(syncTick);}});
+aud.addEventListener('pause',()=>{
+ if(rafId){cancelAnimationFrame(rafId);rafId=null;}
+ stopAt=null;
+ document.querySelectorAll('.ln.on').forEach(x=>x.classList.remove('on'));
 });
-aud.addEventListener('pause',()=>document.querySelectorAll('.ln.on').forEach(x=>x.classList.remove('on')));
 
 const tg=(id,f)=>{const b=$(id);b.onclick=()=>{const v=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',v);f(v)}};
 tg('bKo',v=>sc.classList.toggle('off',!v));
 tg('bSlow',v=>slow=v);
 tg('bUs',v=>uk=v);
 
-// ---------- 받아쓰기 엔진 (기기 안) ----------
-let model='tiny';try{model=localStorage.getItem('stt-model')||'tiny'}catch(e){}
-const SIZE={tiny:'25MB',base:'47MB'};
-let stored={tiny:false,base:false},canStore=true,worker=null,wready=false;
-const setModel=m=>{model=m;$('mTiny').setAttribute('aria-pressed',m==='tiny');$('mBase').setAttribute('aria-pressed',m==='base');try{localStorage.setItem('stt-model',m)}catch(e){}chip()};
-function chip(){
- $('engChip').textContent=!wready?'받아쓰기 엔진 준비 중…':stored[model]?`엔진 저장됨 · 데이터 안 씀`:`엔진 아직 안 받음 (받기 ${SIZE[model]})`;
-}
-const mt=$('meter'),bar=$('bar'),msg=$('msg');
-let waiters=[];
-function startWorker(){
- if(location.protocol==='file:'){
-  $('engChip').textContent='로컬 서버 실행 필요';
-  msg.textContent='파일을 직접 열면(file://) 보안상 받아쓰기 엔진이 차단돼요. 배포된 웹 주소(https://)나 로컬 웹 서버로 열어 주세요.';
-  return;
- }
- try{worker=new Worker(new URL('worker.js',location.href),{type:'module'})}catch(e){msg.textContent='이 브라우저에서는 받아쓰기 엔진을 실행할 수 없어요.';return}
- worker.onmessage=({data:d})=>{
-  if(d.type==='boot'){worker.postMessage({type:'status'})}
-  else if(d.type==='status'){wready=true;stored=d.stored;canStore=d.canStore;chip();if(!canStore)msg.textContent='이 화면에서는 엔진을 기기에 저장할 수 없어서, 열 때마다 다시 받아요.'}
-  else if(d.type==='load'){mt.hidden=false;const p=d.total?d.loaded/d.total:0;bar.style.width=(p*100).toFixed(0)+'%';msg.textContent=`엔진 받는 중 ${(d.loaded/1e6).toFixed(0)} / ${(d.total/1e6).toFixed(0)}MB`}
-  else if(d.type==='ready'){stored[d.model]=d.stored;chip();bar.style.width='100%';msg.textContent=d.stored?'엔진이 기기에 저장됐어요. 다음부터는 바로 시작해요.':'엔진 준비 완료';setTimeout(()=>mt.hidden=true,800);waiters.forEach(w=>w.ready&&w.ready());}
-  else if(d.type==='progress'){waiters.forEach(w=>w.progress&&w.progress(d));}
-  else if(d.type==='done'){waiters.forEach(w=>w.done&&w.done(d));waiters=[]}
-  else if(d.type==='cleared'){stored={tiny:false,base:false};chip();msg.textContent='저장된 엔진을 지웠어요.'}
-  else if(d.type==='error'){msg.textContent='오류 : '+d.message;waiters.forEach(w=>w.fail&&w.fail(d.message));waiters=[];mt.hidden=true;busy(false)}
- };
- worker.onerror=e=>{msg.textContent='받아쓰기 엔진을 시작하지 못했어요.';}
-}
-startWorker();
-$('mTiny').onclick=()=>setModel('tiny');$('mBase').onclick=()=>setModel('base');setModel(model);
-$('dl').onclick=async()=>{if(!worker)return;try{await navigator.storage?.persist?.()}catch(e){}mt.hidden=false;bar.style.width='0';msg.textContent='엔진 받는 중…';worker.postMessage({type:'load',model})};
-$('clr').onclick=()=>{if(worker)worker.postMessage({type:'clear'})};
-
-// ---------- 목소리 높이 (화자 구분 힌트) ----------
-function pitch(x,s,e){
- const out=[];const a=Math.floor(s*16000),b=Math.min(x.length-640,Math.floor(e*16000));
- for(let i=a;i<b;i+=1600){
-  let en=0;for(let j=0;j<640;j++)en+=Math.abs(x[i+j]);if(en/640<0.015)continue;
-  let r0=0;for(let j=0;j<640;j++)r0+=x[i+j]*x[i+j];
-  let best=0,bk=0;for(let k=40;k<228;k++){let r=0;for(let j=0;j<640-k;j++)r+=x[i+j]*x[i+j+k];if(r>best){best=r;bk=k}}
-  if(bk&&best>0.4*r0)out.push(16000/bk);
- }
- out.sort((p,q)=>p-q);return out.length?Math.round(out[out.length>>1]):0;
-}
-
-// ---------- 처리 흐름 ----------
-const stepEl=n=>$('s'+n);
-function step(n,state,text){const el=stepEl(n);el.className='st '+(state||'');if(text)el.querySelector('span').textContent=text}
-let wl=null;
-async function busy(on){
- $('file').disabled=on;
- try{if(on&&navigator.wakeLock)wl=await navigator.wakeLock.request('screen');else if(wl){wl.release();wl=null}}catch(e){}
-}
-async function decode(file){
- const buf=await file.arrayBuffer();
- const Ctx=window.AudioContext||window.webkitAudioContext;const ctx=new Ctx();
- const ab=await ctx.decodeAudioData(buf.slice(0));try{ctx.close()}catch(e){}
- const off=new OfflineAudioContext(1,Math.ceil(ab.duration*16000),16000);
- const src=off.createBufferSource();src.buffer=ab;src.connect(off.destination);src.start();
- const r=await off.startRendering();return {pcm:r.getChannelData(0),dur:ab.duration};
-}
-function transcribe(pcm){
- return new Promise((ok,no)=>{
-  let timer=null,tStart=0,lastSnippet='';
-  const stopT=()=>{if(timer){clearInterval(timer);timer=null;}};
-  waiters.push({
-   ready:()=>{
-    if(timer)return;
-    tStart=Date.now();
-    step(2,'on','받아 적는 중… 0초');
-    msg.textContent='받아 적는 중이에요. 기기 성능에 따라 20~90초 정도 걸릴 수 있어요.';
-    timer=setInterval(()=>{
-     const s=Math.floor((Date.now()-tStart)/1000);
-     step(2,'on',`받아 적는 중… ${s}초`);
-     if(lastSnippet)msg.textContent=`받아 적는 중 (${s}초 경과) : "${lastSnippet}"`;
-    },1000);
-   },
-   progress:(d)=>{
-    if(d.text)lastSnippet=d.text.slice(-50);
-    const s=Math.floor(d.secs||0);
-    step(2,'on',`받아 적는 중… ${s}초`);
-    if(lastSnippet)msg.textContent=`받아 적는 중 (${s}초 경과) : "${lastSnippet}"`;
-   },
-   done:(d)=>{stopT();ok(d);},
-   fail:(e)=>{stopT();no(e);}
-  });
-  worker.postMessage({type:'run',model,pcm},[pcm.buffer]);
- });
-}
-
-const GEMINI_KEY_STORAGE='gemini-api-key',GEMINI_MODEL_STORAGE='gemini-model';
-function saveGeminiKey(v){
- const t=String(v||'').trim();
- try{if(t)localStorage.setItem(GEMINI_KEY_STORAGE,t);else localStorage.removeItem(GEMINI_KEY_STORAGE)}catch(e){}
- if($('gChip'))$('gChip').textContent=t?'API 키 저장됨 ✓':'API 키 필요';
- return t;
-}
-function syncGeminiUI(){
- let k='',m='gemini-3.5-flash-lite';
- try{k=localStorage.getItem(GEMINI_KEY_STORAGE)||'';m=localStorage.getItem(GEMINI_MODEL_STORAGE)||'gemini-3.5-flash-lite'}catch(e){}
- if($('gKey')&&!$('gKey').value&&k)$('gKey').value=k;
- if($('gModel')){$('gModel').value=m;if(!$('gModel').value)$('gModel').value='gemini-3.5-flash-lite';}
- const curKey=($('gKey')?.value||k||'').trim();
- if($('gChip'))$('gChip').textContent=curKey?'API 키 저장됨 ✓':'API 키 필요';
-}
-if($('gKey'))$('gKey').oninput=()=>saveGeminiKey($('gKey').value);
-if($('gSave'))$('gSave').onclick=()=>{
- const t=saveGeminiKey($('gKey').value);
- msg.textContent=t?'Gemini API 키를 브라우저에 저장했어요. 다음부터는 다시 입력하지 않아도 돼요.':'API 키 입력칸이 비어 있어요.';
-};
-if($('gModel'))$('gModel').onchange=()=>{
- try{localStorage.setItem(GEMINI_MODEL_STORAGE,$('gModel').value)}catch(e){}
-};
-syncGeminiUI();
-
-async function enrich(chunks){
- let apiKey=($('gKey')?.value||'').trim();
- if(!apiKey){try{apiKey=(localStorage.getItem(GEMINI_KEY_STORAGE)||'').trim()}catch(e){}}
- if(!apiKey)throw {code:'missing_key'};
- saveGeminiKey(apiKey);
- let modelId=$('gModel')?.value||'gemini-3.5-flash-lite';
- const prompt=`너는 한국 고등학생의 영어듣기평가 공부를 돕는 선생님이야. 아래는 듣기평가 mp3를 음성인식으로 받아 적은 조각들이야. 각 조각 : i(번호), s/e(초), t(받아 적은 글), hz(목소리 높이 중앙값, 0은 모름).
-규칙 :
-1) 시험 앞부분의 한국어 안내 방송은 영어 인식기가 뜻 없는 글로 적어. 뜻이 통하지 않는 조각은 sp "N", en "" , ko "(한국어 안내)"로 하나로 묶어.
-2) 영어 단어는 고치지 말고 그대로 써. 문장 부호와 대소문자만 다듬고, 이어지는 조각은 한 사람의 한 차례 말로 합쳐. 인식기가 겹치는 구간에서 같은 말을 두 번 적었으면 한 번만 남겨.
-3) 화자 : 대화면 W(여자)/M(남자). hz가 대략 165 미만이면 남자, 이상이면 여자일 가능성이 높지만 문맥(누가 묻고 누가 답하는지)도 함께 판단해. 혼자 말하는 담화도 목소리에 따라 W나 M. 한 조각에 두 사람이 섞였으면 문맥으로 가장 그럴듯하게 나눠.
-4) ko : 자연스러운 한국어 번역.
-5) glossary : 영어 문장에 나온 모든 서로 다른 단어(소문자, 아포스트로피 유지, 숫자 제외)를 이 글의 문맥에 맞는 짧은 한국어 뜻으로.
-6) vocab : 고1이 외워야 할 단어나 표현 8~14개 (w, ko). key : 그중 밑줄 칠 한 단어짜리 낱말들(소문자).
-7) notes : 숫자 계산, 요일·시간, 장소 등 문제 풀이에 쓰일 핵심 정보 2~5줄 (한국어, 계산이 있으면 식까지). 문제지가 없으니 정답을 단정하지 말고 정보만 정리해.
-8) title : 내용을 나타내는 짧은 한국어 제목.
-JSON만 출력 : {"title":"","lines":[{"from":0,"to":0,"sp":"W","en":"","ko":""}],"glossary":{},"vocab":[{"w":"","ko":""}],"key":[],"notes":[]}
-조각 :
-${JSON.stringify(chunks)}`;
- const url=`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelId)}:generateContent`;
- const res=await fetch(url,{
-  method:'POST',
-  headers:{'Content-Type':'application/json','x-goog-api-key':apiKey},
-  body:JSON.stringify({
-   contents:[{parts:[{text:prompt}]}],
-   generationConfig:{responseMimeType:'application/json',temperature:0.2}
-  })
- });
- if(!res.ok){
-  let errBody=null;try{errBody=await res.json()}catch(e){}
-  const msgText=(errBody&&errBody.error&&errBody.error.message)||'';
-  if((res.status===400&&/API_KEY_INVALID|API key not valid/i.test(msgText))||res.status===401||res.status===403)throw {code:'invalid_key',message:msgText};
-  if(res.status===429)throw {code:'rate_limited',message:msgText};
-  throw {code:'api_error',status:res.status,message:msgText};
- }
- const data=await res.json();
- const parts=data?.candidates?.[0]?.content?.parts||[];
- const rawText=parts.filter(p=>!p.thought&&typeof p.text==='string').map(p=>p.text).join('');
- if(!rawText)throw {code:'empty_response'};
- const cleaned=rawText.replace(/^```(?:json)?\s*/i,'').replace(/\s*```$/i,'').trim();
- return JSON.parse(cleaned);
-}
-function build(chunks,j){
- const lines=(j.lines||[]).map(l=>{const a=chunks[Math.max(0,Math.min(chunks.length-1,l.from|0))],b=chunks[Math.max(0,Math.min(chunks.length-1,l.to??l.from))];return {s:+a.s||0,e:+(b.e||b.s)||0,sp:String(l.sp||'N'),en:String(l.en||''),ko:String(l.ko||'')}});
- const g={};for(const [k,v] of Object.entries(j.glossary||{}))g[key(k)]=String(v);
- return {title:String(j.title||''),lines,glossary:g,vocab:(j.vocab||[]).map(v=>({w:String(v.w||''),ko:String(v.ko||'')})),key:(j.key||[]).map(String),notes:(j.notes||[]).map(String)};
-}
-function rawRes(chunks,name){return {title:name,lines:chunks.map(c=>({s:c.s,e:c.e,sp:'N',en:c.t,ko:''})),glossary:{},vocab:[],key:[],notes:[]}}
-const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
-
-async function runGemini(L){
- step(3,'on','번역·단어 받는 중…');msg.textContent='Gemini가 번역과 단어 뜻을 붙이는 중이에요.';
+(async()=>{
  try{
-  const j=await enrich(L.chunks);L.res=build(L.chunks,j);L.needsGemini='';L.needsClaude='';step(3,'ok','완료');msg.textContent='완료!';
-  try{navigator.vibrate&&navigator.vibrate(150)}catch(e){}
- }catch(err){
-  const c=err&&err.code;
-  L.needsGemini=c==='missing_key'?'Gemini API 키가 없어요. 위쪽 입력칸에 API 키를 넣고 [번역 다시 받기]를 눌러 주세요.':c==='invalid_key'?'Gemini API 키가 올바르지 않거나 사용할 수 없어요. 키를 확인한 뒤 다시 시도해 주세요.':c==='rate_limited'?'Gemini 사용량 한도에 잠시 도달했어요. 조금 뒤에 다시 받아 주세요.':'번역을 받지 못했어요. 네트워크나 API 키를 확인하고 다시 시도해 주세요.';
-  step(3,'','실패');
-  if(c==='missing_key'||c==='invalid_key')$('gKey')?.focus();
+  const res=await fetch('data/catalog.json');
+  if(!res.ok)throw new Error('no catalog');
+  catalog=await res.json();
+  renderCatalog();
+  let lastId='';try{lastId=localStorage.getItem('listening-last-id')||''}catch(e){}
+  const first=catalog.find(x=>x.id===lastId)||catalog[0];
+  if(first)openLesson(first.id);
+ }catch(e){
+  $('cnt').textContent='목록 없음 (로컬/웹 서버로 열어 주세요)';
  }
- mem.set(L.id,L);await lPut(L);render(L);
-}
-$('retry').onclick=()=>{if(cur&&cur.chunks)runGemini(cur)};
-
-$('file').onchange=async e=>{
- const f=e.target.files[0];e.target.value='';if(!f||!worker)return;
- $('steps').hidden=false;[1,2,3].forEach(n=>step(n,''));step(1,'on','파일 여는 중…');busy(true);
- try{
-  const {pcm}=await decode(f);step(1,'ok','완료');
-  step(2,'on',stored[model]?'엔진 꺼내는 중…':`엔진 받는 중 (${SIZE[model]})…`);
-  const keep=pcm.slice();
-  const out=await transcribe(pcm);
-  const chunks=out.chunks.filter(c=>c.t).map((c,i)=>({i,s:Math.round(c.s*10)/10,e:Math.round(c.e*10)/10,t:c.t,hz:pitch(keep,c.s,c.e)}));
-  step(2,'ok',`완료 (${out.secs.toFixed(0)}초)`);
-  const L={id:'l'+Date.now(),t:Date.now(),name:f.name,date:today(),blob:f,chunks,res:rawRes(chunks,f.name),needsGemini:''};
-  render(L);
-  await runGemini(L);
- }catch(err){msg.textContent='처리하지 못했어요 : '+(err&&err.message||err);}
- busy(false);
-};
-
-(async()=>{ldb=await openL();render(SAMPLE)})();
+})();
 }
 </script>
 </body>
