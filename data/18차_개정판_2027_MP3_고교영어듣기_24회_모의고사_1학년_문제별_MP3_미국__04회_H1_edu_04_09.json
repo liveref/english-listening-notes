@@ -1,0 +1,171 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_09",
+  "category": "04회",
+  "name": "H1_edu_04_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_09.mp3",
+  "title": "호텔 비교 웹사이트 추천",
+  "lines": [
+    {
+      "s": 10.77,
+      "e": 13.25,
+      "sp": "M",
+      "en": "How's the vacation planning going?",
+      "ko": "휴가 계획은 잘 돼 가?"
+    },
+    {
+      "s": 13.89,
+      "e": 16.63,
+      "sp": "W",
+      "en": "I'm really excited about going to London,",
+      "ko": "런던에 가는 건 정말 신나는데,"
+    },
+    {
+      "s": 17.19,
+      "e": 21.55,
+      "sp": "W",
+      "en": "but making hotel reservations is making my head hurt.",
+      "ko": "호텔 예약하는 것 때문에 머리가 아프네."
+    },
+    {
+      "s": 22.19,
+      "e": 23.03,
+      "sp": "M",
+      "en": "I understand.",
+      "ko": "이해해."
+    },
+    {
+      "s": 24.03,
+      "e": 30.13,
+      "sp": "M",
+      "en": "Choosing a hotel in a place where you have never been before can be really difficult.",
+      "ko": "한번도 안 가 본 곳에서 호텔 고르는 건 정말 어렵지."
+    },
+    {
+      "s": 30.13,
+      "e": 30.95,
+      "sp": "W",
+      "en": "Exactly.",
+      "ko": "맞아."
+    },
+    {
+      "s": 32.17,
+      "e": 33.67,
+      "sp": "W",
+      "en": "I don't know what to do.",
+      "ko": "어떻게 해야 할지 모르겠어."
+    },
+    {
+      "s": 34.39,
+      "e": 39.67,
+      "sp": "M",
+      "en": "Why don't you try this website that I always use when booking a hotel?",
+      "ko": "내가 호텔 예약할 때마다 항상 쓰는 이 웹사이트 한번 써 보는 게 어때?"
+    },
+    {
+      "s": 40.57,
+      "e": 41.73,
+      "sp": "M",
+      "en": "You can compare ratings,",
+      "ko": "한 페이지에서 여러 호텔의 평점,"
+    },
+    {
+      "s": 42.31,
+      "e": 42.91,
+      "sp": "M",
+      "en": "facilities,",
+      "ko": "시설,"
+    },
+    {
+      "s": 43.75,
+      "e": 47.93,
+      "sp": "M",
+      "en": "and prices of different hotels all on one page.",
+      "ko": "그리고 가격을 모두 비교할 수 있어."
+    },
+    {
+      "s": 48.59,
+      "e": 49.95,
+      "sp": "W",
+      "en": "That sounds amazing.",
+      "ko": "정말 좋아 보인다."
+    },
+    {
+      "s": 51.11,
+      "e": 52.79,
+      "sp": "W",
+      "en": "Will you let me know the address?",
+      "ko": "주소 좀 알려 줄래?"
+    },
+    {
+      "s": 53.65,
+      "e": 54.09,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 54.85,
+      "e": 56.39,
+      "sp": "M",
+      "en": "I will text it to you now.",
+      "ko": "지금 바로 문자로 보내 줄게."
+    }
+  ],
+  "glossary": {
+    "vacation": "휴가",
+    "planning": "계획 세우기",
+    "excited": "신난",
+    "reservations": "예약",
+    "hurt": "아프다",
+    "difficult": "어려운",
+    "website": "웹사이트",
+    "booking": "예약하기",
+    "compare": "비교하다",
+    "ratings": "평점",
+    "facilities": "시설",
+    "prices": "가격",
+    "amazing": "놀라운",
+    "address": "주소",
+    "text": "문자를 보내다"
+  },
+  "vocab": [
+    {
+      "w": "make a reservation",
+      "ko": "예약하다"
+    },
+    {
+      "w": "compare",
+      "ko": "비교하다"
+    },
+    {
+      "w": "rating",
+      "ko": "평점, 등급"
+    },
+    {
+      "w": "facility",
+      "ko": "시설"
+    },
+    {
+      "w": "book a hotel",
+      "ko": "호텔을 예약하다"
+    },
+    {
+      "w": "text",
+      "ko": "문자 메시지를 보내다"
+    }
+  ],
+  "key": [
+    "london",
+    "reservations",
+    "website",
+    "compare",
+    "ratings",
+    "facilities",
+    "text"
+  ],
+  "notes": [
+    "여자의 고민: 런던 여행 준비 중 초행지라 호텔 예약이 어려움",
+    "남자의 추천: 평점·시설·가격을 한 페이지에서 비교하는 웹사이트",
+    "남자가 할 일: 지금 바로 웹사이트 주소를 문자로 전송"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_02",
+  "category": "07회",
+  "name": "H1_edu_07_02.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_02.mp3",
+  "title": "스마트폰 사용 시간 제한",
+  "lines": [
+    {
+      "s": 1.01,
+      "e": 8.61,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.83,
+      "e": 10.45,
+      "sp": "M",
+      "en": "Hey, Donna.",
+      "ko": "안녕, 도나."
+    },
+    {
+      "s": 11.39,
+      "e": 11.97,
+      "sp": "M",
+      "en": "What's new?",
+      "ko": "요즘 별일 없어?"
+    },
+    {
+      "s": 12.69,
+      "e": 16.49,
+      "sp": "W",
+      "en": "Well, I started limiting my screen time a couple of weeks ago.",
+      "ko": "음, 몇 주 전부터 화면 보는 시간을 제한하기 시작했어."
+    },
+    {
+      "s": 17.03,
+      "e": 19.85,
+      "sp": "M",
+      "en": "You mean you turn your smartphone off during the day?",
+      "ko": "낮에 스마트폰을 꺼 둔다는 말이야?"
+    },
+    {
+      "s": 20.73,
+      "e": 21.57,
+      "sp": "M",
+      "en": "What about your work?",
+      "ko": "일은 어쩌고?"
+    },
+    {
+      "s": 22.09,
+      "e": 26.05,
+      "sp": "W",
+      "en": "I turn my phone off after work and only for two hours.",
+      "ko": "퇴근 후에 딱 두 시간만 꺼 둬."
+    },
+    {
+      "s": 26.53,
+      "e": 27.49,
+      "sp": "W",
+      "en": "It's life-changing.",
+      "ko": "삶이 달라지더라고."
+    },
+    {
+      "s": 28.01,
+      "e": 28.35,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 28.89,
+      "e": 29.37,
+      "sp": "M",
+      "en": "How so?",
+      "ko": "어떻게?"
+    },
+    {
+      "s": 29.37,
+      "e": 32.51,
+      "sp": "W",
+      "en": "I can rest my eyes, feel relaxed,",
+      "ko": "눈도 쉬게 하고 마음도 편안해지면서,"
+    },
+    {
+      "s": 33.17,
+      "e": 36.91,
+      "sp": "W",
+      "en": "and do healthier things like walking or talking with my family, you know.",
+      "ko": "산책하거나 가족과 이야기하는 것처럼 더 건강한 일을 할 수 있어."
+    },
+    {
+      "s": 37.39,
+      "e": 38.29,
+      "sp": "M",
+      "en": "That sounds awesome.",
+      "ko": "정말 멋지게 들린다."
+    },
+    {
+      "s": 39.29,
+      "e": 40.69,
+      "sp": "M",
+      "en": "I guess I'll try it too.",
+      "ko": "나도 한번 해 봐야겠어."
+    },
+    {
+      "s": 41.17,
+      "e": 41.63,
+      "sp": "W",
+      "en": "You should.",
+      "ko": "꼭 해 봐."
+    },
+    {
+      "s": 42.17,
+      "e": 45.45,
+      "sp": "W",
+      "en": "I promise you it'll make you happier and more energetic.",
+      "ko": "훨씬 더 행복하고 활기차게 해 줄 거라고 장담해."
+    },
+    {
+      "s": 46.13,
+      "e": 46.49,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "알겠어."
+    },
+    {
+      "s": 47.39,
+      "e": 47.61,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "고마워."
+    }
+  ],
+  "glossary": {
+    "limiting": "제한하는 것",
+    "screen": "화면",
+    "couple": "몇/두어",
+    "weeks": "주",
+    "turn": "켜다/끄다",
+    "smartphone": "스마트폰",
+    "during": "~동안",
+    "work": "일/직장",
+    "hours": "시간",
+    "lifechanging": "삶을 바꾸는",
+    "rest": "쉬게 하다",
+    "eyes": "눈",
+    "relaxed": "편안한",
+    "healthier": "더 건강한",
+    "walking": "산책",
+    "family": "가족",
+    "awesome": "멋진",
+    "promise": "장담하다/약속하다",
+    "happier": "더 행복한",
+    "energetic": "활기찬"
+  },
+  "vocab": [
+    {
+      "w": "limit",
+      "ko": "제한하다"
+    },
+    {
+      "w": "screen time",
+      "ko": "화면 시청 시간"
+    },
+    {
+      "w": "a couple of",
+      "ko": "두어 개의, 몇 개의"
+    },
+    {
+      "w": "life-changing",
+      "ko": "인생을 바꾸는"
+    },
+    {
+      "w": "how so",
+      "ko": "어째서?, 어떻게?"
+    },
+    {
+      "w": "feel relaxed",
+      "ko": "편안함을 느끼다"
+    },
+    {
+      "w": "energetic",
+      "ko": "활기찬"
+    }
+  ],
+  "key": [
+    "limiting",
+    "screen",
+    "smartphone",
+    "relaxed",
+    "healthier",
+    "energetic"
+  ],
+  "notes": [
+    "여자가 퇴근 후 하루 2시간 스마트폰을 끄는 습관을 시작함",
+    "장점: 눈의 휴식, 안정감, 산책·가족 대화 등 건강한 활동",
+    "남자도 시도해 보겠다고 긍정적으로 반응"
+  ]
+}

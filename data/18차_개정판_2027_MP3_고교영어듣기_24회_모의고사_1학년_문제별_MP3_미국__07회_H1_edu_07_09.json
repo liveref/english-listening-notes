@@ -1,0 +1,203 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_09",
+  "category": "07회",
+  "name": "H1_edu_07_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_09.mp3",
+  "title": "과학 행사 포스터 부탁",
+  "lines": [
+    {
+      "s": 1.01,
+      "e": 9.05,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.91,
+      "e": 10.83,
+      "sp": "W",
+      "en": "Hi, Chris.",
+      "ko": "안녕, 크리스."
+    },
+    {
+      "s": 11.43,
+      "e": 13.13,
+      "sp": "W",
+      "en": "Can I talk to you about something?",
+      "ko": "잠깐 얘기 좀 할 수 있을까?"
+    },
+    {
+      "s": 13.51,
+      "e": 13.87,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 14.41,
+      "e": 17.19,
+      "sp": "M",
+      "en": "Is it about preparing for our group presentation?",
+      "ko": "우리 조별 발표 준비 때문이야?"
+    },
+    {
+      "s": 18.09,
+      "e": 18.71,
+      "sp": "W",
+      "en": "No.",
+      "ko": "아니."
+    },
+    {
+      "s": 19.07,
+      "e": 21.07,
+      "sp": "W",
+      "en": "We don't need to start preparing yet.",
+      "ko": "그건 아직 준비 시작 안 해도 돼."
+    },
+    {
+      "s": 21.55,
+      "e": 21.91,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "그래."
+    },
+    {
+      "s": 22.47,
+      "e": 23.79,
+      "sp": "M",
+      "en": "Then what's on your mind?",
+      "ko": "그럼 무슨 일이야?"
+    },
+    {
+      "s": 24.49,
+      "e": 29.81,
+      "sp": "W",
+      "en": "I've been assigned to decorate the bulletin board for an upcoming science event at school.",
+      "ko": "학교에서 다가오는 과학 행사를 위해 게시판을 꾸미는 일을 맡게 됐어."
+    },
+    {
+      "s": 29.81,
+      "e": 31.53,
+      "sp": "M",
+      "en": "That sounds fun.",
+      "ko": "재미있겠네."
+    },
+    {
+      "s": 32.15,
+      "e": 32.55,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 33.17,
+      "e": 35.75,
+      "sp": "W",
+      "en": "But I need a poster to grab people's attention.",
+      "ko": "그런데 사람들 시선을 끌 포스터가 필요해."
+    },
+    {
+      "s": 36.73,
+      "e": 38.85,
+      "sp": "W",
+      "en": "And I've heard you have a talent for art.",
+      "ko": "네가 미술에 재능이 있다고 들었거든."
+    },
+    {
+      "s": 39.59,
+      "e": 40.63,
+      "sp": "W",
+      "en": "Could you give me a hand?",
+      "ko": "좀 도와줄 수 있어?"
+    },
+    {
+      "s": 41.03,
+      "e": 42.07,
+      "sp": "M",
+      "en": "Count me in.",
+      "ko": "나도 끼워 줘(도와줄게)."
+    },
+    {
+      "s": 42.55,
+      "e": 45.53,
+      "sp": "M",
+      "en": "I'll make the perfect poster for your bulletin board.",
+      "ko": "게시판에 딱 맞는 완벽한 포스터를 만들어 줄게."
+    },
+    {
+      "s": 46.07,
+      "e": 46.71,
+      "sp": "W",
+      "en": "Thanks a lot.",
+      "ko": "정말 고마워."
+    },
+    {
+      "s": 47.13,
+      "e": 49.73,
+      "sp": "W",
+      "en": "I'm sure that your help will make a big difference.",
+      "ko": "네 도움이 정말 큰 힘이 될 거야."
+    }
+  ],
+  "glossary": {
+    "preparing": "준비하는 것",
+    "group": "조/모둠",
+    "presentation": "발표",
+    "assigned": "배정된/맡게 된",
+    "decorate": "꾸미다",
+    "bulletin": "게시판",
+    "board": "판",
+    "upcoming": "다가오는",
+    "science": "과학",
+    "event": "행사",
+    "poster": "포스터",
+    "grab": "사로잡다",
+    "attention": "관심/주목",
+    "talent": "재능",
+    "art": "미술",
+    "perfect": "완벽한",
+    "difference": "차이/영향"
+  },
+  "vocab": [
+    {
+      "w": "be assigned to",
+      "ko": "~을 맡다, 배정받다"
+    },
+    {
+      "w": "bulletin board",
+      "ko": "게시판"
+    },
+    {
+      "w": "grab someone's attention",
+      "ko": "사람의 시선을 끌다"
+    },
+    {
+      "w": "have a talent for",
+      "ko": "~에 재능이 있다"
+    },
+    {
+      "w": "give someone a hand",
+      "ko": "~를 도와주다"
+    },
+    {
+      "w": "count me in",
+      "ko": "나도 참여할게"
+    },
+    {
+      "w": "make a difference",
+      "ko": "차이를 만들다, 큰 도움이 되다"
+    }
+  ],
+  "key": [
+    "bulletin",
+    "board",
+    "science",
+    "poster",
+    "talent",
+    "art"
+  ],
+  "notes": [
+    "여자가 과학 행사 게시판 꾸미기를 맡음 (조별 발표 아님)",
+    "미술 재능이 있는 남자에게 포스터 제작을 부탁하고 남자가 수락함"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_20",
+  "category": "13회",
+  "name": "H1_edu_13_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_20.mp3",
+  "title": "조카 장난감 선물 허락 구하기",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 10.33,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.21,
+      "e": 14.85,
+      "sp": "N",
+      "en": "Vince is a loving uncle to his niece Zoe,",
+      "ko": "빈스는 조카 조이를 아끼는 삼촌인데,"
+    },
+    {
+      "s": 15.65,
+      "e": 17.49,
+      "sp": "N",
+      "en": "who is turning four soon.",
+      "ko": "조이는 곧 네 살이 됩니다."
+    },
+    {
+      "s": 18.27,
+      "e": 24.93,
+      "sp": "N",
+      "en": "He wants to get her a new toy rabbit because rabbits are Zoe's favorite animal.",
+      "ko": "토끼가 조이가 가장 좋아하는 동물이기 때문에 새 토끼 장난감을 사 주고 싶어 합니다."
+    },
+    {
+      "s": 25.63,
+      "e": 26.03,
+      "sp": "N",
+      "en": "However,",
+      "ko": "하지만,"
+    },
+    {
+      "s": 26.79,
+      "e": 32.27,
+      "sp": "N",
+      "en": "since Zoe is so young and already has many rabbit-themed toys,",
+      "ko": "조이가 아직 어리고 이미 토끼 테마 장난감이 많기 때문에,"
+    },
+    {
+      "s": 33.17,
+      "e": 37.39,
+      "sp": "N",
+      "en": "he feels that he should get permission first from his sister Michelle,",
+      "ko": "먼저 여동생 미셸에게 허락을 받아야 한다고 생각합니다."
+    },
+    {
+      "s": 38.09,
+      "e": 39.71,
+      "sp": "N",
+      "en": "who is the girl's mother.",
+      "ko": "미셸은 조이의 엄마입니다."
+    },
+    {
+      "s": 40.61,
+      "e": 47.91,
+      "sp": "N",
+      "en": "So, Vince would like to ask her if it seems like a good idea to get a toy rabbit for Zoe.",
+      "ko": "그래서 빈스는 조이에게 토끼 장난감을 사 주는 것이 좋을지 물어보고 싶습니다."
+    },
+    {
+      "s": 47.91,
+      "e": 49.79,
+      "sp": "N",
+      "en": "In this situation,",
+      "ko": "이런 상황에서,"
+    },
+    {
+      "s": 50.83,
+      "e": 53.61,
+      "sp": "N",
+      "en": "what would Vince most likely say to Michelle?",
+      "ko": "빈스는 미셸에게 무엇이라고 말할 가능성이 가장 높을까요?"
+    },
+    {
+      "s": 54.49,
+      "e": 55.09,
+      "sp": "M",
+      "en": "Michelle.",
+      "ko": "미셸."
+    }
+  ],
+  "glossary": {
+    "loving": "다정한",
+    "uncle": "삼촌",
+    "niece": "조카딸",
+    "turn": "(나이가) 되다",
+    "rabbit": "토끼",
+    "already": "이미",
+    "themed": "테마의",
+    "permission": "허락",
+    "sister": "여동생, 누나",
+    "situation": "상황",
+    "likely": "가능성이 높은"
+  },
+  "vocab": [
+    {
+      "w": "niece",
+      "ko": "조카딸"
+    },
+    {
+      "w": "turn four",
+      "ko": "네 살이 되다"
+    },
+    {
+      "w": "rabbit-themed",
+      "ko": "토끼 테마의"
+    },
+    {
+      "w": "get permission",
+      "ko": "허락을 받다"
+    },
+    {
+      "w": "situation",
+      "ko": "상황"
+    },
+    {
+      "w": "most likely",
+      "ko": "가장 가능성이 높게"
+    }
+  ],
+  "key": [
+    "uncle",
+    "niece",
+    "rabbit",
+    "already",
+    "permission",
+    "michelle"
+  ],
+  "notes": [
+    "인물 관계: 빈스(삼촌), 조이(곧 4세 조카딸), 미셸(여동생이자 조이 엄마)",
+    "고민 이유: 조이가 토끼를 좋아하지만 이미 토끼 장난감이 많음",
+    "상황: 선물을 사 주기 전 엄마인 미셸에게 의사를 물어보려는 상황"
+  ]
+}

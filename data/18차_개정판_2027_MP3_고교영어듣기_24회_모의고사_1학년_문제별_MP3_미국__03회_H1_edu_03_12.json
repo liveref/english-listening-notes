@@ -1,0 +1,162 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_12",
+  "category": "03회",
+  "name": "H1_edu_03_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_12.mp3",
+  "title": "화이트스톤 음악 축제 안내",
+  "lines": [
+    {
+      "s": 0.75,
+      "e": 10.29,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.19,
+      "e": 12.45,
+      "sp": "W",
+      "en": "Hello listeners.",
+      "ko": "청취자 여러분, 안녕하세요."
+    },
+    {
+      "s": 13.47,
+      "e": 13.89,
+      "sp": "W",
+      "en": "I'm Veronica,",
+      "ko": "저는 베로니카이며,"
+    },
+    {
+      "s": 14.91,
+      "e": 17.49,
+      "sp": "W",
+      "en": "the director of Whitestone Music Festival.",
+      "ko": "화이트스톤 음악 축제의 감독입니다."
+    },
+    {
+      "s": 18.45,
+      "e": 25.61,
+      "sp": "W",
+      "en": "This year's festival will be held from May 25th to May 30th at Whitestone Beach.",
+      "ko": "올해 축제는 5월 25일부터 5월 30일까지 화이트스톤 해변에서 열립니다."
+    },
+    {
+      "s": 25.61,
+      "e": 31.51,
+      "sp": "W",
+      "en": "About 50 musicians from all over the country will participate.",
+      "ko": "전국 각지에서 약 50명의 뮤지션이 참여할 예정입니다."
+    },
+    {
+      "s": 32.71,
+      "e": 37.37,
+      "sp": "W",
+      "en": "You can enjoy their music and performances on and off the stage.",
+      "ko": "무대 안팎에서 그들의 음악과 공연을 즐기실 수 있습니다."
+    },
+    {
+      "s": 38.19,
+      "e": 39.15,
+      "sp": "W",
+      "en": "With one ticket,",
+      "ko": "티켓 한 장이면,"
+    },
+    {
+      "s": 39.73,
+      "e": 42.21,
+      "sp": "W",
+      "en": "you will have access to every concert.",
+      "ko": "모든 콘서트를 관람하실 수 있습니다."
+    },
+    {
+      "s": 42.93,
+      "e": 53.39,
+      "sp": "W",
+      "en": "Also, a limited number of early bird tickets at 20% off the regular price will be sold starting tomorrow for two days.",
+      "ko": "또한 한정 수량의 얼리버드 티켓이 정가에서 20% 할인된 가격으로 내일부터 이틀간 판매됩니다."
+    },
+    {
+      "s": 54.03,
+      "e": 55.47,
+      "sp": "W",
+      "en": "For further information,",
+      "ko": "더 자세한 정보는"
+    },
+    {
+      "s": 56.13,
+      "e": 59.03,
+      "sp": "W",
+      "en": "please visit the Whitestone Music Festival website.",
+      "ko": "화이트스톤 음악 축제 웹사이트를 방문해 주세요."
+    },
+    {
+      "s": 60.11,
+      "e": 60.43,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "director": "감독, 책임자",
+    "festival": "축제",
+    "held": "열리다",
+    "beach": "해변",
+    "musicians": "뮤지션, 음악가",
+    "country": "나라, 전국",
+    "participate": "참여하다",
+    "performances": "공연",
+    "stage": "무대",
+    "access": "이용, 출입",
+    "limited": "한정된",
+    "regular": "정규의, 정상",
+    "price": "가격",
+    "further": "추가적인",
+    "information": "정보",
+    "website": "웹사이트"
+  },
+  "vocab": [
+    {
+      "w": "all over the country",
+      "ko": "전국 각지에서"
+    },
+    {
+      "w": "participate",
+      "ko": "참가하다, 참여하다"
+    },
+    {
+      "w": "have access to",
+      "ko": "~에 접근/이용할 수 있다"
+    },
+    {
+      "w": "limited number",
+      "ko": "한정 수량"
+    },
+    {
+      "w": "early bird ticket",
+      "ko": "조기 예매(얼리버드) 티켓"
+    },
+    {
+      "w": "regular price",
+      "ko": "정가"
+    },
+    {
+      "w": "further information",
+      "ko": "추가 정보"
+    }
+  ],
+  "key": [
+    "festival",
+    "participate",
+    "access",
+    "limited",
+    "early",
+    "regular",
+    "website"
+  ],
+  "notes": [
+    "일시 및 장소: 5월 25일~5월 30일, 화이트스톤 해변(Whitestone Beach)",
+    "규모: 전국 약 50명의 뮤지션 참여, 티켓 1장으로 모든 콘서트 관람 가능",
+    "할인: 내일부터 2일간 얼리버드 티켓 정가 대비 20% 할인 한정 판매"
+  ]
+}

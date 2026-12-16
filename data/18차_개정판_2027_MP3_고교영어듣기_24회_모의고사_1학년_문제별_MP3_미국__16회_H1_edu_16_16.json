@@ -1,0 +1,193 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_16",
+  "category": "16회",
+  "name": "H1_edu_16_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_16.mp3",
+  "title": "아버지의 날 선물 고르기",
+  "lines": [
+    {
+      "s": 11.67,
+      "e": 18.51,
+      "sp": "W",
+      "en": "I'm looking for a Father's Day present,",
+      "ko": "아버지의 날 선물을 찾고 있는데,"
+    },
+    {
+      "s": 19.27,
+      "e": 22.47,
+      "sp": "W",
+      "en": "but I'm totally clueless when it comes to men's clothing.",
+      "ko": "남성 의류에 대해서는 정말 전혀 모르겠어요."
+    },
+    {
+      "s": 23.49,
+      "e": 26.71,
+      "sp": "M",
+      "en": "You should think of your father's overall fashion preferences.",
+      "ko": "아버님의 전반적인 패션 취향을 생각해 보셔야 해요."
+    },
+    {
+      "s": 27.35,
+      "e": 28.17,
+      "sp": "M",
+      "en": "What does he like?",
+      "ko": "어떤 스타일을 좋아하시나요?"
+    },
+    {
+      "s": 28.17,
+      "e": 31.77,
+      "sp": "W",
+      "en": "My father's into dark, classic suits.",
+      "ko": "저희 아버지는 어둡고 클래식한 정장을 좋아하세요."
+    },
+    {
+      "s": 32.71,
+      "e": 35.05,
+      "sp": "W",
+      "en": "He's not inclined to wear casual clothing.",
+      "ko": "캐주얼 복장은 즐겨 입으시지 않아요."
+    },
+    {
+      "s": 35.83,
+      "e": 37.21,
+      "sp": "M",
+      "en": "Then how about a tie?",
+      "ko": "그럼 넥타이는 어떠세요?"
+    },
+    {
+      "s": 37.97,
+      "e": 40.27,
+      "sp": "M",
+      "en": "We have a new set of classic ties from Italy.",
+      "ko": "이탈리아산 새 클래식 넥타이 세트가 있습니다."
+    },
+    {
+      "s": 41.03,
+      "e": 43.41,
+      "sp": "M",
+      "en": "They're made of silk and are of the highest quality.",
+      "ko": "실크로 만들어졌고 최고 품질입니다."
+    },
+    {
+      "s": 44.19,
+      "e": 45.29,
+      "sp": "W",
+      "en": "Are they very costly?",
+      "ko": "아주 비싼가요?"
+    },
+    {
+      "s": 46.29,
+      "e": 47.67,
+      "sp": "W",
+      "en": "I'm on a shoestring budget.",
+      "ko": "제가 예산이 아주 빠듯해서요."
+    },
+    {
+      "s": 48.47,
+      "e": 50.05,
+      "sp": "M",
+      "en": "If you're looking for something inexpensive,",
+      "ko": "저렴한 제품을 찾으신다면,"
+    },
+    {
+      "s": 51.09,
+      "e": 54.59,
+      "sp": "M",
+      "en": "I also have a few cufflinks that are classy but affordable.",
+      "ko": "세련되면서도 가격이 합리적인 커프스링크도 몇 개 있습니다."
+    },
+    {
+      "s": 54.59,
+      "e": 54.79,
+      "sp": "W",
+      "en": "Affordable?",
+      "ko": "합리적이라고요?"
+    },
+    {
+      "s": 56.75,
+      "e": 57.99,
+      "sp": "W",
+      "en": "That's music to my ears.",
+      "ko": "정말 반가운 소리네요."
+    },
+    {
+      "s": 58.97,
+      "e": 60.49,
+      "sp": "W",
+      "en": "Will they please my father though?",
+      "ko": "그런데 아버지께서 마음에 들어 하실까요?"
+    },
+    {
+      "s": 60.89,
+      "e": 61.57,
+      "sp": "M",
+      "en": "Most certainly.",
+      "ko": "물론입니다."
+    },
+    {
+      "s": 62.17,
+      "e": 63.25,
+      "sp": "M",
+      "en": "Would you like to take a look?",
+      "ko": "한번 보시겠어요?"
+    }
+  ],
+  "glossary": {
+    "clueless": "전혀 모르는",
+    "overall": "전반적인",
+    "preference": "취향, 선호",
+    "suit": "정장",
+    "inclined": "~하는 경향이 있는",
+    "casual": "캐주얼한, 편안한",
+    "silk": "실크, 비단",
+    "costly": "비싼",
+    "shoestring budget": "매우 적은 예산",
+    "inexpensive": "저렴한",
+    "cufflinks": "커프스링크(소매 단추)",
+    "classy": "세련된, 고급스러운",
+    "affordable": "감당할 수 있는, 합리적인 가격의"
+  },
+  "vocab": [
+    {
+      "w": "clueless",
+      "ko": "전혀 모르는, 감이 없는"
+    },
+    {
+      "w": "preference",
+      "ko": "선호, 취향"
+    },
+    {
+      "w": "be inclined to",
+      "ko": "~하는 성향이 있다"
+    },
+    {
+      "w": "on a shoestring budget",
+      "ko": "매우 적은 예산으로"
+    },
+    {
+      "w": "cufflinks",
+      "ko": "커프스링크"
+    },
+    {
+      "w": "affordable",
+      "ko": "가격이 알맞은, 합리적인"
+    },
+    {
+      "w": "music to one's ears",
+      "ko": "듣기에 아주 반가운 말"
+    }
+  ],
+  "key": [
+    "father's day",
+    "classic",
+    "suits",
+    "ties",
+    "budget",
+    "cufflinks"
+  ],
+  "notes": [
+    "아버지의 취향: 어둡고 클래식한 정장 선호 (캐주얼 비선호).",
+    "처음 추천받은 이탈리아산 실크 넥타이는 예산 부담 우려.",
+    "대안으로 세련되면서 가격이 합리적인 커프스링크를 제안받음."
+  ]
+}

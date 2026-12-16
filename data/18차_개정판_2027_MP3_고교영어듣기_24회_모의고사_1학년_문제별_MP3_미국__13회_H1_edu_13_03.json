@@ -1,0 +1,174 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_03",
+  "category": "13회",
+  "name": "H1_edu_13_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_03.mp3",
+  "title": "클라라 학교 전시회 방문 요일",
+  "lines": [
+    {
+      "s": 1.07,
+      "e": 8.49,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.37,
+      "e": 10.05,
+      "sp": "W",
+      "en": "Honey,",
+      "ko": "여보,"
+    },
+    {
+      "s": 10.65,
+      "e": 15.27,
+      "sp": "M",
+      "en": "you remember there will be an exhibition at Clara's school next week, right?",
+      "ko": "다음 주에 클라라 학교에서 전시회가 있는 거 기억하죠?"
+    },
+    {
+      "s": 15.91,
+      "e": 17.01,
+      "sp": "W",
+      "en": "Of course I do.",
+      "ko": "물론 기억하죠."
+    },
+    {
+      "s": 17.63,
+      "e": 19.91,
+      "sp": "W",
+      "en": "We have promised Clara we won't miss it.",
+      "ko": "클라라한테 꼭 가겠다고 약속했잖아요."
+    },
+    {
+      "s": 20.45,
+      "e": 22.77,
+      "sp": "M",
+      "en": "All the first graders' drawings will be displayed.",
+      "ko": "1학년 학생들의 그림이 모두 전시될 거래요."
+    },
+    {
+      "s": 23.81,
+      "e": 25.29,
+      "sp": "M",
+      "en": "I can't wait to see them.",
+      "ko": "빨리 보고 싶네요."
+    },
+    {
+      "s": 26.01,
+      "e": 27.65,
+      "sp": "W",
+      "en": "According to the school website,",
+      "ko": "학교 웹사이트에 따르면,"
+    },
+    {
+      "s": 28.17,
+      "e": 31.03,
+      "sp": "W",
+      "en": "the display will be up from Monday through Friday.",
+      "ko": "전시는 월요일부터 금요일까지 열린대요."
+    },
+    {
+      "s": 31.53,
+      "e": 32.67,
+      "sp": "M",
+      "en": "Shall we go on Monday?",
+      "ko": "월요일에 갈까요?"
+    },
+    {
+      "s": 33.61,
+      "e": 35.43,
+      "sp": "W",
+      "en": "I have a book club on Monday.",
+      "ko": "월요일에는 독서 모임이 있어요."
+    },
+    {
+      "s": 35.97,
+      "e": 36.65,
+      "sp": "W",
+      "en": "How about Tuesday?",
+      "ko": "화요일은 어때요?"
+    },
+    {
+      "s": 37.61,
+      "e": 40.29,
+      "sp": "M",
+      "en": "Oh, I have a dentist appointment on Tuesday.",
+      "ko": "오, 화요일에는 치과 예약이 있어요."
+    },
+    {
+      "s": 41.29,
+      "e": 42.77,
+      "sp": "M",
+      "en": "Is Thursday okay with you?",
+      "ko": "목요일은 괜찮아요?"
+    },
+    {
+      "s": 43.45,
+      "e": 44.01,
+      "sp": "W",
+      "en": "Excellent.",
+      "ko": "아주 좋아요."
+    },
+    {
+      "s": 44.93,
+      "e": 47.75,
+      "sp": "W",
+      "en": "Let's tell Clara we will visit the school that day.",
+      "ko": "그날 학교에 가겠다고 클라라에게 말해요."
+    }
+  ],
+  "glossary": {
+    "exhibition": "전시회",
+    "promise": "약속하다",
+    "miss": "놓치다",
+    "grader": "학년생",
+    "drawing": "그림",
+    "display": "전시하다",
+    "website": "웹사이트",
+    "through": "~까지",
+    "club": "모임",
+    "dentist": "치과 의사",
+    "appointment": "예약",
+    "visit": "방문하다"
+  },
+  "vocab": [
+    {
+      "w": "exhibition",
+      "ko": "전시회"
+    },
+    {
+      "w": "display",
+      "ko": "전시하다, 전시"
+    },
+    {
+      "w": "first grader",
+      "ko": "1학년 학생"
+    },
+    {
+      "w": "can't wait to",
+      "ko": "몹시 ~하고 싶다"
+    },
+    {
+      "w": "book club",
+      "ko": "독서 모임"
+    },
+    {
+      "w": "dentist appointment",
+      "ko": "치과 예약"
+    }
+  ],
+  "key": [
+    "exhibition",
+    "drawings",
+    "monday",
+    "tuesday",
+    "thursday",
+    "dentist"
+  ],
+  "notes": [
+    "전시 기간: 다음 주 월요일~금요일 (1학년 그림 전시)",
+    "월요일: 아내 독서 모임(book club), 화요일: 남편 치과 예약(dentist)",
+    "최종 방문 요일: 목요일(Thursday)"
+  ]
+}

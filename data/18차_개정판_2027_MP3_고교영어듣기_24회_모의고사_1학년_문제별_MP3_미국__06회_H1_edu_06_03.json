@@ -1,0 +1,187 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_03",
+  "category": "06회",
+  "name": "H1_edu_06_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_03.mp3",
+  "title": "엄마의 서울 방문 기차 시간",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 1.68,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 2.48,
+      "e": 3.16,
+      "sp": "W",
+      "en": "Hi, honey.",
+      "ko": "안녕, 우리 아들."
+    },
+    {
+      "s": 13.18,
+      "e": 13.78,
+      "sp": "M",
+      "en": "Hi, Mom.",
+      "ko": "안녕, 엄마."
+    },
+    {
+      "s": 14.52,
+      "e": 16.22,
+      "sp": "M",
+      "en": "Are you coming to Seoul this weekend?",
+      "ko": "이번 주말에 서울에 오세요?"
+    },
+    {
+      "s": 16.88,
+      "e": 17.46,
+      "sp": "W",
+      "en": "Yes, honey.",
+      "ko": "응, 얘야."
+    },
+    {
+      "s": 17.96,
+      "e": 20.02,
+      "sp": "W",
+      "en": "I'm leaving early on Saturday morning.",
+      "ko": "토요일 아침 일찍 출발할 거야."
+    },
+    {
+      "s": 20.82,
+      "e": 22.04,
+      "sp": "M",
+      "en": "When does your train arrive?",
+      "ko": "기차가 언제 도착해요?"
+    },
+    {
+      "s": 22.84,
+      "e": 23.88,
+      "sp": "M",
+      "en": "I'll meet you at the station.",
+      "ko": "역으로 마중 나갈게요."
+    },
+    {
+      "s": 24.74,
+      "e": 26.98,
+      "sp": "W",
+      "en": "It arrives a little before 10am.",
+      "ko": "오전 10시 조금 전에 도착해."
+    },
+    {
+      "s": 27.62,
+      "e": 28.16,
+      "sp": "M",
+      "en": "That early?",
+      "ko": "그렇게 일찍이요?"
+    },
+    {
+      "s": 29.06,
+      "e": 30.82,
+      "sp": "M",
+      "en": "Are you taking the 8am train?",
+      "ko": "오전 8시 기차 타세요?"
+    },
+    {
+      "s": 31.3,
+      "e": 31.82,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 32.36,
+      "e": 34.44,
+      "sp": "W",
+      "en": "I'll leave the house at 7am.",
+      "ko": "집에서 오전 7시에 출발할 거야."
+    },
+    {
+      "s": 34.44,
+      "e": 37.94,
+      "sp": "W",
+      "en": "Your father's driving me to the station, so don't worry.",
+      "ko": "아빠가 역까지 태워다 주실 거니까 걱정 마라."
+    },
+    {
+      "s": 38.36,
+      "e": 38.84,
+      "sp": "M",
+      "en": "Alright.",
+      "ko": "알았어요."
+    },
+    {
+      "s": 39.7,
+      "e": 41.06,
+      "sp": "M",
+      "en": "I'll be there by 10am.",
+      "ko": "오전 10시까지 거기 가 있을게요."
+    },
+    {
+      "s": 42.22,
+      "e": 43.06,
+      "sp": "M",
+      "en": "See you at Seoul Station.",
+      "ko": "서울역에서 봬요."
+    },
+    {
+      "s": 43.84,
+      "e": 44.5,
+      "sp": "W",
+      "en": "See you then.",
+      "ko": "그때 보자."
+    }
+  ],
+  "glossary": {
+    "weekend": "주말",
+    "leave": "출발하다, 떠나다",
+    "early": "일찍",
+    "saturday": "토요일",
+    "train": "기차",
+    "arrive": "도착하다",
+    "station": "역",
+    "before": "~전에",
+    "drive": "운전해 데려다주다",
+    "worry": "걱정하다"
+  },
+  "vocab": [
+    {
+      "w": "this weekend",
+      "ko": "이번 주말"
+    },
+    {
+      "w": "meet someone at the station",
+      "ko": "역으로 마중 나가다"
+    },
+    {
+      "w": "a little before",
+      "ko": "~보다 조금 전에"
+    },
+    {
+      "w": "take a train",
+      "ko": "기차를 타다"
+    },
+    {
+      "w": "drive ~ to",
+      "ko": "~를 ~까지 차로 태워다 주다"
+    },
+    {
+      "w": "by 10am",
+      "ko": "오전 10시까지"
+    }
+  ],
+  "key": [
+    "seoul",
+    "saturday",
+    "7am",
+    "8am",
+    "train",
+    "10am",
+    "station"
+  ],
+  "notes": [
+    "엄마 일정: 토요일 오전 7시 집 출발(아빠 차) → 오전 8시 기차 탑승.",
+    "서울역 도착 예정: 오전 10시 조금 전.",
+    "아들이 오전 10시까지 서울역으로 마중 나가기로 함."
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_06",
+  "category": "18회",
+  "name": "H1_edu_18_06.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_06.mp3",
+  "title": "손으로 직접 쓰는 장점",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 25.93,
+      "sp": "W",
+      "en": "I think it's more efficient.",
+      "ko": "난 그게 더 효율적인 것 같아."
+    },
+    {
+      "s": 26.79,
+      "e": 28.81,
+      "sp": "W",
+      "en": "Writing things down makes me more organized.",
+      "ko": "직접 적으면 더 정리가 잘 되거든."
+    },
+    {
+      "s": 29.43,
+      "e": 32.23,
+      "sp": "M",
+      "en": "How is it different from typing on the phone?",
+      "ko": "휴대전화에 타이핑하는 거랑 뭐가 달라?"
+    },
+    {
+      "s": 32.99,
+      "e": 39.97,
+      "sp": "W",
+      "en": "Well, I read an article saying that the act of writing activates parts of the brain involved with learning and memory.",
+      "ko": "글쓰기라는 행위가 학습과 기억에 관여하는 뇌 부위를 활성화시킨다는 기사를 읽었어."
+    },
+    {
+      "s": 40.79,
+      "e": 44.71,
+      "sp": "W",
+      "en": "It deepens your thoughts and helps you remember information better, too.",
+      "ko": "생각을 더 깊게 해 주고 정보를 더 잘 기억하도록 도와주기도 해."
+    },
+    {
+      "s": 45.29,
+      "e": 47.39,
+      "sp": "M",
+      "en": "If that's true, it's incredible.",
+      "ko": "그게 사실이라면 정말 대단하네."
+    },
+    {
+      "s": 48.39,
+      "e": 48.95,
+      "sp": "M",
+      "en": "Try it.",
+      "ko": "한번 해 봐."
+    },
+    {
+      "s": 49.29,
+      "e": 50.21,
+      "sp": "W",
+      "en": "You'll see what I mean.",
+      "ko": "내 말이 무슨 뜻인지 알게 될 거야."
+    },
+    {
+      "s": 50.81,
+      "e": 55.37,
+      "sp": "W",
+      "en": "You'll also get the pleasure of crossing out what you've completed on your to-do list.",
+      "ko": "할 일 목록에서 끝낸 일을 줄 그어 지우는 기쁨도 느낄 수 있을 거야."
+    }
+  ],
+  "glossary": {
+    "efficient": "효율적인",
+    "organized": "체계적인, 정리된",
+    "different": "다른",
+    "typing": "타자 치기",
+    "article": "기사",
+    "activates": "활성화한다",
+    "brain": "뇌",
+    "involved": "관련된",
+    "learning": "학습",
+    "memory": "기억",
+    "deepens": "깊게 하다",
+    "thoughts": "생각들",
+    "incredible": "놀라운",
+    "pleasure": "기쁨",
+    "completed": "완료된"
+  },
+  "vocab": [
+    {
+      "w": "efficient",
+      "ko": "효율적인"
+    },
+    {
+      "w": "organized",
+      "ko": "체계적인, 정돈된"
+    },
+    {
+      "w": "activate",
+      "ko": "활성화하다"
+    },
+    {
+      "w": "be involved with",
+      "ko": "~에 관여하다"
+    },
+    {
+      "w": "deepen",
+      "ko": "깊게 하다"
+    },
+    {
+      "w": "cross out",
+      "ko": "줄을 그어 지우다"
+    }
+  ],
+  "key": [
+    "efficient",
+    "organized",
+    "writing",
+    "activates",
+    "brain",
+    "memory"
+  ],
+  "notes": [
+    "여자는 휴대전화 타이핑보다 손으로 직접 적는 것이 더 효율적이고 체계적이라고 말한다.",
+    "글쓰기는 학습·기억과 관련된 뇌 부위를 활성화하고, 할 일 목록을 지우는 성취감을 준다."
+  ]
+}

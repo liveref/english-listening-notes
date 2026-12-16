@@ -1,0 +1,180 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_07",
+  "category": "05회",
+  "name": "H1_edu_05_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_07.mp3",
+  "title": "마카롱 주문과 가격 계산",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 6.7,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 7.52,
+      "e": 8.58,
+      "sp": "M",
+      "en": "Good afternoon,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 9.52,
+      "e": 11.08,
+      "sp": "M",
+      "en": "would you like to order something?",
+      "ko": "주문하시겠어요?"
+    },
+    {
+      "s": 11.84,
+      "e": 13.58,
+      "sp": "W",
+      "en": "I'd like to buy some macarons.",
+      "ko": "마카롱 좀 사고 싶어요."
+    },
+    {
+      "s": 14.42,
+      "e": 16.0,
+      "sp": "W",
+      "en": "Which ones are popular here?",
+      "ko": "여기서 어떤 게 인기가 많나요?"
+    },
+    {
+      "s": 16.68,
+      "e": 19.58,
+      "sp": "M",
+      "en": "Pistachio and Lemon are the best selling flavors.",
+      "ko": "피스타치오와 레몬이 가장 잘 팔리는 맛입니다."
+    },
+    {
+      "s": 20.2,
+      "e": 23.5,
+      "sp": "M",
+      "en": "And we only use 100% natural raw ingredients.",
+      "ko": "그리고 저희는 100% 천연 생재료만 사용합니다."
+    },
+    {
+      "s": 24.52,
+      "e": 26.26,
+      "sp": "W",
+      "en": "They are both my favorites.",
+      "ko": "둘 다 제가 좋아하는 맛이네요."
+    },
+    {
+      "s": 27.02,
+      "e": 28.0,
+      "sp": "W",
+      "en": "How much are they?",
+      "ko": "얼마인가요?"
+    },
+    {
+      "s": 28.74,
+      "e": 32.5,
+      "sp": "M",
+      "en": "Pistachio is $3 and Lemon is $2 each.",
+      "ko": "피스타치오는 개당 3달러, 레몬은 2달러입니다."
+    },
+    {
+      "s": 33.24,
+      "e": 37.84,
+      "sp": "W",
+      "en": "Then I'll buy 10 Pistachio and 5 Lemon macarons.",
+      "ko": "그럼 피스타치오 10개랑 레몬 5개 살게요."
+    },
+    {
+      "s": 38.52,
+      "e": 39.16,
+      "sp": "M",
+      "en": "Alright,",
+      "ko": "알겠습니다,"
+    },
+    {
+      "s": 39.88,
+      "e": 42.16,
+      "sp": "M",
+      "en": "would you like to have them wrapped in a cooler bag?",
+      "ko": "보냉백에 포장해 드릴까요?"
+    },
+    {
+      "s": 43.08,
+      "e": 44.7,
+      "sp": "M",
+      "en": "There's an additional charge of $1.",
+      "ko": "추가 요금 1달러가 있습니다."
+    },
+    {
+      "s": 45.4,
+      "e": 46.18,
+      "sp": "W",
+      "en": "Yes please,",
+      "ko": "네, 해 주세요,"
+    },
+    {
+      "s": 47.02,
+      "e": 48.2,
+      "sp": "W",
+      "en": "here is my credit card.",
+      "ko": "여기 신용카드 있습니다."
+    }
+  ],
+  "glossary": {
+    "order": "주문하다",
+    "macaron": "마카롱",
+    "popular": "인기 있는",
+    "pistachio": "피스타치오",
+    "lemon": "레몬",
+    "flavor": "맛",
+    "natural": "천연의",
+    "raw": "생-, 가공하지 않은",
+    "ingredient": "재료",
+    "favorite": "가장 좋아하는 것",
+    "each": "각각, 개당",
+    "wrap": "포장하다",
+    "cooler": "보냉의",
+    "additional": "추가의",
+    "charge": "요금",
+    "credit": "신용"
+  },
+  "vocab": [
+    {
+      "w": "best selling",
+      "ko": "가장 잘 팔리는"
+    },
+    {
+      "w": "natural raw ingredients",
+      "ko": "천연 원재료"
+    },
+    {
+      "w": "each",
+      "ko": "개당, 각각"
+    },
+    {
+      "w": "cooler bag",
+      "ko": "보냉백"
+    },
+    {
+      "w": "additional charge",
+      "ko": "추가 요금"
+    },
+    {
+      "w": "credit card",
+      "ko": "신용카드"
+    }
+  ],
+  "key": [
+    "macarons",
+    "pistachio",
+    "lemon",
+    "cooler",
+    "bag",
+    "additional",
+    "charge"
+  ],
+  "notes": [
+    "피스타치오: 개당 $3 × 10개 = $30",
+    "레몬: 개당 $2 × 5개 = $10",
+    "보냉백 추가 요금: $1",
+    "총 결제 금액: $30 + $10 + $1 = $41"
+  ]
+}

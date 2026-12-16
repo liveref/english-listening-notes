@@ -1,0 +1,177 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_03",
+  "category": "22회",
+  "name": "H1_edu_22_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_03.mp3",
+  "title": "연습 후 픽업 부탁하기",
+  "lines": [
+    {
+      "s": 3.22,
+      "e": 12.62,
+      "sp": "M",
+      "en": "Yes, Mom,",
+      "ko": "네, 엄마,"
+    },
+    {
+      "s": 18.94,
+      "e": 20.36,
+      "sp": "M",
+      "en": "I'll be leaving in a minute.",
+      "ko": "곧 출발할게요."
+    },
+    {
+      "s": 20.98,
+      "e": 21.34,
+      "sp": "W",
+      "en": "Alright.",
+      "ko": "알았어."
+    },
+    {
+      "s": 22.08,
+      "e": 24.16,
+      "sp": "W",
+      "en": "How long will your practice take?",
+      "ko": "연습은 얼마나 걸리니?"
+    },
+    {
+      "s": 24.86,
+      "e": 26.56,
+      "sp": "M",
+      "en": "It ends at 8:30 p.m.",
+      "ko": "밤 8시 30분에 끝나요."
+    },
+    {
+      "s": 27.52,
+      "e": 29.14,
+      "sp": "M",
+      "en": "Are you available later tonight?",
+      "ko": "오늘 밤 늦게 시간 되세요?"
+    },
+    {
+      "s": 29.14,
+      "e": 29.6,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 30.12,
+      "e": 32.36,
+      "sp": "W",
+      "en": "I don't have any plans.",
+      "ko": "아무 계획 없어."
+    },
+    {
+      "s": 33.32,
+      "e": 34.18,
+      "sp": "W",
+      "en": "Why do you ask?",
+      "ko": "왜 물어보니?"
+    },
+    {
+      "s": 34.6,
+      "e": 38.12,
+      "sp": "M",
+      "en": "Could you pick me up at the Sports Complex after practice?",
+      "ko": "연습 끝나고 스포츠 콤플렉스로 데리러 와 주실 수 있어요?"
+    },
+    {
+      "s": 38.74,
+      "e": 39.22,
+      "sp": "W",
+      "en": "Sure,",
+      "ko": "물론이지,"
+    },
+    {
+      "s": 39.86,
+      "e": 43.26,
+      "sp": "W",
+      "en": "but why don't you take the team bus as usual?",
+      "ko": "그런데 평소처럼 팀 버스를 타지 않고 왜?"
+    },
+    {
+      "s": 43.86,
+      "e": 46.5,
+      "sp": "M",
+      "en": "My favorite football team has a game tonight.",
+      "ko": "제가 좋아하는 미식축구팀 경기가 오늘 밤에 있어요."
+    },
+    {
+      "s": 47.3,
+      "e": 48.82,
+      "sp": "M",
+      "en": "It begins at 9 p.m.,",
+      "ko": "밤 9시에 시작하는데,"
+    },
+    {
+      "s": 49.42,
+      "e": 52.22,
+      "sp": "M",
+      "en": "and I want to get home in time to watch it.",
+      "ko": "제시간에 집에 와서 보고 싶어서요."
+    },
+    {
+      "s": 52.7,
+      "e": 56.54,
+      "sp": "W",
+      "en": "Okay, I'll be waiting for you near the main entrance.",
+      "ko": "알았어, 정문 근처에서 기다리고 있을게."
+    },
+    {
+      "s": 57.38,
+      "e": 57.96,
+      "sp": "M",
+      "en": "Thanks, Mom.",
+      "ko": "고마워요, 엄마."
+    }
+  ],
+  "glossary": {
+    "leaving": "출발하는",
+    "practice": "연습",
+    "available": "시간이 되는",
+    "complex": "단지, 복합시설",
+    "usual": "평소의",
+    "favorite": "가장 좋아하는",
+    "begins": "시작하다",
+    "main": "주요한, 정문의",
+    "entrance": "입구"
+  },
+  "vocab": [
+    {
+      "w": "in a minute",
+      "ko": "곧, 잠시 후에"
+    },
+    {
+      "w": "available",
+      "ko": "시간이 되는, 이용 가능한"
+    },
+    {
+      "w": "pick up",
+      "ko": "차로 데리러 오다"
+    },
+    {
+      "w": "as usual",
+      "ko": "평소처럼"
+    },
+    {
+      "w": "in time",
+      "ko": "제시간에"
+    },
+    {
+      "w": "main entrance",
+      "ko": "정문"
+    }
+  ],
+  "key": [
+    "8:30 p.m.",
+    "Sports Complex",
+    "9 p.m.",
+    "football",
+    "main entrance"
+  ],
+  "notes": [
+    "아들의 연습은 밤 8시 30분에 끝난다.",
+    "좋아하는 팀 경기가 밤 9시에 시작해 제시간에 귀가하고자 엄마에게 픽업을 부탁했다.",
+    "엄마는 스포츠 콤플렉스 정문(main entrance) 근처에서 기다리기로 했다."
+  ]
+}

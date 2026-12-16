@@ -1,0 +1,209 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_16",
+  "category": "01회",
+  "name": "H1_edu_01_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_16.mp3",
+  "title": "신발 가게 아르바이트 제안",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 6.38,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.04,
+      "e": 9.68,
+      "sp": "M",
+      "en": "Jeena,",
+      "ko": "지나야,"
+    },
+    {
+      "s": 11.52,
+      "e": 14.96,
+      "sp": "M",
+      "en": "you know I will travel to Europe this summer, right?",
+      "ko": "나 올여름에 유럽 여행 가는 거 알지?"
+    },
+    {
+      "s": 15.42,
+      "e": 17.56,
+      "sp": "W",
+      "en": "Yes, you told me about it.",
+      "ko": "응, 전에 말해 줬잖아."
+    },
+    {
+      "s": 18.06,
+      "e": 22.38,
+      "sp": "M",
+      "en": "So I'm going to have to quit my part-time job at the shoe store.",
+      "ko": "그래서 신발 가게 아르바이트를 그만둬야 해."
+    },
+    {
+      "s": 22.94,
+      "e": 24.28,
+      "sp": "W",
+      "en": "Oh, I see.",
+      "ko": "아, 그렇구나."
+    },
+    {
+      "s": 25.02,
+      "e": 26.86,
+      "sp": "M",
+      "en": "Why don't you replace me?",
+      "ko": "내 대신 해 보는 게 어때?"
+    },
+    {
+      "s": 27.5,
+      "e": 30.02,
+      "sp": "M",
+      "en": "You are looking for a part-time job, right?",
+      "ko": "너 아르바이트 찾고 있었잖아, 그렇지?"
+    },
+    {
+      "s": 30.46,
+      "e": 31.7,
+      "sp": "W",
+      "en": "Yes, I am.",
+      "ko": "응, 맞아."
+    },
+    {
+      "s": 32.4,
+      "e": 33.78,
+      "sp": "W",
+      "en": "That's not a bad idea.",
+      "ko": "나쁘지 않은 생각인데."
+    },
+    {
+      "s": 33.78,
+      "e": 35.82,
+      "sp": "W",
+      "en": "It's on weekends, right?",
+      "ko": "주말 근무지, 그렇지?"
+    },
+    {
+      "s": 36.32,
+      "e": 36.66,
+      "sp": "M",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 37.14,
+      "e": 39.3,
+      "sp": "M",
+      "en": "and the owner of the store, Mr.",
+      "ko": "그리고 가게 사장님인,"
+    },
+    {
+      "s": 39.52,
+      "e": 39.54,
+      "sp": "M",
+      "en": "Gordon,",
+      "ko": "고든 씨가,"
+    },
+    {
+      "s": 40.06,
+      "e": 41.02,
+      "sp": "M",
+      "en": "is really nice.",
+      "ko": "정말 친절하셔."
+    },
+    {
+      "s": 41.82,
+      "e": 44.3,
+      "sp": "M",
+      "en": "Plus, the pay is $11 an hour.",
+      "ko": "게다가 시급도 11달러야."
+    },
+    {
+      "s": 45.02,
+      "e": 45.32,
+      "sp": "W",
+      "en": "Wow,",
+      "ko": "와,"
+    },
+    {
+      "s": 45.86,
+      "e": 46.7,
+      "sp": "W",
+      "en": "that's a good offer.",
+      "ko": "좋은 조건이네."
+    },
+    {
+      "s": 47.5,
+      "e": 50.54,
+      "sp": "M",
+      "en": "I just want you to have a nice part-time job,",
+      "ko": "난 네가 좋은 아르바이트를 했으면 좋겠고,"
+    },
+    {
+      "s": 51.06,
+      "e": 51.54,
+      "sp": "M",
+      "en": "and Mr.",
+      "ko": "고든 씨도,"
+    },
+    {
+      "s": 52.06,
+      "e": 53.62,
+      "sp": "M",
+      "en": "Gordon to have a good employee.",
+      "ko": "좋은 직원을 구하셨으면 좋겠어."
+    }
+  ],
+  "glossary": {
+    "travel": "여행하다",
+    "europe": "유럽",
+    "summer": "여름",
+    "quit": "그만두다",
+    "shoe": "신발",
+    "store": "가게",
+    "replace": "대신하다",
+    "weekends": "주말",
+    "owner": "사장, 주인",
+    "nice": "친절한",
+    "pay": "급여",
+    "offer": "제안",
+    "employee": "직원"
+  },
+  "vocab": [
+    {
+      "w": "quit",
+      "ko": "그만두다"
+    },
+    {
+      "w": "replace",
+      "ko": "대신하다, 교체하다"
+    },
+    {
+      "w": "on weekends",
+      "ko": "주말마다"
+    },
+    {
+      "w": "owner",
+      "ko": "주인, 사장"
+    },
+    {
+      "w": "offer",
+      "ko": "제안, 조건"
+    },
+    {
+      "w": "employee",
+      "ko": "직원, 종업원"
+    }
+  ],
+  "key": [
+    "europe",
+    "quit",
+    "shoe",
+    "weekends",
+    "gordon",
+    "11"
+  ],
+  "notes": [
+    "남자는 올여름 유럽 여행으로 신발 가게 아르바이트를 그만두려 한다.",
+    "주말 근무에 시급 $11이며, 사장님(Mr. Gordon)이 친절하다고 소개한다."
+  ]
+}

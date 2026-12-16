@@ -1,0 +1,175 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_08",
+  "category": "11회",
+  "name": "H1_edu_11_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_08.mp3",
+  "title": "미용실 헤어 트리트먼트와 컷",
+  "lines": [
+    {
+      "s": 7.65,
+      "e": 9.87,
+      "sp": "W",
+      "en": "How long will this take?",
+      "ko": "이거 얼마나 걸릴까요?"
+    },
+    {
+      "s": 10.55,
+      "e": 12.33,
+      "sp": "M",
+      "en": "We'll be done in 30 minutes.",
+      "ko": "30분이면 끝납니다."
+    },
+    {
+      "s": 13.07,
+      "e": 19.23,
+      "sp": "M",
+      "en": "I just need you to move your head back so I can apply the treatment to your hair and scalp.",
+      "ko": "머리카락과 두피에 트리트먼트를 바를 수 있도록 고개를 뒤로 젖혀주세요."
+    },
+    {
+      "s": 19.75,
+      "e": 20.29,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "네,"
+    },
+    {
+      "s": 21.03,
+      "e": 23.41,
+      "sp": "W",
+      "en": "can you cut it a little bit after the treatment?",
+      "ko": "트리트먼트 후에 조금 잘라주실 수 있나요?"
+    },
+    {
+      "s": 23.97,
+      "e": 24.35,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 24.87,
+      "e": 26.49,
+      "sp": "M",
+      "en": "I'll cut it to your shoulders.",
+      "ko": "어깨 길이로 잘라드릴게요."
+    },
+    {
+      "s": 27.29,
+      "e": 27.61,
+      "sp": "W",
+      "en": "Fine.",
+      "ko": "좋아요."
+    },
+    {
+      "s": 27.61,
+      "e": 32.29,
+      "sp": "W",
+      "en": "Do you have any books or magazines I can read while waiting?",
+      "ko": "기다리는 동안 읽을 책이나 잡지가 있을까요?"
+    },
+    {
+      "s": 32.99,
+      "e": 34.35,
+      "sp": "M",
+      "en": "I'll go and get you some.",
+      "ko": "가져다드릴게요."
+    },
+    {
+      "s": 34.99,
+      "e": 36.43,
+      "sp": "M",
+      "en": "Would you like something to drink?",
+      "ko": "마실 것 좀 드릴까요?"
+    },
+    {
+      "s": 37.13,
+      "e": 38.53,
+      "sp": "W",
+      "en": "I'm all set, thanks.",
+      "ko": "괜찮습니다, 감사합니다."
+    },
+    {
+      "s": 39.21,
+      "e": 41.67,
+      "sp": "W",
+      "en": "I hope my husband will like my new hair.",
+      "ko": "남편이 새 머리 스타일을 좋아했으면 좋겠어요."
+    },
+    {
+      "s": 42.21,
+      "e": 42.95,
+      "sp": "M",
+      "en": "Don't worry.",
+      "ko": "걱정 마세요."
+    },
+    {
+      "s": 43.79,
+      "e": 44.43,
+      "sp": "M",
+      "en": "After this,",
+      "ko": "이거 끝나면,"
+    },
+    {
+      "s": 44.97,
+      "e": 47.51,
+      "sp": "M",
+      "en": "he'll tell you how lovely you look.",
+      "ko": "정말 사랑스럽다고 말해줄 거예요."
+    }
+  ],
+  "glossary": {
+    "take": "(시간이) 걸리다",
+    "minute": "분",
+    "move": "움직이다",
+    "apply": "바르다/적용하다",
+    "treatment": "트리트먼트/시술",
+    "hair": "머리카락",
+    "scalp": "두피",
+    "shoulder": "어깨",
+    "magazine": "잡지",
+    "wait": "기다리다",
+    "drink": "마시다",
+    "husband": "남편",
+    "worry": "걱정하다",
+    "lovely": "사랑스러운"
+  },
+  "vocab": [
+    {
+      "w": "be done in ~",
+      "ko": "~ 후에 끝나다"
+    },
+    {
+      "w": "apply A to B",
+      "ko": "A를 B에 바르다"
+    },
+    {
+      "w": "scalp",
+      "ko": "두피"
+    },
+    {
+      "w": "while waiting",
+      "ko": "기다리는 동안"
+    },
+    {
+      "w": "I'm all set.",
+      "ko": "괜찮아요/준비 다 됐어요."
+    },
+    {
+      "w": "lovely",
+      "ko": "사랑스러운"
+    }
+  ],
+  "key": [
+    "treatment",
+    "scalp",
+    "shoulders",
+    "magazines",
+    "30"
+  ],
+  "notes": [
+    "소요 시간: 헤어 및 두피 트리트먼트 30분",
+    "추가 요청: 트리트먼트 후 어깨 길이로 커트",
+    "대기 중 책/잡지 요청, 음료는 사양"
+  ]
+}

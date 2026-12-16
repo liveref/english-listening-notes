@@ -1,0 +1,193 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_03",
+  "category": "21회",
+  "name": "H1_edu_21_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_03.mp3",
+  "title": "영화 보러 갈 요일 정하기",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 7.48,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 8.48,
+      "e": 9.08,
+      "sp": "W",
+      "en": "Tom,",
+      "ko": "톰,"
+    },
+    {
+      "s": 9.72,
+      "e": 11.8,
+      "sp": "W",
+      "en": "do you have any plans for next week?",
+      "ko": "다음 주에 계획 있어?"
+    },
+    {
+      "s": 12.32,
+      "e": 15.62,
+      "sp": "M",
+      "en": "No, I don't have any particular plans at the moment.",
+      "ko": "아니, 지금은 특별한 계획이 없어."
+    },
+    {
+      "s": 16.1,
+      "e": 16.38,
+      "sp": "M",
+      "en": "Why?",
+      "ko": "왜?"
+    },
+    {
+      "s": 17.12,
+      "e": 20.28,
+      "sp": "W",
+      "en": "Amazing Zoo 2 is coming out next Monday.",
+      "ko": "어메이징 주 2가 다음 주 월요일에 개봉해."
+    },
+    {
+      "s": 21.0,
+      "e": 21.36,
+      "sp": "M",
+      "en": "Great!",
+      "ko": "잘됐다!"
+    },
+    {
+      "s": 22.2,
+      "e": 24.0,
+      "sp": "M",
+      "en": "I've been looking forward to that movie.",
+      "ko": "그 영화 정말 기대하고 있었어."
+    },
+    {
+      "s": 24.7,
+      "e": 27.34,
+      "sp": "M",
+      "en": "We should go watch it as soon as it hits the theaters.",
+      "ko": "개봉하자마자 보러 가자."
+    },
+    {
+      "s": 27.96,
+      "e": 28.52,
+      "sp": "W",
+      "en": "Wait,",
+      "ko": "잠깐,"
+    },
+    {
+      "s": 29.0,
+      "e": 31.96,
+      "sp": "W",
+      "en": "we have a physics exam next Wednesday, remember?",
+      "ko": "우리 다음 주 수요일에 물리 시험 있잖아, 기억나?"
+    },
+    {
+      "s": 32.72,
+      "e": 33.28,
+      "sp": "M",
+      "en": "Alright.",
+      "ko": "맞네."
+    },
+    {
+      "s": 34.42,
+      "e": 37.44,
+      "sp": "M",
+      "en": "I guess we'll have to study on Monday and Tuesday then.",
+      "ko": "그럼 월요일이랑 화요일엔 공부해야겠네."
+    },
+    {
+      "s": 37.86,
+      "e": 38.14,
+      "sp": "W",
+      "en": "Yeah,",
+      "ko": "응,"
+    },
+    {
+      "s": 38.66,
+      "e": 40.64,
+      "sp": "W",
+      "en": "and I think we'll be tired on Wednesday.",
+      "ko": "그리고 수요일에는 피곤할 것 같아."
+    },
+    {
+      "s": 41.7,
+      "e": 44.12,
+      "sp": "W",
+      "en": "So why don't we go to the movies on Thursday?",
+      "ko": "그러니까 목요일에 영화 보러 가는 게 어때?"
+    },
+    {
+      "s": 44.74,
+      "e": 45.3,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "좋아,"
+    },
+    {
+      "s": 46.08,
+      "e": 48.6,
+      "sp": "M",
+      "en": "that seems to be the most reasonable choice.",
+      "ko": "그게 가장 합리적인 선택 같아."
+    },
+    {
+      "s": 49.36,
+      "e": 49.6,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "좋았어."
+    }
+  ],
+  "glossary": {
+    "plans": "계획",
+    "particular": "특별한",
+    "moment": "순간, 지금",
+    "movie": "영화",
+    "theater": "영화관, 극장",
+    "physics": "물리학",
+    "exam": "시험",
+    "study": "공부하다",
+    "tired": "피곤한",
+    "reasonable": "합리적인",
+    "choice": "선택"
+  },
+  "vocab": [
+    {
+      "w": "at the moment",
+      "ko": "현재, 지금"
+    },
+    {
+      "w": "come out",
+      "ko": "개봉하다, 출시되다"
+    },
+    {
+      "w": "look forward to",
+      "ko": "~을 기대하다"
+    },
+    {
+      "w": "as soon as",
+      "ko": "~하자마자"
+    },
+    {
+      "w": "hit the theaters",
+      "ko": "극장에 개봉하다"
+    },
+    {
+      "w": "reasonable choice",
+      "ko": "합리적인 선택"
+    }
+  ],
+  "key": [
+    "monday",
+    "physics",
+    "wednesday",
+    "thursday",
+    "reasonable"
+  ],
+  "notes": [
+    "영화 'Amazing Zoo 2'는 다음 주 월요일에 개봉한다.",
+    "다음 주 수요일에 물리 시험이 있어 월·화요일은 공부해야 한다.",
+    "수요일은 피곤할 것 같아 목요일(Thursday)에 영화를 보기로 결정했다."
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_08",
+  "category": "15회",
+  "name": "H1_edu_15_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_08.mp3",
+  "title": "택배 문 앞 보관 요청",
+  "lines": [
+    {
+      "s": 6.61,
+      "e": 7.37,
+      "sp": "W",
+      "en": "Hello.",
+      "ko": "여보세요."
+    },
+    {
+      "s": 14.5,
+      "e": 14.96,
+      "sp": "M",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 15.42,
+      "e": 17.0,
+      "sp": "M",
+      "en": "Is that Sarah Jones?",
+      "ko": "세라 존스 씨 되시나요?"
+    },
+    {
+      "s": 17.48,
+      "e": 18.86,
+      "sp": "W",
+      "en": "Yes, that's me.",
+      "ko": "네, 저 맞습니다."
+    },
+    {
+      "s": 19.7,
+      "e": 23.02,
+      "sp": "M",
+      "en": "I'm at your door right now to deliver your package.",
+      "ko": "지금 택배를 배달하려고 댁 문 앞에 와 있습니다."
+    },
+    {
+      "s": 23.68,
+      "e": 26.82,
+      "sp": "W",
+      "en": "Oh, I'm sorry, but I'm at my office.",
+      "ko": "아, 죄송해요. 저 지금 사무실에 있어요."
+    },
+    {
+      "s": 27.68,
+      "e": 29.66,
+      "sp": "W",
+      "en": "Can you try ringing the doorbell?",
+      "ko": "초인종을 한번 눌러 보시겠어요?"
+    },
+    {
+      "s": 30.4,
+      "e": 31.92,
+      "sp": "W",
+      "en": "My mother should be home.",
+      "ko": "어머니께서 집에 계실 거예요."
+    },
+    {
+      "s": 32.86,
+      "e": 34.08,
+      "sp": "M",
+      "en": "I've already tried,",
+      "ko": "이미 눌러 봤는데,"
+    },
+    {
+      "s": 34.72,
+      "e": 37.3,
+      "sp": "M",
+      "en": "but it seems no one is inside.",
+      "ko": "안에 아무도 없는 것 같습니다."
+    },
+    {
+      "s": 38.0,
+      "e": 38.56,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "알겠어요."
+    },
+    {
+      "s": 39.44,
+      "e": 43.3,
+      "sp": "W",
+      "en": "Then could you just leave the package in front of the door?",
+      "ko": "그럼 그냥 택배를 문 앞에 두고 가실 수 있을까요?"
+    },
+    {
+      "s": 43.98,
+      "e": 44.7,
+      "sp": "M",
+      "en": "Are you sure?",
+      "ko": "괜찮으시겠어요?"
+    },
+    {
+      "s": 45.2,
+      "e": 50.2,
+      "sp": "W",
+      "en": "Yes, my mother will be back soon, so it will be alright.",
+      "ko": "네, 어머니가 곧 돌아오실 거라 괜찮을 거예요."
+    },
+    {
+      "s": 50.92,
+      "e": 51.34,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "알겠습니다,"
+    },
+    {
+      "s": 51.9,
+      "e": 52.94,
+      "sp": "M",
+      "en": "I'll do that then.",
+      "ko": "그럼 그렇게 하겠습니다."
+    }
+  ],
+  "glossary": {
+    "deliver": "배달하다",
+    "package": "소포, 택배",
+    "office": "사무실",
+    "ring": "(벨을) 울리다",
+    "doorbell": "초인종",
+    "already": "이미",
+    "inside": "안에",
+    "leave": "두고 가다",
+    "in front of": "~의 앞에",
+    "alright": "괜찮은"
+  },
+  "vocab": [
+    {
+      "w": "deliver",
+      "ko": "배달하다"
+    },
+    {
+      "w": "package",
+      "ko": "택배, 소포"
+    },
+    {
+      "w": "ring the doorbell",
+      "ko": "초인종을 누르다"
+    },
+    {
+      "w": "it seems",
+      "ko": "~인 것 같다"
+    },
+    {
+      "w": "in front of",
+      "ko": "~ 앞에"
+    },
+    {
+      "w": "be back soon",
+      "ko": "곧 돌아오다"
+    }
+  ],
+  "key": [
+    "deliver",
+    "package",
+    "office",
+    "doorbell",
+    "door",
+    "mother"
+  ],
+  "notes": [
+    "택배 기사가 세라 존스의 집 문 앞에 도착했으나 아무도 없음.",
+    "여자는 사무실에 있으며, 어머니가 곧 돌아오실 예정임.",
+    "여자의 요청에 따라 택배를 문 앞에 두고 가기로 함."
+  ]
+}

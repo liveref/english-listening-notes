@@ -1,0 +1,154 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_06",
+  "category": "01회",
+  "name": "H1_edu_01_06.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_06.mp3",
+  "title": "독서할 때 음악 듣기",
+  "lines": [
+    {
+      "s": 9.39,
+      "e": 13.83,
+      "sp": "W",
+      "en": "I'm reading a book for my homework.",
+      "ko": "숙제 때문에 책 읽고 있어."
+    },
+    {
+      "s": 14.27,
+      "e": 16.23,
+      "sp": "M",
+      "en": "I see earphones in your ears.",
+      "ko": "귀에 이어폰 꽂고 있네."
+    },
+    {
+      "s": 16.91,
+      "e": 18.67,
+      "sp": "M",
+      "en": "Are you listening to music as well?",
+      "ko": "음악도 같이 듣고 있어?"
+    },
+    {
+      "s": 19.13,
+      "e": 19.65,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 20.31,
+      "e": 22.95,
+      "sp": "W",
+      "en": "I find listening to music helps when reading.",
+      "ko": "음악 들으면 책 읽을 때 도움이 되더라고."
+    },
+    {
+      "s": 23.49,
+      "e": 23.85,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 24.49,
+      "e": 26.27,
+      "sp": "M",
+      "en": "I thought it would hurt your concentration.",
+      "ko": "집중력을 방해할 줄 알았는데."
+    },
+    {
+      "s": 27.17,
+      "e": 28.13,
+      "sp": "W",
+      "en": "Not really.",
+      "ko": "그렇지 않아."
+    },
+    {
+      "s": 28.71,
+      "e": 33.95,
+      "sp": "W",
+      "en": "When music becomes the background, it feels more like there's only me and the book.",
+      "ko": "음악이 배경음이 되면 마치 나랑 책만 있는 것 같은 기분이 들어."
+    },
+    {
+      "s": 34.55,
+      "e": 37.31,
+      "sp": "M",
+      "en": "Are you saying the music helps you focus more?",
+      "ko": "음악이 더 집중하게 도와준다는 말이야?"
+    },
+    {
+      "s": 37.83,
+      "e": 38.23,
+      "sp": "W",
+      "en": "Exactly.",
+      "ko": "바로 그거야."
+    },
+    {
+      "s": 39.23,
+      "e": 39.31,
+      "sp": "M",
+      "en": "Wow.",
+      "ko": "와."
+    },
+    {
+      "s": 40.35,
+      "e": 41.61,
+      "sp": "M",
+      "en": "Maybe I should try it too.",
+      "ko": "나도 한번 해 봐야겠네."
+    }
+  ],
+  "glossary": {
+    "reading": "읽는",
+    "homework": "숙제",
+    "earphones": "이어폰",
+    "ears": "귀",
+    "listening": "듣는",
+    "music": "음악",
+    "helps": "도움이 된다",
+    "hurt": "해치다",
+    "concentration": "집중력",
+    "becomes": "된다",
+    "background": "배경",
+    "feels": "느껴진다",
+    "focus": "집중하다",
+    "exactly": "정확히 그래",
+    "try": "시도하다"
+  },
+  "vocab": [
+    {
+      "w": "as well",
+      "ko": "또한, 역시"
+    },
+    {
+      "w": "hurt one's concentration",
+      "ko": "집중력을 방해하다"
+    },
+    {
+      "w": "background",
+      "ko": "배경(음)"
+    },
+    {
+      "w": "focus",
+      "ko": "집중하다"
+    },
+    {
+      "w": "try",
+      "ko": "시도해 보다"
+    },
+    {
+      "w": "exactly",
+      "ko": "정확히 맞아, 바로 그거야"
+    }
+  ],
+  "key": [
+    "earphones",
+    "music",
+    "concentration",
+    "background",
+    "focus"
+  ],
+  "notes": [
+    "여자는 숙제로 책을 읽으면서 이어폰으로 음악을 듣고 있다.",
+    "남자는 음악이 집중력을 해칠 거라 생각했지만, 여자는 배경음악이 오히려 책에 집중하게 해 준다고 말한다."
+  ]
+}

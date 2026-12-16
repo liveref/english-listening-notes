@@ -1,0 +1,170 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_07",
+  "category": "02회",
+  "name": "H1_edu_02_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_07.mp3",
+  "title": "스포츠 센터 입장권 구매",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 10.67,
+      "sp": "M",
+      "en": "Welcome to All Sports for All.",
+      "ko": "올 스포츠 포 올에 오신 것을 환영합니다."
+    },
+    {
+      "s": 11.47,
+      "e": 12.39,
+      "sp": "M",
+      "en": "May I help you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 13.17,
+      "e": 14.97,
+      "sp": "W",
+      "en": "I'd like two adult tickets.",
+      "ko": "성인 입장권 두 장 주세요."
+    },
+    {
+      "s": 15.77,
+      "e": 17.95,
+      "sp": "M",
+      "en": "We have two types of tickets.",
+      "ko": "입장권이 두 종류 있습니다."
+    },
+    {
+      "s": 18.99,
+      "e": 23.01,
+      "sp": "M",
+      "en": "Type A is $30 and Type B is $40.",
+      "ko": "A형은 30달러이고 B형은 40달러입니다."
+    },
+    {
+      "s": 23.89,
+      "e": 25.17,
+      "sp": "W",
+      "en": "What's the difference?",
+      "ko": "어떤 차이가 있나요?"
+    },
+    {
+      "s": 25.17,
+      "e": 33.11,
+      "sp": "M",
+      "en": "Type A gives you access to all the sports activities in the center, except for indoor rock climbing.",
+      "ko": "A형은 실내 암벽 등반을 제외한 센터 내 모든 스포츠 활동을 이용하실 수 있습니다."
+    },
+    {
+      "s": 34.13,
+      "e": 36.75,
+      "sp": "M",
+      "en": "And Type B includes rock climbing.",
+      "ko": "그리고 B형은 암벽 등반이 포함되어 있습니다."
+    },
+    {
+      "s": 37.53,
+      "e": 40.99,
+      "sp": "W",
+      "en": "My husband would like to try rock climbing, but not me.",
+      "ko": "남편은 암벽 등반을 해 보고 싶어 하는데 저는 아니에요."
+    },
+    {
+      "s": 41.65,
+      "e": 43.55,
+      "sp": "M",
+      "en": "Then one of each type,",
+      "ko": "그러면 종류별로 한 장씩,"
+    },
+    {
+      "s": 44.03,
+      "e": 44.31,
+      "sp": "M",
+      "en": "right?",
+      "ko": "맞으시죠?"
+    },
+    {
+      "s": 44.97,
+      "e": 45.31,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 46.17,
+      "e": 49.79,
+      "sp": "W",
+      "en": "Can I get a 10% discount off the total amount with this coupon?",
+      "ko": "이 쿠폰으로 총 금액에서 10% 할인을 받을 수 있나요?"
+    },
+    {
+      "s": 50.51,
+      "e": 51.01,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론입니다."
+    },
+    {
+      "s": 51.61,
+      "e": 52.79,
+      "sp": "M",
+      "en": "Here are your tickets.",
+      "ko": "입장권 여기 있습니다."
+    }
+  ],
+  "glossary": {
+    "adult": "성인",
+    "tickets": "입장권들",
+    "types": "종류들",
+    "difference": "차이점",
+    "access": "이용, 접근",
+    "activities": "활동들",
+    "except": "~을 제외하고",
+    "indoor": "실내의",
+    "rock": "암석",
+    "climbing": "등반",
+    "includes": "포함한다",
+    "husband": "남편",
+    "discount": "할인",
+    "total": "총",
+    "amount": "금액",
+    "coupon": "쿠폰"
+  },
+  "vocab": [
+    {
+      "w": "difference",
+      "ko": "차이"
+    },
+    {
+      "w": "access to",
+      "ko": "~에 대한 이용 권한"
+    },
+    {
+      "w": "except for",
+      "ko": "~을 제외하고"
+    },
+    {
+      "w": "include",
+      "ko": "포함하다"
+    },
+    {
+      "w": "discount",
+      "ko": "할인"
+    },
+    {
+      "w": "total amount",
+      "ko": "총 금액"
+    }
+  ],
+  "key": [
+    "30",
+    "40",
+    "climbing",
+    "each",
+    "10%",
+    "coupon"
+  ],
+  "notes": [
+    "Type A($30, 암벽등반 제외) 1장 + Type B($40, 암벽등반 포함) 1장 = $70.",
+    "총액에서 쿠폰 10% 할인 적용: $70 × 0.9 = $63."
+  ]
+}

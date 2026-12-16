@@ -1,0 +1,121 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_20",
+  "category": "04회",
+  "name": "H1_edu_04_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_20.mp3",
+  "title": "방송부 대리 진행 부탁",
+  "lines": [
+    {
+      "s": 10.45,
+      "e": 13.53,
+      "sp": "W",
+      "en": "Harriet is a member of the School Broadcasting Club.",
+      "ko": "해리엇은 학교 방송부 부원입니다."
+    },
+    {
+      "s": 14.29,
+      "e": 14.49,
+      "sp": "W",
+      "en": "Today,",
+      "ko": "오늘은"
+    },
+    {
+      "s": 14.97,
+      "e": 17.99,
+      "sp": "W",
+      "en": "it is her turn to host the Lunchtime Music Show.",
+      "ko": "그녀가 점심 음악 방송을 진행할 차례입니다."
+    },
+    {
+      "s": 18.97,
+      "e": 20.51,
+      "sp": "W",
+      "en": "Harriet has caught a cold,",
+      "ko": "해리엇은 감기에 걸렸고,"
+    },
+    {
+      "s": 21.13,
+      "e": 24.23,
+      "sp": "W",
+      "en": "and now she is coughing a lot, and her voice is cracking.",
+      "ko": "지금 기침도 심하고 목소리도 갈라집니다."
+    },
+    {
+      "s": 25.13,
+      "e": 32.87,
+      "sp": "W",
+      "en": "She doesn't think that she can handle the show today, so she wants to ask another member Jenny to cover for her.",
+      "ko": "그녀는 오늘 방송을 진행할 수 없을 것 같아 다른 부원인 제니에게 대신 진행해 달라고 부탁하려 합니다."
+    },
+    {
+      "s": 33.87,
+      "e": 34.57,
+      "sp": "W",
+      "en": "In this situation,",
+      "ko": "이 상황에서,"
+    },
+    {
+      "s": 35.29,
+      "e": 38.21,
+      "sp": "W",
+      "en": "what would Harriet most likely say to Jenny?",
+      "ko": "해리엇은 제니에게 뭐라고 말할 가능성이 가장 높을까요?"
+    }
+  ],
+  "glossary": {
+    "member": "부원, 구성원",
+    "broadcasting": "방송",
+    "club": "동아리",
+    "turn": "차례",
+    "host": "진행하다",
+    "lunchtime": "점심시간",
+    "caught": "걸린",
+    "cold": "감기",
+    "coughing": "기침하는",
+    "voice": "목소리",
+    "cracking": "갈라지는",
+    "handle": "감당하다, 처리하다",
+    "cover": "대신 맡다",
+    "situation": "상황"
+  },
+  "vocab": [
+    {
+      "w": "broadcasting club",
+      "ko": "방송부"
+    },
+    {
+      "w": "catch a cold",
+      "ko": "감기에 걸리다"
+    },
+    {
+      "w": "cough",
+      "ko": "기침하다"
+    },
+    {
+      "w": "voice is cracking",
+      "ko": "목소리가 갈라지다"
+    },
+    {
+      "w": "cover for",
+      "ko": "~의 일을 대신 맡다"
+    },
+    {
+      "w": "most likely",
+      "ko": "가장 ~할 것 같은"
+    }
+  ],
+  "key": [
+    "broadcasting",
+    "host",
+    "cold",
+    "coughing",
+    "cracking",
+    "cover",
+    "situation"
+  ],
+  "notes": [
+    "등장인물: 학교 방송부원 Harriet과 동료 Jenny",
+    "상황: 오늘 점심 음악 방송 진행 차례이나 감기로 기침이 심하고 목소리가 갈라짐",
+    "부탁 내용: Jenny에게 오늘 방송 진행을 대신 맡아(cover for her) 달라고 요청"
+  ]
+}

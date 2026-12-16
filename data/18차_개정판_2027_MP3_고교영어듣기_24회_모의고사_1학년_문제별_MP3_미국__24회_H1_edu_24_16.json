@@ -1,0 +1,147 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_16",
+  "category": "24회",
+  "name": "H1_edu_24_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_16.mp3",
+  "title": "기차역을 개조한 대형 서점",
+  "lines": [
+    {
+      "s": 3.63,
+      "e": 4.27,
+      "sp": "W",
+      "en": "So,",
+      "ko": "자,"
+    },
+    {
+      "s": 12.79,
+      "e": 14.43,
+      "sp": "W",
+      "en": "what do you think of this place?",
+      "ko": "여기 어때 보여?"
+    },
+    {
+      "s": 15.13,
+      "e": 18.83,
+      "sp": "M",
+      "en": "I can't believe this used to be an old train station.",
+      "ko": "여기가 예전에 낡은 기차역이었다니 믿기지 않네."
+    },
+    {
+      "s": 19.55,
+      "e": 20.11,
+      "sp": "W",
+      "en": "I know.",
+      "ko": "내 말이."
+    },
+    {
+      "s": 20.93,
+      "e": 23.59,
+      "sp": "W",
+      "en": "They turned it into a big modern bookstore.",
+      "ko": "여기를 크고 현대적인 서점으로 바꿨잖아."
+    },
+    {
+      "s": 24.49,
+      "e": 25.67,
+      "sp": "M",
+      "en": "It's really big.",
+      "ko": "정말 크다."
+    },
+    {
+      "s": 25.67,
+      "e": 30.27,
+      "sp": "M",
+      "en": "And it's cool how they kept the original tracks and platform.",
+      "ko": "원래 선로와 승강장을 그대로 살려 둔 게 멋지네."
+    },
+    {
+      "s": 31.07,
+      "e": 34.53,
+      "sp": "W",
+      "en": "And the old ticket windows are now bookshelves.",
+      "ko": "그리고 옛 매표소 창구들은 이제 책장이 됐어."
+    },
+    {
+      "s": 34.97,
+      "e": 35.57,
+      "sp": "W",
+      "en": "That's creative.",
+      "ko": "창의적이야."
+    },
+    {
+      "s": 36.85,
+      "e": 38.33,
+      "sp": "W",
+      "en": "How did you find this bookstore?",
+      "ko": "이 서점은 어떻게 찾았어?"
+    },
+    {
+      "s": 39.01,
+      "e": 40.87,
+      "sp": "M",
+      "en": "It's quite far from the city center.",
+      "ko": "도심에서 꽤 멀잖아."
+    },
+    {
+      "s": 41.65,
+      "e": 48.75,
+      "sp": "W",
+      "en": "I read about it in an article discussing the community's efforts to renovate abandoned places in town.",
+      "ko": "동네의 버려진 공간을 개조하려는 지역사회의 노력을 다룬 기사에서 읽었어."
+    }
+  ],
+  "glossary": {
+    "turn into": "~로 바꾸다",
+    "modern": "현대적인",
+    "original": "원래의",
+    "track": "선로",
+    "platform": "승강장",
+    "ticket window": "매표소 창구",
+    "bookshelf": "책장",
+    "creative": "창의적인",
+    "article": "기사",
+    "community": "지역사회",
+    "effort": "노력",
+    "renovate": "개조하다",
+    "abandoned": "버려진"
+  },
+  "vocab": [
+    {
+      "w": "used to be",
+      "ko": "예전에 ~이었다"
+    },
+    {
+      "w": "turn ~ into",
+      "ko": "~을 …로 바꾸다"
+    },
+    {
+      "w": "platform",
+      "ko": "승강장"
+    },
+    {
+      "w": "article",
+      "ko": "기사"
+    },
+    {
+      "w": "renovate",
+      "ko": "개조하다, 보수하다"
+    },
+    {
+      "w": "abandoned",
+      "ko": "버려진, 방치된"
+    }
+  ],
+  "key": [
+    "train station",
+    "bookstore",
+    "tracks",
+    "ticket windows",
+    "renovate",
+    "abandoned"
+  ],
+  "notes": [
+    "공간 특징: 옛 기차역을 현대적 대형 서점으로 개조",
+    "보존 요소: 기존 선로·승강장 유지, 옛 매표소를 책장으로 활용",
+    "알게 된 경로: 버려진 공간 재생을 다룬 기사"
+  ]
+}

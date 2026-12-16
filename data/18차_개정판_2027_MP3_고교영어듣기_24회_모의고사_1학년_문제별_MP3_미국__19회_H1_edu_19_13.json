@@ -1,0 +1,207 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_13",
+  "category": "19회",
+  "name": "H1_edu_19_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_13.mp3",
+  "title": "학생증 훼손과 재발급",
+  "lines": [
+    {
+      "s": 2.3,
+      "e": 3.32,
+      "sp": "W",
+      "en": "Hi, Nick.",
+      "ko": "안녕, 닉."
+    },
+    {
+      "s": 10.76,
+      "e": 12.62,
+      "sp": "W",
+      "en": "Are you here to borrow a book?",
+      "ko": "책 빌리러 온 거야?"
+    },
+    {
+      "s": 13.02,
+      "e": 13.54,
+      "sp": "M",
+      "en": "Hi, Stella.",
+      "ko": "안녕, 스텔라."
+    },
+    {
+      "s": 14.2,
+      "e": 14.58,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 15.12,
+      "e": 17.8,
+      "sp": "M",
+      "en": "I'm trying to use this self-checkout machine.",
+      "ko": "이 무인 대출기를 써보려는 중이야."
+    },
+    {
+      "s": 18.68,
+      "e": 21.5,
+      "sp": "W",
+      "en": "You should swipe your student ID card here.",
+      "ko": "여기에 학생증을 긁어야 해."
+    },
+    {
+      "s": 21.92,
+      "e": 22.94,
+      "sp": "M",
+      "en": "Yeah, I know.",
+      "ko": "응, 알아."
+    },
+    {
+      "s": 23.5,
+      "e": 25.96,
+      "sp": "M",
+      "en": "I've tried, but it's not working.",
+      "ko": "해봤는데 작동이 안 돼."
+    },
+    {
+      "s": 26.66,
+      "e": 28.2,
+      "sp": "W",
+      "en": "Maybe the card is damaged?",
+      "ko": "혹시 카드가 손상된 걸까?"
+    },
+    {
+      "s": 28.2,
+      "e": 30.3,
+      "sp": "M",
+      "en": "It looks that way.",
+      "ko": "그런 것 같아."
+    },
+    {
+      "s": 31.1,
+      "e": 33.26,
+      "sp": "M",
+      "en": "I saw my dog chewing on it yesterday.",
+      "ko": "어제 우리 강아지가 그걸 씹고 있는 걸 봤거든."
+    },
+    {
+      "s": 34.16,
+      "e": 36.02,
+      "sp": "M",
+      "en": "There's no visible damage, though.",
+      "ko": "눈에 보이는 손상은 없긴 한데."
+    },
+    {
+      "s": 36.58,
+      "e": 40.72,
+      "sp": "W",
+      "en": "Let me check with my card to see if there's a problem with the machine.",
+      "ko": "기계 문제인지 내 카드로 한번 확인해 볼게."
+    },
+    {
+      "s": 41.96,
+      "e": 43.86,
+      "sp": "W",
+      "en": "No, it's working fine.",
+      "ko": "아니, 잘 작동하네."
+    },
+    {
+      "s": 44.48,
+      "e": 47.42,
+      "sp": "M",
+      "en": "Then it's definitely my card that's the problem.",
+      "ko": "그럼 분명 내 카드가 문제네."
+    },
+    {
+      "s": 48.1,
+      "e": 50.54,
+      "sp": "W",
+      "en": "Why don't you get it reissued now?",
+      "ko": "지금 재발급받는 게 어때?"
+    },
+    {
+      "s": 51.3,
+      "e": 52.66,
+      "sp": "W",
+      "en": "Lunchtime isn't over yet.",
+      "ko": "점심시간 아직 안 끝났잖아."
+    },
+    {
+      "s": 53.1,
+      "e": 53.74,
+      "sp": "M",
+      "en": "You're right.",
+      "ko": "네 말이 맞아."
+    },
+    {
+      "s": 54.36,
+      "e": 56.56,
+      "sp": "M",
+      "en": "I'll rush to the office right now.",
+      "ko": "지금 당장 행정실로 달려가야겠다."
+    },
+    {
+      "s": 56.56,
+      "e": 57.74,
+      "sp": "W",
+      "en": "Good thinking.",
+      "ko": "잘 생각했어."
+    }
+  ],
+  "glossary": {
+    "borrow": "빌리다",
+    "machine": "기계",
+    "swipe": "긁다",
+    "student": "학생",
+    "damaged": "손상된",
+    "chewing": "씹는",
+    "visible": "눈에 보이는",
+    "problem": "문제",
+    "definitely": "분명히",
+    "reissued": "재발급된",
+    "lunchtime": "점심시간",
+    "rush": "서둘러 가다",
+    "office": "사무실/행정실"
+  },
+  "vocab": [
+    {
+      "w": "borrow",
+      "ko": "빌리다"
+    },
+    {
+      "w": "self-checkout",
+      "ko": "무인 대출/계산"
+    },
+    {
+      "w": "swipe",
+      "ko": "(카드를) 긁다"
+    },
+    {
+      "w": "visible",
+      "ko": "눈에 보이는"
+    },
+    {
+      "w": "definitely",
+      "ko": "분명히"
+    },
+    {
+      "w": "reissue",
+      "ko": "재발급하다"
+    },
+    {
+      "w": "rush",
+      "ko": "서둘러 가다"
+    }
+  ],
+  "key": [
+    "checkout",
+    "swipe",
+    "damaged",
+    "visible",
+    "reissued",
+    "office"
+  ],
+  "notes": [
+    "문제: 도서관 무인 대출기에서 남자 학생증이 인식되지 않음",
+    "원인 확인: 여자 카드가 정상 작동 → 어제 강아지가 씹은 남자 카드 문제",
+    "다음 행동: 점심시간이 끝나기 전에 행정실에 가서 재발급받기로 함"
+  ]
+}

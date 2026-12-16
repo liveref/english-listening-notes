@@ -1,0 +1,185 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_07",
+  "category": "21회",
+  "name": "H1_edu_21_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_07.mp3",
+  "title": "초콜릿 묶음과 선물 포장 계산",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 9.46,
+      "sp": "W",
+      "en": "Welcome to the Chocolate Factory.",
+      "ko": "초콜릿 팩토리에 오신 것을 환영합니다."
+    },
+    {
+      "s": 10.3,
+      "e": 11.24,
+      "sp": "W",
+      "en": "How may I help you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 11.76,
+      "e": 12.12,
+      "sp": "M",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 12.6,
+      "e": 14.98,
+      "sp": "M",
+      "en": "I'd like to buy some chocolate for my friends.",
+      "ko": "친구들에게 줄 초콜릿을 좀 사려고요."
+    },
+    {
+      "s": 15.52,
+      "e": 15.92,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "네."
+    },
+    {
+      "s": 16.44,
+      "e": 20.6,
+      "sp": "W",
+      "en": "We have chocolate bundles for $10 and $15.",
+      "ko": "10달러짜리와 15달러짜리 초콜릿 묶음이 있습니다."
+    },
+    {
+      "s": 21.2,
+      "e": 24.48,
+      "sp": "M",
+      "en": "I will take three of the $15 bundles.",
+      "ko": "15달러짜리 묶음으로 세 개 주세요."
+    },
+    {
+      "s": 25.08,
+      "e": 25.52,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "네."
+    },
+    {
+      "s": 26.36,
+      "e": 30.34,
+      "sp": "W",
+      "en": "Do you want me to gift wrap them since you are giving them to your friends?",
+      "ko": "친구분들께 주실 거니 선물 포장해 드릴까요?"
+    },
+    {
+      "s": 30.34,
+      "e": 31.96,
+      "sp": "M",
+      "en": "That would be great.",
+      "ko": "그러면 좋겠네요."
+    },
+    {
+      "s": 33.06,
+      "e": 34.8,
+      "sp": "M",
+      "en": "But does wrapping cost extra?",
+      "ko": "그런데 포장하면 추가 비용이 드나요?"
+    },
+    {
+      "s": 35.24,
+      "e": 35.74,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 36.32,
+      "e": 40.3,
+      "sp": "W",
+      "en": "We charge an extra $3 to wrap one chocolate bundle.",
+      "ko": "초콜릿 묶음 하나당 포장비 3달러가 추가됩니다."
+    },
+    {
+      "s": 40.88,
+      "e": 41.28,
+      "sp": "M",
+      "en": "I see.",
+      "ko": "그렇군요."
+    },
+    {
+      "s": 42.02,
+      "e": 46.26,
+      "sp": "M",
+      "en": "I still want them wrapped, so I guess I will pay extra for it.",
+      "ko": "그래도 포장하고 싶으니 추가 비용을 내겠습니다."
+    },
+    {
+      "s": 46.8,
+      "e": 50.48,
+      "sp": "W",
+      "en": "So, a total of three chocolate bundles wrapped, right?",
+      "ko": "그럼 총 세 묶음 포장하시는 거 맞죠?"
+    },
+    {
+      "s": 50.86,
+      "e": 51.8,
+      "sp": "M",
+      "en": "Yes, that's correct.",
+      "ko": "네, 맞습니다."
+    },
+    {
+      "s": 52.66,
+      "e": 53.02,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "welcome": "환영합니다",
+    "chocolate": "초콜릿",
+    "bundles": "묶음, 세트",
+    "gift": "선물",
+    "wrap": "포장하다",
+    "extra": "추가의",
+    "charge": "부과하다",
+    "total": "총계",
+    "correct": "맞는"
+  },
+  "vocab": [
+    {
+      "w": "bundle",
+      "ko": "묶음, 세트"
+    },
+    {
+      "w": "gift wrap",
+      "ko": "선물 포장하다"
+    },
+    {
+      "w": "cost extra",
+      "ko": "추가 비용이 들다"
+    },
+    {
+      "w": "charge",
+      "ko": "(요금을) 부과하다"
+    },
+    {
+      "w": "a total of",
+      "ko": "총 ~의"
+    },
+    {
+      "w": "correct",
+      "ko": "정확한, 맞는"
+    }
+  ],
+  "key": [
+    "bundles",
+    "$15",
+    "three",
+    "wrap",
+    "$3",
+    "total"
+  ],
+  "notes": [
+    "초콜릿 묶음 가격: $15 × 3개 = $45",
+    "선물 포장 비용: 묶음당 $3 × 3개 = $9",
+    "총 지불 금액: $45 + $9 = $54"
+  ]
+}

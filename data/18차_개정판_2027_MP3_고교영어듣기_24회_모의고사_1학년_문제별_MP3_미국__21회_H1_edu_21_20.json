@@ -1,0 +1,129 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_20",
+  "category": "21회",
+  "name": "H1_edu_21_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_20.mp3",
+  "title": "다친 친구에게 안부 전하기",
+  "lines": [
+    {
+      "s": 6.74,
+      "e": 9.38,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.38,
+      "e": 13.92,
+      "sp": "W",
+      "en": "Tim wants to go to the amusement park this Sunday with Amy.",
+      "ko": "팀은 이번 주 일요일에 에이미와 놀이공원에 가고 싶어 합니다."
+    },
+    {
+      "s": 15.02,
+      "e": 18.36,
+      "sp": "W",
+      "en": "So he calls her to ask if she can go with him.",
+      "ko": "그래서 함께 갈 수 있는지 물어보려고 그녀에게 전화합니다."
+    },
+    {
+      "s": 19.24,
+      "e": 19.44,
+      "sp": "W",
+      "en": "However,",
+      "ko": "하지만,"
+    },
+    {
+      "s": 20.1,
+      "e": 24.04,
+      "sp": "W",
+      "en": "Amy says she can't go because she doesn't feel well.",
+      "ko": "에이미는 몸이 좋지 않아서 갈 수 없다고 말합니다."
+    },
+    {
+      "s": 24.76,
+      "e": 28.26,
+      "sp": "W",
+      "en": "She fell down and hurt her arm while riding her bike.",
+      "ko": "자전거를 타다가 넘어져서 팔을 다쳤습니다."
+    },
+    {
+      "s": 28.26,
+      "e": 33.08,
+      "sp": "W",
+      "en": "Her doctor told her to stay home and rest for a couple of days.",
+      "ko": "의사는 그녀에게 집에 머물며 며칠 동안 쉬라고 했습니다."
+    },
+    {
+      "s": 34.0,
+      "e": 36.4,
+      "sp": "W",
+      "en": "So he wants to tell her to take care.",
+      "ko": "그래서 팀은 그녀에게 몸조리 잘하라고 말하고 싶습니다."
+    },
+    {
+      "s": 37.22,
+      "e": 38.12,
+      "sp": "W",
+      "en": "In this situation,",
+      "ko": "이 상황에서,"
+    },
+    {
+      "s": 38.86,
+      "e": 41.44,
+      "sp": "W",
+      "en": "what would Tim most likely say to Amy?",
+      "ko": "팀이 에이미에게 가장 할 법한 말은 무엇일까요?"
+    }
+  ],
+  "glossary": {
+    "amusement": "놀이",
+    "park": "공원",
+    "sunday": "일요일",
+    "however": "하지만",
+    "fell": "넘어졌다",
+    "hurt": "다쳤다",
+    "bike": "자전거",
+    "doctor": "의사",
+    "rest": "쉬다",
+    "situation": "상황"
+  },
+  "vocab": [
+    {
+      "w": "amusement park",
+      "ko": "놀이공원"
+    },
+    {
+      "w": "fall down",
+      "ko": "넘어지다"
+    },
+    {
+      "w": "a couple of days",
+      "ko": "며칠"
+    },
+    {
+      "w": "take care",
+      "ko": "몸조심하다, 잘 지내다"
+    },
+    {
+      "w": "in this situation",
+      "ko": "이 상황에서"
+    },
+    {
+      "w": "most likely",
+      "ko": "가장 ~할 것 같은"
+    }
+  ],
+  "key": [
+    "amusement park",
+    "bike",
+    "hurt her arm",
+    "rest",
+    "take care"
+  ],
+  "notes": [
+    "팀은 이번 주 일요일에 에이미와 놀이공원에 가려 했다.",
+    "에이미는 자전거를 타다 넘어져 팔을 다쳐 며칠 쉬어야 한다.",
+    "팀이 에이미에게 몸조리 잘하라는 위로의 말을 하려는 상황이다."
+  ]
+}

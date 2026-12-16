@@ -1,0 +1,185 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_18",
+  "category": "23회",
+  "name": "H1_edu_23_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_18.mp3",
+  "title": "에세이 출처 표기 조언",
+  "lines": [
+    {
+      "s": 11.06,
+      "e": 13.96,
+      "sp": "W",
+      "en": "I've finished my essay on social media.",
+      "ko": "소셜 미디어에 대한 에세이를 다 썼어."
+    },
+    {
+      "s": 14.5,
+      "e": 15.12,
+      "sp": "W",
+      "en": "Can you read it?",
+      "ko": "한번 읽어 줄 수 있어?"
+    },
+    {
+      "s": 15.46,
+      "e": 15.76,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 16.52,
+      "e": 17.38,
+      "sp": "M",
+      "en": "Let me see.",
+      "ko": "어디 한번 보자."
+    },
+    {
+      "s": 18.4,
+      "e": 22.32,
+      "sp": "M",
+      "en": "So, you think that social media enhances creativity?",
+      "ko": "그러니까 소셜 미디어가 창의성을 높여 준다고 생각하는구나?"
+    },
+    {
+      "s": 23.22,
+      "e": 27.36,
+      "sp": "W",
+      "en": "Yes, social media can expose people to diverse perspectives.",
+      "ko": "응, 소셜 미디어는 사람들에게 다양한 관점을 접하게 해 줄 수 있잖아."
+    },
+    {
+      "s": 28.26,
+      "e": 28.86,
+      "sp": "W",
+      "en": "What do you think?",
+      "ko": "넌 어떻게 생각해?"
+    },
+    {
+      "s": 29.54,
+      "e": 31.62,
+      "sp": "M",
+      "en": "I think you did a great job.",
+      "ko": "정말 잘 쓴 것 같아."
+    },
+    {
+      "s": 32.44,
+      "e": 33.32,
+      "sp": "M",
+      "en": "Your essay is logical.",
+      "ko": "에세이가 논리적이야."
+    },
+    {
+      "s": 34.38,
+      "e": 38.06,
+      "sp": "M",
+      "en": "But did you come up with the ideas all by yourself?",
+      "ko": "그런데 이 아이디어들 다 혼자서 생각해 낸 거야?"
+    },
+    {
+      "s": 38.82,
+      "e": 41.84,
+      "sp": "W",
+      "en": "Actually, I looked on the internet for more information.",
+      "ko": "사실 인터넷에서 정보를 좀 더 찾아봤어."
+    },
+    {
+      "s": 42.56,
+      "e": 45.88,
+      "sp": "M",
+      "en": "Then, you need to show where you found the information.",
+      "ko": "그럼 그 정보를 어디서 찾았는지 표시해야 해."
+    },
+    {
+      "s": 46.44,
+      "e": 47.0,
+      "sp": "W",
+      "en": "Otherwise,",
+      "ko": "그렇지 않으면,"
+    },
+    {
+      "s": 47.68,
+      "e": 49.46,
+      "sp": "M",
+      "en": "you are stealing someone's ideas.",
+      "ko": "다른 사람의 아이디어를 훔치는 셈이 되거든."
+    },
+    {
+      "s": 50.44,
+      "e": 52.02,
+      "sp": "W",
+      "en": "Oh, I didn't know that.",
+      "ko": "아, 몰랐어."
+    },
+    {
+      "s": 52.4,
+      "e": 53.16,
+      "sp": "W",
+      "en": "What should I do?",
+      "ko": "어떻게 하면 될까?"
+    },
+    {
+      "s": 53.16,
+      "e": 57.12,
+      "sp": "M",
+      "en": "You should mark what you borrowed and include the sources.",
+      "ko": "인용한 부분을 표시하고 출처를 포함해야 해."
+    }
+  ],
+  "glossary": {
+    "essay": "에세이, 수필",
+    "enhance": "향상시키다",
+    "creativity": "창의성",
+    "expose": "노출시키다, 접하게 하다",
+    "diverse": "다양한",
+    "perspective": "관점",
+    "logical": "논리적인",
+    "come up with": "생각해 내다",
+    "otherwise": "그렇지 않으면",
+    "steal": "훔치다",
+    "mark": "표시하다",
+    "borrow": "빌리다, 인용하다",
+    "source": "출처"
+  },
+  "vocab": [
+    {
+      "w": "enhance creativity",
+      "ko": "창의성을 높이다"
+    },
+    {
+      "w": "expose ~ to",
+      "ko": "~에게 …을 접하게 하다"
+    },
+    {
+      "w": "diverse perspectives",
+      "ko": "다양한 관점"
+    },
+    {
+      "w": "logical",
+      "ko": "논리적인"
+    },
+    {
+      "w": "come up with",
+      "ko": "(아이디어 등을) 떠올리다"
+    },
+    {
+      "w": "otherwise",
+      "ko": "그렇지 않으면"
+    },
+    {
+      "w": "source",
+      "ko": "출처, 근원"
+    }
+  ],
+  "key": [
+    "essay",
+    "social media",
+    "logical",
+    "stealing",
+    "sources"
+  ],
+  "notes": [
+    "에세이 주제: 소셜 미디어가 창의성을 높여 준다는 견해",
+    "문제점: 인터넷에서 찾은 정보의 출처를 밝히지 않음",
+    "남자의 조언: 빌려온 내용을 표시하고 출처를 반드시 기재할 것"
+  ]
+}

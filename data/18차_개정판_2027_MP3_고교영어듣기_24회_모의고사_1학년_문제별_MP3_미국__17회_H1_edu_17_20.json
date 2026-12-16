@@ -1,0 +1,155 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_20",
+  "category": "17회",
+  "name": "H1_edu_17_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_20.mp3",
+  "title": "옥수수 태운 남편 위로하기",
+  "lines": [
+    {
+      "s": 0.82,
+      "e": 10.18,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.1,
+      "e": 12.72,
+      "sp": "W",
+      "en": "Phoebe and her husband,",
+      "ko": "피비와 그녀의 남편"
+    },
+    {
+      "s": 13.2,
+      "e": 13.32,
+      "sp": "W",
+      "en": "Glen,",
+      "ko": "글렌은"
+    },
+    {
+      "s": 13.92,
+      "e": 16.08,
+      "sp": "W",
+      "en": "are throwing a housewarming party today.",
+      "ko": "오늘 집들이 파티를 열고 있습니다."
+    },
+    {
+      "s": 16.9,
+      "e": 19.56,
+      "sp": "W",
+      "en": "They plan to have a barbecue in their backyard.",
+      "ko": "두 사람은 뒷마당에서 바비큐를 할 계획입니다."
+    },
+    {
+      "s": 20.7,
+      "e": 22.24,
+      "sp": "W",
+      "en": "While Phoebe sets the tables,",
+      "ko": "피비가 테이블을 차리는 동안"
+    },
+    {
+      "s": 22.96,
+      "e": 24.82,
+      "sp": "W",
+      "en": "Glen grills some meat and corn.",
+      "ko": "글렌은 고기와 옥수수를 굽습니다."
+    },
+    {
+      "s": 25.7,
+      "e": 28.18,
+      "sp": "W",
+      "en": "While focusing on perfecting the meat,",
+      "ko": "고기를 완벽하게 굽는 데 집중하느라"
+    },
+    {
+      "s": 28.7,
+      "e": 30.94,
+      "sp": "W",
+      "en": "Glen accidentally burns the corn.",
+      "ko": "글렌은 실수로 옥수수를 태우고 맙니다."
+    },
+    {
+      "s": 31.86,
+      "e": 34.06,
+      "sp": "W",
+      "en": "Phoebe sees that he is very upset.",
+      "ko": "피비는 그가 매우 속상해하는 것을 봅니다."
+    },
+    {
+      "s": 34.88,
+      "e": 41.2,
+      "sp": "W",
+      "en": "So she wants to tell Glen that he has nothing to worry about because they have lots of other food.",
+      "ko": "그래서 피비는 다른 음식이 많으니 아무것도 걱정할 필요 없다고 글렌에게 말하고 싶습니다."
+    },
+    {
+      "s": 42.1,
+      "e": 42.92,
+      "sp": "W",
+      "en": "In this situation,",
+      "ko": "이 상황에서,"
+    },
+    {
+      "s": 43.48,
+      "e": 46.1,
+      "sp": "W",
+      "en": "what would Phoebe most likely say to Glen?",
+      "ko": "피비는 글렌에게 어떤 말을 가장 할 것 같나요?"
+    }
+  ],
+  "glossary": {
+    "husband": "남편",
+    "throwing": "(파티를) 여는",
+    "housewarming": "집들이",
+    "barbecue": "바비큐",
+    "backyard": "뒷마당",
+    "grills": "굽다",
+    "meat": "고기",
+    "corn": "옥수수",
+    "focusing": "집중하는 것",
+    "perfecting": "완벽하게 하는 것",
+    "accidentally": "실수로",
+    "burns": "태우다",
+    "upset": "속상한",
+    "worry": "걱정하다",
+    "situation": "상황"
+  },
+  "vocab": [
+    {
+      "w": "throw a party",
+      "ko": "파티를 열다"
+    },
+    {
+      "w": "backyard",
+      "ko": "뒷마당"
+    },
+    {
+      "w": "set the table",
+      "ko": "식탁을 차리다"
+    },
+    {
+      "w": "accidentally",
+      "ko": "실수로"
+    },
+    {
+      "w": "upset",
+      "ko": "속상한"
+    },
+    {
+      "w": "have nothing to worry about",
+      "ko": "걱정할 것이 전혀 없다"
+    }
+  ],
+  "key": [
+    "housewarming",
+    "barbecue",
+    "accidentally",
+    "burns",
+    "upset",
+    "worry"
+  ],
+  "notes": [
+    "집들이 바비큐 도중 글렌이 고기를 굽는 데 집중하다 실수로 옥수수를 태워 매우 속상해한다.",
+    "피비는 다른 음식이 많으니 걱정할 필요 없다고 안심시키려 한다."
+  ]
+}

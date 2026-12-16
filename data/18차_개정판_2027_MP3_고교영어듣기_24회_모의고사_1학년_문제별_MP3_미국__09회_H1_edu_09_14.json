@@ -1,0 +1,139 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_14",
+  "category": "09회",
+  "name": "H1_edu_09_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_14.mp3",
+  "title": "학교 급식 알레르기 안내",
+  "lines": [
+    {
+      "s": 2.38,
+      "e": 3.64,
+      "sp": "W",
+      "en": "Hello, students.",
+      "ko": "학생 여러분, 안녕하세요."
+    },
+    {
+      "s": 11.42,
+      "e": 12.44,
+      "sp": "W",
+      "en": "This is Marissa Brown,",
+      "ko": "학교 급식실 매니저,"
+    },
+    {
+      "s": 13.1,
+      "e": 14.72,
+      "sp": "W",
+      "en": "the manager of the school cafeteria.",
+      "ko": "마리사 브라운입니다."
+    },
+    {
+      "s": 15.92,
+      "e": 24.26,
+      "sp": "W",
+      "en": "We are always careful with your lunch menus, but I know many students and their parents are still concerned about food allergies.",
+      "ko": "저희는 항상 점심 메뉴에 신경을 쓰고 있지만, 많은 학생과 학부모님께서 여전히 식품 알레르기를 걱정하고 계신다는 것을 잘 압니다."
+    },
+    {
+      "s": 25.3,
+      "e": 26.04,
+      "sp": "W",
+      "en": "To be safe,",
+      "ko": "안전을 위해,"
+    },
+    {
+      "s": 26.52,
+      "e": 30.1,
+      "sp": "W",
+      "en": "we have decided to remove certain items from the lunch menus.",
+      "ko": "점심 메뉴에서 특정 식재료를 제외하기로 결정했습니다."
+    },
+    {
+      "s": 31.34,
+      "e": 32.34,
+      "sp": "W",
+      "en": "This includes nuts,",
+      "ko": "여기에는 견과류,"
+    },
+    {
+      "s": 32.92,
+      "e": 34.18,
+      "sp": "W",
+      "en": "peaches, and egg whites.",
+      "ko": "복숭아, 달걀 흰자가 포함됩니다."
+    },
+    {
+      "s": 35.04,
+      "e": 38.02,
+      "sp": "W",
+      "en": "I hope it'll help the students who are allergic to these foods.",
+      "ko": "이 음식들에 알레르기가 있는 학생들에게 도움이 되길 바랍니다."
+    },
+    {
+      "s": 39.08,
+      "e": 39.46,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "manager": "매니저, 관리자",
+    "cafeteria": "구내식당, 급식실",
+    "careful": "조심하는",
+    "lunch": "점심",
+    "menus": "메뉴",
+    "parents": "부모님",
+    "concerned": "걱정하는",
+    "allergies": "알레르기",
+    "safe": "안전한",
+    "decided": "결정했다",
+    "remove": "제거하다, 제외하다",
+    "certain": "특정한",
+    "items": "항목, 식재료",
+    "includes": "포함하다",
+    "nuts": "견과류",
+    "peaches": "복숭아",
+    "egg": "달걀",
+    "whites": "흰자",
+    "allergic": "알레르기가 있는"
+  },
+  "vocab": [
+    {
+      "w": "cafeteria",
+      "ko": "급식실, 구내식당"
+    },
+    {
+      "w": "be concerned about",
+      "ko": "~에 대해 걱정하다"
+    },
+    {
+      "w": "food allergy",
+      "ko": "식품 알레르기"
+    },
+    {
+      "w": "remove",
+      "ko": "제거하다, 제외하다"
+    },
+    {
+      "w": "egg white",
+      "ko": "달걀 흰자"
+    },
+    {
+      "w": "be allergic to",
+      "ko": "~에 알레르기가 있다"
+    }
+  ],
+  "key": [
+    "cafeteria",
+    "allergies",
+    "remove",
+    "nuts",
+    "peaches",
+    "egg",
+    "whites"
+  ],
+  "notes": [
+    "급식실 매니저 마리사 브라운이 식품 알레르기 관련 안내 방송을 함.",
+    "안전한 급식을 위해 점심 메뉴에서 견과류, 복숭아, 달걀 흰자를 제외하기로 함."
+  ]
+}

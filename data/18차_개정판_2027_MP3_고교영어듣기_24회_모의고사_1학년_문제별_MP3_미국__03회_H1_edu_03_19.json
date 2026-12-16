@@ -1,0 +1,192 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_19",
+  "category": "03회",
+  "name": "H1_edu_03_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_19.mp3",
+  "title": "글쓰기 도움 웹사이트",
+  "lines": [
+    {
+      "s": 1.17,
+      "e": 9.75,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.47,
+      "e": 11.15,
+      "sp": "W",
+      "en": "Leo,",
+      "ko": "레오,"
+    },
+    {
+      "s": 11.71,
+      "e": 13.93,
+      "sp": "W",
+      "en": "have you finished the Spanish homework?",
+      "ko": "스페인어 숙제 다 했어?"
+    },
+    {
+      "s": 14.63,
+      "e": 18.01,
+      "sp": "M",
+      "en": "No, I haven't even started the English essay.",
+      "ko": "아니, 영어 에세이도 아직 시작 못 했어."
+    },
+    {
+      "s": 18.87,
+      "e": 19.27,
+      "sp": "W",
+      "en": "What?",
+      "ko": "뭐?"
+    },
+    {
+      "s": 19.85,
+      "e": 20.21,
+      "sp": "W",
+      "en": "Why?",
+      "ko": "왜?"
+    },
+    {
+      "s": 20.99,
+      "e": 22.73,
+      "sp": "W",
+      "en": "They both are due tomorrow.",
+      "ko": "둘 다 내일까지잖아."
+    },
+    {
+      "s": 23.63,
+      "e": 29.15,
+      "sp": "M",
+      "en": "I know, but anything related to languages is difficult for me.",
+      "ko": "알아, 그런데 언어랑 관련된 건 뭐든 나한테 너무 어려워."
+    },
+    {
+      "s": 29.15,
+      "e": 31.67,
+      "sp": "W",
+      "en": "That's a terrible excuse.",
+      "ko": "말도 안 되는 변명이야."
+    },
+    {
+      "s": 32.65,
+      "e": 34.15,
+      "sp": "W",
+      "en": "You should start right now.",
+      "ko": "지금 당장 시작해야 해."
+    },
+    {
+      "s": 34.69,
+      "e": 36.31,
+      "sp": "M",
+      "en": "Easy for you to say.",
+      "ko": "너는 말은 쉽겠지."
+    },
+    {
+      "s": 37.01,
+      "e": 37.95,
+      "sp": "M",
+      "en": "Have you done both?",
+      "ko": "너는 둘 다 했어?"
+    },
+    {
+      "s": 38.47,
+      "e": 41.95,
+      "sp": "W",
+      "en": "Yes, and they weren't easy for me either.",
+      "ko": "응, 나한테도 둘 다 쉽지 않았어."
+    },
+    {
+      "s": 42.65,
+      "e": 43.29,
+      "sp": "W",
+      "en": "I had help.",
+      "ko": "도움을 받았거든."
+    },
+    {
+      "s": 44.11,
+      "e": 45.19,
+      "sp": "M",
+      "en": "What kind of help?",
+      "ko": "어떤 도움?"
+    },
+    {
+      "s": 45.89,
+      "e": 48.89,
+      "sp": "W",
+      "en": "I found a website that guides you through the writing.",
+      "ko": "글쓰기 과정을 안내해 주는 웹사이트를 찾았어."
+    },
+    {
+      "s": 49.67,
+      "e": 50.01,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 50.75,
+      "e": 53.03,
+      "sp": "M",
+      "en": "Can you tell me where I can find it?",
+      "ko": "그거 어디서 찾을 수 있는지 알려 줄래?"
+    }
+  ],
+  "glossary": {
+    "finished": "끝낸",
+    "spanish": "스페인어",
+    "homework": "숙제",
+    "english": "영어",
+    "essay": "에세이",
+    "due": "마감인",
+    "tomorrow": "내일",
+    "related": "관련된",
+    "languages": "언어",
+    "difficult": "어려운",
+    "terrible": "끔찍한, 형편없는",
+    "excuse": "변명",
+    "website": "웹사이트",
+    "guides": "안내하다",
+    "writing": "글쓰기"
+  },
+  "vocab": [
+    {
+      "w": "be due tomorrow",
+      "ko": "내일이 마감이다"
+    },
+    {
+      "w": "related to",
+      "ko": "~와 관련된"
+    },
+    {
+      "w": "excuse",
+      "ko": "변명"
+    },
+    {
+      "w": "easy for you to say",
+      "ko": "네 입장에선 말하기 쉽지"
+    },
+    {
+      "w": "guide through",
+      "ko": "~의 과정을 안내하다"
+    },
+    {
+      "w": "essay",
+      "ko": "에세이, 소논문"
+    }
+  ],
+  "key": [
+    "spanish",
+    "essay",
+    "due",
+    "languages",
+    "excuse",
+    "website",
+    "guides"
+  ],
+  "notes": [
+    "마감 과제: 스페인어 숙제와 영어 에세이 (둘 다 내일 마감)",
+    "남자의 어려움: 언어 관련 과목을 어려워해 아직 시작도 못 함",
+    "여자의 해결책: 글쓰기 과정을 안내해 주는 웹사이트를 활용해 두 과제를 마침"
+  ]
+}

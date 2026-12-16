@@ -1,0 +1,189 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_05",
+  "category": "08회",
+  "name": "H1_edu_08_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_05.mp3",
+  "title": "맞춤 컵 주문 취소",
+  "lines": [
+    {
+      "s": 3.21,
+      "e": 4.57,
+      "sp": "M",
+      "en": "Good afternoon.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 16.96,
+      "e": 18.68,
+      "sp": "M",
+      "en": "This is Wonderful Mugs.",
+      "ko": "원더풀 머그입니다."
+    },
+    {
+      "s": 19.56,
+      "e": 20.62,
+      "sp": "M",
+      "en": "How may I help you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 21.0,
+      "e": 21.66,
+      "sp": "W",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 22.12,
+      "e": 25.4,
+      "sp": "W",
+      "en": "I placed an order for a customized cup this morning,",
+      "ko": "오늘 아침에 맞춤 제작 컵을 주문했는데,"
+    },
+    {
+      "s": 25.94,
+      "e": 27.52,
+      "sp": "W",
+      "en": "but I'd like to cancel it.",
+      "ko": "취소하고 싶어서요."
+    },
+    {
+      "s": 28.0,
+      "e": 28.5,
+      "sp": "M",
+      "en": "I see.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 29.12,
+      "e": 30.52,
+      "sp": "M",
+      "en": "May I have your name, please?",
+      "ko": "성함을 말씀해 주시겠어요?"
+    },
+    {
+      "s": 30.96,
+      "e": 31.38,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "네."
+    },
+    {
+      "s": 31.96,
+      "e": 32.98,
+      "sp": "W",
+      "en": "It's Emily Carter.",
+      "ko": "에밀리 카터입니다."
+    },
+    {
+      "s": 32.98,
+      "e": 34.34,
+      "sp": "M",
+      "en": "Okay, Ms.",
+      "ko": "네,"
+    },
+    {
+      "s": 34.54,
+      "e": 34.66,
+      "sp": "M",
+      "en": "Carter.",
+      "ko": "카터 님."
+    },
+    {
+      "s": 35.6,
+      "e": 38.34,
+      "sp": "M",
+      "en": "Could you tell me why you want to cancel the order?",
+      "ko": "주문을 취소하시려는 이유를 말씀해 주실 수 있나요?"
+    },
+    {
+      "s": 39.08,
+      "e": 45.0,
+      "sp": "W",
+      "en": "I realized I ordered the wrong size, so I'll place a new order later.",
+      "ko": "사이즈를 잘못 주문한 걸 알아서 나중에 새로 주문하려고요."
+    },
+    {
+      "s": 45.68,
+      "e": 46.14,
+      "sp": "M",
+      "en": "Got it.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 46.82,
+      "e": 50.84,
+      "sp": "M",
+      "en": "I'll cancel it right away and send you a confirmation email.",
+      "ko": "바로 취소 처리하고 확인 이메일을 보내 드리겠습니다."
+    },
+    {
+      "s": 51.52,
+      "e": 52.74,
+      "sp": "W",
+      "en": "Thank you so much.",
+      "ko": "정말 감사합니다."
+    },
+    {
+      "s": 53.32,
+      "e": 53.96,
+      "sp": "M",
+      "en": "You're welcome.",
+      "ko": "천만에요."
+    }
+  ],
+  "glossary": {
+    "mugs": "머그컵",
+    "placed": "넣었다/했다",
+    "order": "주문",
+    "customized": "맞춤 제작된",
+    "cup": "컵",
+    "cancel": "취소하다",
+    "realized": "깨달았다",
+    "wrong": "잘못된",
+    "size": "사이즈",
+    "later": "나중에",
+    "away": "즉시",
+    "confirmation": "확인",
+    "email": "이메일"
+  },
+  "vocab": [
+    {
+      "w": "place an order",
+      "ko": "주문하다"
+    },
+    {
+      "w": "customized",
+      "ko": "맞춤 제작된"
+    },
+    {
+      "w": "cancel",
+      "ko": "취소하다"
+    },
+    {
+      "w": "realize",
+      "ko": "깨닫다"
+    },
+    {
+      "w": "right away",
+      "ko": "즉시, 곧바로"
+    },
+    {
+      "w": "confirmation email",
+      "ko": "확인 이메일"
+    }
+  ],
+  "key": [
+    "customized",
+    "cup",
+    "cancel",
+    "order",
+    "wrong",
+    "size",
+    "confirmation"
+  ],
+  "notes": [
+    "통화 목적: 오늘 아침 주문한 맞춤 컵 취소 (사이즈 오주문)",
+    "처리: 즉시 취소 후 확인 이메일 발송 예정"
+  ]
+}

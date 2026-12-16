@@ -1,0 +1,187 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_17",
+  "category": "14회",
+  "name": "H1_edu_14_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_17.mp3",
+  "title": "갑자기 꺼진 노트북과 자동 저장 폴더",
+  "lines": [
+    {
+      "s": 3.24,
+      "e": 4.0,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "어,"
+    },
+    {
+      "s": 12.48,
+      "e": 12.74,
+      "sp": "M",
+      "en": "no.",
+      "ko": "안 돼."
+    },
+    {
+      "s": 13.5,
+      "e": 16.22,
+      "sp": "M",
+      "en": "My laptop just switched off by itself.",
+      "ko": "내 노트북이 혼자 꺼져 버렸어."
+    },
+    {
+      "s": 17.12,
+      "e": 17.48,
+      "sp": "W",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 18.26,
+      "e": 19.2,
+      "sp": "W",
+      "en": "How did that happen?",
+      "ko": "어쩌다 그랬어?"
+    },
+    {
+      "s": 19.94,
+      "e": 21.94,
+      "sp": "W",
+      "en": "Were you working on anything important?",
+      "ko": "중요한 작업 하고 있었어?"
+    },
+    {
+      "s": 22.6,
+      "e": 23.02,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 23.74,
+      "e": 25.72,
+      "sp": "M",
+      "en": "I was working on my book report.",
+      "ko": "독후감 쓰고 있었거든."
+    },
+    {
+      "s": 26.36,
+      "e": 30.18,
+      "sp": "W",
+      "en": "Did you save your work before your laptop turned off?",
+      "ko": "노트북이 꺼지기 전에 저장했어?"
+    },
+    {
+      "s": 30.18,
+      "e": 32.72,
+      "sp": "M",
+      "en": "No, I don't think I saved it.",
+      "ko": "아니, 저장 안 한 것 같아."
+    },
+    {
+      "s": 33.34,
+      "e": 34.18,
+      "sp": "M",
+      "en": "What should I do?",
+      "ko": "어떡하지?"
+    },
+    {
+      "s": 35.18,
+      "e": 36.9,
+      "sp": "M",
+      "en": "I worked on it for three hours.",
+      "ko": "3시간이나 작업했는데."
+    },
+    {
+      "s": 37.8,
+      "e": 38.72,
+      "sp": "W",
+      "en": "Calm down.",
+      "ko": "진정해."
+    },
+    {
+      "s": 39.14,
+      "e": 42.76,
+      "sp": "W",
+      "en": "I'm sure your document editor automatically saved your work.",
+      "ko": "문서 편집기가 자동으로 저장했을 거야."
+    },
+    {
+      "s": 43.22,
+      "e": 43.5,
+      "sp": "M",
+      "en": "Oh.",
+      "ko": "아."
+    },
+    {
+      "s": 44.2,
+      "e": 47.42,
+      "sp": "M",
+      "en": "Then will I be able to recover my book report file?",
+      "ko": "그럼 독후감 파일을 복구할 수 있을까?"
+    },
+    {
+      "s": 48.14,
+      "e": 49.64,
+      "sp": "W",
+      "en": "Let's hope for the best.",
+      "ko": "잘되길 바라 보자."
+    },
+    {
+      "s": 50.32,
+      "e": 53.06,
+      "sp": "W",
+      "en": "Why don't you check your autosave folder first?",
+      "ko": "먼저 자동 저장 폴더를 확인해 보는 게 어때?"
+    }
+  ],
+  "glossary": {
+    "laptop": "노트북",
+    "switch": "끄다",
+    "save": "저장하다",
+    "calm": "진정하다",
+    "document": "문서",
+    "editor": "편집기",
+    "automatically": "자동으로",
+    "recover": "복구하다",
+    "autosave": "자동 저장",
+    "folder": "폴더"
+  },
+  "vocab": [
+    {
+      "w": "switch off",
+      "ko": "전원이 꺼지다"
+    },
+    {
+      "w": "book report",
+      "ko": "독후감"
+    },
+    {
+      "w": "calm down",
+      "ko": "진정하다"
+    },
+    {
+      "w": "automatically",
+      "ko": "자동으로"
+    },
+    {
+      "w": "recover",
+      "ko": "복구하다"
+    },
+    {
+      "w": "autosave folder",
+      "ko": "자동 저장 폴더"
+    }
+  ],
+  "key": [
+    "laptop",
+    "switched",
+    "save",
+    "document",
+    "automatically",
+    "recover",
+    "autosave"
+  ],
+  "notes": [
+    "상황: 3시간 동안 작성한 독후감 저장 전 노트북이 꺼짐",
+    "조언: 문서 편집기 자동 저장 기능으로 복구 가능성 있음",
+    "권장 조치: 자동 저장 폴더(autosave folder) 먼저 확인"
+  ]
+}

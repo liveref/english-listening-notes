@@ -1,0 +1,145 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_11",
+  "category": "15회",
+  "name": "H1_edu_15_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_11.mp3",
+  "title": "아동 학습 봉사자 모집",
+  "lines": [
+    {
+      "s": 8.49,
+      "e": 9.09,
+      "sp": "M",
+      "en": "Hello,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 10.17,
+      "e": 10.43,
+      "sp": "M",
+      "en": "students.",
+      "ko": "학생 여러분."
+    },
+    {
+      "s": 11.15,
+      "e": 16.55,
+      "sp": "M",
+      "en": "As you all know, our school participates in the Volunteer for Children Project every year.",
+      "ko": "여러분도 다 아시다시피, 우리 학교는 매년 ‘어린이를 위한 봉사 프로젝트’에 참여합니다."
+    },
+    {
+      "s": 17.23,
+      "e": 20.99,
+      "sp": "M",
+      "en": "This year, we will be helping children in need with their schoolwork.",
+      "ko": "올해는 도움이 필요한 아이들의 학업을 도와줄 예정입니다."
+    },
+    {
+      "s": 21.59,
+      "e": 25.67,
+      "sp": "M",
+      "en": "We need five volunteers for math and another five for English.",
+      "ko": "수학 봉사자 5명과 영어 봉사자 5명이 필요합니다."
+    },
+    {
+      "s": 26.57,
+      "e": 29.67,
+      "sp": "M",
+      "en": "You will be tutoring kids every Saturday for two hours.",
+      "ko": "매주 토요일 2시간씩 아이들을 가르치게 됩니다."
+    },
+    {
+      "s": 30.51,
+      "e": 34.17,
+      "sp": "M",
+      "en": "The tutoring will continue for 12 weeks until June 5th.",
+      "ko": "학습 지도는 6월 5일까지 12주간 계속됩니다."
+    },
+    {
+      "s": 34.93,
+      "e": 35.51,
+      "sp": "M",
+      "en": "If you are interested,",
+      "ko": "관심이 있으신 분은,"
+    },
+    {
+      "s": 36.03,
+      "e": 36.73,
+      "sp": "M",
+      "en": "speak to Mr.",
+      "ko": "앤더슨 선생님께"
+    },
+    {
+      "s": 37.01,
+      "e": 39.29,
+      "sp": "M",
+      "en": "Anderson and submit an application form.",
+      "ko": "말씀드리고 신청서를 제출해 주세요."
+    },
+    {
+      "s": 39.93,
+      "e": 40.31,
+      "sp": "M",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "participate": "참여하다",
+    "volunteer": "봉사자, 자원봉사",
+    "project": "프로젝트",
+    "in need": "어려움에 처한",
+    "schoolwork": "학업, 숙제",
+    "math": "수학",
+    "tutor": "지도하다, 가르치다",
+    "saturday": "토요일",
+    "continue": "계속되다",
+    "week": "주",
+    "interested": "관심 있는",
+    "submit": "제출하다",
+    "application form": "신청서"
+  },
+  "vocab": [
+    {
+      "w": "participate in",
+      "ko": "~에 참여하다"
+    },
+    {
+      "w": "in need",
+      "ko": "도움이 필요한, 어려운"
+    },
+    {
+      "w": "schoolwork",
+      "ko": "학업"
+    },
+    {
+      "w": "tutor",
+      "ko": "개인 지도하다, 가르치다"
+    },
+    {
+      "w": "continue for",
+      "ko": "~동안 계속되다"
+    },
+    {
+      "w": "submit",
+      "ko": "제출하다"
+    },
+    {
+      "w": "application form",
+      "ko": "신청서"
+    }
+  ],
+  "key": [
+    "volunteer",
+    "math",
+    "english",
+    "saturday",
+    "12 weeks",
+    "submit"
+  ],
+  "notes": [
+    "모집 인원: 수학 5명, 영어 5명 (총 10명).",
+    "활동 시간: 매주 토요일 2시간.",
+    "활동 기간: 6월 5일까지 총 12주간.",
+    "신청 방법: 앤더슨 선생님께 말씀드리고 신청서 제출."
+  ]
+}

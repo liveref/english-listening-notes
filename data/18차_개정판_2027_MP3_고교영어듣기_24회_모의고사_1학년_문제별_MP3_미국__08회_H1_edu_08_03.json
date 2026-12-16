@@ -1,0 +1,199 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_03",
+  "category": "08회",
+  "name": "H1_edu_08_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_03.mp3",
+  "title": "영화 관람 및 만남 시간",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 6.97,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 7.89,
+      "e": 8.57,
+      "sp": "M",
+      "en": "Becky,",
+      "ko": "베키,"
+    },
+    {
+      "s": 9.17,
+      "e": 10.91,
+      "sp": "M",
+      "en": "are you free this Saturday afternoon?",
+      "ko": "이번 주 토요일 오후에 시간 있어?"
+    },
+    {
+      "s": 11.69,
+      "e": 12.37,
+      "sp": "W",
+      "en": "Maybe.",
+      "ko": "아마도."
+    },
+    {
+      "s": 13.17,
+      "e": 13.41,
+      "sp": "W",
+      "en": "Why?",
+      "ko": "왜?"
+    },
+    {
+      "s": 14.17,
+      "e": 16.31,
+      "sp": "M",
+      "en": "How about watching a movie together?",
+      "ko": "같이 영화 보는 거 어때?"
+    },
+    {
+      "s": 17.15,
+      "e": 20.07,
+      "sp": "M",
+      "en": "The new Star Wars movie is being released today.",
+      "ko": "오늘 새 스타워즈 영화가 개봉해."
+    },
+    {
+      "s": 20.91,
+      "e": 22.23,
+      "sp": "W",
+      "en": "When do you want to go?",
+      "ko": "언제 가고 싶은데?"
+    },
+    {
+      "s": 23.03,
+      "e": 25.79,
+      "sp": "W",
+      "en": "My part-time job starts at 6 p.m.",
+      "ko": "내 아르바이트가 오후 6시에 시작해."
+    },
+    {
+      "s": 26.17,
+      "e": 30.03,
+      "sp": "M",
+      "en": "We can watch the movie that starts at 3 p.m.",
+      "ko": "오후 3시에 시작하는 영화를 보면 돼."
+    },
+    {
+      "s": 30.03,
+      "e": 32.51,
+      "sp": "M",
+      "en": "It'll last about two hours.",
+      "ko": "약 2시간 정도 상영해."
+    },
+    {
+      "s": 33.23,
+      "e": 33.65,
+      "sp": "W",
+      "en": "Excellent.",
+      "ko": "좋았어."
+    },
+    {
+      "s": 34.71,
+      "e": 37.39,
+      "sp": "W",
+      "en": "The movie will end around 5 p.m.",
+      "ko": "영화가 오후 5시쯤 끝나겠네."
+    },
+    {
+      "s": 37.85,
+      "e": 38.95,
+      "sp": "W",
+      "en": "So I can make it.",
+      "ko": "그럼 시간 맞출 수 있어."
+    },
+    {
+      "s": 39.57,
+      "e": 39.67,
+      "sp": "M",
+      "en": "Cool.",
+      "ko": "좋아."
+    },
+    {
+      "s": 40.83,
+      "e": 43.55,
+      "sp": "M",
+      "en": "How about meeting at the mall at 2 p.m.",
+      "ko": "오후 2시에 쇼핑몰에서 만나는 건 어때?"
+    },
+    {
+      "s": 43.89,
+      "e": 46.29,
+      "sp": "M",
+      "en": "so that we can grab a late lunch?",
+      "ko": "늦은 점심이라도 간단히 먹을 수 있게 말이야."
+    },
+    {
+      "s": 46.89,
+      "e": 47.51,
+      "sp": "W",
+      "en": "Sounds good.",
+      "ko": "좋아."
+    },
+    {
+      "s": 48.29,
+      "e": 48.89,
+      "sp": "W",
+      "en": "See you then.",
+      "ko": "그때 봐."
+    }
+  ],
+  "glossary": {
+    "free": "시간이 있는",
+    "saturday": "토요일",
+    "afternoon": "오후",
+    "movie": "영화",
+    "released": "개봉된",
+    "parttime": "아르바이트의",
+    "job": "일",
+    "starts": "시작하다",
+    "last": "지속되다/상영하다",
+    "hours": "시간",
+    "excellent": "훌륭한",
+    "end": "끝나다",
+    "mall": "쇼핑몰",
+    "grab": "간단히 먹다",
+    "late": "늦은",
+    "lunch": "점심"
+  },
+  "vocab": [
+    {
+      "w": "be released",
+      "ko": "개봉되다, 출시되다"
+    },
+    {
+      "w": "part-time job",
+      "ko": "아르바이트"
+    },
+    {
+      "w": "last",
+      "ko": "지속되다, 걸리다"
+    },
+    {
+      "w": "make it",
+      "ko": "시간을 맞추다, 참석하다"
+    },
+    {
+      "w": "grab a lunch",
+      "ko": "간단히 점심을 먹다"
+    },
+    {
+      "w": "how about -ing",
+      "ko": "~하는 게 어때?"
+    }
+  ],
+  "key": [
+    "saturday",
+    "released",
+    "parttime",
+    "movie",
+    "mall",
+    "lunch"
+  ],
+  "notes": [
+    "만남 시간: 오후 2시 쇼핑몰 (늦은 점심 식사)",
+    "영화 상영: 오후 3시~5시 (약 2시간)",
+    "여자 아르바이트 시작: 오후 6시"
+  ]
+}

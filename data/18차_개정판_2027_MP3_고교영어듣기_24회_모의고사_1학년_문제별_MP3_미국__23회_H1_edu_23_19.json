@@ -1,0 +1,131 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_19",
+  "category": "23회",
+  "name": "H1_edu_23_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_19.mp3",
+  "title": "소프라노 콘서트 초대",
+  "lines": [
+    {
+      "s": 3.6,
+      "e": 12.5,
+      "sp": "W",
+      "en": "I'm so excited.",
+      "ko": "나 정말 신나."
+    },
+    {
+      "s": 13.02,
+      "e": 15.32,
+      "sp": "W",
+      "en": "I can't wait for next week.",
+      "ko": "다음 주가 너무 기다려져."
+    },
+    {
+      "s": 15.72,
+      "e": 16.18,
+      "sp": "M",
+      "en": "Why?",
+      "ko": "왜?"
+    },
+    {
+      "s": 16.88,
+      "e": 18.62,
+      "sp": "M",
+      "en": "What's going to happen next week?",
+      "ko": "다음 주에 무슨 일 있어?"
+    },
+    {
+      "s": 19.26,
+      "e": 24.5,
+      "sp": "W",
+      "en": "I just got a ticket to Rose Chang's concert in the Seoul Art Center.",
+      "ko": "서울 아트 센터에서 열리는 로즈 장 콘서트 티켓을 구했거든."
+    },
+    {
+      "s": 24.96,
+      "e": 28.92,
+      "sp": "M",
+      "en": "Isn't she that soprano who sang at the World Cup?",
+      "ko": "월드컵에서 노래 불렀던 그 소프라노 아니야?"
+    },
+    {
+      "s": 28.92,
+      "e": 30.66,
+      "sp": "W",
+      "en": "One and the same.",
+      "ko": "바로 그 사람이야."
+    },
+    {
+      "s": 31.38,
+      "e": 32.94,
+      "sp": "W",
+      "en": "Would you like to go with me?",
+      "ko": "나랑 같이 갈래?"
+    },
+    {
+      "s": 33.34,
+      "e": 36.14,
+      "sp": "M",
+      "en": "Thanks for asking me, but...",
+      "ko": "초대해 줘서 고마운데..."
+    },
+    {
+      "s": 36.14,
+      "e": 37.06,
+      "sp": "W",
+      "en": "But what?",
+      "ko": "그런데 왜?"
+    },
+    {
+      "s": 37.6,
+      "e": 41.26,
+      "sp": "M",
+      "en": "I'll be going out of the country next week on business.",
+      "ko": "다음 주에 출장으로 해외에 나가야 해."
+    }
+  ],
+  "glossary": {
+    "excited": "신난, 들뜬",
+    "concert": "콘서트",
+    "soprano": "소프라노",
+    "one and the same": "바로 그 동일 인물",
+    "out of the country": "해외로",
+    "on business": "출장으로, 업무차"
+  },
+  "vocab": [
+    {
+      "w": "can't wait for",
+      "ko": "~을 너무 기다리다"
+    },
+    {
+      "w": "soprano",
+      "ko": "소프라노"
+    },
+    {
+      "w": "one and the same",
+      "ko": "바로 그(같은) 사람"
+    },
+    {
+      "w": "out of the country",
+      "ko": "해외에, 외국에"
+    },
+    {
+      "w": "on business",
+      "ko": "출장으로"
+    },
+    {
+      "w": "ticket",
+      "ko": "표, 티켓"
+    }
+  ],
+  "key": [
+    "ticket",
+    "Rose Chang",
+    "soprano",
+    "World Cup",
+    "business"
+  ],
+  "notes": [
+    "여자가 얻은 표: 서울 아트 센터 로즈 장(소프라노) 콘서트",
+    "남자의 상황: 다음 주 해외 출장으로 동행 불가"
+  ]
+}

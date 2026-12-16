@@ -1,0 +1,147 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_12",
+  "category": "14회",
+  "name": "H1_edu_14_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_12.mp3",
+  "title": "도서 축제 일정 및 프로그램 안내",
+  "lines": [
+    {
+      "s": 1.1,
+      "e": 9.44,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.12,
+      "e": 11.64,
+      "sp": "M",
+      "en": "Hello listeners,",
+      "ko": "청취자 여러분 안녕하세요,"
+    },
+    {
+      "s": 12.72,
+      "e": 13.26,
+      "sp": "M",
+      "en": "I'm James,",
+      "ko": "저는 제임스이고,"
+    },
+    {
+      "s": 13.8,
+      "e": 15.44,
+      "sp": "M",
+      "en": "the Director of the Book Festival.",
+      "ko": "도서 축제 감독입니다."
+    },
+    {
+      "s": 16.52,
+      "e": 24.8,
+      "sp": "M",
+      "en": "This year's Book Festival will be held from September 15th to September 30th at the City Art Center.",
+      "ko": "올해 도서 축제는 9월 15일부터 9월 30일까지 시립 예술 센터에서 열립니다."
+    },
+    {
+      "s": 25.7,
+      "e": 30.34,
+      "sp": "M",
+      "en": "You can meet 20 writers from 12 different countries at the festival.",
+      "ko": "축제에서 12개국에서 온 20명의 작가를 만나실 수 있습니다."
+    },
+    {
+      "s": 30.34,
+      "e": 32.84,
+      "sp": "M",
+      "en": "There will be book signing events.",
+      "ko": "저자 사인회도 열릴 예정입니다."
+    },
+    {
+      "s": 33.6,
+      "e": 39.82,
+      "sp": "M",
+      "en": "You can also take part in discussions with the writers and ask them questions about their work.",
+      "ko": "또한 작가들과의 토론에 참여해 작품에 대해 질문할 수도 있습니다."
+    },
+    {
+      "s": 40.5,
+      "e": 41.9,
+      "sp": "M",
+      "en": "Tickets are not required,",
+      "ko": "입장권은 필요 없지만,"
+    },
+    {
+      "s": 42.38,
+      "e": 44.34,
+      "sp": "M",
+      "en": "but you need to book your place online.",
+      "ko": "온라인으로 사전 예약하셔야 합니다."
+    },
+    {
+      "s": 45.56,
+      "e": 49.48,
+      "sp": "M",
+      "en": "Don't miss this opportunity to meet some of today's best authors.",
+      "ko": "오늘날 최고의 작가들을 만날 수 있는 이 기회를 놓치지 마세요."
+    },
+    {
+      "s": 50.42,
+      "e": 50.76,
+      "sp": "M",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "listener": "청취자",
+    "director": "감독, 책임자",
+    "festival": "축제",
+    "september": "9월",
+    "writer": "작가",
+    "country": "국가",
+    "signing": "사인회",
+    "discussion": "토론",
+    "require": "요구하다",
+    "book": "예약하다",
+    "opportunity": "기회",
+    "author": "저자"
+  },
+  "vocab": [
+    {
+      "w": "director",
+      "ko": "감독, 담당자"
+    },
+    {
+      "w": "book signing event",
+      "ko": "저자 사인회"
+    },
+    {
+      "w": "take part in",
+      "ko": "~에 참여하다"
+    },
+    {
+      "w": "discussion",
+      "ko": "토론"
+    },
+    {
+      "w": "book your place",
+      "ko": "자리를 예약하다"
+    },
+    {
+      "w": "opportunity",
+      "ko": "기회"
+    }
+  ],
+  "key": [
+    "festival",
+    "september",
+    "writers",
+    "signing",
+    "discussions",
+    "tickets",
+    "online"
+  ],
+  "notes": [
+    "일정·장소: 9월 15일~30일, 시립 예술 센터(City Art Center)",
+    "참여 규모: 12개국 20명의 작가(사인회 및 작품 토론 진행)",
+    "입장 방법: 티켓 불필요, 온라인 사전 예약 필수"
+  ]
+}

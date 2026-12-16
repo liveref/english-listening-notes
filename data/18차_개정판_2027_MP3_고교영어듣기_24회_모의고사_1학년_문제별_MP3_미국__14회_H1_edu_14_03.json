@@ -1,0 +1,188 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_03",
+  "category": "14회",
+  "name": "H1_edu_14_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_03.mp3",
+  "title": "캠핑 용품 세일 방문 요일",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 8.3,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.12,
+      "e": 9.8,
+      "sp": "W",
+      "en": "Honey,",
+      "ko": "여보,"
+    },
+    {
+      "s": 10.28,
+      "e": 16.5,
+      "sp": "W",
+      "en": "the camping supply store on Franklin Street is having its annual sale from Tuesday to Saturday.",
+      "ko": "프랭클린 가에 있는 캠핑용품점이 화요일부터 토요일까지 연례 세일을 한대요."
+    },
+    {
+      "s": 16.94,
+      "e": 17.92,
+      "sp": "M",
+      "en": "Oh, that's great.",
+      "ko": "오, 잘됐네요."
+    },
+    {
+      "s": 18.82,
+      "e": 20.56,
+      "sp": "M",
+      "en": "We need to buy some camping gear.",
+      "ko": "캠핑 장비를 좀 사야 하잖아요."
+    },
+    {
+      "s": 21.24,
+      "e": 21.54,
+      "sp": "W",
+      "en": "Exactly.",
+      "ko": "맞아요."
+    },
+    {
+      "s": 22.56,
+      "e": 23.52,
+      "sp": "W",
+      "en": "Shall we go on Tuesday?",
+      "ko": "화요일에 갈까요?"
+    },
+    {
+      "s": 24.38,
+      "e": 25.68,
+      "sp": "M",
+      "en": "No, we can't.",
+      "ko": "아니요, 못 가요."
+    },
+    {
+      "s": 26.06,
+      "e": 29.04,
+      "sp": "M",
+      "en": "Don't you remember we have guests coming over on Tuesday?",
+      "ko": "화요일에 손님들이 오기로 한 거 기억 안 나요?"
+    },
+    {
+      "s": 29.66,
+      "e": 31.66,
+      "sp": "W",
+      "en": "Right, our new neighbors.",
+      "ko": "맞다, 새로 이사 온 이웃들."
+    },
+    {
+      "s": 32.64,
+      "e": 34.28,
+      "sp": "W",
+      "en": "How about Wednesday then?",
+      "ko": "그럼 수요일은 어때요?"
+    },
+    {
+      "s": 34.96,
+      "e": 37.0,
+      "sp": "M",
+      "en": "Oh, I'm having dinner with George.",
+      "ko": "오, 조지랑 저녁 약속이 있어요."
+    },
+    {
+      "s": 37.96,
+      "e": 39.6,
+      "sp": "M",
+      "en": "I was going to tell you about that.",
+      "ko": "당신한테 말하려던 참이었어요."
+    },
+    {
+      "s": 40.04,
+      "e": 43.44,
+      "sp": "M",
+      "en": "Why don't we go either on Thursday or Friday?",
+      "ko": "목요일이나 금요일 중에 가는 건 어때요?"
+    },
+    {
+      "s": 44.02,
+      "e": 45.6,
+      "sp": "W",
+      "en": "We should go on Friday.",
+      "ko": "금요일에 가야겠어요."
+    },
+    {
+      "s": 46.2,
+      "e": 50.6,
+      "sp": "W",
+      "en": "I have a business meeting on Thursday, so I might have to work overtime.",
+      "ko": "목요일에 업무 회의가 있어서 야근해야 할 수도 있거든요."
+    },
+    {
+      "s": 51.22,
+      "e": 51.56,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "좋아요."
+    },
+    {
+      "s": 52.18,
+      "e": 53.82,
+      "sp": "M",
+      "en": "Let's go on that day then.",
+      "ko": "그럼 그날 가도록 해요."
+    }
+  ],
+  "glossary": {
+    "camping": "캠핑",
+    "supply": "용품",
+    "annual": "연례의",
+    "sale": "할인 행사",
+    "gear": "장비",
+    "guest": "손님",
+    "neighbor": "이웃",
+    "dinner": "저녁 식사",
+    "business": "업무",
+    "meeting": "회의",
+    "overtime": "야근, 초과 근무"
+  },
+  "vocab": [
+    {
+      "w": "supply store",
+      "ko": "용품점"
+    },
+    {
+      "w": "annual sale",
+      "ko": "연례 세일"
+    },
+    {
+      "w": "camping gear",
+      "ko": "캠핑 장비"
+    },
+    {
+      "w": "come over",
+      "ko": "(집에) 놀러 오다"
+    },
+    {
+      "w": "work overtime",
+      "ko": "야근하다, 초과 근무하다"
+    },
+    {
+      "w": "neighbor",
+      "ko": "이웃"
+    }
+  ],
+  "key": [
+    "camping",
+    "annual",
+    "tuesday",
+    "wednesday",
+    "thursday",
+    "friday",
+    "overtime"
+  ],
+  "notes": [
+    "세일 기간: 화요일~토요일 (프랭클린 가 캠핑용품점)",
+    "일정 제외: 화(이웃 방문), 수(조지와 저녁), 목(아내 회의·야근 가능성)",
+    "최종 방문 요일: 금요일(Friday)"
+  ]
+}

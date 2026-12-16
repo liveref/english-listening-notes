@@ -1,0 +1,145 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_20",
+  "category": "05회",
+  "name": "H1_edu_05_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_20.mp3",
+  "title": "이사 짐 기부 권유하기",
+  "lines": [
+    {
+      "s": 0.82,
+      "e": 1.54,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.68,
+      "e": 13.62,
+      "sp": "M",
+      "en": "Ellen and Shawn are best friends.",
+      "ko": "엘런과 션은 가장 친한 친구 사이입니다."
+    },
+    {
+      "s": 14.68,
+      "e": 18.6,
+      "sp": "M",
+      "en": "She finds out Shawn will be moving to another house soon.",
+      "ko": "그녀는 션이 곧 다른 집으로 이사할 거라는 걸 알게 됩니다."
+    },
+    {
+      "s": 19.48,
+      "e": 22.06,
+      "sp": "M",
+      "en": "When she goes to his house to help him pack,",
+      "ko": "그가 짐 싸는 걸 도와주러 그의 집에 갔을 때,"
+    },
+    {
+      "s": 22.84,
+      "e": 26.34,
+      "sp": "M",
+      "en": "she notices that there is a lot of stuff to be thrown away.",
+      "ko": "그녀는 버릴 물건이 아주 많다는 걸 알아차립니다."
+    },
+    {
+      "s": 26.34,
+      "e": 30.4,
+      "sp": "M",
+      "en": "She thinks that some of the stuff is as good as new,",
+      "ko": "그녀는 일부 물건이 새것이나 다름없고,"
+    },
+    {
+      "s": 30.9,
+      "e": 32.84,
+      "sp": "M",
+      "en": "and that someone might want it.",
+      "ko": "누군가는 원할 수도 있다고 생각합니다."
+    },
+    {
+      "s": 33.72,
+      "e": 33.9,
+      "sp": "M",
+      "en": "So,",
+      "ko": "그래서,"
+    },
+    {
+      "s": 34.44,
+      "e": 38.5,
+      "sp": "M",
+      "en": "she would like to tell him to send some of the good items to charity,",
+      "ko": "그녀는 좋은 물건 일부를 쓰레기통에 버리는 대신,"
+    },
+    {
+      "s": 39.12,
+      "e": 41.1,
+      "sp": "M",
+      "en": "instead of throwing them in the garbage.",
+      "ko": "자선단체에 보내라고 그에게 말하고 싶어 합니다."
+    },
+    {
+      "s": 42.14,
+      "e": 43.0,
+      "sp": "M",
+      "en": "In this situation,",
+      "ko": "이러한 상황에서,"
+    },
+    {
+      "s": 44.0,
+      "e": 46.88,
+      "sp": "M",
+      "en": "what would Ellen most likely say to Shawn?",
+      "ko": "엘런은 션에게 무엇이라고 말할 가능성이 가장 높을까요?"
+    }
+  ],
+  "glossary": {
+    "move": "이사하다",
+    "pack": "짐을 싸다",
+    "notice": "알아차리다",
+    "stuff": "물건",
+    "throw": "버리다",
+    "away": "버려져",
+    "item": "물품, 항목",
+    "charity": "자선단체",
+    "instead": "대신에",
+    "garbage": "쓰레기",
+    "situation": "상황",
+    "likely": "~할 것 같은"
+  },
+  "vocab": [
+    {
+      "w": "find out",
+      "ko": "알게 되다"
+    },
+    {
+      "w": "throw away",
+      "ko": "버리다"
+    },
+    {
+      "w": "as good as new",
+      "ko": "새것이나 다름없는"
+    },
+    {
+      "w": "charity",
+      "ko": "자선단체"
+    },
+    {
+      "w": "instead of",
+      "ko": "~하는 대신에"
+    },
+    {
+      "w": "garbage",
+      "ko": "쓰레기"
+    }
+  ],
+  "key": [
+    "moving",
+    "pack",
+    "thrown",
+    "away",
+    "charity",
+    "garbage"
+  ],
+  "notes": [
+    "션이 이사를 앞두고 버릴 물건을 많이 분류해 둔 상황임.",
+    "엘런은 새것 같은 물건들을 쓰레기로 버리지 말고 자선단체에 기부하라고 권하려 함."
+  ]
+}

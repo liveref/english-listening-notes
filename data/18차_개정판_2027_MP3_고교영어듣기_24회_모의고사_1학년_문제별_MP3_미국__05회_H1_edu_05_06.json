@@ -1,0 +1,209 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_06",
+  "category": "05회",
+  "name": "H1_edu_05_06.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_06.mp3",
+  "title": "서점에 의자를 두는 이유",
+  "lines": [
+    {
+      "s": 0.88,
+      "e": 1.38,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "자,"
+    },
+    {
+      "s": 9.74,
+      "e": 12.2,
+      "sp": "M",
+      "en": "this is the book I was talking about.",
+      "ko": "이게 내가 말했던 그 책이야."
+    },
+    {
+      "s": 12.92,
+      "e": 13.18,
+      "sp": "M",
+      "en": "Look.",
+      "ko": "봐 봐."
+    },
+    {
+      "s": 13.82,
+      "e": 14.24,
+      "sp": "W",
+      "en": "Wow,",
+      "ko": "와,"
+    },
+    {
+      "s": 14.86,
+      "e": 16.14,
+      "sp": "W",
+      "en": "the cover looks interesting.",
+      "ko": "표지가 흥미롭게 생겼네."
+    },
+    {
+      "s": 17.08,
+      "e": 19.42,
+      "sp": "W",
+      "en": "Let's go over there and take a look at it.",
+      "ko": "저쪽으로 가서 한번 보자."
+    },
+    {
+      "s": 20.02,
+      "e": 21.32,
+      "sp": "M",
+      "en": "I saw some empty seats.",
+      "ko": "빈자리가 좀 보이더라."
+    },
+    {
+      "s": 22.14,
+      "e": 24.62,
+      "sp": "W",
+      "en": "There are lots of chairs in this bookstore.",
+      "ko": "이 서점에는 의자가 정말 많네."
+    },
+    {
+      "s": 25.46,
+      "e": 27.04,
+      "sp": "W",
+      "en": "I wonder why they do that.",
+      "ko": "왜 저렇게 해 두는지 궁금하네."
+    },
+    {
+      "s": 27.04,
+      "e": 32.12,
+      "sp": "M",
+      "en": "I think providing chairs for customers helps the store sell more books.",
+      "ko": "손님들에게 의자를 제공하면 서점이 책을 더 많이 파는 데 도움이 되는 것 같아."
+    },
+    {
+      "s": 32.52,
+      "e": 32.98,
+      "sp": "W",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 33.48,
+      "e": 37.74,
+      "sp": "W",
+      "en": "Don't you think people will just sit and read without buying any books?",
+      "ko": "사람들이 책은 안 사고 그냥 앉아서 읽기만 할 것 같지 않아?"
+    },
+    {
+      "s": 38.36,
+      "e": 40.24,
+      "sp": "M",
+      "en": "According to an article I read,",
+      "ko": "내가 읽은 기사에 따르면,"
+    },
+    {
+      "s": 40.78,
+      "e": 42.06,
+      "sp": "M",
+      "en": "the longer people stay,",
+      "ko": "사람들이 오래 머무를수록,"
+    },
+    {
+      "s": 42.58,
+      "e": 44.38,
+      "sp": "M",
+      "en": "the more likely they are to buy.",
+      "ko": "책을 살 가능성이 더 높아진대."
+    },
+    {
+      "s": 45.16,
+      "e": 46.02,
+      "sp": "W",
+      "en": "Oh, I see.",
+      "ko": "아, 그렇구나."
+    },
+    {
+      "s": 46.76,
+      "e": 49.0,
+      "sp": "M",
+      "en": "Comfortable chairs attract more customers,",
+      "ko": "편안한 의자는 더 많은 손님을 끌어들이고,"
+    },
+    {
+      "s": 49.8,
+      "e": 51.36,
+      "sp": "M",
+      "en": "and they also improve sales.",
+      "ko": "매출도 높여 주지."
+    },
+    {
+      "s": 52.38,
+      "e": 53.58,
+      "sp": "W",
+      "en": "Now I get your point.",
+      "ko": "이제 네 말이 무슨 뜻인지 알겠어."
+    }
+  ],
+  "glossary": {
+    "cover": "표지",
+    "interesting": "흥미로운",
+    "empty": "빈",
+    "seat": "좌석, 자리",
+    "chair": "의자",
+    "bookstore": "서점",
+    "provide": "제공하다",
+    "customer": "손님, 고객",
+    "according": "~에 따르면",
+    "article": "기사",
+    "stay": "머무르다",
+    "likely": "~할 가능성이 있는",
+    "comfortable": "편안한",
+    "attract": "끌어들이다",
+    "improve": "향상시키다",
+    "sales": "매출, 판매",
+    "point": "요점, 뜻"
+  },
+  "vocab": [
+    {
+      "w": "take a look at",
+      "ko": "~을 살펴보다"
+    },
+    {
+      "w": "provide A for B",
+      "ko": "B에게 A를 제공하다"
+    },
+    {
+      "w": "according to",
+      "ko": "~에 따르면"
+    },
+    {
+      "w": "the + 비교급, the + 비교급",
+      "ko": "~할수록 더 ~하다"
+    },
+    {
+      "w": "be likely to",
+      "ko": "~할 가능성이 있다"
+    },
+    {
+      "w": "attract customers",
+      "ko": "손님을 끌어들이다"
+    },
+    {
+      "w": "improve sales",
+      "ko": "매출을 증대시키다"
+    },
+    {
+      "w": "get one's point",
+      "ko": "~의 요점을 이해하다"
+    }
+  ],
+  "key": [
+    "bookstore",
+    "chairs",
+    "customers",
+    "article",
+    "stay",
+    "attract",
+    "sales"
+  ],
+  "notes": [
+    "두 사람은 의자가 많은 서점에서 이야기를 나누고 있음.",
+    "여자는 손님들이 책을 사지 않고 읽기만 할까 봐 의문을 가짐.",
+    "남자는 기사를 인용해 체류 시간이 길수록 구매 가능성과 매출이 높아진다고 설명함."
+  ]
+}

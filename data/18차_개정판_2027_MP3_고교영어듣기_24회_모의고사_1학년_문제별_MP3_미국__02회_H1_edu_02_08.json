@@ -1,0 +1,205 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_08",
+  "category": "02회",
+  "name": "H1_edu_02_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_08.mp3",
+  "title": "여동생 생일 케이크 주문",
+  "lines": [
+    {
+      "s": 4.5,
+      "e": 5.22,
+      "sp": "W",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 12.96,
+      "e": 17.1,
+      "sp": "W",
+      "en": "I'd like to order a cake for my sister's birthday this weekend.",
+      "ko": "이번 주말 여동생 생일용 케이크를 주문하고 싶어요."
+    },
+    {
+      "s": 17.76,
+      "e": 18.12,
+      "sp": "M",
+      "en": "Great.",
+      "ko": "좋습니다."
+    },
+    {
+      "s": 18.92,
+      "e": 20.58,
+      "sp": "M",
+      "en": "Do you have a design in mind?",
+      "ko": "생각해 두신 디자인이 있으신가요?"
+    },
+    {
+      "s": 21.18,
+      "e": 21.64,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 22.38,
+      "e": 28.02,
+      "sp": "W",
+      "en": "I'd like a chocolate cake with flower decorations and some fresh fruit.",
+      "ko": "꽃 장식과 신선한 과일이 올라간 초콜릿 케이크로 하고 싶어요."
+    },
+    {
+      "s": 28.02,
+      "e": 29.76,
+      "sp": "M",
+      "en": "That sounds lovely.",
+      "ko": "정말 예쁘겠네요."
+    },
+    {
+      "s": 30.8,
+      "e": 32.06,
+      "sp": "M",
+      "en": "What size would you like?",
+      "ko": "크기는 어떤 걸로 하시겠어요?"
+    },
+    {
+      "s": 32.64,
+      "e": 33.66,
+      "sp": "W",
+      "en": "Medium, please.",
+      "ko": "중간 사이즈로 주세요."
+    },
+    {
+      "s": 34.5,
+      "e": 38.38,
+      "sp": "W",
+      "en": "And could you write Happy Birthday Emma in pink?",
+      "ko": "그리고 분홍색으로 'Happy Birthday Emma'라고 써 주시겠어요?"
+    },
+    {
+      "s": 38.9,
+      "e": 39.4,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "네."
+    },
+    {
+      "s": 39.98,
+      "e": 44.14,
+      "sp": "M",
+      "en": "Do you want to add a short message to include inside the box?",
+      "ko": "상자 안에 넣을 짧은 메시지도 추가하시겠어요?"
+    },
+    {
+      "s": 44.74,
+      "e": 45.18,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 45.84,
+      "e": 46.5,
+      "sp": "W",
+      "en": "Please write,",
+      "ko": "이렇게 써 주세요,"
+    },
+    {
+      "s": 47.4,
+      "e": 48.84,
+      "sp": "W",
+      "en": "We love you so much.",
+      "ko": "정말 많이 사랑해."
+    },
+    {
+      "s": 49.56,
+      "e": 49.9,
+      "sp": "M",
+      "en": "Perfect.",
+      "ko": "완벽합니다."
+    },
+    {
+      "s": 50.88,
+      "e": 52.26,
+      "sp": "M",
+      "en": "When do you need the cake?",
+      "ko": "케이크는 언제 필요하신가요?"
+    },
+    {
+      "s": 52.26,
+      "e": 56.6,
+      "sp": "W",
+      "en": "This Friday afternoon around 3 p.m.",
+      "ko": "이번 주 금요일 오후 3시쯤이요."
+    },
+    {
+      "s": 56.94,
+      "e": 57.92,
+      "sp": "M",
+      "en": "No problem.",
+      "ko": "문제없습니다."
+    },
+    {
+      "s": 58.68,
+      "e": 60.3,
+      "sp": "M",
+      "en": "It'll be ready for you then.",
+      "ko": "그때 맞춰 준비해 두겠습니다."
+    }
+  ],
+  "glossary": {
+    "order": "주문하다",
+    "cake": "케이크",
+    "design": "디자인",
+    "mind": "마음, 생각",
+    "chocolate": "초콜릿",
+    "flower": "꽃",
+    "decorations": "장식들",
+    "fresh": "신선한",
+    "fruit": "과일",
+    "medium": "중간 크기",
+    "pink": "분홍색",
+    "message": "메시지",
+    "include": "포함하다",
+    "friday": "금요일",
+    "afternoon": "오후"
+  },
+  "vocab": [
+    {
+      "w": "in mind",
+      "ko": "마음속에, 염두에"
+    },
+    {
+      "w": "decoration",
+      "ko": "장식"
+    },
+    {
+      "w": "fresh fruit",
+      "ko": "신선한 과일"
+    },
+    {
+      "w": "medium",
+      "ko": "중간 크기의"
+    },
+    {
+      "w": "include",
+      "ko": "포함하다"
+    },
+    {
+      "w": "weekend",
+      "ko": "주말"
+    }
+  ],
+  "key": [
+    "chocolate",
+    "flower",
+    "medium",
+    "emma",
+    "pink",
+    "friday"
+  ],
+  "notes": [
+    "종류/크기: 꽃 장식과 신선한 과일이 올라간 중간 크기(Medium) 초콜릿 케이크.",
+    "문구: 케이크 위에는 분홍색으로 'Happy Birthday Emma', 상자 안 메시지는 'We love you so much.'",
+    "픽업 일시: 이번 주 금요일 오후 3시쯤."
+  ]
+}

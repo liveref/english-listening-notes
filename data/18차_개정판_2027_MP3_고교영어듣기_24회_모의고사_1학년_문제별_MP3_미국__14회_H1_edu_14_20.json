@@ -1,0 +1,167 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_20",
+  "category": "14회",
+  "name": "H1_edu_14_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_20.mp3",
+  "title": "아이스크림 줄 자리 양해 부탁",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 11.15,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 12.7,
+      "e": 17.71,
+      "sp": "N",
+      "en": "Stella is waiting in line to get a free ice cream cone from Baskin-Robbins'",
+      "ko": "스텔라는 무료 아이스크림 콘을 받기 위해 줄을 서서 기다리고 있습니다."
+    },
+    {
+      "s": 18.21,
+      "e": 18.25,
+      "sp": "N",
+      "en": "33.",
+      "ko": "(배스킨라빈스 33)"
+    },
+    {
+      "s": 19.59,
+      "e": 25.43,
+      "sp": "N",
+      "en": "The ice cream shop offers single-scoop cones once a year on Free Cone Day.",
+      "ko": "그 아이스크림 가게는 일 년에 한 번 프리 콘 데이에 싱글 스쿱 콘을 제공합니다."
+    },
+    {
+      "s": 26.13,
+      "e": 27.61,
+      "sp": "N",
+      "en": "After a long wait,",
+      "ko": "오래 기다린 끝에,"
+    },
+    {
+      "s": 28.13,
+      "e": 31.31,
+      "sp": "N",
+      "en": "it's almost Stella's turn to get an ice cream cone.",
+      "ko": "이제 거의 스텔라가 아이스크림 콘을 받을 차례입니다."
+    },
+    {
+      "s": 32.27,
+      "e": 34.53,
+      "sp": "N",
+      "en": "There are five people ahead of her.",
+      "ko": "그녀 앞에는 다섯 명이 있습니다."
+    },
+    {
+      "s": 35.41,
+      "e": 36.45,
+      "sp": "N",
+      "en": "At that moment,",
+      "ko": "바로 그때,"
+    },
+    {
+      "s": 36.97,
+      "e": 39.03,
+      "sp": "N",
+      "en": "she feels like going to the restroom.",
+      "ko": "그녀는 화장실에 가고 싶어집니다."
+    },
+    {
+      "s": 40.03,
+      "e": 43.35,
+      "sp": "N",
+      "en": "She tries to hold it, but it doesn't work.",
+      "ko": "참아 보려 하지만 소용이 없습니다."
+    },
+    {
+      "s": 44.35,
+      "e": 44.95,
+      "sp": "N",
+      "en": "At last,",
+      "ko": "결국,"
+    },
+    {
+      "s": 45.51,
+      "e": 49.75,
+      "sp": "N",
+      "en": "she decides to leave the line for a second to go to the restroom.",
+      "ko": "화장실에 다녀오기 위해 잠시 줄에서 떠나기로 결정합니다."
+    },
+    {
+      "s": 50.51,
+      "e": 55.87,
+      "sp": "N",
+      "en": "So, she wants to ask the next person in line to keep her spot.",
+      "ko": "그래서 줄의 다음 사람에게 자기 자리를 맡아 달라고 부탁하려 합니다."
+    },
+    {
+      "s": 56.95,
+      "e": 58.01,
+      "sp": "N",
+      "en": "In this situation,",
+      "ko": "이런 상황에서,"
+    },
+    {
+      "s": 58.89,
+      "e": 63.35,
+      "sp": "N",
+      "en": "what would Stella most likely say to the next person in line?",
+      "ko": "스텔라는 줄의 다음 사람에게 무엇이라고 말할 가능성이 가장 높을까요?"
+    }
+  ],
+  "glossary": {
+    "wait": "기다리다",
+    "line": "줄",
+    "scoop": "스쿱(한 덩이)",
+    "turn": "차례",
+    "ahead": "앞에",
+    "moment": "순간",
+    "restroom": "화장실",
+    "hold": "참다",
+    "decide": "결정하다",
+    "spot": "자리",
+    "situation": "상황"
+  },
+  "vocab": [
+    {
+      "w": "wait in line",
+      "ko": "줄을 서서 기다리다"
+    },
+    {
+      "w": "single-scoop cone",
+      "ko": "싱글 스쿱 콘"
+    },
+    {
+      "w": "ahead of",
+      "ko": "~의 앞에"
+    },
+    {
+      "w": "at that moment",
+      "ko": "그 순간에"
+    },
+    {
+      "w": "at last",
+      "ko": "마침내, 결국"
+    },
+    {
+      "w": "keep ~ spot",
+      "ko": "~의 자리를 맡아 주다"
+    }
+  ],
+  "key": [
+    "cone",
+    "turn",
+    "ahead",
+    "restroom",
+    "hold",
+    "spot",
+    "line"
+  ],
+  "notes": [
+    "상황: Free Cone Day 무료 아이스크림 대기 중(앞에 5명 남음)",
+    "돌발 상황: 화장실이 급해 잠시 자리를 비워야 함",
+    "요청 내용: 뒷사람에게 자신의 대기 자리(spot)를 맡아 달라고 부탁"
+  ]
+}

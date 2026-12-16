@@ -1,0 +1,135 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_18",
+  "category": "18회",
+  "name": "H1_edu_18_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_18.mp3",
+  "title": "콘택트렌즈 착용 알아보기",
+  "lines": [
+    {
+      "s": 2.28,
+      "e": 3.0,
+      "sp": "W",
+      "en": "No,",
+      "ko": "아니,"
+    },
+    {
+      "s": 15.14,
+      "e": 16.06,
+      "sp": "W",
+      "en": "I didn't, Tom.",
+      "ko": "안 그랬어, 톰."
+    },
+    {
+      "s": 16.66,
+      "e": 17.98,
+      "sp": "M",
+      "en": "But you do look different,",
+      "ko": "그런데 정말 달라 보이는데,"
+    },
+    {
+      "s": 18.46,
+      "e": 19.68,
+      "sp": "M",
+      "en": "a lot prettier than usual.",
+      "ko": "평소보다 훨씬 예뻐 보여."
+    },
+    {
+      "s": 20.56,
+      "e": 20.96,
+      "sp": "W",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 21.64,
+      "e": 24.8,
+      "sp": "W",
+      "en": "Maybe that's because I'm not wearing glasses now.",
+      "ko": "아마 지금 안경을 안 써서 그런가 봐."
+    },
+    {
+      "s": 25.36,
+      "e": 26.3,
+      "sp": "M",
+      "en": "Oh, that's it.",
+      "ko": "아, 그렇구나."
+    },
+    {
+      "s": 26.76,
+      "e": 28.26,
+      "sp": "M",
+      "en": "Are you wearing contact lenses?",
+      "ko": "콘택트렌즈 낀 거야?"
+    },
+    {
+      "s": 28.82,
+      "e": 29.12,
+      "sp": "W",
+      "en": "Yeah.",
+      "ko": "응."
+    },
+    {
+      "s": 29.64,
+      "e": 30.64,
+      "sp": "W",
+      "en": "I bought them yesterday.",
+      "ko": "어제 샀어."
+    },
+    {
+      "s": 31.12,
+      "e": 33.88,
+      "sp": "M",
+      "en": "Isn't it uncomfortable to put something in your eyes?",
+      "ko": "눈에 뭘 넣으면 불편하지 않아?"
+    }
+  ],
+  "glossary": {
+    "different": "다른",
+    "prettier": "더 예쁜",
+    "usual": "평소",
+    "wearing": "쓰고 있는, 착용한",
+    "glasses": "안경",
+    "contact": "콘택트",
+    "lenses": "렌즈들",
+    "bought": "샀다",
+    "yesterday": "어제",
+    "uncomfortable": "불편한"
+  },
+  "vocab": [
+    {
+      "w": "than usual",
+      "ko": "평소보다"
+    },
+    {
+      "w": "wear glasses",
+      "ko": "안경을 쓰다"
+    },
+    {
+      "w": "contact lenses",
+      "ko": "콘택트렌즈"
+    },
+    {
+      "w": "uncomfortable",
+      "ko": "불편한"
+    },
+    {
+      "w": "look different",
+      "ko": "달라 보이다"
+    },
+    {
+      "w": "buy",
+      "ko": "사다, 구매하다"
+    }
+  ],
+  "key": [
+    "different",
+    "glasses",
+    "contact",
+    "lenses",
+    "uncomfortable"
+  ],
+  "notes": [
+    "톰은 여자가 평소와 달라 보인다고 말했고, 여자가 안경 대신 어제 산 콘택트렌즈를 꼈음을 알게 된다.",
+    "마지막에 눈에 무언가를 넣으면 불편하지 않은지 묻는 질문으로 마무리된다."
+  ]
+}

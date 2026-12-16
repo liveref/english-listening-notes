@@ -1,0 +1,204 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_10",
+  "category": "12회",
+  "name": "H1_edu_12_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_10.mp3",
+  "title": "소풍 도시락 주문 선택",
+  "lines": [
+    {
+      "s": 1.01,
+      "e": 9.15,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.05,
+      "e": 10.85,
+      "sp": "M",
+      "en": "Grace,",
+      "ko": "그레이스,"
+    },
+    {
+      "s": 11.53,
+      "e": 17.45,
+      "sp": "M",
+      "en": "the teacher asked us to order lunch boxes for our class for next week's class picnic.",
+      "ko": "선생님께서 다음 주 학급 소풍용으로 우리 반 도시락을 주문하라고 하셨어."
+    },
+    {
+      "s": 18.41,
+      "e": 19.93,
+      "sp": "M",
+      "en": "I found a few options.",
+      "ko": "몇 가지 옵션을 찾아봤어."
+    },
+    {
+      "s": 20.87,
+      "e": 21.19,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "좋아,"
+    },
+    {
+      "s": 21.67,
+      "e": 22.35,
+      "sp": "W",
+      "en": "let's see.",
+      "ko": "어디 보자."
+    },
+    {
+      "s": 23.07,
+      "e": 29.43,
+      "sp": "W",
+      "en": "We have a total of 15 students, so that leaves us with three choices.",
+      "ko": "우리 반 학생이 총 15명이니까 선택지가 세 개 남네."
+    },
+    {
+      "s": 29.43,
+      "e": 30.51,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 31.11,
+      "e": 35.53,
+      "sp": "M",
+      "en": "Do you think that our class would prefer bulgogi or pork cutlets?",
+      "ko": "우리 반 애들이 불고기랑 돈가스 중에 뭘 더 좋아할까?"
+    },
+    {
+      "s": 36.35,
+      "e": 39.55,
+      "sp": "W",
+      "en": "Well, let's check the lunch menu for next week.",
+      "ko": "음, 다음 주 급식 식단표를 확인해 보자."
+    },
+    {
+      "s": 40.65,
+      "e": 41.33,
+      "sp": "W",
+      "en": "Oh,",
+      "ko": "오,"
+    },
+    {
+      "s": 41.97,
+      "e": 46.07,
+      "sp": "W",
+      "en": "bulgogi is on the lunch menu for one day next week,",
+      "ko": "다음 주 급식 중 하루에 불고기가 나오네,"
+    },
+    {
+      "s": 46.65,
+      "e": 49.23,
+      "sp": "W",
+      "en": "so I think we should order pork cutlets.",
+      "ko": "그러니까 돈가스를 주문하는 게 좋을 것 같아."
+    },
+    {
+      "s": 49.79,
+      "e": 50.91,
+      "sp": "M",
+      "en": "Sounds perfect.",
+      "ko": "완벽하네."
+    },
+    {
+      "s": 51.75,
+      "e": 54.29,
+      "sp": "M",
+      "en": "The teacher gave us a budget of $200,",
+      "ko": "선생님께서 예산으로 200달러를 주셨는데,"
+    },
+    {
+      "s": 54.75,
+      "e": 57.77,
+      "sp": "M",
+      "en": "but he said to leave some money for snacks.",
+      "ko": "간식 살 돈을 조금 남겨두라고 하셨어."
+    },
+    {
+      "s": 58.71,
+      "e": 63.05,
+      "sp": "W",
+      "en": "Then let's get the cheaper one so we can get more snacks.",
+      "ko": "그럼 더 싼 걸로 시켜서 간식을 더 많이 사자."
+    },
+    {
+      "s": 63.75,
+      "e": 64.19,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "알겠어,"
+    },
+    {
+      "s": 64.77,
+      "e": 66.13,
+      "sp": "M",
+      "en": "I will put in the order.",
+      "ko": "내가 주문할게."
+    },
+    {
+      "s": 66.85,
+      "e": 67.55,
+      "sp": "W",
+      "en": "Sounds good.",
+      "ko": "좋아."
+    }
+  ],
+  "glossary": {
+    "order": "주문하다",
+    "lunch": "점심",
+    "picnic": "소풍",
+    "option": "선택지",
+    "total": "총",
+    "student": "학생",
+    "prefer": "선호하다",
+    "bulgogi": "불고기",
+    "pork": "돼지고기",
+    "cutlet": "커틀릿/돈가스",
+    "menu": "메뉴/식단",
+    "budget": "예산",
+    "snack": "간식",
+    "cheaper": "더 저렴한"
+  },
+  "vocab": [
+    {
+      "w": "lunch box",
+      "ko": "도시락"
+    },
+    {
+      "w": "a total of",
+      "ko": "총 ~의"
+    },
+    {
+      "w": "pork cutlet",
+      "ko": "돈가스"
+    },
+    {
+      "w": "budget",
+      "ko": "예산"
+    },
+    {
+      "w": "put in an order",
+      "ko": "주문을 넣다"
+    },
+    {
+      "w": "prefer A or B",
+      "ko": "A와 B 중 ~을 선호하다"
+    }
+  ],
+  "key": [
+    "15",
+    "bulgogi",
+    "cutlets",
+    "200",
+    "snacks",
+    "cheaper"
+  ],
+  "notes": [
+    "인원: 총 15명 (학급 소풍 도시락)",
+    "메뉴: 다음 주 급식에 불고기가 있어 돈가스(pork cutlets) 선택",
+    "예산: $200 이내 (간식비를 더 남기기 위해 더 저렴한 옵션 선택)"
+  ]
+}

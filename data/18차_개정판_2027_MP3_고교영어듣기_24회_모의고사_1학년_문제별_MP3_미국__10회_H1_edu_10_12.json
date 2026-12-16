@@ -1,0 +1,174 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_12",
+  "category": "10회",
+  "name": "H1_edu_10_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_12.mp3",
+  "title": "어르신 디지털 봉사 행사 안내",
+  "lines": [
+    {
+      "s": 1.1,
+      "e": 9.54,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.73,
+      "e": 11.84,
+      "sp": "M",
+      "en": "Hello, students,",
+      "ko": "학생 여러분, 안녕하세요,"
+    },
+    {
+      "s": 12.54,
+      "e": 17.12,
+      "sp": "M",
+      "en": "come join us for Digital Update at the local community center.",
+      "ko": "지역 주민센터에서 열리는 '디지털 업데이트' 행사에 참여해 주세요."
+    },
+    {
+      "s": 17.76,
+      "e": 19.06,
+      "sp": "M",
+      "en": "It'll be held this Saturday,",
+      "ko": "이번 주 토요일에 열리며,"
+    },
+    {
+      "s": 19.56,
+      "e": 20.82,
+      "sp": "M",
+      "en": "starting at 2 p.m.",
+      "ko": "오후 2시에 시작합니다."
+    },
+    {
+      "s": 21.84,
+      "e": 27.44,
+      "sp": "M",
+      "en": "This event aims to help local senior citizens improve their digital literacy,",
+      "ko": "이 행사는 지역 어르신들의 디지털 문해력을 높이고,"
+    },
+    {
+      "s": 28.26,
+      "e": 32.3,
+      "sp": "M",
+      "en": "and thereby enhance the quality of their daily lives.",
+      "ko": "그로 인해 일상생활의 질을 향상시키는 것을 목표로 합니다."
+    },
+    {
+      "s": 33.1,
+      "e": 41.04,
+      "sp": "M",
+      "en": "Through group and individual sessions, we'll make elderly people more connected and familiar with the digital world.",
+      "ko": "그룹 및 개별 세션을 통해 어르신들이 디지털 세상과 더 잘 연결되고 친숙해지도록 도울 것입니다."
+    },
+    {
+      "s": 41.94,
+      "e": 44.92,
+      "sp": "M",
+      "en": "No previous teaching experience is required.",
+      "ko": "이전의 교육 경험은 필요하지 않습니다."
+    },
+    {
+      "s": 45.94,
+      "e": 49.94,
+      "sp": "M",
+      "en": "Also, we'll provide all the necessary gadgets on site.",
+      "ko": "또한 필요한 모든 기기는 현장에서 제공합니다."
+    },
+    {
+      "s": 50.76,
+      "e": 53.56,
+      "sp": "M",
+      "en": "You can participate with your friends or family.",
+      "ko": "친구나 가족과 함께 참여할 수 있습니다."
+    },
+    {
+      "s": 53.56,
+      "e": 53.76,
+      "sp": "M",
+      "en": "Finally,",
+      "ko": "마지막으로,"
+    },
+    {
+      "s": 54.5,
+      "e": 58.56,
+      "sp": "M",
+      "en": "it'll be a wonderful way to bring members of our community together.",
+      "ko": "우리 지역사회 구성원들을 하나로 모으는 멋진 기회가 될 것입니다."
+    },
+    {
+      "s": 59.44,
+      "e": 61.34,
+      "sp": "M",
+      "en": "We look forward to seeing you there.",
+      "ko": "거기서 여러분을 뵙기를 기대합니다."
+    }
+  ],
+  "glossary": {
+    "community": "지역사회",
+    "center": "센터",
+    "saturday": "토요일",
+    "aims": "목표로 하다",
+    "senior": "어르신, 노인",
+    "citizens": "시민",
+    "improve": "향상시키다",
+    "literacy": "문해력",
+    "enhance": "높이다",
+    "quality": "질",
+    "sessions": "세션, 시간",
+    "elderly": "연세가 드신",
+    "familiar": "친숙한",
+    "previous": "이전의",
+    "experience": "경험",
+    "required": "요구되는",
+    "gadgets": "기기, 장치",
+    "participate": "참여하다"
+  },
+  "vocab": [
+    {
+      "w": "community center",
+      "ko": "주민센터, 지역문화회관"
+    },
+    {
+      "w": "senior citizen",
+      "ko": "어르신, 고령자"
+    },
+    {
+      "w": "digital literacy",
+      "ko": "디지털 문해력"
+    },
+    {
+      "w": "enhance",
+      "ko": "향상시키다, 높이다"
+    },
+    {
+      "w": "individual",
+      "ko": "개별의"
+    },
+    {
+      "w": "previous",
+      "ko": "이전의"
+    },
+    {
+      "w": "gadget",
+      "ko": "소형 기기, 장치"
+    },
+    {
+      "w": "on site",
+      "ko": "현장에서"
+    }
+  ],
+  "key": [
+    "digital",
+    "community",
+    "saturday",
+    "senior",
+    "literacy",
+    "gadgets"
+  ],
+  "notes": [
+    "'디지털 업데이트' 행사는 이번 주 토요일 오후 2시 지역 주민센터에서 열림.",
+    "사전 교육 경험이 필요 없으며 필요한 기기는 모두 현장에서 제공됨.",
+    "친구나 가족과 함께 참여 가능함."
+  ]
+}

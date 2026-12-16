@@ -1,0 +1,205 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_07",
+  "category": "10회",
+  "name": "H1_edu_10_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_07.mp3",
+  "title": "매트리스 구매와 배송비",
+  "lines": [
+    {
+      "s": 1.01,
+      "e": 6.71,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 7.51,
+      "e": 8.95,
+      "sp": "W",
+      "en": "May I help you?",
+      "ko": "도와드릴까요?"
+    },
+    {
+      "s": 9.53,
+      "e": 13.05,
+      "sp": "M",
+      "en": "Yes, I'm looking for a mattress for myself.",
+      "ko": "네, 제가 쓸 매트리스를 찾고 있어요."
+    },
+    {
+      "s": 13.77,
+      "e": 14.75,
+      "sp": "W",
+      "en": "We have single,",
+      "ko": "싱글,"
+    },
+    {
+      "s": 15.27,
+      "e": 17.05,
+      "sp": "W",
+      "en": "full, and queen sizes.",
+      "ko": "풀, 퀸 사이즈가 있습니다."
+    },
+    {
+      "s": 18.05,
+      "e": 22.67,
+      "sp": "W",
+      "en": "Single or full sizes are usually suitable to use for one person.",
+      "ko": "1인용으로는 보통 싱글이나 풀 사이즈가 적합합니다."
+    },
+    {
+      "s": 23.41,
+      "e": 24.71,
+      "sp": "M",
+      "en": "How much is this?",
+      "ko": "이건 얼마인가요?"
+    },
+    {
+      "s": 25.47,
+      "e": 26.67,
+      "sp": "M",
+      "en": "It looks great.",
+      "ko": "아주 좋아 보이네요."
+    },
+    {
+      "s": 26.67,
+      "e": 29.61,
+      "sp": "W",
+      "en": "It's a queen size and $300.",
+      "ko": "퀸 사이즈이고 300달러입니다."
+    },
+    {
+      "s": 30.87,
+      "e": 33.95,
+      "sp": "W",
+      "en": "It has enough space for two adults.",
+      "ko": "성인 두 명이 쓰기에 충분한 공간이에요."
+    },
+    {
+      "s": 34.55,
+      "e": 36.61,
+      "sp": "M",
+      "en": "Well, it's a little expensive,",
+      "ko": "음, 좀 비싸네요,"
+    },
+    {
+      "s": 37.43,
+      "e": 40.59,
+      "sp": "M",
+      "en": "and I think I'm fine with a smaller one.",
+      "ko": "더 작은 걸로 써도 괜찮을 것 같아요."
+    },
+    {
+      "s": 41.29,
+      "e": 42.39,
+      "sp": "W",
+      "en": "How about this?",
+      "ko": "이건 어떠세요?"
+    },
+    {
+      "s": 43.27,
+      "e": 46.23,
+      "sp": "W",
+      "en": "This is a full size with good quality,",
+      "ko": "품질 좋은 풀 사이즈이고,"
+    },
+    {
+      "s": 46.71,
+      "e": 49.83,
+      "sp": "W",
+      "en": "and the price is a reasonable $220.",
+      "ko": "가격도 합리적인 220달러입니다."
+    },
+    {
+      "s": 51.01,
+      "e": 51.77,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "좋아요,"
+    },
+    {
+      "s": 52.43,
+      "e": 53.29,
+      "sp": "M",
+      "en": "I'll take it.",
+      "ko": "이걸로 살게요."
+    },
+    {
+      "s": 53.29,
+      "e": 57.89,
+      "sp": "W",
+      "en": "If you want it to be delivered to your place, it's $25.",
+      "ko": "댁으로 배송을 원하시면 25달러가 추가됩니다."
+    },
+    {
+      "s": 58.65,
+      "e": 59.33,
+      "sp": "M",
+      "en": "Good.",
+      "ko": "좋습니다."
+    },
+    {
+      "s": 60.09,
+      "e": 63.31,
+      "sp": "M",
+      "en": "I'll pay for the bed and the service charge now.",
+      "ko": "지금 침대와 배송 서비스 비용을 함께 결제할게요."
+    }
+  ],
+  "glossary": {
+    "mattress": "매트리스",
+    "myself": "나 자신",
+    "single": "싱글 사이즈",
+    "full": "풀 사이즈",
+    "queen": "퀸 사이즈",
+    "suitable": "적합한",
+    "person": "사람",
+    "space": "공간",
+    "adults": "성인들",
+    "expensive": "비싼",
+    "smaller": "더 작은",
+    "quality": "품질",
+    "price": "가격",
+    "reasonable": "합리적인",
+    "delivered": "배송된",
+    "charge": "요금"
+  },
+  "vocab": [
+    {
+      "w": "mattress",
+      "ko": "매트리스"
+    },
+    {
+      "w": "suitable",
+      "ko": "적합한, 알맞은"
+    },
+    {
+      "w": "adult",
+      "ko": "성인"
+    },
+    {
+      "w": "quality",
+      "ko": "품질"
+    },
+    {
+      "w": "reasonable",
+      "ko": "합리적인, 적당한"
+    },
+    {
+      "w": "service charge",
+      "ko": "서비스 요금, 수수료"
+    }
+  ],
+  "key": [
+    "mattress",
+    "queen",
+    "full",
+    "reasonable",
+    "delivered",
+    "charge"
+  ],
+  "notes": [
+    "퀸 사이즈는 $300이나 비싸고 커서 풀 사이즈($220)를 선택함.",
+    "배송비 $25가 추가되어 총 결제 금액은 $245임 ($220 + $25)."
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_02",
+  "category": "22회",
+  "name": "H1_edu_22_02.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_02.mp3",
+  "title": "스마트폰 배터리 수명 늘리기",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 1.79,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 2.37,
+      "e": 12.97,
+      "sp": "M",
+      "en": "Can I borrow your smartphone charger?",
+      "ko": "스마트폰 충전기 좀 빌릴 수 있을까?"
+    },
+    {
+      "s": 13.65,
+      "e": 14.11,
+      "sp": "W",
+      "en": "Sure,",
+      "ko": "물론이지,"
+    },
+    {
+      "s": 14.61,
+      "e": 16.27,
+      "sp": "W",
+      "en": "let me take it out of my bag.",
+      "ko": "가방에서 꺼내 줄게."
+    },
+    {
+      "s": 17.05,
+      "e": 17.41,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 18.27,
+      "e": 21.93,
+      "sp": "M",
+      "en": "My smartphone's battery dies so quickly these days.",
+      "ko": "요즘 내 스마트폰 배터리가 너무 빨리 닳아."
+    },
+    {
+      "s": 22.61,
+      "e": 23.41,
+      "sp": "W",
+      "en": "Let me see.",
+      "ko": "어디 보자."
+    },
+    {
+      "s": 24.05,
+      "e": 25.91,
+      "sp": "W",
+      "en": "Is your screen always this bright?",
+      "ko": "화면이 항상 이렇게 밝아?"
+    },
+    {
+      "s": 26.27,
+      "e": 26.65,
+      "sp": "M",
+      "en": "Yeah.",
+      "ko": "응."
+    },
+    {
+      "s": 27.43,
+      "e": 28.83,
+      "sp": "M",
+      "en": "Will dimming it save the battery?",
+      "ko": "어둡게 하면 배터리가 절약될까?"
+    },
+    {
+      "s": 28.83,
+      "e": 30.07,
+      "sp": "W",
+      "en": "Of course.",
+      "ko": "당연하지."
+    },
+    {
+      "s": 31.03,
+      "e": 34.39,
+      "sp": "W",
+      "en": "You should also remember to close all your apps.",
+      "ko": "그리고 모든 앱을 닫는 것도 잊지 마."
+    },
+    {
+      "s": 35.07,
+      "e": 36.27,
+      "sp": "M",
+      "en": "That's a good idea.",
+      "ko": "좋은 생각이네."
+    },
+    {
+      "s": 37.11,
+      "e": 39.17,
+      "sp": "M",
+      "en": "I always forget to do that.",
+      "ko": "난 항상 그걸 깜빡해."
+    },
+    {
+      "s": 39.73,
+      "e": 44.57,
+      "sp": "W",
+      "en": "Also, make sure to turn your Wi-Fi off when you're not using it.",
+      "ko": "또, 안 쓸 때는 와이파이를 꼭 끄도록 해."
+    },
+    {
+      "s": 45.15,
+      "e": 45.49,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "알겠어."
+    },
+    {
+      "s": 46.37,
+      "e": 50.05,
+      "sp": "M",
+      "en": "I'll remember your tips to increase my smartphone's battery life.",
+      "ko": "스마트폰 배터리 수명을 늘리는 네 조언을 기억할게."
+    }
+  ],
+  "glossary": {
+    "borrow": "빌리다",
+    "charger": "충전기",
+    "battery": "배터리",
+    "quickly": "빨리",
+    "screen": "화면",
+    "bright": "밝은",
+    "dimming": "어둡게 하기",
+    "save": "절약하다",
+    "close": "닫다",
+    "forget": "잊다",
+    "tips": "조언, 팁",
+    "increase": "늘리다"
+  },
+  "vocab": [
+    {
+      "w": "borrow",
+      "ko": "빌리다"
+    },
+    {
+      "w": "charger",
+      "ko": "충전기"
+    },
+    {
+      "w": "dim",
+      "ko": "(불빛·화면을) 어둡게 하다"
+    },
+    {
+      "w": "make sure to",
+      "ko": "반드시 ~하다"
+    },
+    {
+      "w": "battery life",
+      "ko": "배터리 수명"
+    },
+    {
+      "w": "increase",
+      "ko": "늘리다, 증가시키다"
+    }
+  ],
+  "key": [
+    "charger",
+    "bright",
+    "dimming",
+    "close",
+    "Wi-Fi",
+    "battery life"
+  ],
+  "notes": [
+    "남자는 스마트폰 배터리가 빨리 닳아 여자에게 충전기를 빌린다.",
+    "절약 팁 1: 화면 밝기 낮추기(dimming)",
+    "절약 팁 2: 사용하지 않는 앱 닫기",
+    "절약 팁 3: 안 쓸 때 Wi-Fi 끄기"
+  ]
+}

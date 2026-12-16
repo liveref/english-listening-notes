@@ -1,0 +1,210 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_06",
+  "category": "23회",
+  "name": "H1_edu_23_06.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_06.mp3",
+  "title": "감사 일기 쓰기 조언",
+  "lines": [
+    {
+      "s": 9.04,
+      "e": 12.92,
+      "sp": "W",
+      "en": "I'm so stressed these days, job hunting,",
+      "ko": "요즘 취업 준비 때문에 스트레스를 너무 많이 받아,"
+    },
+    {
+      "s": 13.44,
+      "e": 14.76,
+      "sp": "W",
+      "en": "a ton of work at home.",
+      "ko": "집안일도 산더미고."
+    },
+    {
+      "s": 15.44,
+      "e": 19.52,
+      "sp": "M",
+      "en": "I'm sorry to hear that, anything I can do to help?",
+      "ko": "안됐네, 내가 도와줄 수 있는 게 있을까?"
+    },
+    {
+      "s": 20.16,
+      "e": 20.58,
+      "sp": "W",
+      "en": "No,",
+      "ko": "아니,"
+    },
+    {
+      "s": 21.06,
+      "e": 21.74,
+      "sp": "W",
+      "en": "thanks though,",
+      "ko": "고맙긴 하지만,"
+    },
+    {
+      "s": 22.3,
+      "e": 25.76,
+      "sp": "W",
+      "en": "I'm just on edge because I haven't been sleeping well.",
+      "ko": "잠을 잘 못 자서 좀 예민해진 것뿐이야."
+    },
+    {
+      "s": 26.18,
+      "e": 27.56,
+      "sp": "M",
+      "en": "That must be hard.",
+      "ko": "힘들겠네."
+    },
+    {
+      "s": 27.56,
+      "e": 30.72,
+      "sp": "M",
+      "en": "How about keeping a gratitude journal?",
+      "ko": "감사 일기를 써 보는 건 어때?"
+    },
+    {
+      "s": 31.64,
+      "e": 33.5,
+      "sp": "W",
+      "en": "What's a gratitude journal?",
+      "ko": "감사 일기가 뭐야?"
+    },
+    {
+      "s": 34.18,
+      "e": 39.86,
+      "sp": "M",
+      "en": "It's a diary where you write about things that you feel thankful for each day.",
+      "ko": "매일 감사하게 느끼는 일들을 적는 일기야."
+    },
+    {
+      "s": 40.5,
+      "e": 42.24,
+      "sp": "M",
+      "en": "It helps reduce stress.",
+      "ko": "스트레스를 줄이는 데 도움이 돼."
+    },
+    {
+      "s": 43.06,
+      "e": 43.58,
+      "sp": "W",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 44.18,
+      "e": 46.84,
+      "sp": "W",
+      "en": "I don't think I have time to keep a journal.",
+      "ko": "일기를 쓸 시간이 없을 것 같은데."
+    },
+    {
+      "s": 47.42,
+      "e": 48.28,
+      "sp": "M",
+      "en": "Give it a try.",
+      "ko": "한번 해 봐."
+    },
+    {
+      "s": 48.98,
+      "e": 50.88,
+      "sp": "M",
+      "en": "It doesn't have to be anything grand.",
+      "ko": "거창한 걸 쓸 필요는 없어."
+    },
+    {
+      "s": 51.9,
+      "e": 57.84,
+      "sp": "M",
+      "en": "Just jot down small things like the nice weather or the support of a friend.",
+      "ko": "좋은 날씨나 친구의 응원 같은 작은 일들을 간단히 적기만 하면 돼."
+    },
+    {
+      "s": 58.58,
+      "e": 59.08,
+      "sp": "W",
+      "en": "Hmm.",
+      "ko": "음."
+    },
+    {
+      "s": 59.88,
+      "e": 61.9,
+      "sp": "W",
+      "en": "Will it really help me feel better?",
+      "ko": "정말 기분이 나아지는 데 도움이 될까?"
+    },
+    {
+      "s": 62.58,
+      "e": 63.78,
+      "sp": "M",
+      "en": "I guarantee it.",
+      "ko": "내가 보장해."
+    },
+    {
+      "s": 64.16,
+      "e": 66.46,
+      "sp": "M",
+      "en": "It'll even help you sleep better.",
+      "ko": "잠도 더 잘 자게 해 줄 거야."
+    }
+  ],
+  "glossary": {
+    "stressed": "스트레스 받는",
+    "job hunting": "구직 활동",
+    "on edge": "예민한, 초조한",
+    "gratitude": "감사",
+    "journal": "일기, 저널",
+    "diary": "일기",
+    "thankful": "감사하는",
+    "reduce": "줄이다",
+    "grand": "거창한, 웅장한",
+    "jot down": "간단히 적다",
+    "support": "응원, 지지",
+    "guarantee": "보장하다"
+  },
+  "vocab": [
+    {
+      "w": "job hunting",
+      "ko": "취업 준비, 구직"
+    },
+    {
+      "w": "on edge",
+      "ko": "날카로운, 예민한"
+    },
+    {
+      "w": "gratitude journal",
+      "ko": "감사 일기"
+    },
+    {
+      "w": "thankful",
+      "ko": "감사하는"
+    },
+    {
+      "w": "reduce stress",
+      "ko": "스트레스를 줄이다"
+    },
+    {
+      "w": "grand",
+      "ko": "거창한, 대단한"
+    },
+    {
+      "w": "jot down",
+      "ko": "간단히 메모하다"
+    },
+    {
+      "w": "guarantee",
+      "ko": "보장하다"
+    }
+  ],
+  "key": [
+    "stressed",
+    "gratitude",
+    "journal",
+    "reduce",
+    "jot down",
+    "guarantee"
+  ],
+  "notes": [
+    "여자의 고민: 취업 준비와 집안일 스트레스, 수면 부족",
+    "남자의 제안: 매일 감사한 일을 적는 감사 일기 쓰기",
+    "기대 효과: 스트레스 감소 및 수면 개선"
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_07",
+  "category": "12회",
+  "name": "H1_edu_12_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_07.mp3",
+  "title": "와플과 망고 스무디 주문 계산",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 9.91,
+      "sp": "M",
+      "en": "Welcome to Amazing Waffles.",
+      "ko": "어메이징 와플즈에 오신 것을 환영합니다."
+    },
+    {
+      "s": 10.77,
+      "e": 12.13,
+      "sp": "M",
+      "en": "What can I get you today?",
+      "ko": "오늘 무엇을 드릴까요?"
+    },
+    {
+      "s": 12.83,
+      "e": 13.21,
+      "sp": "W",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 13.75,
+      "e": 15.83,
+      "sp": "W",
+      "en": "How much is a plain waffle?",
+      "ko": "플레인 와플 얼마인가요?"
+    },
+    {
+      "s": 16.37,
+      "e": 20.73,
+      "sp": "M",
+      "en": "A plain waffle is $4 and if you add whipped cream,",
+      "ko": "플레인 와플은 4달러고 휘핑크림을 추가하시면,"
+    },
+    {
+      "s": 21.47,
+      "e": 22.09,
+      "sp": "M",
+      "en": "it's $6.",
+      "ko": "6달러입니다."
+    },
+    {
+      "s": 22.97,
+      "e": 23.69,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "알겠어요."
+    },
+    {
+      "s": 24.55,
+      "e": 28.07,
+      "sp": "W",
+      "en": "I will have three plain waffles without whipped cream.",
+      "ko": "휘핑크림 없는 플레인 와플 3개 주세요."
+    },
+    {
+      "s": 28.07,
+      "e": 31.05,
+      "sp": "M",
+      "en": "Would you like some drinks with your waffles?",
+      "ko": "와플과 함께 드실 음료도 필요하신가요?"
+    },
+    {
+      "s": 31.51,
+      "e": 31.89,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 32.69,
+      "e": 35.05,
+      "sp": "W",
+      "en": "I see you have fruit smoothies.",
+      "ko": "과일 스무디가 있네요."
+    },
+    {
+      "s": 35.43,
+      "e": 36.59,
+      "sp": "W",
+      "en": "How much are they?",
+      "ko": "얼마인가요?"
+    },
+    {
+      "s": 37.11,
+      "e": 40.85,
+      "sp": "M",
+      "en": "All our regular fruit smoothies are $5 each.",
+      "ko": "모든 레귤러 과일 스무디는 각각 5달러입니다."
+    },
+    {
+      "s": 41.65,
+      "e": 43.37,
+      "sp": "M",
+      "en": "If you want a large one,",
+      "ko": "라지 사이즈를 원하시면,"
+    },
+    {
+      "s": 43.85,
+      "e": 46.43,
+      "sp": "M",
+      "en": "it will cost you an extra $2.",
+      "ko": "2달러가 추가됩니다."
+    },
+    {
+      "s": 47.07,
+      "e": 47.79,
+      "sp": "W",
+      "en": "Hmm.",
+      "ko": "음."
+    },
+    {
+      "s": 48.77,
+      "e": 52.31,
+      "sp": "W",
+      "en": "I'll have two regular mango smoothies please.",
+      "ko": "레귤러 망고 스무디 2잔 주세요."
+    },
+    {
+      "s": 52.31,
+      "e": 53.33,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "네."
+    },
+    {
+      "s": 53.97,
+      "e": 58.31,
+      "sp": "M",
+      "en": "Three plain waffles and two regular mango smoothies, right?",
+      "ko": "플레인 와플 3개와 레귤러 망고 스무디 2잔 맞으시죠?"
+    },
+    {
+      "s": 58.75,
+      "e": 59.33,
+      "sp": "W",
+      "en": "That's right.",
+      "ko": "맞아요."
+    },
+    {
+      "s": 60.11,
+      "e": 61.21,
+      "sp": "W",
+      "en": "Here's my credit card.",
+      "ko": "여기 신용카드입니다."
+    }
+  ],
+  "glossary": {
+    "plain": "플레인/기본",
+    "waffle": "와플",
+    "add": "추가하다",
+    "cream": "크림",
+    "without": "~없이",
+    "drink": "음료",
+    "fruit": "과일",
+    "smoothie": "스무디",
+    "regular": "레귤러/보통 크기",
+    "each": "각각",
+    "large": "라지/큰 크기",
+    "extra": "추가의",
+    "mango": "망고",
+    "credit": "신용"
+  },
+  "vocab": [
+    {
+      "w": "plain waffle",
+      "ko": "플레인 와플"
+    },
+    {
+      "w": "whipped cream",
+      "ko": "휘핑크림"
+    },
+    {
+      "w": "fruit smoothie",
+      "ko": "과일 스무디"
+    },
+    {
+      "w": "regular / large",
+      "ko": "보통 / 큰 사이즈"
+    },
+    {
+      "w": "an extra $2",
+      "ko": "추가 2달러"
+    },
+    {
+      "w": "credit card",
+      "ko": "신용카드"
+    }
+  ],
+  "key": [
+    "plain",
+    "waffles",
+    "whipped",
+    "smoothies",
+    "regular",
+    "mango"
+  ],
+  "notes": [
+    "와플: 플레인 $4 × 3개 = $12 (휘핑크림 제외)",
+    "음료: 레귤러 망고 스무디 $5 × 2잔 = $10 (라지는 +$2)",
+    "총 결제 금액: $22 (신용카드 결제)"
+  ]
+}

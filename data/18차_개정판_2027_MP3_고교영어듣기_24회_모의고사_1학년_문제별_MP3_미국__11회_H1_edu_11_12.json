@@ -1,0 +1,127 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_12",
+  "category": "11회",
+  "name": "H1_edu_11_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_12.mp3",
+  "title": "재능 기부의 날 안내",
+  "lines": [
+    {
+      "s": 9.86,
+      "e": 11.5,
+      "sp": "M",
+      "en": "Hello students.",
+      "ko": "안녕하세요, 학생 여러분."
+    },
+    {
+      "s": 12.28,
+      "e": 13.78,
+      "sp": "M",
+      "en": "This is Jeremy Lloyd,",
+      "ko": "저는 제레미 로이드,"
+    },
+    {
+      "s": 14.38,
+      "e": 15.48,
+      "sp": "M",
+      "en": "your school principal.",
+      "ko": "여러분의 교장 선생님입니다."
+    },
+    {
+      "s": 16.26,
+      "e": 23.6,
+      "sp": "M",
+      "en": "This year's Talent Donation Day will be held on June 21 at the Community Center.",
+      "ko": "올해 재능 기부의 날은 6월 21일 주민센터에서 열릴 예정입니다."
+    },
+    {
+      "s": 24.42,
+      "e": 34.44,
+      "sp": "M",
+      "en": "For five years, our high school students have been teaching local children the latest computer programs on this special day.",
+      "ko": "5년 동안 우리 고등학생들이 이 특별한 날에 지역 어린이들에게 최신 컴퓨터 프로그램을 가르쳐 왔습니다."
+    },
+    {
+      "s": 35.34,
+      "e": 38.4,
+      "sp": "M",
+      "en": "You don't need any specific qualifications.",
+      "ko": "특별한 자격 요건은 필요 없습니다."
+    },
+    {
+      "s": 39.64,
+      "e": 42.92,
+      "sp": "M",
+      "en": "If you're good at computers and you like children,",
+      "ko": "컴퓨터를 잘 다루고 아이들을 좋아한다면,"
+    },
+    {
+      "s": 43.68,
+      "e": 46.94,
+      "sp": "M",
+      "en": "submit your application to the teacher's office.",
+      "ko": "교무실에 신청서를 제출해 주세요."
+    },
+    {
+      "s": 47.82,
+      "e": 57.96,
+      "sp": "M",
+      "en": "Lunch will be provided and see you there.",
+      "ko": "점심 식사가 제공되며 거기서 만나요."
+    }
+  ],
+  "glossary": {
+    "principal": "교장",
+    "talent": "재능",
+    "donation": "기부",
+    "community": "지역 사회",
+    "local": "지역의",
+    "children": "어린이들",
+    "latest": "최신의",
+    "program": "프로그램",
+    "special": "특별한",
+    "specific": "특정한/구체적인",
+    "qualification": "자격 요건",
+    "submit": "제출하다",
+    "application": "신청서",
+    "provide": "제공하다"
+  },
+  "vocab": [
+    {
+      "w": "school principal",
+      "ko": "교장 선생님"
+    },
+    {
+      "w": "be held on",
+      "ko": "~에 개최되다"
+    },
+    {
+      "w": "community center",
+      "ko": "주민센터/지역사회 센터"
+    },
+    {
+      "w": "latest",
+      "ko": "최신의"
+    },
+    {
+      "w": "specific qualifications",
+      "ko": "특별한 자격 요건"
+    },
+    {
+      "w": "submit an application",
+      "ko": "신청서를 제출하다"
+    }
+  ],
+  "key": [
+    "talent",
+    "donation",
+    "june",
+    "computer",
+    "qualifications",
+    "application"
+  ],
+  "notes": [
+    "일시 및 장소: 6월 21일, 주민센터(Community Center)",
+    "내용: 5년째 지역 어린이들에게 최신 컴퓨터 프로그램 교육",
+    "자격 및 신청: 별도 자격 요건 없음, 교무실로 신청서 제출, 점심 제공"
+  ]
+}

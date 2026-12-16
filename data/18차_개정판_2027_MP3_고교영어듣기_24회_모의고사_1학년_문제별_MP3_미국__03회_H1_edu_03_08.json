@@ -1,0 +1,208 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_08",
+  "category": "03회",
+  "name": "H1_edu_03_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_08.mp3",
+  "title": "온도 조절기 고장 신고",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 1.4,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.86,
+      "e": 11.14,
+      "sp": "M",
+      "en": "What can I do for you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 11.58,
+      "e": 12.14,
+      "sp": "W",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 12.56,
+      "e": 15.28,
+      "sp": "W",
+      "en": "I think my room temperature controller is broken.",
+      "ko": "제 방 온도 조절기가 고장 난 것 같아요."
+    },
+    {
+      "s": 16.1,
+      "e": 18.56,
+      "sp": "M",
+      "en": "Did you check the control panel on the wall?",
+      "ko": "벽에 있는 제어판 확인해 보셨나요?"
+    },
+    {
+      "s": 19.14,
+      "e": 19.6,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 20.0,
+      "e": 22.62,
+      "sp": "W",
+      "en": "It was working perfectly until last night.",
+      "ko": "어젯밤까지는 완벽하게 작동했어요."
+    },
+    {
+      "s": 23.0,
+      "e": 26.18,
+      "sp": "W",
+      "en": "Now it's boiling and I can't seem to cool it down.",
+      "ko": "지금은 너무 더운데 온도를 낮출 수가 없네요."
+    },
+    {
+      "s": 26.72,
+      "e": 29.3,
+      "sp": "M",
+      "en": "I guess I need to come up and check it out.",
+      "ko": "제가 올라가서 확인해 봐야겠네요."
+    },
+    {
+      "s": 29.3,
+      "e": 31.54,
+      "sp": "M",
+      "en": "Which apartment are you in?",
+      "ko": "몇 호에 계신가요?"
+    },
+    {
+      "s": 32.12,
+      "e": 32.8,
+      "sp": "W",
+      "en": "It's 305.",
+      "ko": "305호예요."
+    },
+    {
+      "s": 33.94,
+      "e": 34.76,
+      "sp": "W",
+      "en": "Can you come now?",
+      "ko": "지금 오실 수 있나요?"
+    },
+    {
+      "s": 35.26,
+      "e": 36.24,
+      "sp": "M",
+      "en": "I'm afraid not.",
+      "ko": "죄송하지만 지금은 어렵습니다."
+    },
+    {
+      "s": 36.94,
+      "e": 39.04,
+      "sp": "M",
+      "en": "I need to meet with another resident first.",
+      "ko": "다른 입주민을 먼저 만나야 해서요."
+    },
+    {
+      "s": 39.88,
+      "e": 41.26,
+      "sp": "M",
+      "en": "It won't take long though.",
+      "ko": "그래도 오래 걸리진 않을 거예요."
+    },
+    {
+      "s": 41.84,
+      "e": 42.28,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "알겠어요."
+    },
+    {
+      "s": 42.88,
+      "e": 44.08,
+      "sp": "W",
+      "en": "I'll be upstairs then.",
+      "ko": "그럼 위층에 있을게요."
+    },
+    {
+      "s": 44.58,
+      "e": 45.38,
+      "sp": "M",
+      "en": "See you in a bit?",
+      "ko": "잠시 후에 뵐까요?"
+    },
+    {
+      "s": 46.12,
+      "e": 46.28,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "네."
+    },
+    {
+      "s": 47.1,
+      "e": 47.1,
+      "sp": "W",
+      "en": "Thanks.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "temperature": "온도",
+    "controller": "조절기",
+    "broken": "고장 난",
+    "control": "제어",
+    "panel": "판, 패널",
+    "wall": "벽",
+    "working": "작동하는",
+    "perfectly": "완벽하게",
+    "boiling": "끓는 듯이 더운",
+    "cool": "식히다, 낮추다",
+    "apartment": "아파트 호실",
+    "afraid": "유감스러운",
+    "resident": "입주민",
+    "upstairs": "위층에"
+  },
+  "vocab": [
+    {
+      "w": "temperature controller",
+      "ko": "온도 조절기"
+    },
+    {
+      "w": "control panel",
+      "ko": "제어판"
+    },
+    {
+      "w": "boiling",
+      "ko": "몹시 더운, 끓는 듯한"
+    },
+    {
+      "w": "cool down",
+      "ko": "식히다, 온도를 낮추다"
+    },
+    {
+      "w": "check it out",
+      "ko": "확인하다, 점검하다"
+    },
+    {
+      "w": "resident",
+      "ko": "입주민, 거주자"
+    },
+    {
+      "w": "in a bit",
+      "ko": "잠시 후에"
+    }
+  ],
+  "key": [
+    "temperature",
+    "controller",
+    "broken",
+    "panel",
+    "boiling",
+    "resident"
+  ],
+  "notes": [
+    "문제: 305호의 방 온도 조절기 고장으로 실내 온도가 낮아지지 않음",
+    "관계: 입주민(여자)과 건물 관리인/수리기사(남자)",
+    "방문 일정: 남자가 다른 입주민을 먼저 만난 뒤 곧 올라가기로 함"
+  ]
+}

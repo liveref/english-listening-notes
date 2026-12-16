@@ -1,0 +1,172 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_04",
+  "category": "15회",
+  "name": "H1_edu_15_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_04.mp3",
+  "title": "벼룩시장에 다시 가는 이유",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 9.82,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.9,
+      "e": 11.84,
+      "sp": "W",
+      "en": "Hey, Jaden,",
+      "ko": "안녕, 제이든,"
+    },
+    {
+      "s": 12.3,
+      "e": 13.56,
+      "sp": "W",
+      "en": "are you going somewhere?",
+      "ko": "어디 가니?"
+    },
+    {
+      "s": 14.16,
+      "e": 17.34,
+      "sp": "M",
+      "en": "Yeah, I'm going to the flea market near the park.",
+      "ko": "응, 공원 근처 벼룩시장에 가고 있어."
+    },
+    {
+      "s": 18.04,
+      "e": 19.18,
+      "sp": "W",
+      "en": "I went there once.",
+      "ko": "나 거기 한 번 가 봤어."
+    },
+    {
+      "s": 20.14,
+      "e": 21.86,
+      "sp": "M",
+      "en": "Did you go there to buy something?",
+      "ko": "뭐 사러 갔었어?"
+    },
+    {
+      "s": 22.6,
+      "e": 22.84,
+      "sp": "W",
+      "en": "No,",
+      "ko": "아니,"
+    },
+    {
+      "s": 23.38,
+      "e": 26.78,
+      "sp": "W",
+      "en": "I was there to help my brother sell some used items.",
+      "ko": "오빠가 중고 물건 파는 걸 도우러 갔었어."
+    },
+    {
+      "s": 27.62,
+      "e": 28.62,
+      "sp": "W",
+      "en": "Are you buying anything?",
+      "ko": "너는 뭐 사러 가는 거야?"
+    },
+    {
+      "s": 28.62,
+      "e": 30.52,
+      "sp": "M",
+      "en": "I already did.",
+      "ko": "이미 샀어."
+    },
+    {
+      "s": 31.34,
+      "e": 33.44,
+      "sp": "M",
+      "en": "I bought a cool backpack for camping.",
+      "ko": "캠핑용 멋진 백팩을 샀거든."
+    },
+    {
+      "s": 34.4,
+      "e": 36.96,
+      "sp": "W",
+      "en": "Then, why are you going back again?",
+      "ko": "그럼 왜 다시 가는 거야?"
+    },
+    {
+      "s": 37.5,
+      "e": 42.64,
+      "sp": "M",
+      "en": "My sister called and asked me to come to help her carry some of the things she bought.",
+      "ko": "누나가 전화해서 자기가 산 물건들 좀 같이 들어달라고 와 달래."
+    },
+    {
+      "s": 43.38,
+      "e": 46.6,
+      "sp": "W",
+      "en": "She must have bought lots of stuff at the market.",
+      "ko": "시장에서 물건을 많이 샀나 보네."
+    },
+    {
+      "s": 47.1,
+      "e": 47.84,
+      "sp": "M",
+      "en": "I guess so.",
+      "ko": "그런 것 같아."
+    },
+    {
+      "s": 48.62,
+      "e": 50.14,
+      "sp": "M",
+      "en": "I hope it's not that heavy.",
+      "ko": "그렇게 무겁지 않았으면 좋겠다."
+    }
+  ],
+  "glossary": {
+    "flea market": "벼룩시장",
+    "park": "공원",
+    "used": "중고의",
+    "item": "물건, 품목",
+    "already": "이미",
+    "backpack": "배낭, 백팩",
+    "camping": "캠핑",
+    "carry": "나르다, 들다",
+    "stuff": "물건, 것들",
+    "heavy": "무거운"
+  },
+  "vocab": [
+    {
+      "w": "flea market",
+      "ko": "벼룩시장"
+    },
+    {
+      "w": "used items",
+      "ko": "중고 물품"
+    },
+    {
+      "w": "carry",
+      "ko": "운반하다, 들다"
+    },
+    {
+      "w": "must have p.p.",
+      "ko": "~했음에 틀림없다"
+    },
+    {
+      "w": "stuff",
+      "ko": "물건들"
+    },
+    {
+      "w": "I guess so",
+      "ko": "그런 것 같다"
+    }
+  ],
+  "key": [
+    "flea market",
+    "used",
+    "backpack",
+    "sister",
+    "carry",
+    "heavy"
+  ],
+  "notes": [
+    "남자는 이미 벼룩시장에서 캠핑용 백팩을 구매함.",
+    "다시 가는 이유는 누나가 산 물건들을 함께 들어다 주기 위함.",
+    "여자는 전에 오빠의 중고 물품 판매를 도우러 벼룩시장에 간 적이 있음."
+  ]
+}

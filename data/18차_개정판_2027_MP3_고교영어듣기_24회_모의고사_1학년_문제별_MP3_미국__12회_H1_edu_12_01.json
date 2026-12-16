@@ -1,0 +1,168 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_01",
+  "category": "12회",
+  "name": "H1_edu_12_01.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_01.mp3",
+  "title": "삼각형 디지털 알람시계 구매",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 1.58,
+      "sp": "W",
+      "en": "Hello,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 8.18,
+      "e": 9.86,
+      "sp": "W",
+      "en": "can I help you find something?",
+      "ko": "찾으시는 물건이 있으신가요?"
+    },
+    {
+      "s": 10.58,
+      "e": 12.98,
+      "sp": "M",
+      "en": "I'd like to buy a new alarm clock.",
+      "ko": "새 알람시계를 사고 싶어요."
+    },
+    {
+      "s": 13.36,
+      "e": 13.82,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "네,"
+    },
+    {
+      "s": 14.28,
+      "e": 17.04,
+      "sp": "W",
+      "en": "is there a specific type you are looking for?",
+      "ko": "찾으시는 특정 유형이 있나요?"
+    },
+    {
+      "s": 17.58,
+      "e": 19.12,
+      "sp": "M",
+      "en": "I want a digital one.",
+      "ko": "디지털 시계를 원해요."
+    },
+    {
+      "s": 19.56,
+      "e": 22.42,
+      "sp": "W",
+      "en": "Then how about this rectangular one?",
+      "ko": "그럼 이 직사각형 제품은 어떠세요?"
+    },
+    {
+      "s": 22.98,
+      "e": 23.34,
+      "sp": "M",
+      "en": "Hmm,",
+      "ko": "음,"
+    },
+    {
+      "s": 23.84,
+      "e": 29.52,
+      "sp": "M",
+      "en": "my old clock was rectangular and I want to try something different this time.",
+      "ko": "예전 시계가 직사각형이어서 이번에는 다른 걸 써보고 싶어요."
+    },
+    {
+      "s": 30.0,
+      "e": 33.5,
+      "sp": "W",
+      "en": "Then how about these triangular ones?",
+      "ko": "그럼 이 삼각형 제품들은 어떠세요?"
+    },
+    {
+      "s": 33.84,
+      "e": 35.0,
+      "sp": "M",
+      "en": "Those look good,",
+      "ko": "좋아 보이네요,"
+    },
+    {
+      "s": 35.54,
+      "e": 39.02,
+      "sp": "M",
+      "en": "but what's the difference between the two digital ones?",
+      "ko": "그런데 두 디지털 시계의 차이가 뭐죠?"
+    },
+    {
+      "s": 39.54,
+      "e": 44.72,
+      "sp": "W",
+      "en": "One has a snooze button on top while the other one has it on the back.",
+      "ko": "하나는 스누즈 버튼이 위에 있고 다른 하나는 뒤에 있어요."
+    },
+    {
+      "s": 45.36,
+      "e": 49.22,
+      "sp": "M",
+      "en": "I think I'm going to buy the one with the button on top.",
+      "ko": "버튼이 위에 있는 걸로 살 것 같아요."
+    },
+    {
+      "s": 49.72,
+      "e": 50.78,
+      "sp": "M",
+      "en": "It looks more convenient.",
+      "ko": "그게 더 편리해 보이네요."
+    }
+  ],
+  "glossary": {
+    "alarm": "알람",
+    "clock": "시계",
+    "specific": "특정한",
+    "type": "유형",
+    "digital": "디지털",
+    "rectangular": "직사각형의",
+    "different": "다른",
+    "triangular": "삼각형의",
+    "difference": "차이",
+    "snooze": "스누즈/다시 울림",
+    "button": "버튼",
+    "back": "뒤쪽",
+    "convenient": "편리한"
+  },
+  "vocab": [
+    {
+      "w": "alarm clock",
+      "ko": "알람시계"
+    },
+    {
+      "w": "specific type",
+      "ko": "특정 유형"
+    },
+    {
+      "w": "rectangular",
+      "ko": "직사각형의"
+    },
+    {
+      "w": "triangular",
+      "ko": "삼각형의"
+    },
+    {
+      "w": "snooze button",
+      "ko": "알람 다시 울림 버튼"
+    },
+    {
+      "w": "convenient",
+      "ko": "편리한"
+    }
+  ],
+  "key": [
+    "alarm",
+    "digital",
+    "triangular",
+    "snooze",
+    "button",
+    "convenient"
+  ],
+  "notes": [
+    "종류: 디지털(digital) 알람시계",
+    "모양: 기존 직사각형 대신 삼각형(triangular) 선택",
+    "버튼 위치: 뒤쪽이 아닌 위쪽(on top) 스누즈 버튼 제품 선택"
+  ]
+}

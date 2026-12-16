@@ -1,0 +1,200 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_05",
+  "category": "22회",
+  "name": "H1_edu_22_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_05.mp3",
+  "title": "동생에게 연락 전달 부탁",
+  "lines": [
+    {
+      "s": 2.26,
+      "e": 3.18,
+      "sp": "W",
+      "en": "Hi, Brenda.",
+      "ko": "안녕, 브렌다."
+    },
+    {
+      "s": 16.31,
+      "e": 16.69,
+      "sp": "M",
+      "en": "What's up?",
+      "ko": "무슨 일이야?"
+    },
+    {
+      "s": 17.15,
+      "e": 17.87,
+      "sp": "W",
+      "en": "Hi, Jamie.",
+      "ko": "안녕, 제이미."
+    },
+    {
+      "s": 18.63,
+      "e": 19.57,
+      "sp": "W",
+      "en": "Are you at the restaurant?",
+      "ko": "레스토랑에 있어?"
+    },
+    {
+      "s": 20.19,
+      "e": 22.57,
+      "sp": "M",
+      "en": "Yes, my shift is about to start.",
+      "ko": "응, 내 근무가 곧 시작해."
+    },
+    {
+      "s": 23.03,
+      "e": 24.81,
+      "sp": "W",
+      "en": "Oh, then I'll be quick.",
+      "ko": "아, 그럼 빨리 말할게."
+    },
+    {
+      "s": 25.47,
+      "e": 27.09,
+      "sp": "W",
+      "en": "I have something to ask you.",
+      "ko": "부탁할 게 있어."
+    },
+    {
+      "s": 27.47,
+      "e": 28.77,
+      "sp": "M",
+      "en": "Okay, go ahead.",
+      "ko": "응, 말해 봐."
+    },
+    {
+      "s": 29.37,
+      "e": 31.53,
+      "sp": "W",
+      "en": "I'm trying to reach my sister, Patricia,",
+      "ko": "내 동생 패트리샤한테 연락하려는데,"
+    },
+    {
+      "s": 32.29,
+      "e": 34.25,
+      "sp": "W",
+      "en": "but she's not answering her phone.",
+      "ko": "전화를 안 받네."
+    },
+    {
+      "s": 34.69,
+      "e": 35.63,
+      "sp": "M",
+      "en": "Her shift is about to start.",
+      "ko": "걔 근무도 곧 시작해."
+    },
+    {
+      "s": 35.63,
+      "e": 36.97,
+      "sp": "M",
+      "en": "It's the same as mine today,",
+      "ko": "오늘 나랑 근무 시간이 같아서,"
+    },
+    {
+      "s": 37.57,
+      "e": 38.97,
+      "sp": "M",
+      "en": "so she'll be here soon.",
+      "ko": "곧 여기 올 거야."
+    },
+    {
+      "s": 39.53,
+      "e": 40.49,
+      "sp": "W",
+      "en": "That's what I thought.",
+      "ko": "그럴 줄 알았어."
+    },
+    {
+      "s": 41.29,
+      "e": 44.89,
+      "sp": "W",
+      "en": "When she gets to the restaurant, will you tell her to call me?",
+      "ko": "레스토랑에 도착하면 나한테 전화하라고 전해 줄래?"
+    },
+    {
+      "s": 45.19,
+      "e": 46.35,
+      "sp": "M",
+      "en": "Sure, will do.",
+      "ko": "물론이지, 그럴게."
+    },
+    {
+      "s": 46.93,
+      "e": 48.13,
+      "sp": "M",
+      "en": "Is everything okay?",
+      "ko": "별일 없는 거지?"
+    },
+    {
+      "s": 48.71,
+      "e": 49.21,
+      "sp": "W",
+      "en": "Yeah,",
+      "ko": "응,"
+    },
+    {
+      "s": 49.75,
+      "e": 54.33,
+      "sp": "W",
+      "en": "we just need to talk about visiting our mother at the hospital this afternoon.",
+      "ko": "오늘 오후에 병원 계신 엄마 뵈러 가는 것 때문에 얘기 좀 해야 해서."
+    },
+    {
+      "s": 55.01,
+      "e": 55.59,
+      "sp": "M",
+      "en": "Alright,",
+      "ko": "알겠어,"
+    },
+    {
+      "s": 56.11,
+      "e": 58.45,
+      "sp": "M",
+      "en": "I'll let her know as soon as I see her.",
+      "ko": "보는 대로 바로 전해 줄게."
+    }
+  ],
+  "glossary": {
+    "restaurant": "레스토랑",
+    "shift": "근무(교대)",
+    "quick": "빨리",
+    "reach": "연락이 닿다",
+    "sister": "여동생, 언니",
+    "answering": "받는",
+    "visiting": "방문하는",
+    "hospital": "병원",
+    "afternoon": "오후"
+  },
+  "vocab": [
+    {
+      "w": "shift",
+      "ko": "근무, 교대 시간"
+    },
+    {
+      "w": "be about to",
+      "ko": "막 ~하려 하다"
+    },
+    {
+      "w": "try to reach",
+      "ko": "연락을 시도하다"
+    },
+    {
+      "w": "will do",
+      "ko": "그렇게 하겠다"
+    },
+    {
+      "w": "as soon as",
+      "ko": "~하자마자"
+    }
+  ],
+  "key": [
+    "restaurant",
+    "shift",
+    "Patricia",
+    "call me",
+    "hospital"
+  ],
+  "notes": [
+    "여자는 레스토랑에서 곧 근무를 시작하는 남자에게 동생 패트리샤가 도착하면 전화하라고 전해 달라 부탁한다.",
+    "연락 이유: 오늘 오후 병원에 계신 어머니 병문안 상의"
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_09",
+  "category": "15회",
+  "name": "H1_edu_15_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_09.mp3",
+  "title": "비 오기 전 이불 걷기",
+  "lines": [
+    {
+      "s": 0.88,
+      "e": 9.42,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 14.86,
+      "e": 15.5,
+      "sp": "M",
+      "en": "Mom,",
+      "ko": "엄마,"
+    },
+    {
+      "s": 15.98,
+      "e": 17.46,
+      "sp": "M",
+      "en": "is everything okay?",
+      "ko": "무슨 일 있으세요?"
+    },
+    {
+      "s": 18.34,
+      "e": 19.04,
+      "sp": "W",
+      "en": "Hi, Ethan.",
+      "ko": "안녕, 이선."
+    },
+    {
+      "s": 19.64,
+      "e": 21.16,
+      "sp": "W",
+      "en": "Are you at home right now?",
+      "ko": "지금 집에 있니?"
+    },
+    {
+      "s": 21.54,
+      "e": 22.28,
+      "sp": "M",
+      "en": "Yes, Mom.",
+      "ko": "네, 엄마."
+    },
+    {
+      "s": 22.68,
+      "e": 23.02,
+      "sp": "W",
+      "en": "Why?",
+      "ko": "왜요?"
+    },
+    {
+      "s": 23.76,
+      "e": 26.04,
+      "sp": "W",
+      "en": "I just checked the weather forecast,",
+      "ko": "방금 일기예보를 확인했는데,"
+    },
+    {
+      "s": 26.64,
+      "e": 28.86,
+      "sp": "W",
+      "en": "and it says it's going to rain soon.",
+      "ko": "곧 비가 온다고 하네."
+    },
+    {
+      "s": 29.48,
+      "e": 29.9,
+      "sp": "M",
+      "en": "Oh, really?",
+      "ko": "아, 정말요?"
+    },
+    {
+      "s": 30.54,
+      "e": 31.74,
+      "sp": "M",
+      "en": "I didn't know that.",
+      "ko": "몰랐어요."
+    },
+    {
+      "s": 31.74,
+      "e": 32.56,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 33.26,
+      "e": 37.22,
+      "sp": "W",
+      "en": "Could you please bring in the blankets I hung outside this morning?",
+      "ko": "오늘 아침에 밖에 널어 둔 이불 좀 걷어 들여 줄래?"
+    },
+    {
+      "s": 37.72,
+      "e": 38.6,
+      "sp": "M",
+      "en": "Sure, Mom.",
+      "ko": "물론이죠, 엄마."
+    },
+    {
+      "s": 39.36,
+      "e": 42.1,
+      "sp": "M",
+      "en": "Should I fold them neatly and put them in the closet?",
+      "ko": "깔끔하게 개어서 옷장에 넣어 둘까요?"
+    },
+    {
+      "s": 43.0,
+      "e": 45.74,
+      "sp": "W",
+      "en": "No, just put them on the bed for now.",
+      "ko": "아니, 일단은 침대 위에만 올려 둬."
+    },
+    {
+      "s": 46.36,
+      "e": 48.84,
+      "sp": "W",
+      "en": "I'll take care of them when I get back home.",
+      "ko": "내가 집에 돌아가서 정리할게."
+    },
+    {
+      "s": 49.44,
+      "e": 49.86,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "알겠어요."
+    },
+    {
+      "s": 50.48,
+      "e": 53.16,
+      "sp": "M",
+      "en": "Do you need me to do anything else besides that?",
+      "ko": "그 외에 또 할 일 있을까요?"
+    },
+    {
+      "s": 53.64,
+      "e": 54.72,
+      "sp": "W",
+      "en": "No, that's enough.",
+      "ko": "아니, 그거면 돼."
+    },
+    {
+      "s": 55.38,
+      "e": 55.9,
+      "sp": "W",
+      "en": "Thanks, honey.",
+      "ko": "고마워, 아들."
+    },
+    {
+      "s": 56.32,
+      "e": 57.28,
+      "sp": "W",
+      "en": "You're a big help.",
+      "ko": "큰 도움이 됐어."
+    },
+    {
+      "s": 57.94,
+      "e": 59.32,
+      "sp": "M",
+      "en": "I'll do it right away.",
+      "ko": "바로 할게요."
+    },
+    {
+      "s": 60.0,
+      "e": 60.64,
+      "sp": "M",
+      "en": "See you later.",
+      "ko": "나중에 봬요."
+    },
+    {
+      "s": 61.74,
+      "e": 62.08,
+      "sp": "W",
+      "en": "Bye.",
+      "ko": "안녕."
+    }
+  ],
+  "glossary": {
+    "weather forecast": "일기예보",
+    "rain": "비가 오다",
+    "bring in": "들여오다, 걷어 들이다",
+    "blanket": "담요, 이불",
+    "hang": "널다, 걸다",
+    "outside": "밖에",
+    "fold": "개다, 접다",
+    "neatly": "깔끔하게",
+    "closet": "옷장",
+    "bed": "침대",
+    "besides": "~외에",
+    "right away": "곧바로, 즉시"
+  },
+  "vocab": [
+    {
+      "w": "weather forecast",
+      "ko": "일기예보"
+    },
+    {
+      "w": "bring in",
+      "ko": "안으로 들여오다"
+    },
+    {
+      "w": "hang outside",
+      "ko": "밖에 널어 두다"
+    },
+    {
+      "w": "fold neatly",
+      "ko": "깔끔하게 개다"
+    },
+    {
+      "w": "for now",
+      "ko": "일단은, 당분간"
+    },
+    {
+      "w": "take care of",
+      "ko": "처리하다, 정리하다"
+    },
+    {
+      "w": "besides",
+      "ko": "~외에도"
+    }
+  ],
+  "key": [
+    "weather",
+    "rain",
+    "blankets",
+    "fold",
+    "closet",
+    "bed"
+  ],
+  "notes": [
+    "일기예보상 곧 비가 올 예정임.",
+    "엄마가 아침에 밖에 널어 둔 이불을 들여오라고 부탁함.",
+    "개어서 옷장에 넣지 말고, 일단 침대 위에 올려 두면 엄마가 귀가 후 정리하기로 함."
+  ]
+}

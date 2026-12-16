@@ -1,0 +1,156 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_16",
+  "category": "23회",
+  "name": "H1_edu_23_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_16.mp3",
+  "title": "농구 실력 칭찬과 제안",
+  "lines": [
+    {
+      "s": 0.05,
+      "e": 16.83,
+      "sp": "W",
+      "en": "I usually play basketball with my friends.",
+      "ko": "난 보통 친구들이랑 농구를 해."
+    },
+    {
+      "s": 17.21,
+      "e": 18.07,
+      "sp": "M",
+      "en": "Oh yeah,",
+      "ko": "아, 그래?"
+    },
+    {
+      "s": 18.73,
+      "e": 21.49,
+      "sp": "M",
+      "en": "I've heard you're quite a baller.",
+      "ko": "너 농구 꽤 잘한다고 들었어."
+    },
+    {
+      "s": 22.13,
+      "e": 24.01,
+      "sp": "W",
+      "en": "Who said that?",
+      "ko": "누가 그런 말을 했어?"
+    },
+    {
+      "s": 24.61,
+      "e": 27.61,
+      "sp": "W",
+      "en": "I just enjoy playing basketball as a hobby,",
+      "ko": "그냥 취미로 농구를 즐기는 것뿐이야,"
+    },
+    {
+      "s": 28.21,
+      "e": 28.89,
+      "sp": "W",
+      "en": "that's all.",
+      "ko": "그게 다야."
+    },
+    {
+      "s": 29.49,
+      "e": 30.03,
+      "sp": "M",
+      "en": "James, do you want to play basketball?",
+      "ko": "제임스, 농구할래?"
+    },
+    {
+      "s": 30.03,
+      "e": 33.57,
+      "sp": "M",
+      "en": "Jane told me that you're an incredible three-point shooter.",
+      "ko": "제인이 네가 엄청난 3점 슈터라고 말하던데."
+    },
+    {
+      "s": 34.21,
+      "e": 34.91,
+      "sp": "W",
+      "en": "Did she?",
+      "ko": "그랬어?"
+    },
+    {
+      "s": 35.55,
+      "e": 35.81,
+      "sp": "W",
+      "en": "Well,",
+      "ko": "음,"
+    },
+    {
+      "s": 36.35,
+      "e": 39.71,
+      "sp": "W",
+      "en": "I do feel confident when I'm shooting the ball.",
+      "ko": "공을 쏠 때 자신감이 있긴 해."
+    },
+    {
+      "s": 40.37,
+      "e": 43.69,
+      "sp": "M",
+      "en": "I wish I were a good basketball player.",
+      "ko": "나도 농구를 잘하면 좋겠다."
+    },
+    {
+      "s": 44.27,
+      "e": 46.43,
+      "sp": "W",
+      "en": "Why don't we play together sometime?",
+      "ko": "언제 한번 같이 농구할래?"
+    },
+    {
+      "s": 47.37,
+      "e": 50.11,
+      "sp": "W",
+      "en": "I can give you some tips if you need any.",
+      "ko": "필요하면 요령도 좀 알려 줄 수 있어."
+    }
+  ],
+  "glossary": {
+    "usually": "보통",
+    "baller": "농구 잘하는 사람",
+    "hobby": "취미",
+    "incredible": "엄청난, 믿기 힘든",
+    "three-point": "3점짜리",
+    "shooter": "슈터",
+    "confident": "자신감 있는",
+    "sometime": "언젠가",
+    "tip": "요령, 조언"
+  },
+  "vocab": [
+    {
+      "w": "quite a baller",
+      "ko": "꽤 농구를 잘하는 사람"
+    },
+    {
+      "w": "as a hobby",
+      "ko": "취미로"
+    },
+    {
+      "w": "incredible",
+      "ko": "엄청난, 놀라운"
+    },
+    {
+      "w": "three-point shooter",
+      "ko": "3점 슛 전문 선수"
+    },
+    {
+      "w": "feel confident",
+      "ko": "자신감을 느끼다"
+    },
+    {
+      "w": "tip",
+      "ko": "조언, 요령"
+    }
+  ],
+  "key": [
+    "basketball",
+    "hobby",
+    "three-point",
+    "confident",
+    "tips"
+  ],
+  "notes": [
+    "화제: 취미로 농구를 즐기며 3점 슛에 자신 있는 여자",
+    "남자의 반응: 자신도 농구를 잘하고 싶다고 표현",
+    "여자의 제안: 다음에 함께 농구하며 요령을 알려 주겠다고 함"
+  ]
+}

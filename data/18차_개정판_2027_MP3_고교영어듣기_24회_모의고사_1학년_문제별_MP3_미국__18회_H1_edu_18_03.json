@@ -1,0 +1,158 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_03",
+  "category": "18회",
+  "name": "H1_edu_18_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_03.mp3",
+  "title": "버거 팝업스토어 방문 요일",
+  "lines": [
+    {
+      "s": 1.63,
+      "e": 7.73,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 8.75,
+      "e": 9.31,
+      "sp": "M",
+      "en": "Gina,",
+      "ko": "지나,"
+    },
+    {
+      "s": 9.79,
+      "e": 13.45,
+      "sp": "M",
+      "en": "I saw some workers setting up a pop-up store near our office.",
+      "ko": "우리 사무실 근처에서 팝업스토어를 설치하는 작업자들을 봤어."
+    },
+    {
+      "s": 14.13,
+      "e": 19.63,
+      "sp": "W",
+      "en": "Yes, it's a pop-up for Marvelous Burgers and it will run from Tuesday to Saturday.",
+      "ko": "응, 마블러스 버거 팝업인데 화요일부터 토요일까지 운영한대."
+    },
+    {
+      "s": 20.21,
+      "e": 20.77,
+      "sp": "M",
+      "en": "Oh, really?",
+      "ko": "아, 정말?"
+    },
+    {
+      "s": 21.73,
+      "e": 23.45,
+      "sp": "M",
+      "en": "I've always wanted to try their burgers.",
+      "ko": "그 집 버거 항상 먹어 보고 싶었거든."
+    },
+    {
+      "s": 24.15,
+      "e": 26.19,
+      "sp": "M",
+      "en": "We should go try it out on Tuesday.",
+      "ko": "화요일에 가서 먹어 보자."
+    },
+    {
+      "s": 26.77,
+      "e": 33.23,
+      "sp": "W",
+      "en": "The line is usually very long on the first day, so why don't we go either Wednesday or Thursday?",
+      "ko": "첫날엔 보통 줄이 엄청 기니까 수요일이나 목요일에 가는 게 어때?"
+    },
+    {
+      "s": 33.89,
+      "e": 35.41,
+      "sp": "M",
+      "en": "I'm off work on Thursday.",
+      "ko": "목요일엔 내가 휴무야."
+    },
+    {
+      "s": 36.19,
+      "e": 37.47,
+      "sp": "M",
+      "en": "I have to go to the dentist.",
+      "ko": "치과에 가야 하거든."
+    },
+    {
+      "s": 38.29,
+      "e": 41.13,
+      "sp": "W",
+      "en": "Then I guess we should go on Wednesday after work.",
+      "ko": "그럼 수요일 퇴근 후에 가야겠네."
+    },
+    {
+      "s": 41.69,
+      "e": 42.67,
+      "sp": "M",
+      "en": "That works for me.",
+      "ko": "난 좋아."
+    },
+    {
+      "s": 43.45,
+      "e": 44.01,
+      "sp": "M",
+      "en": "See you then.",
+      "ko": "그때 보자."
+    },
+    {
+      "s": 44.59,
+      "e": 44.97,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "응."
+    }
+  ],
+  "glossary": {
+    "workers": "작업자들",
+    "popup": "팝업",
+    "office": "사무실",
+    "burgers": "버거들",
+    "tuesday": "화요일",
+    "saturday": "토요일",
+    "line": "줄",
+    "usually": "보통",
+    "wednesday": "수요일",
+    "thursday": "목요일",
+    "dentist": "치과"
+  },
+  "vocab": [
+    {
+      "w": "set up",
+      "ko": "설치하다, 차리다"
+    },
+    {
+      "w": "pop-up store",
+      "ko": "팝업스토어"
+    },
+    {
+      "w": "run",
+      "ko": "(행사·매장이) 운영되다"
+    },
+    {
+      "w": "try out",
+      "ko": "시도해 보다, 먹어 보다"
+    },
+    {
+      "w": "be off work",
+      "ko": "퇴근하다, 휴무이다"
+    },
+    {
+      "w": "dentist",
+      "ko": "치과 의사, 치과"
+    }
+  ],
+  "key": [
+    "popup",
+    "tuesday",
+    "saturday",
+    "wednesday",
+    "thursday",
+    "dentist"
+  ],
+  "notes": [
+    "마블러스 버거 팝업스토어는 화요일부터 토요일까지 운영된다.",
+    "화요일은 첫날이라 줄이 길고, 목요일은 남자가 휴무 겸 치과 예약이 있어 수요일 퇴근 후에 가기로 했다."
+  ]
+}

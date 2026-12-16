@@ -1,0 +1,167 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_16",
+  "category": "04회",
+  "name": "H1_edu_04_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_16.mp3",
+  "title": "과학 성적 고민과 스터디 권유",
+  "lines": [
+    {
+      "s": 11.6,
+      "e": 13.48,
+      "sp": "M",
+      "en": "I'm really depressed now.",
+      "ko": "나 지금 정말 우울해."
+    },
+    {
+      "s": 14.18,
+      "e": 14.94,
+      "sp": "W",
+      "en": "What's wrong?",
+      "ko": "무슨 일이야?"
+    },
+    {
+      "s": 15.5,
+      "e": 18.72,
+      "sp": "M",
+      "en": "Well, I didn't do well on my science test,",
+      "ko": "음, 과학 시험을 잘 못 봤거든,"
+    },
+    {
+      "s": 19.24,
+      "e": 20.66,
+      "sp": "M",
+      "en": "I got a B-minus.",
+      "ko": "B 마이너스를 받았어."
+    },
+    {
+      "s": 21.16,
+      "e": 22.1,
+      "sp": "W",
+      "en": "B-minus?",
+      "ko": "B 마이너스?"
+    },
+    {
+      "s": 22.94,
+      "e": 24.5,
+      "sp": "W",
+      "en": "I don't think it's that bad.",
+      "ko": "그렇게 나쁜 점수는 아닌 것 같은데."
+    },
+    {
+      "s": 24.5,
+      "e": 27.34,
+      "sp": "M",
+      "en": "But my mom was very disappointed,",
+      "ko": "그런데 엄마가 엄청 실망하셔서"
+    },
+    {
+      "s": 28.18,
+      "e": 31.62,
+      "sp": "M",
+      "en": "and even said some harsh things to me this morning.",
+      "ko": "오늘 아침에 심한 말씀까지 하셨어."
+    },
+    {
+      "s": 32.18,
+      "e": 33.42,
+      "sp": "M",
+      "en": "It really hurts me.",
+      "ko": "정말 마음이 아파."
+    },
+    {
+      "s": 33.82,
+      "e": 39.94,
+      "sp": "W",
+      "en": "I'm sorry to hear that, but I think she did that because she knows you can do better.",
+      "ko": "그건 안됐지만, 네가 더 잘할 수 있다는 걸 아시니까 그러신 걸 거야."
+    },
+    {
+      "s": 40.5,
+      "e": 42.62,
+      "sp": "M",
+      "en": "I know, but what should I do?",
+      "ko": "알아, 그런데 어떡해야 할까?"
+    },
+    {
+      "s": 43.28,
+      "e": 45.44,
+      "sp": "M",
+      "en": "I don't want to disappoint her again.",
+      "ko": "엄마를 다시 실망시켜 드리고 싶지 않아."
+    },
+    {
+      "s": 45.96,
+      "e": 46.42,
+      "sp": "W",
+      "en": "Actually,",
+      "ko": "사실은,"
+    },
+    {
+      "s": 47.02,
+      "e": 49.52,
+      "sp": "W",
+      "en": "I'm a member of a science study club.",
+      "ko": "나 과학 스터디 동아리 회원인데,"
+    },
+    {
+      "s": 49.92,
+      "e": 51.18,
+      "sp": "W",
+      "en": "Why don't you join us?",
+      "ko": "우리랑 같이 해 볼래?"
+    }
+  ],
+  "glossary": {
+    "depressed": "우울한",
+    "wrong": "잘못된",
+    "science": "과학",
+    "disappointed": "실망한",
+    "harsh": "가혹한, 심한",
+    "hurts": "마음을 아프게 하다",
+    "better": "더 잘",
+    "disappoint": "실망시키다",
+    "actually": "사실은",
+    "member": "회원",
+    "study": "공부, 스터디",
+    "club": "동아리"
+  },
+  "vocab": [
+    {
+      "w": "depressed",
+      "ko": "우울한, 낙담한"
+    },
+    {
+      "w": "disappointed",
+      "ko": "실망한"
+    },
+    {
+      "w": "harsh",
+      "ko": "가혹한, 매서운"
+    },
+    {
+      "w": "hurt one's feelings",
+      "ko": "마음에 상처를 주다"
+    },
+    {
+      "w": "study club",
+      "ko": "스터디 동아리"
+    },
+    {
+      "w": "why don't you ~?",
+      "ko": "~하는 게 어때?"
+    }
+  ],
+  "key": [
+    "depressed",
+    "science",
+    "disappointed",
+    "harsh",
+    "member",
+    "club"
+  ],
+  "notes": [
+    "남자의 고민: 과학 시험 B- 성적으로 어머니께 실망을 드려 우울함",
+    "여자의 위로: 더 잘할 수 있음을 아시기에 하신 말씀일 것",
+    "여자의 제안: 자신이 속한 과학 스터디 동아리 가입 권유"
+  ]
+}

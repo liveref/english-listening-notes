@@ -1,0 +1,122 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_11",
+  "category": "04회",
+  "name": "H1_edu_04_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_11.mp3",
+  "title": "신간 미술 서적 소개",
+  "lines": [
+    {
+      "s": 9.24,
+      "e": 10.74,
+      "sp": "W",
+      "en": "Hello listeners!",
+      "ko": "청취자 여러분, 안녕하세요!"
+    },
+    {
+      "s": 11.68,
+      "e": 16.36,
+      "sp": "W",
+      "en": "Today, I'd like to introduce a new book by Claire Kim,",
+      "ko": "오늘은 클레어 킴의 신간을 소개해 드리려 합니다."
+    },
+    {
+      "s": 17.04,
+      "e": 17.46,
+      "sp": "W",
+      "en": "entitled,",
+      "ko": "제목은"
+    },
+    {
+      "s": 18.2,
+      "e": 18.84,
+      "sp": "W",
+      "en": "At the Museum.",
+      "ko": "‘박물관에서(At the Museum)’입니다."
+    },
+    {
+      "s": 19.94,
+      "e": 28.22,
+      "sp": "W",
+      "en": "It was only published last Friday on October 17th, but many critics have already reviewed it favorably.",
+      "ko": "지난주 금요일인 10월 17일에 출간됐지만, 벌써 많은 비평가들이 호평을 내놓고 있습니다."
+    },
+    {
+      "s": 29.72,
+      "e": 37.78,
+      "sp": "W",
+      "en": "This 300-page book has exciting stories about Claire's trips to museums and galleries around the world.",
+      "ko": "이 300쪽짜리 책에는 클레어가 전 세계 박물관과 미술관을 여행하며 겪은 흥미로운 이야기들이 담겨 있습니다."
+    },
+    {
+      "s": 38.66,
+      "e": 45.1,
+      "sp": "W",
+      "en": "She also includes insightful background information on artworks in an easy-to-read way.",
+      "ko": "그녀는 또한 예술 작품에 대한 통찰력 있는 배경지식을 읽기 쉽게 담아냈습니다."
+    },
+    {
+      "s": 46.0,
+      "e": 51.56,
+      "sp": "W",
+      "en": "You'll definitely enjoy it if you are young and interested in art and history.",
+      "ko": "예술과 역사에 관심 있는 젊은 독자라면 분명히 즐겁게 읽으실 수 있을 겁니다."
+    }
+  ],
+  "glossary": {
+    "introduce": "소개하다",
+    "entitled": "제목이 ~인",
+    "museum": "박물관",
+    "published": "출간된",
+    "critics": "비평가",
+    "reviewed": "평론하다, 리뷰하다",
+    "favorably": "호의적으로",
+    "exciting": "흥미진진한",
+    "galleries": "미술관",
+    "includes": "포함하다",
+    "insightful": "통찰력 있는",
+    "background": "배경",
+    "artworks": "예술 작품",
+    "definitely": "분명히",
+    "history": "역사"
+  },
+  "vocab": [
+    {
+      "w": "be entitled",
+      "ko": "~라는 제목이 붙다"
+    },
+    {
+      "w": "publish",
+      "ko": "출판하다, 출간하다"
+    },
+    {
+      "w": "critic",
+      "ko": "비평가"
+    },
+    {
+      "w": "favorably",
+      "ko": "호의적으로, 긍정적으로"
+    },
+    {
+      "w": "insightful",
+      "ko": "통찰력 있는"
+    },
+    {
+      "w": "artwork",
+      "ko": "예술 작품"
+    }
+  ],
+  "key": [
+    "entitled",
+    "published",
+    "critics",
+    "favorably",
+    "galleries",
+    "insightful",
+    "artworks"
+  ],
+  "notes": [
+    "도서 정보: 저자 Claire Kim, 제목 ‘At the Museum’, 300쪽 분량",
+    "출간일 및 반응: 10월 17일(금) 출간, 다수 비평가로부터 호평",
+    "내용 및 대상: 세계 박물관·미술관 여행기 및 쉬운 미술 배경지식 / 예술·역사에 관심 있는 젊은 층"
+  ]
+}

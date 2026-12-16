@@ -1,0 +1,173 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_16",
+  "category": "17회",
+  "name": "H1_edu_17_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_16.mp3",
+  "title": "경기 승리 소감과 다음 경기",
+  "lines": [
+    {
+      "s": 17.81,
+      "e": 20.23,
+      "sp": "M",
+      "en": "It's not a very common sport,",
+      "ko": "아주 흔한 스포츠는 아니지만,"
+    },
+    {
+      "s": 20.71,
+      "e": 24.51,
+      "sp": "M",
+      "en": "but once you get the hang of it, it's extremely fun.",
+      "ko": "일단 요령을 익히면 정말 재미있어."
+    },
+    {
+      "s": 24.99,
+      "e": 25.55,
+      "sp": "W",
+      "en": "Agreed.",
+      "ko": "동의해."
+    },
+    {
+      "s": 26.35,
+      "e": 28.27,
+      "sp": "W",
+      "en": "What did you think of the game, Sam?",
+      "ko": "오늘 경기 어땠어, 샘?"
+    },
+    {
+      "s": 28.27,
+      "e": 30.63,
+      "sp": "M",
+      "en": "I'm satisfied that we won,",
+      "ko": "우리가 이겨서 만족스럽긴 한데,"
+    },
+    {
+      "s": 31.31,
+      "e": 32.87,
+      "sp": "M",
+      "en": "but it was a close call.",
+      "ko": "정말 아슬아슬했어."
+    },
+    {
+      "s": 33.69,
+      "e": 36.19,
+      "sp": "M",
+      "en": "I'm glad we had those summer practice sessions.",
+      "ko": "여름에 연습을 많이 해 둬서 다행이야."
+    },
+    {
+      "s": 36.99,
+      "e": 39.21,
+      "sp": "M",
+      "en": "Without them, we would have lost.",
+      "ko": "그게 없었으면 졌을 거야."
+    },
+    {
+      "s": 39.99,
+      "e": 40.83,
+      "sp": "W",
+      "en": "Oh right,",
+      "ko": "아 맞아,"
+    },
+    {
+      "s": 41.41,
+      "e": 43.43,
+      "sp": "W",
+      "en": "you had practice sessions this summer.",
+      "ko": "올여름에 연습을 했었지."
+    },
+    {
+      "s": 43.91,
+      "e": 44.29,
+      "sp": "M",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 44.81,
+      "e": 47.05,
+      "sp": "M",
+      "en": "that sure helped us pull it off.",
+      "ko": "그 덕분에 정말 해낼 수 있었어."
+    },
+    {
+      "s": 48.03,
+      "e": 48.75,
+      "sp": "W",
+      "en": "By the way,",
+      "ko": "그런데,"
+    },
+    {
+      "s": 49.37,
+      "e": 50.87,
+      "sp": "M",
+      "en": "when is our next game?",
+      "ko": "다음 경기가 언제야?"
+    },
+    {
+      "s": 51.55,
+      "e": 54.67,
+      "sp": "W",
+      "en": "It's next Friday against River Heights High School.",
+      "ko": "다음 주 금요일에 리버 하이츠 고등학교랑 붙어."
+    },
+    {
+      "s": 55.31,
+      "e": 56.59,
+      "sp": "W",
+      "en": "We should prepare for it.",
+      "ko": "미리 준비해야겠어."
+    }
+  ],
+  "glossary": {
+    "common": "흔한",
+    "sport": "스포츠",
+    "extremely": "매우, 극도로",
+    "agreed": "동의했다",
+    "satisfied": "만족하는",
+    "close": "아슬아슬한",
+    "practice": "연습",
+    "sessions": "시간, 세션",
+    "without": "~ 없이",
+    "lost": "졌다",
+    "against": "~에 맞서",
+    "prepare": "준비하다"
+  },
+  "vocab": [
+    {
+      "w": "get the hang of",
+      "ko": "~의 요령을 터득하다"
+    },
+    {
+      "w": "satisfied",
+      "ko": "만족하는"
+    },
+    {
+      "w": "a close call",
+      "ko": "아슬아슬한 승부, 위기일발"
+    },
+    {
+      "w": "practice session",
+      "ko": "연습 시간"
+    },
+    {
+      "w": "pull it off",
+      "ko": "해내다, 성공시키다"
+    },
+    {
+      "w": "prepare for",
+      "ko": "~을 준비하다"
+    }
+  ],
+  "key": [
+    "satisfied",
+    "close",
+    "practice",
+    "lost",
+    "against",
+    "prepare"
+  ],
+  "notes": [
+    "오늘 경기에서 아슬아슬하게 승리했고, 여름 연습 덕분에 해낼 수 있었다고 말한다.",
+    "다음 경기는 다음 주 금요일 리버 하이츠 고등학교(River Heights High School)와 치른다."
+  ]
+}

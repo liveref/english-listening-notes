@@ -1,0 +1,144 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_14",
+  "category": "10회",
+  "name": "H1_edu_10_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_14.mp3",
+  "title": "남을 돕는 일의 건강상 이점",
+  "lines": [
+    {
+      "s": 9.52,
+      "e": 11.7,
+      "sp": "W",
+      "en": "Good afternoon, class!",
+      "ko": "여러분, 안녕하세요!"
+    },
+    {
+      "s": 12.3,
+      "e": 12.62,
+      "sp": "W",
+      "en": "Today,",
+      "ko": "오늘은,"
+    },
+    {
+      "s": 13.26,
+      "e": 16.0,
+      "sp": "W",
+      "en": "let's discuss the health benefits of helping others,",
+      "ko": "다른 사람을 돕는 것이 주는 건강상 이점에 대해 이야기해 봅시다,"
+    },
+    {
+      "s": 16.52,
+      "e": 19.08,
+      "sp": "W",
+      "en": "a topic that's often overlooked.",
+      "ko": "자주 간과되는 주제이기도 하죠."
+    },
+    {
+      "s": 19.9,
+      "e": 30.7,
+      "sp": "W",
+      "en": "Studies have shown that lending a helping hand to those in need can have positive effects on both our physical and mental well-being.",
+      "ko": "연구에 따르면 어려움에 처한 사람들에게 도움의 손길을 내미는 것이 신체적·정신적 건강 모두에 긍정적인 영향을 미칠 수 있습니다."
+    },
+    {
+      "s": 31.6,
+      "e": 37.74,
+      "sp": "W",
+      "en": "Acts of kindness release endorphins, lifting our mood and reducing stress.",
+      "ko": "친절한 행동은 엔도르핀을 분비시켜 기분을 북돋우고 스트레스를 줄여 줍니다."
+    },
+    {
+      "s": 38.64,
+      "e": 43.12,
+      "sp": "W",
+      "en": "Helping others can give us purpose and make us feel fulfilled,",
+      "ko": "남을 돕는 것은 우리에게 삶의 목적을 주고 보람을 느끼게 하며,"
+    },
+    {
+      "s": 44.32,
+      "e": 47.36,
+      "sp": "W",
+      "en": "boosting our self-esteem and overall happiness.",
+      "ko": "자존감과 전반적인 행복감을 높여 줍니다."
+    },
+    {
+      "s": 47.36,
+      "e": 48.74,
+      "sp": "W",
+      "en": "Now,",
+      "ko": "자, 이제,"
+    },
+    {
+      "s": 49.26,
+      "e": 55.02,
+      "sp": "W",
+      "en": "let's look at real-life examples of how helping others benefits our health.",
+      "ko": "남을 돕는 일이 어떻게 우리 건강에 도움이 되는지 실제 사례를 살펴봅시다."
+    }
+  ],
+  "glossary": {
+    "discuss": "논의하다",
+    "health": "건강",
+    "benefits": "이점",
+    "topic": "주제",
+    "overlooked": "간과된",
+    "positive": "긍정적인",
+    "effects": "효과, 영향",
+    "physical": "신체적인",
+    "mental": "정신적인",
+    "well-being": "건강, 행복",
+    "kindness": "친절",
+    "release": "분비하다, 방출하다",
+    "endorphins": "엔도르핀",
+    "mood": "기분",
+    "reducing": "줄이는",
+    "purpose": "목적",
+    "fulfilled": "보람찬, 성취감을 느끼는",
+    "boosting": "높이는",
+    "self-esteem": "자존감",
+    "overall": "전반적인"
+  },
+  "vocab": [
+    {
+      "w": "overlook",
+      "ko": "간과하다, 놓치다"
+    },
+    {
+      "w": "lend a helping hand",
+      "ko": "도움의 손길을 내밀다"
+    },
+    {
+      "w": "well-being",
+      "ko": "건강, 복지"
+    },
+    {
+      "w": "release",
+      "ko": "분비하다, 방출하다"
+    },
+    {
+      "w": "fulfilled",
+      "ko": "성취감을 느끼는, 보람찬"
+    },
+    {
+      "w": "boost",
+      "ko": "증진시키다, 높이다"
+    },
+    {
+      "w": "self-esteem",
+      "ko": "자존감"
+    }
+  ],
+  "key": [
+    "benefits",
+    "overlooked",
+    "endorphins",
+    "stress",
+    "fulfilled",
+    "self-esteem"
+  ],
+  "notes": [
+    "남을 돕는 행동은 신체적·정신적 건강 모두에 긍정적 효과를 줌.",
+    "엔도르핀 분비로 기분이 좋아지고 스트레스가 감소함.",
+    "목적의식과 성취감을 높여 자존감과 전반적인 행복감이 상승함."
+  ]
+}

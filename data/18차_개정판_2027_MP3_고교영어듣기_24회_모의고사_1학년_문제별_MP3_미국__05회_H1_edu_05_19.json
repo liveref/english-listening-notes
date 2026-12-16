@@ -1,0 +1,158 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_19",
+  "category": "05회",
+  "name": "H1_edu_05_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_19.mp3",
+  "title": "점심에 라면 먹는 습관",
+  "lines": [
+    {
+      "s": 10.4,
+      "e": 11.2,
+      "sp": "W",
+      "en": "What?",
+      "ko": "뭐라고?"
+    },
+    {
+      "s": 11.92,
+      "e": 14.12,
+      "sp": "W",
+      "en": "Instant noodles for lunch again?",
+      "ko": "점심에 또 라면이야?"
+    },
+    {
+      "s": 14.66,
+      "e": 15.06,
+      "sp": "M",
+      "en": "Why?",
+      "ko": "왜?"
+    },
+    {
+      "s": 15.5,
+      "e": 16.4,
+      "sp": "M",
+      "en": "What's wrong with noodles?",
+      "ko": "면이 뭐 어때서?"
+    },
+    {
+      "s": 17.16,
+      "e": 22.76,
+      "sp": "W",
+      "en": "There's nothing wrong with the noodles, but there's something about instant noodles.",
+      "ko": "면 자체가 나쁜 게 아니라, 인스턴트 라면이 문제인 거야."
+    },
+    {
+      "s": 23.5,
+      "e": 24.48,
+      "sp": "W",
+      "en": "They're not healthy.",
+      "ko": "건강에 좋지 않거든."
+    },
+    {
+      "s": 25.08,
+      "e": 27.26,
+      "sp": "M",
+      "en": "But they added vitamins to it.",
+      "ko": "그래도 비타민을 넣었다고."
+    },
+    {
+      "s": 27.26,
+      "e": 32.38,
+      "sp": "W",
+      "en": "Well, but it is still not a very healthy thing to eat every day.",
+      "ko": "글쎄, 그래도 매일 먹기에는 그리 건강한 음식이 아니야."
+    },
+    {
+      "s": 32.96,
+      "e": 35.48,
+      "sp": "W",
+      "en": "Your body needs other nutrients too, you know.",
+      "ko": "우리 몸에는 다른 영양소도 필요하다는 거 알잖아."
+    },
+    {
+      "s": 35.82,
+      "e": 41.76,
+      "sp": "M",
+      "en": "I know, but I don't have time to eat something that takes too long to prepare.",
+      "ko": "알지만 준비하는 데 너무 오래 걸리는 걸 먹을 시간이 없어."
+    },
+    {
+      "s": 42.2,
+      "e": 42.62,
+      "sp": "W",
+      "en": "Well,",
+      "ko": "음,"
+    },
+    {
+      "s": 43.08,
+      "e": 46.44,
+      "sp": "W",
+      "en": "I suggest you try to make easy-to-prepare foods.",
+      "ko": "쉽게 만들 수 있는 음식들을 해 먹어 보라고 권하고 싶어."
+    },
+    {
+      "s": 46.98,
+      "e": 48.08,
+      "sp": "M",
+      "en": "Oh, okay.",
+      "ko": "아, 알았어."
+    },
+    {
+      "s": 48.82,
+      "e": 49.22,
+      "sp": "M",
+      "en": "Like what?",
+      "ko": "예를 들면 어떤 거?"
+    }
+  ],
+  "glossary": {
+    "instant": "즉석의, 인스턴트의",
+    "noodle": "국수, 면",
+    "lunch": "점심",
+    "wrong": "잘못된, 문제 있는",
+    "healthy": "건강한",
+    "add": "첨가하다",
+    "vitamin": "비타민",
+    "nutrient": "영양소",
+    "prepare": "준비하다",
+    "suggest": "제안하다"
+  },
+  "vocab": [
+    {
+      "w": "instant noodles",
+      "ko": "라면, 인스턴트 면"
+    },
+    {
+      "w": "what's wrong with ~",
+      "ko": "~이 뭐가 문제야?"
+    },
+    {
+      "w": "nutrient",
+      "ko": "영양소"
+    },
+    {
+      "w": "suggest",
+      "ko": "제안하다, 권하다"
+    },
+    {
+      "w": "easy-to-prepare",
+      "ko": "준비하기 쉬운"
+    },
+    {
+      "w": "add vitamins to",
+      "ko": "~에 비타민을 첨가하다"
+    }
+  ],
+  "key": [
+    "instant",
+    "noodles",
+    "healthy",
+    "vitamins",
+    "nutrients",
+    "prepare",
+    "suggest"
+  ],
+  "notes": [
+    "남자가 점심마다 인스턴트 라면을 먹자 여자가 건강을 걱정하며 만류함.",
+    "여자는 다양한 영양소가 필요하다며 손쉽게 준비할 수 있는 다른 음식을 권함."
+  ]
+}

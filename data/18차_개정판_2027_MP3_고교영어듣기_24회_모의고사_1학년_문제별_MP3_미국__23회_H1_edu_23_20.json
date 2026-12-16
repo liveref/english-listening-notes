@@ -1,0 +1,175 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_20",
+  "category": "23회",
+  "name": "H1_edu_23_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_20.mp3",
+  "title": "최종 에세이 마감 안내",
+  "lines": [
+    {
+      "s": 0.75,
+      "e": 10.37,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.31,
+      "e": 12.07,
+      "sp": "W",
+      "en": "Ms.",
+      "ko": "최 선생님은 토미의 담임 선생님입니다."
+    },
+    {
+      "s": 12.23,
+      "e": 14.53,
+      "sp": "W",
+      "en": "Choi is Tommy's homeroom teacher.",
+      "ko": "최 선생님이 토미의 담임 선생님이에요."
+    },
+    {
+      "s": 15.69,
+      "e": 21.43,
+      "sp": "W",
+      "en": "She is sending him to a National Student Entrepreneur Program as a school representative.",
+      "ko": "선생님은 토미를 학교 대표로 전국 학생 창업가 프로그램에 보내려고 합니다."
+    },
+    {
+      "s": 22.99,
+      "e": 26.35,
+      "sp": "W",
+      "en": "The complex application process is almost over.",
+      "ko": "복잡한 지원 절차는 거의 끝나 갑니다."
+    },
+    {
+      "s": 26.35,
+      "e": 27.31,
+      "sp": "W",
+      "en": "And now,",
+      "ko": "이제,"
+    },
+    {
+      "s": 27.91,
+      "e": 31.05,
+      "sp": "W",
+      "en": "Tommy only needs to turn in the final essay.",
+      "ko": "토미는 최종 에세이만 제출하면 됩니다."
+    },
+    {
+      "s": 31.93,
+      "e": 36.95,
+      "sp": "W",
+      "en": "However, Tommy is known for putting off tasks until the last minute.",
+      "ko": "하지만 토미는 일을 마지막 순간까지 미루는 것으로 유명합니다."
+    },
+    {
+      "s": 38.05,
+      "e": 39.25,
+      "sp": "W",
+      "en": "The deadline is tomorrow,",
+      "ko": "마감일은 내일이고,"
+    },
+    {
+      "s": 40.09,
+      "e": 40.55,
+      "sp": "W",
+      "en": "and Ms.",
+      "ko": "최 선생님은 토미가 에세이 제출하는 것을"
+    },
+    {
+      "s": 40.75,
+      "e": 45.11,
+      "sp": "W",
+      "en": "Choi is worried that Tommy might forget to turn in his essay.",
+      "ko": "잊어버릴까 봐 걱정하고 있습니다."
+    },
+    {
+      "s": 46.17,
+      "e": 50.21,
+      "sp": "W",
+      "en": "So, she wants to remind him to submit it on time.",
+      "ko": "그래서 제때 제출하라고 상기시켜 주고 싶어 합니다."
+    },
+    {
+      "s": 50.21,
+      "e": 52.17,
+      "sp": "W",
+      "en": "In this situation,",
+      "ko": "이런 상황에서,"
+    },
+    {
+      "s": 52.87,
+      "e": 53.87,
+      "sp": "W",
+      "en": "what would Ms.",
+      "ko": "최 선생님은 토미에게 어떤 말을"
+    },
+    {
+      "s": 54.15,
+      "e": 56.27,
+      "sp": "W",
+      "en": "Choi most likely say to Tommy?",
+      "ko": "가장 할 것 같습니까?"
+    }
+  ],
+  "glossary": {
+    "homeroom": "담임",
+    "entrepreneur": "창업가, 기업가",
+    "representative": "대표",
+    "complex": "복잡한",
+    "application": "지원, 신청",
+    "process": "절차, 과정",
+    "turn in": "제출하다",
+    "put off": "미루다",
+    "deadline": "마감일",
+    "remind": "상기시키다",
+    "submit": "제출하다",
+    "on time": "제시간에"
+  },
+  "vocab": [
+    {
+      "w": "homeroom teacher",
+      "ko": "담임 선생님"
+    },
+    {
+      "w": "entrepreneur",
+      "ko": "기업가, 창업가"
+    },
+    {
+      "w": "representative",
+      "ko": "대표"
+    },
+    {
+      "w": "application process",
+      "ko": "지원 절차"
+    },
+    {
+      "w": "turn in",
+      "ko": "제출하다"
+    },
+    {
+      "w": "put off",
+      "ko": "미루다, 연기하다"
+    },
+    {
+      "w": "deadline",
+      "ko": "마감일"
+    },
+    {
+      "w": "remind",
+      "ko": "상기시키다"
+    }
+  ],
+  "key": [
+    "entrepreneur",
+    "application",
+    "turn in",
+    "essay",
+    "deadline",
+    "remind"
+  ],
+  "notes": [
+    "상황: 학교 대표 지원 절차가 최종 에세이 제출만 남음",
+    "우려 사항: 토미가 일을 끝까지 미루는 성향이며 마감이 내일임",
+    "말하려는 의도: 마감 기한 내에 에세이를 제출하도록 상기시킴"
+  ]
+}

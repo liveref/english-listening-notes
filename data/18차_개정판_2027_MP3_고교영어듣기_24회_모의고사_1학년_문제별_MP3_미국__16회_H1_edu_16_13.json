@@ -1,0 +1,172 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_13",
+  "category": "16회",
+  "name": "H1_edu_16_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_13.mp3",
+  "title": "송별회 플레이리스트 선곡",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 8.47,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.11,
+      "e": 14.13,
+      "sp": "W",
+      "en": "Matt, here is the cake that you asked me to pick up from the bakery.",
+      "ko": "맷, 네가 빵집에서 찾아다 달라고 부탁한 케이크 여기 있어."
+    },
+    {
+      "s": 14.89,
+      "e": 16.47,
+      "sp": "M",
+      "en": "Oh, thanks a lot.",
+      "ko": "아, 정말 고마워."
+    },
+    {
+      "s": 17.23,
+      "e": 21.55,
+      "sp": "M",
+      "en": "I can't believe Jane is leaving the country next weekend.",
+      "ko": "제인이 다음 주말에 외국으로 떠난다니 믿기지 않아."
+    },
+    {
+      "s": 22.27,
+      "e": 22.63,
+      "sp": "W",
+      "en": "I know,",
+      "ko": "그러게,"
+    },
+    {
+      "s": 23.11,
+      "e": 26.75,
+      "sp": "W",
+      "en": "but she will be back once she graduates from university.",
+      "ko": "하지만 대학 졸업하면 돌아올 거야."
+    },
+    {
+      "s": 26.75,
+      "e": 30.69,
+      "sp": "W",
+      "en": "Is everyone coming to the farewell party?",
+      "ko": "송별회에 다들 온대?"
+    },
+    {
+      "s": 31.23,
+      "e": 32.07,
+      "sp": "M",
+      "en": "I think so.",
+      "ko": "그런 것 같아."
+    },
+    {
+      "s": 32.67,
+      "e": 36.39,
+      "sp": "M",
+      "en": "Everyone who received the invitation has replied yes.",
+      "ko": "초대장을 받은 사람들은 모두 온다고 답장했어."
+    },
+    {
+      "s": 36.91,
+      "e": 37.85,
+      "sp": "W",
+      "en": "That's good.",
+      "ko": "다행이네."
+    },
+    {
+      "s": 38.51,
+      "e": 41.87,
+      "sp": "W",
+      "en": "Is there anything else you need help with around here?",
+      "ko": "여기 주변에서 도와줄 다른 일 있어?"
+    },
+    {
+      "s": 42.61,
+      "e": 42.95,
+      "sp": "M",
+      "en": "Hmm.",
+      "ko": "음."
+    },
+    {
+      "s": 43.63,
+      "e": 48.53,
+      "sp": "M",
+      "en": "Would you mind selecting some songs from this playlist for the party?",
+      "ko": "파티를 위해 이 플레이리스트에서 노래 몇 곡 좀 골라 줄래?"
+    },
+    {
+      "s": 49.11,
+      "e": 49.65,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 50.21,
+      "e": 52.45,
+      "sp": "W",
+      "en": "I'll choose some good ones right away.",
+      "ko": "바로 좋은 곡들로 골라 볼게."
+    },
+    {
+      "s": 53.05,
+      "e": 55.19,
+      "sp": "M",
+      "en": "You are a real life saver.",
+      "ko": "정말 큰 도움이 됐어(은인이야)."
+    }
+  ],
+  "glossary": {
+    "bakery": "빵집, 베이커리",
+    "leave": "떠나다",
+    "graduate": "졸업하다",
+    "university": "대학교",
+    "farewell party": "송별회",
+    "invitation": "초대장",
+    "reply": "답장하다",
+    "select": "고르다, 선택하다",
+    "playlist": "플레이리스트, 재생 목록",
+    "life saver": "은인, 큰 도움을 주는 사람"
+  },
+  "vocab": [
+    {
+      "w": "pick up",
+      "ko": "찾아오다, 수령하다"
+    },
+    {
+      "w": "graduate from",
+      "ko": "~을 졸업하다"
+    },
+    {
+      "w": "farewell party",
+      "ko": "송별회"
+    },
+    {
+      "w": "invitation",
+      "ko": "초대장"
+    },
+    {
+      "w": "reply",
+      "ko": "응답하다, 답장하다"
+    },
+    {
+      "w": "life saver",
+      "ko": "은인, 구세주"
+    }
+  ],
+  "key": [
+    "cake",
+    "jane",
+    "farewell party",
+    "invitation",
+    "playlist",
+    "songs"
+  ],
+  "notes": [
+    "여자는 남자의 부탁으로 빵집에서 케이크를 찾아옴.",
+    "제인이 다음 주말에 출국하며 대학 졸업 후 귀국 예정임.",
+    "초대장을 받은 사람들 모두 참석 예정, 여자가 파티용 플레이리스트 선곡을 맡기로 함."
+  ]
+}

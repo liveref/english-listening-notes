@@ -1,0 +1,167 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_19",
+  "category": "24회",
+  "name": "H1_edu_24_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_19.mp3",
+  "title": "야구부 입단 테스트 응원",
+  "lines": [
+    {
+      "s": 1.07,
+      "e": 10.77,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.83,
+      "e": 13.41,
+      "sp": "W",
+      "en": "Nice catch, Gary.",
+      "ko": "나이스 캐치, 게리."
+    },
+    {
+      "s": 14.03,
+      "e": 15.13,
+      "sp": "M",
+      "en": "Was it really okay?",
+      "ko": "정말 괜찮았어?"
+    },
+    {
+      "s": 15.59,
+      "e": 15.91,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 16.49,
+      "e": 17.91,
+      "sp": "W",
+      "en": "It was perfect this time.",
+      "ko": "이번엔 완벽했어."
+    },
+    {
+      "s": 18.47,
+      "e": 20.11,
+      "sp": "W",
+      "en": "You must have worked very hard.",
+      "ko": "정말 열심히 연습했나 보네."
+    },
+    {
+      "s": 20.53,
+      "e": 21.01,
+      "sp": "M",
+      "en": "That's true.",
+      "ko": "맞아."
+    },
+    {
+      "s": 21.65,
+      "e": 24.19,
+      "sp": "M",
+      "en": "I practiced an hour every night catching balls.",
+      "ko": "매일 밤 한 시간씩 공 잡는 연습을 했어."
+    },
+    {
+      "s": 24.79,
+      "e": 26.05,
+      "sp": "M",
+      "en": "My father helped me out.",
+      "ko": "아빠가 도와주셨거든."
+    },
+    {
+      "s": 26.43,
+      "e": 28.75,
+      "sp": "W",
+      "en": "When did you say the tryout is, Gary?",
+      "ko": "테스트가 언제라고 했지, 게리?"
+    },
+    {
+      "s": 28.75,
+      "e": 30.11,
+      "sp": "M",
+      "en": "This coming Saturday.",
+      "ko": "이번 돌아오는 토요일이야."
+    },
+    {
+      "s": 31.07,
+      "e": 36.33,
+      "sp": "M",
+      "en": "My coach promised me that he would put me back on the team if I caught eight balls out of ten.",
+      "ko": "코치님이 공 10개 중 8개를 잡으면 팀에 다시 넣어 주겠다고 약속하셨어."
+    },
+    {
+      "s": 36.91,
+      "e": 39.25,
+      "sp": "W",
+      "en": "I don't think you have to worry about that.",
+      "ko": "그건 걱정할 필요 없을 것 같아."
+    },
+    {
+      "s": 39.89,
+      "e": 42.15,
+      "sp": "W",
+      "en": "I'm sure you won't miss a single one.",
+      "ko": "단 하나도 안 놓칠 거라고 확신해."
+    },
+    {
+      "s": 42.67,
+      "e": 43.25,
+      "sp": "M",
+      "en": "Thanks, Stephanie.",
+      "ko": "고마워, 스테파니."
+    },
+    {
+      "s": 43.89,
+      "e": 44.99,
+      "sp": "M",
+      "en": "You've been a lot of help.",
+      "ko": "정말 큰 도움이 됐어."
+    }
+  ],
+  "glossary": {
+    "catch": "잡다, 포구",
+    "practice": "연습하다",
+    "tryout": "입단 테스트, 선발전",
+    "coach": "코치",
+    "promise": "약속하다",
+    "miss": "놓치다"
+  },
+  "vocab": [
+    {
+      "w": "must have p.p.",
+      "ko": "~했음에 틀림없다"
+    },
+    {
+      "w": "help out",
+      "ko": "도와주다"
+    },
+    {
+      "w": "tryout",
+      "ko": "선발전, 입단 테스트"
+    },
+    {
+      "w": "put ~ back on",
+      "ko": "~을 다시 합류시키다"
+    },
+    {
+      "w": "out of",
+      "ko": "~중에서"
+    },
+    {
+      "w": "miss a single one",
+      "ko": "단 하나라도 놓치다"
+    }
+  ],
+  "key": [
+    "catch",
+    "an hour",
+    "tryout",
+    "Saturday",
+    "eight",
+    "ten"
+  ],
+  "notes": [
+    "남자의 노력: 아버지 도움으로 매일 밤 1시간 포구 연습",
+    "선발전 일정 및 기준: 이번 토요일, 10개 중 8개 포구 시 팀 복귀"
+  ]
+}

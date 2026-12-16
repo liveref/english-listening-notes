@@ -1,0 +1,185 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_20",
+  "category": "10회",
+  "name": "H1_edu_10_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_20.mp3",
+  "title": "답안지 재확인 조언하기",
+  "lines": [
+    {
+      "s": 0.75,
+      "e": 3.11,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.39,
+      "e": 14.93,
+      "sp": "N",
+      "en": "Eric is receiving counseling from Mrs.",
+      "ko": "에릭은 방과 후에 수학 선생님인"
+    },
+    {
+      "s": 15.23,
+      "e": 16.61,
+      "sp": "N",
+      "en": "Kim, his math teacher,",
+      "ko": "김 선생님으로부터 상담을"
+    },
+    {
+      "s": 17.31,
+      "e": 18.01,
+      "sp": "N",
+      "en": "after school.",
+      "ko": "받고 있습니다."
+    },
+    {
+      "s": 19.15,
+      "e": 24.83,
+      "sp": "N",
+      "en": "Eric requested the counseling because his math grades have not been satisfactory lately.",
+      "ko": "에릭은 최근 수학 성적이 만족스럽지 않아 상담을 요청했습니다."
+    },
+    {
+      "s": 24.83,
+      "e": 25.03,
+      "sp": "N",
+      "en": "Finally,",
+      "ko": "마침내,"
+    },
+    {
+      "s": 25.99,
+      "e": 29.25,
+      "sp": "N",
+      "en": "after reviewing Eric's test papers during their session,",
+      "ko": "상담 중 에릭의 시험지를 검토한 후,"
+    },
+    {
+      "s": 30.13,
+      "e": 30.41,
+      "sp": "N",
+      "en": "Mrs.",
+      "ko": "김"
+    },
+    {
+      "s": 30.69,
+      "e": 35.93,
+      "sp": "N",
+      "en": "Kim notices that Eric's problem-solving processes are mostly correct.",
+      "ko": "선생님은 에릭의 문제 풀이 과정이 대부분 정확하다는 것을 알아차립니다."
+    },
+    {
+      "s": 36.97,
+      "e": 37.35,
+      "sp": "N",
+      "en": "However,",
+      "ko": "그러나,"
+    },
+    {
+      "s": 38.09,
+      "e": 43.45,
+      "sp": "N",
+      "en": "he tends to write incorrect answers when submitting his final answer sheet.",
+      "ko": "그는 최종 답안지를 제출할 때 틀린 답을 적는 경향이 있습니다."
+    },
+    {
+      "s": 44.23,
+      "e": 51.77,
+      "sp": "N",
+      "en": "So, she would like to tell him that he should check his answers more than once before submitting his paper.",
+      "ko": "그래서 그녀는 그에게 시험지를 제출하기 전에 답안을 한 번 이상 확인해야 한다고 말하고 싶습니다."
+    },
+    {
+      "s": 51.77,
+      "e": 53.53,
+      "sp": "N",
+      "en": "In this situation,",
+      "ko": "이 상황에서,"
+    },
+    {
+      "s": 54.49,
+      "e": 55.17,
+      "sp": "N",
+      "en": "what would Mrs.",
+      "ko": "김 선생님이 에릭에게 가장"
+    },
+    {
+      "s": 55.51,
+      "e": 57.57,
+      "sp": "N",
+      "en": "Kim most likely say to Eric?",
+      "ko": "할 법한 말은 무엇입니까?"
+    },
+    {
+      "s": 58.21,
+      "e": 58.97,
+      "sp": "N",
+      "en": "Eric,",
+      "ko": "에릭,"
+    }
+  ],
+  "glossary": {
+    "receiving": "받는",
+    "counseling": "상담",
+    "math": "수학",
+    "requested": "요청했다",
+    "grades": "성적",
+    "satisfactory": "만족스러운",
+    "lately": "최근에",
+    "reviewing": "검토하는",
+    "session": "상담 시간, 세션",
+    "processes": "과정",
+    "correct": "정확한",
+    "tends": "경향이 있다",
+    "incorrect": "틀린",
+    "submitting": "제출하는",
+    "sheet": "답안지, 용지",
+    "check": "확인하다"
+  },
+  "vocab": [
+    {
+      "w": "counseling",
+      "ko": "상담"
+    },
+    {
+      "w": "satisfactory",
+      "ko": "만족스러운"
+    },
+    {
+      "w": "review",
+      "ko": "검토하다"
+    },
+    {
+      "w": "problem-solving",
+      "ko": "문제 해결의"
+    },
+    {
+      "w": "tend to",
+      "ko": "~하는 경향이 있다"
+    },
+    {
+      "w": "incorrect",
+      "ko": "부정확한, 틀린"
+    },
+    {
+      "w": "submit",
+      "ko": "제출하다"
+    },
+    {
+      "w": "answer sheet",
+      "ko": "답안지"
+    }
+  ],
+  "key": [
+    "counseling",
+    "grades",
+    "processes",
+    "incorrect",
+    "submitting",
+    "check"
+  ],
+  "notes": [
+    "에릭은 수학 풀이 과정은 대부분 맞지만 최종 답안지에 옮겨 적을 때 실수가 잦음.",
+    "김 선생님이 제출 전 답안을 여러 번 확인하라고 조언하려는 상황임."
+  ]
+}

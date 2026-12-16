@@ -1,0 +1,160 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_20",
+  "category": "12회",
+  "name": "H1_edu_12_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_20.mp3",
+  "title": "중국어 수업 반 변경 요청",
+  "lines": [
+    {
+      "s": 0.72,
+      "e": 10.56,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.56,
+      "e": 17.04,
+      "sp": "W",
+      "en": "Chris is supposed to go on a business trip to China in two months.",
+      "ko": "크리스는 두 달 뒤에 중국으로 출장을 갈 예정입니다."
+    },
+    {
+      "s": 18.02,
+      "e": 18.42,
+      "sp": "W",
+      "en": "So,",
+      "ko": "그래서,"
+    },
+    {
+      "s": 18.96,
+      "e": 22.34,
+      "sp": "W",
+      "en": "he enrolls in a Chinese class at a language institute.",
+      "ko": "그는 어학원에 있는 중국어 수업에 등록합니다."
+    },
+    {
+      "s": 23.26,
+      "e": 28.48,
+      "sp": "W",
+      "en": "He chooses the intermediate class since he studied the language before.",
+      "ko": "그는 예전에 중국어를 공부한 적이 있어 중급반을 선택합니다."
+    },
+    {
+      "s": 29.56,
+      "e": 29.98,
+      "sp": "W",
+      "en": "However,",
+      "ko": "하지만,"
+    },
+    {
+      "s": 30.72,
+      "e": 35.66,
+      "sp": "W",
+      "en": "the teacher speaks mostly in Chinese on the first day of his class.",
+      "ko": "첫 수업 날 선생님이 대부분 중국어로 말씀하십니다."
+    },
+    {
+      "s": 36.92,
+      "e": 38.28,
+      "sp": "W",
+      "en": "He feels embarrassed",
+      "ko": "그는 당황스러움을 느낍니다"
+    },
+    {
+      "s": 38.76,
+      "e": 42.56,
+      "sp": "W",
+      "en": "because he barely understands what the teacher is saying.",
+      "ko": "선생님 말씀을 거의 알아듣지 못하기 때문입니다."
+    },
+    {
+      "s": 43.52,
+      "e": 46.9,
+      "sp": "W",
+      "en": "He regrets not applying for the beginner class.",
+      "ko": "그는 초급반에 신청하지 않은 것을 후회합니다."
+    },
+    {
+      "s": 47.9,
+      "e": 48.66,
+      "sp": "W",
+      "en": "So,",
+      "ko": "그래서,"
+    },
+    {
+      "s": 49.2,
+      "e": 54.72,
+      "sp": "W",
+      "en": "he would like to tell the teacher that he wants to change his class to an easier one.",
+      "ko": "그는 선생님께 더 쉬운 반으로 바꾸고 싶다고 말씀드리려 합니다."
+    },
+    {
+      "s": 55.8,
+      "e": 56.62,
+      "sp": "W",
+      "en": "In this situation,",
+      "ko": "이런 상황에서,"
+    },
+    {
+      "s": 57.64,
+      "e": 60.76,
+      "sp": "W",
+      "en": "what would Chris most likely say to the teacher?",
+      "ko": "크리스는 선생님께 뭐라고 말할 가능성이 가장 높을까요?"
+    }
+  ],
+  "glossary": {
+    "business": "출장/사업",
+    "trip": "여행/출장",
+    "china": "중국",
+    "enroll": "등록하다",
+    "institute": "학원/기관",
+    "intermediate": "중급의",
+    "mostly": "대부분",
+    "embarrassed": "당황한",
+    "barely": "거의 ~하지 않는",
+    "regret": "후회하다",
+    "beginner": "초급의",
+    "easier": "더 쉬운"
+  },
+  "vocab": [
+    {
+      "w": "go on a business trip",
+      "ko": "출장을 가다"
+    },
+    {
+      "w": "enroll in",
+      "ko": "~에 등록하다"
+    },
+    {
+      "w": "language institute",
+      "ko": "어학원"
+    },
+    {
+      "w": "intermediate / beginner",
+      "ko": "중급 / 초급"
+    },
+    {
+      "w": "barely",
+      "ko": "거의 ~않다"
+    },
+    {
+      "w": "regret -ing",
+      "ko": "~한 것을 후회하다"
+    }
+  ],
+  "key": [
+    "chinese",
+    "intermediate",
+    "embarrassed",
+    "barely",
+    "beginner",
+    "change"
+  ],
+  "notes": [
+    "배경: 두 달 뒤 중국 출장을 앞두고 어학원 중국어 중급반 등록",
+    "문제: 첫날 선생님이 대부분 중국어로 수업해 거의 이해 못 함",
+    "할 말: 더 쉬운 반(초급반)으로 변경하고 싶다고 요청"
+  ]
+}

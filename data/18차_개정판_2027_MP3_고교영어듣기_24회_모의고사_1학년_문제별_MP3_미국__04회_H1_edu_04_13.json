@@ -1,0 +1,168 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_13",
+  "category": "04회",
+  "name": "H1_edu_04_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_13.mp3",
+  "title": "어머니 깜짝 생일파티 준비",
+  "lines": [
+    {
+      "s": 3.15,
+      "e": 16.01,
+      "sp": "M",
+      "en": "Hey, are we all set for Mom's surprise birthday party tonight?",
+      "ko": "야, 오늘 밤 엄마 깜짝 생일파티 준비 다 됐어?"
+    },
+    {
+      "s": 16.85,
+      "e": 21.79,
+      "sp": "W",
+      "en": "I called Mom earlier and confirmed she's getting off work at six.",
+      "ko": "아까 엄마한테 전화해서 6시에 퇴근하신다고 확인했어."
+    },
+    {
+      "s": 22.43,
+      "e": 23.15,
+      "sp": "M",
+      "en": "Perfect.",
+      "ko": "완벽하네."
+    },
+    {
+      "s": 23.91,
+      "e": 27.99,
+      "sp": "M",
+      "en": "I've already picked up her birthday cake from the bakery.",
+      "ko": "나는 빵집에서 엄마 생일 케이크 이미 찾아왔어."
+    },
+    {
+      "s": 27.99,
+      "e": 28.97,
+      "sp": "W",
+      "en": "Good.",
+      "ko": "잘했어."
+    },
+    {
+      "s": 29.47,
+      "e": 32.21,
+      "sp": "W",
+      "en": "We should decorate the living room now.",
+      "ko": "이제 거실을 꾸며야겠다."
+    },
+    {
+      "s": 32.99,
+      "e": 33.35,
+      "sp": "M",
+      "en": "Right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 34.09,
+      "e": 37.71,
+      "sp": "M",
+      "en": "Do we have everything we need for the decorations?",
+      "ko": "장식에 필요한 건 다 있어?"
+    },
+    {
+      "s": 38.51,
+      "e": 39.69,
+      "sp": "W",
+      "en": "Yes, we do.",
+      "ko": "응, 다 있어."
+    },
+    {
+      "s": 40.51,
+      "e": 44.99,
+      "sp": "W",
+      "en": "I just couldn't reach high enough to put them up on the wall.",
+      "ko": "벽에 붙이려고 했는데 손이 높이 안 닿아서 못 붙였어."
+    },
+    {
+      "s": 45.81,
+      "e": 49.49,
+      "sp": "M",
+      "en": "I'll put up the decorations on the wall now.",
+      "ko": "내가 지금 벽에 장식 붙일게."
+    },
+    {
+      "s": 49.97,
+      "e": 50.31,
+      "sp": "W",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 50.89,
+      "e": 53.75,
+      "sp": "W",
+      "en": "Then I'll start cooking dinner right away.",
+      "ko": "그럼 나는 바로 저녁 요리 시작할게."
+    },
+    {
+      "s": 53.75,
+      "e": 55.27,
+      "sp": "M",
+      "en": "Good idea.",
+      "ko": "좋은 생각이야."
+    },
+    {
+      "s": 56.27,
+      "e": 59.77,
+      "sp": "M",
+      "en": "Everything should be ready before Mom comes home.",
+      "ko": "엄마 집에 오시기 전에 다 준비돼 있어야 해."
+    }
+  ],
+  "glossary": {
+    "surprise": "깜짝",
+    "birthday": "생일",
+    "tonight": "오늘 밤",
+    "confirmed": "확인했다",
+    "bakery": "빵집",
+    "decorate": "장식하다",
+    "living": "거실",
+    "decorations": "장식품",
+    "reach": "손이 닿다",
+    "wall": "벽",
+    "cooking": "요리하기",
+    "dinner": "저녁 식사"
+  },
+  "vocab": [
+    {
+      "w": "be all set",
+      "ko": "준비가 다 되다"
+    },
+    {
+      "w": "get off work",
+      "ko": "퇴근하다"
+    },
+    {
+      "w": "pick up",
+      "ko": "찾아오다, 수령하다"
+    },
+    {
+      "w": "decorate",
+      "ko": "장식하다"
+    },
+    {
+      "w": "put up",
+      "ko": "(벽 등에) 걸다, 붙이다"
+    },
+    {
+      "w": "right away",
+      "ko": "당장, 곧바로"
+    }
+  ],
+  "key": [
+    "surprise",
+    "confirmed",
+    "bakery",
+    "decorate",
+    "decorations",
+    "wall",
+    "dinner"
+  ],
+  "notes": [
+    "완료된 일: 어머니 퇴근 시간 확인(6시, 여자), 빵집에서 케이크 수령(남자)",
+    "남자가 할 일: 거실 벽에 장식품 붙이기",
+    "여자가 할 일: 바로 저녁 식사 요리 시작하기"
+  ]
+}

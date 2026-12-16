@@ -1,0 +1,195 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_15",
+  "category": "01회",
+  "name": "H1_edu_01_15.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_15.mp3",
+  "title": "짧은 대화 5문항 응답",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 1.81,
+      "sp": "N",
+      "en": "1.",
+      "ko": "1번."
+    },
+    {
+      "s": 9.51,
+      "e": 11.39,
+      "sp": "W",
+      "en": "Can you give me a hand?",
+      "ko": "좀 도와줄 수 있어?"
+    },
+    {
+      "s": 11.77,
+      "e": 12.83,
+      "sp": "M",
+      "en": "Moving this desk?",
+      "ko": "이 책상 옮기는 거?"
+    },
+    {
+      "s": 13.69,
+      "e": 17.17,
+      "sp": "M",
+      "en": "Sure, let me put this box down first.",
+      "ko": "그래, 이 상자 먼저 내려놓을게."
+    },
+    {
+      "s": 18.15,
+      "e": 18.97,
+      "sp": "N",
+      "en": "2.",
+      "ko": "2번."
+    },
+    {
+      "s": 19.99,
+      "e": 20.61,
+      "sp": "W",
+      "en": "I'm exhausted.",
+      "ko": "나 너무 지쳤어."
+    },
+    {
+      "s": 21.83,
+      "e": 24.01,
+      "sp": "W",
+      "en": "Why don't we take a short break?",
+      "ko": "잠깐 좀 쉬는 게 어때?"
+    },
+    {
+      "s": 24.87,
+      "e": 28.29,
+      "sp": "M",
+      "en": "Good idea, I'm getting tired too.",
+      "ko": "좋은 생각이야, 나도 피곤해지고 있었어."
+    },
+    {
+      "s": 29.23,
+      "e": 30.03,
+      "sp": "N",
+      "en": "3.",
+      "ko": "3번."
+    },
+    {
+      "s": 30.67,
+      "e": 33.97,
+      "sp": "W",
+      "en": "What time does the festival start tomorrow?",
+      "ko": "내일 축제가 몇 시에 시작해?"
+    },
+    {
+      "s": 35.07,
+      "e": 37.79,
+      "sp": "M",
+      "en": "I think it starts at 10 in the morning.",
+      "ko": "오전 10시에 시작하는 것 같아."
+    },
+    {
+      "s": 38.73,
+      "e": 39.53,
+      "sp": "N",
+      "en": "4.",
+      "ko": "4번."
+    },
+    {
+      "s": 40.31,
+      "e": 43.27,
+      "sp": "W",
+      "en": "Do we have enough tape for the posters?",
+      "ko": "포스터 붙일 테이프 충분해?"
+    },
+    {
+      "s": 44.23,
+      "e": 44.57,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 45.41,
+      "e": 47.97,
+      "sp": "M",
+      "en": "I'll get some from the teacher's office.",
+      "ko": "교무실에서 좀 가져올게."
+    },
+    {
+      "s": 49.19,
+      "e": 49.99,
+      "sp": "N",
+      "en": "5.",
+      "ko": "5번."
+    },
+    {
+      "s": 50.39,
+      "e": 53.29,
+      "sp": "W",
+      "en": "You've got something stuck in your hair.",
+      "ko": "머리에 뭐가 붙었어."
+    },
+    {
+      "s": 53.95,
+      "e": 54.51,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 55.47,
+      "e": 57.45,
+      "sp": "M",
+      "en": "Could you get it out for me, please?",
+      "ko": "좀 떼어 줄 수 있어?"
+    }
+  ],
+  "glossary": {
+    "hand": "도움",
+    "moving": "옮기는",
+    "desk": "책상",
+    "exhausted": "지친",
+    "break": "휴식",
+    "tired": "피곤한",
+    "festival": "축제",
+    "enough": "충분한",
+    "tape": "테이프",
+    "posters": "포스터들",
+    "office": "사무실, 교무실",
+    "stuck": "붙은, 낀",
+    "hair": "머리카락"
+  },
+  "vocab": [
+    {
+      "w": "give someone a hand",
+      "ko": "~을 도와주다"
+    },
+    {
+      "w": "exhausted",
+      "ko": "기진맥진한, 지친"
+    },
+    {
+      "w": "take a break",
+      "ko": "휴식을 취하다"
+    },
+    {
+      "w": "teacher's office",
+      "ko": "교무실"
+    },
+    {
+      "w": "be stuck in",
+      "ko": "~에 끼다, 달라붙다"
+    },
+    {
+      "w": "get it out",
+      "ko": "빼내다, 떼어 내다"
+    }
+  ],
+  "key": [
+    "hand",
+    "exhausted",
+    "festival",
+    "tape",
+    "posters",
+    "stuck"
+  ],
+  "notes": [
+    "1~5번까지 다섯 개의 짧은 상황 대화로 구성된 문항이다.",
+    "도움 요청, 휴식 제안, 축제 시작 시간(오전 10시), 테이프 부족/교무실, 머리 이물질 제거 상황을 다룬다."
+  ]
+}

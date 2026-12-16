@@ -1,0 +1,168 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_14",
+  "category": "01회",
+  "name": "H1_edu_01_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_14.mp3",
+  "title": "스미싱 예방법 안내",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 5.5,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 8.0,
+      "e": 8.66,
+      "sp": "W",
+      "en": "Hello,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 9.9,
+      "e": 11.16,
+      "sp": "W",
+      "en": "Wise Life listeners.",
+      "ko": "와이즈 라이프 청취자 여러분."
+    },
+    {
+      "s": 12.44,
+      "e": 14.86,
+      "sp": "W",
+      "en": "Smishing, short for SMS fishing,",
+      "ko": "문자 피싱의 줄임말인 스미싱이"
+    },
+    {
+      "s": 15.4,
+      "e": 16.24,
+      "sp": "W",
+      "en": "is on the rise,",
+      "ko": "증가하고 있으며,"
+    },
+    {
+      "s": 16.92,
+      "e": 19.46,
+      "sp": "W",
+      "en": "and many people are falling victim to it.",
+      "ko": "많은 사람이 그 피해를 입고 있습니다."
+    },
+    {
+      "s": 20.24,
+      "e": 23.2,
+      "sp": "W",
+      "en": "Let me give you some tips on how to prevent it.",
+      "ko": "이를 예방하는 몇 가지 요령을 알려 드리겠습니다."
+    },
+    {
+      "s": 23.9,
+      "e": 30.9,
+      "sp": "W",
+      "en": "Go to your phone's privacy settings and turn on the block installing apps from unknown sources.",
+      "ko": "휴대폰의 개인정보 설정으로 가서 출처를 알 수 없는 앱 설치 차단을 켜 두세요."
+    },
+    {
+      "s": 31.92,
+      "e": 36.56,
+      "sp": "W",
+      "en": "This will enable your phone to stop malware from being installed unnoticed.",
+      "ko": "이렇게 하면 악성코드가 몰래 설치되는 것을 막을 수 있습니다."
+    },
+    {
+      "s": 37.7,
+      "e": 40.52,
+      "sp": "W",
+      "en": "Also, do not click on any links,",
+      "ko": "또한 어떤 링크도 클릭하지 마세요,"
+    },
+    {
+      "s": 40.98,
+      "e": 42.3,
+      "sp": "W",
+      "en": "even from your acquaintances.",
+      "ko": "지인에게서 온 것이라도 말입니다."
+    },
+    {
+      "s": 43.56,
+      "e": 47.86,
+      "sp": "W",
+      "en": "It may trick you into revealing sensitive information to the attacker.",
+      "ko": "공격자에게 민감한 정보를 노출하도록 속일 수 있습니다."
+    },
+    {
+      "s": 49.14,
+      "e": 51.4,
+      "sp": "W",
+      "en": "Smishing techniques are constantly evolving,",
+      "ko": "스미싱 수법은 끊임없이 진화하고 있으므로,"
+    },
+    {
+      "s": 52.12,
+      "e": 53.34,
+      "sp": "W",
+      "en": "so always be cautious.",
+      "ko": "항상 조심하시기 바랍니다."
+    }
+  ],
+  "glossary": {
+    "smishing": "스미싱",
+    "rise": "증가",
+    "victim": "피해자",
+    "prevent": "예방하다",
+    "privacy": "개인정보",
+    "settings": "설정",
+    "block": "차단",
+    "unknown": "알 수 없는",
+    "sources": "출처",
+    "malware": "악성코드",
+    "unnoticed": "눈치채지 못하게",
+    "acquaintances": "지인들",
+    "revealing": "드러내는",
+    "sensitive": "민감한",
+    "evolving": "진화하는",
+    "cautious": "조심하는"
+  },
+  "vocab": [
+    {
+      "w": "on the rise",
+      "ko": "증가하고 있는"
+    },
+    {
+      "w": "fall victim to",
+      "ko": "~의 피해자가 되다"
+    },
+    {
+      "w": "unknown sources",
+      "ko": "출처 불명의 경로"
+    },
+    {
+      "w": "malware",
+      "ko": "악성 소프트웨어, 악성코드"
+    },
+    {
+      "w": "acquaintance",
+      "ko": "지인, 아는 사람"
+    },
+    {
+      "w": "sensitive information",
+      "ko": "민감한 정보"
+    },
+    {
+      "w": "constantly evolve",
+      "ko": "끊임없이 진화하다"
+    }
+  ],
+  "key": [
+    "smishing",
+    "privacy",
+    "malware",
+    "links",
+    "acquaintances",
+    "cautious"
+  ],
+  "notes": [
+    "스미싱(SMS phishing) 피해가 늘고 있어 예방법을 안내하는 방송이다.",
+    "출처 불명 앱 설치 차단을 활성화해 악성코드(malware) 설치를 방지해야 한다.",
+    "지인에게 온 링크라도 클릭하지 말고 민감한 정보 유출을 조심해야 한다."
+  ]
+}

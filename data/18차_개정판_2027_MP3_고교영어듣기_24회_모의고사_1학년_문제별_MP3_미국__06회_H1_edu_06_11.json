@@ -1,0 +1,140 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_11",
+  "category": "06회",
+  "name": "H1_edu_06_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_11.mp3",
+  "title": "영화 배우 인터뷰 예고",
+  "lines": [
+    {
+      "s": 1.14,
+      "e": 9.02,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.08,
+      "e": 10.9,
+      "sp": "M",
+      "en": "Hello listeners.",
+      "ko": "청취자 여러분, 안녕하세요."
+    },
+    {
+      "s": 11.88,
+      "e": 12.86,
+      "sp": "M",
+      "en": "For today's show,",
+      "ko": "오늘 방송에서는,"
+    },
+    {
+      "s": 13.48,
+      "e": 15.2,
+      "sp": "M",
+      "en": "we've invited Eric Murray,",
+      "ko": "에릭 머레이 씨를 초대했습니다,"
+    },
+    {
+      "s": 15.74,
+      "e": 18.2,
+      "sp": "M",
+      "en": "the lead actor in the upcoming movie,",
+      "ko": "곧 개봉하는 영화의 주연 배우이시죠,"
+    },
+    {
+      "s": 18.72,
+      "e": 21.04,
+      "sp": "M",
+      "en": "Into the Dark, to join us.",
+      "ko": "영화 '인투 더 다크'의 에릭 머레이 씨와 함께합니다."
+    },
+    {
+      "s": 21.92,
+      "e": 27.86,
+      "sp": "M",
+      "en": "He'll share his experiences of shooting this much-anticipated action film.",
+      "ko": "많은 기대를 모으고 있는 이 액션 영화의 촬영 경험을 들려주실 예정입니다."
+    },
+    {
+      "s": 28.8,
+      "e": 35.2,
+      "sp": "M",
+      "en": "You can also learn what it was like working with world-renowned director Adam Scott.",
+      "ko": "세계적으로 유명한 감독 애덤 스콧과 함께 작업한 소감도 들을 수 있습니다."
+    },
+    {
+      "s": 36.18,
+      "e": 38.78,
+      "sp": "M",
+      "en": "Make sure to stay tuned after the interview.",
+      "ko": "인터뷰 후에도 채널 고정해 주세요."
+    },
+    {
+      "s": 39.88,
+      "e": 45.16,
+      "sp": "M",
+      "en": "I'll be telling you how you can win a limited edition Into the Dark T-shirt.",
+      "ko": "한정판 '인투 더 다크' 티셔츠를 받을 수 있는 방법을 알려드릴게요."
+    },
+    {
+      "s": 46.16,
+      "e": 48.12,
+      "sp": "M",
+      "en": "Now, let's meet the star.",
+      "ko": "자, 이제 스타를 만나 봅시다."
+    }
+  ],
+  "glossary": {
+    "invite": "초대하다",
+    "lead": "주연의",
+    "upcoming": "곧 개봉하는, 다가오는",
+    "experience": "경험",
+    "shoot": "촬영하다",
+    "anticipated": "기대되는",
+    "film": "영화",
+    "renowned": "유명한, 저명한",
+    "director": "감독",
+    "tuned": "채널을 맞춘",
+    "limited": "한정된",
+    "edition": "판, 에디션"
+  },
+  "vocab": [
+    {
+      "w": "lead actor",
+      "ko": "주연 배우"
+    },
+    {
+      "w": "shoot a film",
+      "ko": "영화를 촬영하다"
+    },
+    {
+      "w": "much-anticipated",
+      "ko": "매우 기대되는"
+    },
+    {
+      "w": "world-renowned",
+      "ko": "세계적으로 유명한"
+    },
+    {
+      "w": "stay tuned",
+      "ko": "채널을 고정하다"
+    },
+    {
+      "w": "limited edition",
+      "ko": "한정판"
+    }
+  ],
+  "key": [
+    "eric",
+    "murray",
+    "into",
+    "dark",
+    "adam",
+    "scott",
+    "t-shirt"
+  ],
+  "notes": [
+    "초대 손님: 개봉 예정 액션 영화 'Into the Dark' 주연 배우 에릭 머레이.",
+    "이야기 주제: 촬영 경험 및 세계적 감독 애덤 스콧과의 협업 소감.",
+    "청취자 이벤트: 인터뷰 후 한정판 영화 티셔츠 증정 방법 안내 예정."
+  ]
+}

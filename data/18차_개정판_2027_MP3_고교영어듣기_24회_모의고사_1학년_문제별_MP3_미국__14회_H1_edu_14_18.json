@@ -1,0 +1,171 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_18",
+  "category": "14회",
+  "name": "H1_edu_14_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_18.mp3",
+  "title": "국수집 브레이크 타임 동안 산책",
+  "lines": [
+    {
+      "s": 1.64,
+      "e": 10.66,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.88,
+      "e": 16.5,
+      "sp": "M",
+      "en": "Nora, would you like to go to the new noodle restaurant across the street?",
+      "ko": "노라, 길 건너 새로 생긴 국수집에 갈래?"
+    },
+    {
+      "s": 17.16,
+      "e": 17.98,
+      "sp": "W",
+      "en": "Sounds good.",
+      "ko": "좋아."
+    },
+    {
+      "s": 18.74,
+      "e": 19.54,
+      "sp": "M",
+      "en": "Oh, no!",
+      "ko": "이런!"
+    },
+    {
+      "s": 20.18,
+      "e": 23.44,
+      "sp": "M",
+      "en": "It looks like they are on a break until 5 p.m.",
+      "ko": "오후 5시까지 휴식 시간인 것 같아."
+    },
+    {
+      "s": 24.0,
+      "e": 25.56,
+      "sp": "W",
+      "en": "I guess we are a little early.",
+      "ko": "우리가 조금 일찍 왔나 보네."
+    },
+    {
+      "s": 26.26,
+      "e": 28.54,
+      "sp": "M",
+      "en": "I didn't know that they had a break time.",
+      "ko": "브레이크 타임이 있는 줄 몰랐어."
+    },
+    {
+      "s": 29.12,
+      "e": 29.74,
+      "sp": "W",
+      "en": "No worries.",
+      "ko": "걱정 마."
+    },
+    {
+      "s": 30.5,
+      "e": 31.62,
+      "sp": "W",
+      "en": "We can come back tomorrow.",
+      "ko": "내일 다시 오면 되지."
+    },
+    {
+      "s": 32.38,
+      "e": 33.96,
+      "sp": "W",
+      "en": "Why don't we go somewhere else?",
+      "ko": "다른 데 갈까?"
+    },
+    {
+      "s": 34.68,
+      "e": 36.7,
+      "sp": "M",
+      "en": "I really want to try their noodles.",
+      "ko": "여기 국수를 정말 먹어 보고 싶어."
+    },
+    {
+      "s": 37.48,
+      "e": 39.58,
+      "sp": "M",
+      "en": "I'd love to wait if you don't mind.",
+      "ko": "괜찮다면 기다리고 싶은데."
+    },
+    {
+      "s": 40.14,
+      "e": 40.98,
+      "sp": "W",
+      "en": "Of course not.",
+      "ko": "물론 괜찮지."
+    },
+    {
+      "s": 41.56,
+      "e": 43.42,
+      "sp": "W",
+      "en": "I'd like to try their noodles too.",
+      "ko": "나도 여기 국수 먹어 보고 싶어."
+    },
+    {
+      "s": 44.0,
+      "e": 46.9,
+      "sp": "M",
+      "en": "Let's take a short walk in the park over there.",
+      "ko": "저기 공원에서 잠깐 산책하자."
+    },
+    {
+      "s": 47.5,
+      "e": 49.68,
+      "sp": "M",
+      "en": "When we come back, it will be open.",
+      "ko": "돌아올 때쯤이면 문이 열려 있을 거야."
+    }
+  ],
+  "glossary": {
+    "noodle": "국수",
+    "restaurant": "식당",
+    "across": "건너편에",
+    "break": "휴식",
+    "early": "이른",
+    "worries": "걱정",
+    "somewhere": "어딘가",
+    "mind": "꺼리다",
+    "park": "공원",
+    "tomorrow": "내일"
+  },
+  "vocab": [
+    {
+      "w": "across the street",
+      "ko": "길 건너에"
+    },
+    {
+      "w": "on a break",
+      "ko": "휴식 중인"
+    },
+    {
+      "w": "no worries",
+      "ko": "걱정 마"
+    },
+    {
+      "w": "if you don't mind",
+      "ko": "괜찮으시다면"
+    },
+    {
+      "w": "take a short walk",
+      "ko": "잠깐 산책하다"
+    },
+    {
+      "w": "break time",
+      "ko": "휴식 시간"
+    }
+  ],
+  "key": [
+    "noodle",
+    "restaurant",
+    "break",
+    "wait",
+    "park",
+    "open"
+  ],
+  "notes": [
+    "상황: 새로 생긴 국수집이 오후 5시까지 브레이크 타임",
+    "결론: 다른 식당 대신 저쪽 공원에서 산책하며 오픈 시간까지 대기"
+  ]
+}

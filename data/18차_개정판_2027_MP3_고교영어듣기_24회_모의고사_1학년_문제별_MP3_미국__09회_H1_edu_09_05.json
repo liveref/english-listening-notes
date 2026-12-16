@@ -1,0 +1,191 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_05",
+  "category": "09회",
+  "name": "H1_edu_09_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_05.mp3",
+  "title": "반려견 안부 확인 전화",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 1.51,
+      "sp": "W",
+      "en": "Hi,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 20.56,
+      "e": 25.16,
+      "sp": "W",
+      "en": "I left my dog there for the weekend and I'm calling to check up on him.",
+      "ko": "주말 동안 거기에 강아지를 맡겼는데, 잘 지내는지 확인하려고 전화했어요."
+    },
+    {
+      "s": 25.72,
+      "e": 26.3,
+      "sp": "M",
+      "en": "Of course,",
+      "ko": "네, 물론이죠,"
+    },
+    {
+      "s": 26.98,
+      "e": 30.5,
+      "sp": "M",
+      "en": "could you tell me your dog's name and your name, please?",
+      "ko": "강아지 이름과 보호자님 성함을 알려주시겠어요?"
+    },
+    {
+      "s": 31.08,
+      "e": 34.0,
+      "sp": "W",
+      "en": "His name is Buddy and I'm Emily.",
+      "ko": "강아지 이름은 버디이고 저는 에밀리입니다."
+    },
+    {
+      "s": 34.0,
+      "e": 35.1,
+      "sp": "M",
+      "en": "Thank",
+      "ko": "감사"
+    },
+    {
+      "s": 37.82,
+      "e": 38.16,
+      "sp": "M",
+      "en": "you.",
+      "ko": "합니다."
+    },
+    {
+      "s": 38.88,
+      "e": 40.86,
+      "sp": "M",
+      "en": "Buddy is doing very well.",
+      "ko": "버디는 아주 잘 지내고 있어요."
+    },
+    {
+      "s": 41.44,
+      "e": 45.1,
+      "sp": "M",
+      "en": "He's eating all his meals and has made some new friends.",
+      "ko": "밥도 다 잘 먹고 새 친구들도 좀 사귀었어요."
+    },
+    {
+      "s": 45.88,
+      "e": 46.92,
+      "sp": "W",
+      "en": "That's a relief.",
+      "ko": "다행이네요."
+    },
+    {
+      "s": 47.84,
+      "e": 51.82,
+      "sp": "W",
+      "en": "Buddy is usually shy around new dogs, so I was worried.",
+      "ko": "버디가 평소 낯선 강아지들 앞에서 수줍음을 많이 타서 걱정했거든요."
+    },
+    {
+      "s": 52.32,
+      "e": 53.1,
+      "sp": "M",
+      "en": "Don't worry.",
+      "ko": "걱정하지 마세요."
+    },
+    {
+      "s": 53.88,
+      "e": 55.98,
+      "sp": "M",
+      "en": "He's getting along great with everyone.",
+      "ko": "모두와 아주 잘 어울리고 있어요."
+    },
+    {
+      "s": 56.74,
+      "e": 58.98,
+      "sp": "M",
+      "en": "Is there anything else you'd like to know?",
+      "ko": "더 궁금하신 점이 있으신가요?"
+    },
+    {
+      "s": 59.6,
+      "e": 60.2,
+      "sp": "W",
+      "en": "No,",
+      "ko": "아니요,"
+    },
+    {
+      "s": 60.68,
+      "e": 61.58,
+      "sp": "W",
+      "en": "I think that's all.",
+      "ko": "그거면 충분한 것 같아요."
+    },
+    {
+      "s": 62.08,
+      "e": 62.54,
+      "sp": "M",
+      "en": "Alright,",
+      "ko": "알겠습니다,"
+    },
+    {
+      "s": 63.2,
+      "e": 65.68,
+      "sp": "M",
+      "en": "we'll see you tomorrow when you pick him up.",
+      "ko": "내일 강아지 데리러 오실 때 뵙겠습니다."
+    }
+  ],
+  "glossary": {
+    "left": "맡겼다, 남겼다",
+    "dog": "강아지",
+    "weekend": "주말",
+    "calling": "전화하는",
+    "check": "확인하다",
+    "name": "이름",
+    "meals": "식사",
+    "friends": "친구들",
+    "relief": "안도",
+    "usually": "보통",
+    "shy": "수줍은",
+    "worried": "걱정하는",
+    "everyone": "모두",
+    "else": "다른",
+    "tomorrow": "내일"
+  },
+  "vocab": [
+    {
+      "w": "check up on",
+      "ko": "~의 안부를 확인하다"
+    },
+    {
+      "w": "do well",
+      "ko": "잘 지내다"
+    },
+    {
+      "w": "relief",
+      "ko": "안도, 다행"
+    },
+    {
+      "w": "shy",
+      "ko": "수줍은, 낯을 가리는"
+    },
+    {
+      "w": "get along with",
+      "ko": "~와 잘 지내다"
+    },
+    {
+      "w": "pick up",
+      "ko": "~을 데리러 가다"
+    }
+  ],
+  "key": [
+    "buddy",
+    "emily",
+    "weekend",
+    "meals",
+    "shy",
+    "pick"
+  ],
+  "notes": [
+    "주인 에밀리가 주말 동안 맡긴 반려견 버디의 안부를 확인하려고 전화함.",
+    "버디는 식사를 잘하고 새 친구들과도 잘 어울리고 있음.",
+    "에밀리는 내일 버디를 데리러 방문할 예정임."
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_10",
+  "category": "07회",
+  "name": "H1_edu_07_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_10.mp3",
+  "title": "빈티지 선풍기 구매",
+  "lines": [
+    {
+      "s": 5.3,
+      "e": 6.12,
+      "sp": "M",
+      "en": "Yes,",
+      "ko": "네,"
+    },
+    {
+      "s": 13.26,
+      "e": 16.72,
+      "sp": "M",
+      "en": "I want to buy a vintage air-circulator fan.",
+      "ko": "빈티지풍 공기 순환 선풍기를 사고 싶어요."
+    },
+    {
+      "s": 17.18,
+      "e": 17.9,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "네,"
+    },
+    {
+      "s": 18.36,
+      "e": 19.98,
+      "sp": "W",
+      "en": "when it comes to vintage,",
+      "ko": "빈티지 스타일이라면,"
+    },
+    {
+      "s": 20.74,
+      "e": 22.5,
+      "sp": "W",
+      "en": "these two brands are popular,",
+      "ko": "이 두 브랜드가 인기가 많아요,"
+    },
+    {
+      "s": 23.36,
+      "e": 24.66,
+      "sp": "W",
+      "en": "Stanley and Tornado.",
+      "ko": "스탠리와 토네이도예요."
+    },
+    {
+      "s": 25.74,
+      "e": 26.82,
+      "sp": "M",
+      "en": "I prefer Tornado.",
+      "ko": "저는 토네이도가 더 좋아요."
+    },
+    {
+      "s": 26.82,
+      "e": 30.0,
+      "sp": "M",
+      "en": "I looked the brands up on the internet,",
+      "ko": "인터넷으로 브랜드들을 찾아봤는데,"
+    },
+    {
+      "s": 30.64,
+      "e": 32.84,
+      "sp": "M",
+      "en": "and the Tornado was more stylish.",
+      "ko": "토네이도가 더 세련됐더라고요."
+    },
+    {
+      "s": 33.62,
+      "e": 34.42,
+      "sp": "W",
+      "en": "Fair enough.",
+      "ko": "그렇군요."
+    },
+    {
+      "s": 35.1,
+      "e": 37.72,
+      "sp": "W",
+      "en": "Is there a price limit you have in mind?",
+      "ko": "생각해 두신 가격 한도가 있으신가요?"
+    },
+    {
+      "s": 38.5,
+      "e": 40.94,
+      "sp": "M",
+      "en": "I can spend up to $45.",
+      "ko": "최대 45달러까지 쓸 수 있어요."
+    },
+    {
+      "s": 41.78,
+      "e": 45.06,
+      "sp": "W",
+      "en": "Then you have two colors to choose from.",
+      "ko": "그럼 두 가지 색상 중에서 고르실 수 있어요."
+    },
+    {
+      "s": 45.98,
+      "e": 46.96,
+      "sp": "W",
+      "en": "Which do you prefer?",
+      "ko": "어느 색이 더 좋으세요?"
+    },
+    {
+      "s": 48.44,
+      "e": 52.14,
+      "sp": "M",
+      "en": "Green seems to have more of a vintage vibe.",
+      "ko": "초록색이 빈티지한 느낌이 더 나는 것 같아요."
+    },
+    {
+      "s": 52.82,
+      "e": 53.48,
+      "sp": "M",
+      "en": "I'll take it.",
+      "ko": "그걸로 할게요."
+    }
+  ],
+  "glossary": {
+    "vintage": "빈티지의",
+    "circulator": "순환기",
+    "fan": "선풍기",
+    "brands": "브랜드들",
+    "popular": "인기 있는",
+    "prefer": "선호하다",
+    "internet": "인터넷",
+    "stylish": "세련된",
+    "fair": "타당한/알맞은",
+    "price": "가격",
+    "limit": "한도",
+    "mind": "마음",
+    "spend": "쓰다",
+    "colors": "색상들",
+    "choose": "선택하다",
+    "green": "초록색",
+    "vibe": "분위기/느낌"
+  },
+  "vocab": [
+    {
+      "w": "air-circulator fan",
+      "ko": "공기 순환 선풍기"
+    },
+    {
+      "w": "when it comes to",
+      "ko": "~에 관해서라면"
+    },
+    {
+      "w": "look up",
+      "ko": "찾아보다"
+    },
+    {
+      "w": "stylish",
+      "ko": "세련된"
+    },
+    {
+      "w": "fair enough",
+      "ko": "충분히 이해돼요, 알겠어요"
+    },
+    {
+      "w": "up to",
+      "ko": "최대 ~까지"
+    },
+    {
+      "w": "vibe",
+      "ko": "분위기, 느낌"
+    }
+  ],
+  "key": [
+    "vintage",
+    "tornado",
+    "stylish",
+    "price",
+    "limit",
+    "green",
+    "vibe"
+  ],
+  "notes": [
+    "품목: 빈티지 공기 순환 선풍기",
+    "브랜드: Stanley vs Tornado → Tornado 선택",
+    "예산: 최대 $45, 색상: 초록색 선택"
+  ]
+}

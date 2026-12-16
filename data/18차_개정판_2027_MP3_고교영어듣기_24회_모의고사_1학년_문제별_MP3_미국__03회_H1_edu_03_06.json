@@ -1,0 +1,165 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_06",
+  "category": "03회",
+  "name": "H1_edu_03_06.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_06.mp3",
+  "title": "학교 주변 가로등 부족",
+  "lines": [
+    {
+      "s": 9.75,
+      "e": 11.71,
+      "sp": "W",
+      "en": "It's starting to get dark.",
+      "ko": "날이 어두워지기 시작하네."
+    },
+    {
+      "s": 12.41,
+      "e": 13.31,
+      "sp": "W",
+      "en": "I'm going home.",
+      "ko": "나 집에 갈래."
+    },
+    {
+      "s": 14.15,
+      "e": 15.05,
+      "sp": "M",
+      "en": "What's the hurry?",
+      "ko": "뭘 그리 서둘러?"
+    },
+    {
+      "s": 15.69,
+      "e": 19.01,
+      "sp": "M",
+      "en": "The school library doesn't close for another hour.",
+      "ko": "학교 도서관 문 닫으려면 아직 한 시간이나 남았어."
+    },
+    {
+      "s": 19.73,
+      "e": 22.41,
+      "sp": "W",
+      "en": "The alley behind the school is quite dark.",
+      "ko": "학교 뒤 골목이 꽤 어두워."
+    },
+    {
+      "s": 23.07,
+      "e": 26.05,
+      "sp": "W",
+      "en": "I don't want to walk there after the sun sets.",
+      "ko": "해가 진 뒤에 거기 걷고 싶지 않아."
+    },
+    {
+      "s": 26.89,
+      "e": 29.41,
+      "sp": "M",
+      "en": "Oh, that's why you are hurrying.",
+      "ko": "아, 그래서 서두르는구나."
+    },
+    {
+      "s": 30.08,
+      "e": 33.11,
+      "sp": "W",
+      "en": "I think there should be more lights around the school.",
+      "ko": "학교 주변에 조명이 더 많아야 할 것 같아."
+    },
+    {
+      "s": 33.93,
+      "e": 35.91,
+      "sp": "W",
+      "en": "It gets dark early in the winter.",
+      "ko": "겨울에는 해가 일찍 지잖아."
+    },
+    {
+      "s": 36.69,
+      "e": 38.27,
+      "sp": "M",
+      "en": "Aren't there any street lights?",
+      "ko": "가로등이 하나도 없어?"
+    },
+    {
+      "s": 38.89,
+      "e": 41.19,
+      "sp": "W",
+      "en": "Yes, but there aren't enough.",
+      "ko": "있긴 한데 충분하지 않아."
+    },
+    {
+      "s": 41.93,
+      "e": 43.17,
+      "sp": "W",
+      "en": "It's a matter of safety.",
+      "ko": "이건 안전의 문제야."
+    },
+    {
+      "s": 44.19,
+      "e": 44.65,
+      "sp": "M",
+      "en": "You're right.",
+      "ko": "네 말이 맞아."
+    },
+    {
+      "s": 45.65,
+      "e": 47.31,
+      "sp": "M",
+      "en": "People should care more about this.",
+      "ko": "사람들이 이 문제에 더 신경 써야 해."
+    }
+  ],
+  "glossary": {
+    "starting": "시작하는",
+    "dark": "어두운",
+    "hurry": "서두름",
+    "library": "도서관",
+    "close": "문을 닫다",
+    "alley": "골목",
+    "behind": "~ 뒤에",
+    "quite": "꽤",
+    "sets": "(해가) 지다",
+    "lights": "조명, 등",
+    "around": "~ 주변에",
+    "winter": "겨울",
+    "street": "거리",
+    "enough": "충분한",
+    "matter": "문제",
+    "safety": "안전",
+    "care": "신경 쓰다"
+  },
+  "vocab": [
+    {
+      "w": "what's the hurry?",
+      "ko": "왜 그렇게 서두르니?"
+    },
+    {
+      "w": "alley",
+      "ko": "골목"
+    },
+    {
+      "w": "street light",
+      "ko": "가로등"
+    },
+    {
+      "w": "a matter of safety",
+      "ko": "안전의 문제"
+    },
+    {
+      "w": "care about",
+      "ko": "~에 신경 쓰다"
+    },
+    {
+      "w": "sun sets",
+      "ko": "해가 지다"
+    }
+  ],
+  "key": [
+    "dark",
+    "alley",
+    "lights",
+    "winter",
+    "enough",
+    "safety"
+  ],
+  "notes": [
+    "여자가 서두르는 이유: 해가 진 뒤 어두운 학교 뒤 골목을 걷고 싶지 않아서",
+    "도서관 마감 시간: 아직 1시간 남음",
+    "핵심 의견: 겨울에는 일찍 어두워지므로 안전을 위해 학교 주변 가로등을 더 설치해야 함"
+  ]
+}

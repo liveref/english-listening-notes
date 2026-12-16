@@ -1,0 +1,152 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_12",
+  "category": "15회",
+  "name": "H1_edu_15_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_12.mp3",
+  "title": "3대3 농구 대회 안내",
+  "lines": [
+    {
+      "s": 9.06,
+      "e": 9.78,
+      "sp": "M",
+      "en": "Hello,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 12.14,
+      "e": 12.3,
+      "sp": "M",
+      "en": "everybody.",
+      "ko": "여러분."
+    },
+    {
+      "s": 13.7,
+      "e": 14.54,
+      "sp": "M",
+      "en": "This is Tim Grant,",
+      "ko": "저는 팀 그랜트,"
+    },
+    {
+      "s": 15.06,
+      "e": 16.1,
+      "sp": "M",
+      "en": "your PE teacher.",
+      "ko": "체육 교사입니다."
+    },
+    {
+      "s": 16.96,
+      "e": 21.6,
+      "sp": "M",
+      "en": "I want to tell you about our annual three-on-three basketball tournament.",
+      "ko": "연례 3대3 농구 대회에 대해 알려드리고자 합니다."
+    },
+    {
+      "s": 22.64,
+      "e": 34.14,
+      "sp": "M",
+      "en": "This year's tournament will take place in our school registration costs five dollars per team.",
+      "ko": "올해 대회는 우리 학교에서 열리며, 참가비는 팀당 5달러입니다."
+    },
+    {
+      "s": 35.1,
+      "e": 37.98,
+      "sp": "M",
+      "en": "All students and teachers are welcome to participate.",
+      "ko": "모든 학생과 교사가 참여할 수 있습니다."
+    },
+    {
+      "s": 39.22,
+      "e": 43.96,
+      "sp": "M",
+      "en": "A cash prize of one hundred dollars will be awarded to the winning team.",
+      "ko": "우승 팀에게는 상금 100달러가 수여됩니다."
+    },
+    {
+      "s": 44.7,
+      "e": 48.82,
+      "sp": "M",
+      "en": "Posters with more information are displayed in the hallways.",
+      "ko": "자세한 정보가 담긴 포스터가 복도에 게시되어 있습니다."
+    },
+    {
+      "s": 49.88,
+      "e": 51.68,
+      "sp": "M",
+      "en": "If you have any additional questions,",
+      "ko": "추가 질문이 있으시면,"
+    },
+    {
+      "s": 52.46,
+      "e": 55.4,
+      "sp": "M",
+      "en": "feel free to come to my office at any time.",
+      "ko": "언제든지 제 사무실로 편하게 찾아오세요."
+    },
+    {
+      "s": 56.26,
+      "e": 57.82,
+      "sp": "M",
+      "en": "I hope many of you will participate.",
+      "ko": "많은 분들의 참여를 바랍니다."
+    }
+  ],
+  "glossary": {
+    "annual": "연례의, 매년의",
+    "tournament": "대회, 토너먼트",
+    "take place": "열리다, 개최되다",
+    "registration": "등록, 참가",
+    "cost": "비용이 들다",
+    "participate": "참가하다",
+    "cash prize": "현금 상금",
+    "award": "수여하다",
+    "winning": "우승한",
+    "poster": "포스터",
+    "display": "게시하다, 전시하다",
+    "hallway": "복도",
+    "additional": "추가적인",
+    "office": "사무실"
+  },
+  "vocab": [
+    {
+      "w": "annual",
+      "ko": "매년의, 연례의"
+    },
+    {
+      "w": "take place",
+      "ko": "개최되다"
+    },
+    {
+      "w": "registration",
+      "ko": "등록, 신청"
+    },
+    {
+      "w": "cash prize",
+      "ko": "상금"
+    },
+    {
+      "w": "be awarded to",
+      "ko": "~에게 수여되다"
+    },
+    {
+      "w": "display",
+      "ko": "게시하다, 진열하다"
+    },
+    {
+      "w": "feel free to",
+      "ko": "편하게 ~하다"
+    }
+  ],
+  "key": [
+    "basketball",
+    "tournament",
+    "registration",
+    "prize",
+    "posters",
+    "hallways"
+  ],
+  "notes": [
+    "행사: 연례 3대3 농구 대회 (학교 개최, 학생·교사 모두 참가 가능).",
+    "참가비: 팀당 $5 / 우승 상금: $100.",
+    "세부 정보: 복도에 게시된 포스터 확인 또는 체육 교사 사무실 문의."
+  ]
+}

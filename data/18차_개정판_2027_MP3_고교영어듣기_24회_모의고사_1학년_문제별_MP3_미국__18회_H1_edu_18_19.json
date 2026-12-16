@@ -1,0 +1,183 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_19",
+  "category": "18회",
+  "name": "H1_edu_18_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_19.mp3",
+  "title": "우주 탐사 특별 강연 안내",
+  "lines": [
+    {
+      "s": 3.26,
+      "e": 4.98,
+      "sp": "M",
+      "en": "Hi, Ava.",
+      "ko": "안녕, 에이바."
+    },
+    {
+      "s": 12.84,
+      "e": 13.64,
+      "sp": "M",
+      "en": "What are you doing?",
+      "ko": "뭐 하고 있어?"
+    },
+    {
+      "s": 14.24,
+      "e": 17.42,
+      "sp": "W",
+      "en": "I'm looking for something on the school website.",
+      "ko": "학교 웹사이트에서 뭐 좀 찾아보고 있어."
+    },
+    {
+      "s": 18.46,
+      "e": 21.98,
+      "sp": "M",
+      "en": "Are you checking for information on the video contest?",
+      "ko": "영상 공모전 정보 확인하는 거야?"
+    },
+    {
+      "s": 22.7,
+      "e": 23.14,
+      "sp": "W",
+      "en": "No.",
+      "ko": "아니."
+    },
+    {
+      "s": 23.78,
+      "e": 28.64,
+      "sp": "W",
+      "en": "I heard there's a special lecture on space exploration next week.",
+      "ko": "다음 주에 우주 탐사 특별 강연이 있다고 들었거든."
+    },
+    {
+      "s": 28.64,
+      "e": 30.0,
+      "sp": "M",
+      "en": "Oh, yes.",
+      "ko": "아, 맞아."
+    },
+    {
+      "s": 30.78,
+      "e": 34.54,
+      "sp": "M",
+      "en": "A scientist from a research institute is giving it.",
+      "ko": "연구소의 과학자 한 분이 강연하신대."
+    },
+    {
+      "s": 35.2,
+      "e": 37.34,
+      "sp": "W",
+      "en": "So, you've heard about it.",
+      "ko": "너도 그 얘기 들었구나."
+    },
+    {
+      "s": 37.82,
+      "e": 40.78,
+      "sp": "W",
+      "en": "It sounds really exciting, don't you think?",
+      "ko": "정말 흥미진진할 것 같지 않아?"
+    },
+    {
+      "s": 41.42,
+      "e": 42.88,
+      "sp": "M",
+      "en": "I know you like science,",
+      "ko": "네가 과학 좋아하는 거 아니까,"
+    },
+    {
+      "s": 43.54,
+      "e": 45.4,
+      "sp": "M",
+      "en": "so I thought you'd enjoy it.",
+      "ko": "네가 좋아할 거라고 생각했어."
+    },
+    {
+      "s": 45.88,
+      "e": 46.38,
+      "sp": "W",
+      "en": "Definitely.",
+      "ko": "당연하지."
+    },
+    {
+      "s": 47.18,
+      "e": 48.16,
+      "sp": "W",
+      "en": "I'd love to attend.",
+      "ko": "꼭 참석하고 싶어."
+    },
+    {
+      "s": 49.18,
+      "e": 50.82,
+      "sp": "M",
+      "en": "Then don't wait too long.",
+      "ko": "그럼 너무 미루지 마."
+    },
+    {
+      "s": 51.7,
+      "e": 53.52,
+      "sp": "M",
+      "en": "The number of seats is limited,",
+      "ko": "좌석 수가 제한되어 있어서,"
+    },
+    {
+      "s": 54.04,
+      "e": 56.24,
+      "sp": "M",
+      "en": "and you need to register in advance.",
+      "ko": "사전에 등록해야 해."
+    }
+  ],
+  "glossary": {
+    "website": "웹사이트",
+    "information": "정보",
+    "contest": "대회, 공모전",
+    "lecture": "강연, 강의",
+    "space": "우주",
+    "exploration": "탐사",
+    "scientist": "과학자",
+    "research": "연구",
+    "institute": "연구소",
+    "definitely": "확실히, 물론",
+    "attend": "참석하다",
+    "seats": "좌석들",
+    "limited": "제한된",
+    "register": "등록하다",
+    "advance": "미리, 사전에"
+  },
+  "vocab": [
+    {
+      "w": "special lecture",
+      "ko": "특별 강연"
+    },
+    {
+      "w": "space exploration",
+      "ko": "우주 탐사"
+    },
+    {
+      "w": "research institute",
+      "ko": "연구소"
+    },
+    {
+      "w": "attend",
+      "ko": "참석하다"
+    },
+    {
+      "w": "limited",
+      "ko": "제한된"
+    },
+    {
+      "w": "in advance",
+      "ko": "사전에, 미리"
+    }
+  ],
+  "key": [
+    "lecture",
+    "space",
+    "exploration",
+    "scientist",
+    "limited",
+    "register"
+  ],
+  "notes": [
+    "다음 주 연구소 과학자가 진행하는 우주 탐사 특별 강연이 열린다.",
+    "좌석 수가 제한되어 있으므로 미리 사전 등록(register in advance)해야 한다."
+  ]
+}

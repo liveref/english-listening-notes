@@ -1,0 +1,174 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_19",
+  "category": "12회",
+  "name": "H1_edu_12_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_19.mp3",
+  "title": "생일파티 미초대로 속상한 친구",
+  "lines": [
+    {
+      "s": 11.32,
+      "e": 14.08,
+      "sp": "M",
+      "en": "You look pretty upset, Beth.",
+      "ko": "꽤 속상해 보이네, 베스."
+    },
+    {
+      "s": 14.7,
+      "e": 15.78,
+      "sp": "M",
+      "en": "Is something the matter?",
+      "ko": "무슨 일 있어?"
+    },
+    {
+      "s": 16.5,
+      "e": 18.02,
+      "sp": "W",
+      "en": "It's nothing serious, Joe.",
+      "ko": "별일 아니야, 조."
+    },
+    {
+      "s": 18.66,
+      "e": 19.76,
+      "sp": "W",
+      "en": "Thanks for asking, though.",
+      "ko": "그래도 물어봐 줘서 고마워."
+    },
+    {
+      "s": 20.3,
+      "e": 22.38,
+      "sp": "M",
+      "en": "Come on, your face says otherwise.",
+      "ko": "에이, 네 표정은 안 그래 보여."
+    },
+    {
+      "s": 23.34,
+      "e": 25.64,
+      "sp": "M",
+      "en": "Talking about it will ease your mind.",
+      "ko": "얘기하면 마음이 좀 편해질 거야."
+    },
+    {
+      "s": 26.3,
+      "e": 27.48,
+      "sp": "M",
+      "en": "Go on, tell me.",
+      "ko": "자, 말해 봐."
+    },
+    {
+      "s": 27.48,
+      "e": 33.32,
+      "sp": "W",
+      "en": "It's just that someone who I thought was a close friend turned her back on me.",
+      "ko": "그냥 친한 친구라고 생각했던 애가 나를 외면해서 그래."
+    },
+    {
+      "s": 33.88,
+      "e": 35.9,
+      "sp": "M",
+      "en": "What do you mean by that?",
+      "ko": "그게 무슨 말이야?"
+    },
+    {
+      "s": 36.42,
+      "e": 38.98,
+      "sp": "M",
+      "en": "Did she hurt your feelings in some way?",
+      "ko": "걔가 어떤 식으로든 네 감정을 상하게 했어?"
+    },
+    {
+      "s": 39.46,
+      "e": 45.44,
+      "sp": "W",
+      "en": "I found out through a mutual friend that she had her birthday party without inviting me.",
+      "ko": "공통으로 아는 친구를 통해 걔가 나를 안 부르고 생일파티를 했다는 걸 알았어."
+    },
+    {
+      "s": 45.94,
+      "e": 49.72,
+      "sp": "M",
+      "en": "Maybe she tried to call you but couldn't reach you.",
+      "ko": "어쩌면 전화하려 했는데 연결이 안 됐을 수도 있잖아."
+    },
+    {
+      "s": 50.12,
+      "e": 53.82,
+      "sp": "W",
+      "en": "I'm pretty sure she texted everyone but me.",
+      "ko": "나 빼고 모두에게 문자 보낸 게 거의 확실해."
+    },
+    {
+      "s": 54.48,
+      "e": 56.82,
+      "sp": "W",
+      "en": "This was done on purpose for sure.",
+      "ko": "이건 분명 일부러 그런 거야."
+    },
+    {
+      "s": 56.82,
+      "e": 59.34,
+      "sp": "M",
+      "en": "Are you absolutely certain?",
+      "ko": "정말 확실해?"
+    },
+    {
+      "s": 60.04,
+      "e": 61.84,
+      "sp": "M",
+      "en": "Have you talked to her about this?",
+      "ko": "걔한테 이거에 대해 얘기해 봤어?"
+    }
+  ],
+  "glossary": {
+    "upset": "속상한/화난",
+    "serious": "심각한",
+    "otherwise": "그와 다르게",
+    "ease": "덜어주다/편하게 하다",
+    "close": "가까운",
+    "mutual": "서로의/공통의",
+    "birthday": "생일",
+    "invite": "초대하다",
+    "reach": "연락이 닿다",
+    "text": "문자를 보내다",
+    "purpose": "고의/목적",
+    "certain": "확실한"
+  },
+  "vocab": [
+    {
+      "w": "ease one's mind",
+      "ko": "마음을 편하게 하다"
+    },
+    {
+      "w": "turn one's back on",
+      "ko": "~을 외면하다/등지다"
+    },
+    {
+      "w": "mutual friend",
+      "ko": "공통의 친구"
+    },
+    {
+      "w": "hurt one's feelings",
+      "ko": "감정을 상하게 하다"
+    },
+    {
+      "w": "on purpose",
+      "ko": "일부러/고의로"
+    },
+    {
+      "w": "couldn't reach",
+      "ko": "연락이 닿지 않았다"
+    }
+  ],
+  "key": [
+    "upset",
+    "mutual",
+    "birthday",
+    "inviting",
+    "purpose",
+    "talked"
+  ],
+  "notes": [
+    "원인: 친한 친구가 베스만 빼고 생일파티를 열었음을 알게 됨",
+    "베스 생각: 일부러(on purpose) 자신에게만 연락하지 않았다고 확신",
+    "조의 질문: 아직 해당 친구와 직접 대화해 보지 않은 상태"
+  ]
+}

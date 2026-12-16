@@ -1,0 +1,160 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_19",
+  "category": "22회",
+  "name": "H1_edu_22_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_19.mp3",
+  "title": "해변에서 함께 사진 찍기",
+  "lines": [
+    {
+      "s": 10.76,
+      "e": 11.74,
+      "sp": "W",
+      "en": "Hey, Samuel,",
+      "ko": "얘, 새뮤얼,"
+    },
+    {
+      "s": 12.26,
+      "e": 16.16,
+      "sp": "W",
+      "en": "I think this is a great spot to take a photo of the seashore.",
+      "ko": "여기 해변 사진 찍기에 정말 좋은 자리 같아."
+    },
+    {
+      "s": 16.52,
+      "e": 16.98,
+      "sp": "M",
+      "en": "Agreed.",
+      "ko": "동의해."
+    },
+    {
+      "s": 17.78,
+      "e": 18.74,
+      "sp": "M",
+      "en": "The view is breathtaking.",
+      "ko": "경치가 숨 막히게 아름다워."
+    },
+    {
+      "s": 19.94,
+      "e": 22.58,
+      "sp": "W",
+      "en": "I'm glad we chose this place to spend our vacation.",
+      "ko": "휴가 보내려고 이곳을 고르길 정말 잘했다."
+    },
+    {
+      "s": 23.42,
+      "e": 24.9,
+      "sp": "W",
+      "en": "It's a really nice place.",
+      "ko": "정말 멋진 곳이네."
+    },
+    {
+      "s": 25.6,
+      "e": 27.18,
+      "sp": "M",
+      "en": "I cannot agree with you more.",
+      "ko": "전적으로 동의해."
+    },
+    {
+      "s": 27.96,
+      "e": 28.86,
+      "sp": "W",
+      "en": "Go strike a pose.",
+      "ko": "가서 포즈 좀 취해 봐."
+    },
+    {
+      "s": 29.46,
+      "e": 30.74,
+      "sp": "W",
+      "en": "I'll take your photo.",
+      "ko": "사진 찍어 줄게."
+    },
+    {
+      "s": 31.2,
+      "e": 31.74,
+      "sp": "M",
+      "en": "Wait.",
+      "ko": "잠깐."
+    },
+    {
+      "s": 32.38,
+      "e": 34.24,
+      "sp": "M",
+      "en": "I want both of us to be in the photo.",
+      "ko": "우리 둘 다 사진에 나왔으면 좋겠어."
+    },
+    {
+      "s": 35.04,
+      "e": 38.14,
+      "sp": "W",
+      "en": "Then let's ask someone to take a photo of us.",
+      "ko": "그럼 누구한테 우리 사진 찍어 달라고 하자."
+    },
+    {
+      "s": 38.62,
+      "e": 39.02,
+      "sp": "M",
+      "en": "Hmm.",
+      "ko": "음."
+    },
+    {
+      "s": 39.68,
+      "e": 41.04,
+      "sp": "M",
+      "en": "I don't see anybody nearby.",
+      "ko": "근처에 아무도 안 보이네."
+    },
+    {
+      "s": 42.0,
+      "e": 44.26,
+      "sp": "M",
+      "en": "Why don't we use your selfie stick, then?",
+      "ko": "그럼 네 셀카봉 쓰는 게 어때?"
+    }
+  ],
+  "glossary": {
+    "spot": "장소, 자리",
+    "seashore": "해변",
+    "breathtaking": "숨 막힐 듯한",
+    "vacation": "휴가",
+    "pose": "포즈, 자세",
+    "nearby": "근처에",
+    "selfie": "셀카"
+  },
+  "vocab": [
+    {
+      "w": "seashore",
+      "ko": "해변, 바닷가"
+    },
+    {
+      "w": "breathtaking",
+      "ko": "숨이 멎을 듯 아름다운"
+    },
+    {
+      "w": "cannot agree more",
+      "ko": "전적으로 동의하다"
+    },
+    {
+      "w": "strike a pose",
+      "ko": "포즈를 취하다"
+    },
+    {
+      "w": "nearby",
+      "ko": "근처에"
+    },
+    {
+      "w": "selfie stick",
+      "ko": "셀카봉"
+    }
+  ],
+  "key": [
+    "seashore",
+    "breathtaking",
+    "vacation",
+    "both of us",
+    "selfie stick"
+  ],
+  "notes": [
+    "두 사람은 경치가 아름다운 해변에서 휴가를 보내고 있다.",
+    "둘 다 사진에 나오고 싶은데 근처에 사람이 없어 여자의 셀카봉을 쓰자고 제안한다."
+  ]
+}

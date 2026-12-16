@@ -1,0 +1,176 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_09",
+  "category": "08회",
+  "name": "H1_edu_08_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_09.mp3",
+  "title": "등산 준비물 챙기기",
+  "lines": [
+    {
+      "s": 12.84,
+      "e": 14.6,
+      "sp": "W",
+      "en": "It's right here.",
+      "ko": "여기 바로 있어."
+    },
+    {
+      "s": 15.32,
+      "e": 18.96,
+      "sp": "W",
+      "en": "Hey, do we need to pack this flashlight for the hike?",
+      "ko": "여보, 등산 갈 때 이 손전등 챙겨야 할까?"
+    },
+    {
+      "s": 19.48,
+      "e": 22.18,
+      "sp": "M",
+      "en": "Yes, but the last time I checked,",
+      "ko": "응, 그런데 마지막으로 확인했을 때,"
+    },
+    {
+      "s": 22.86,
+      "e": 23.86,
+      "sp": "M",
+      "en": "the light was dim.",
+      "ko": "불빛이 흐렸어."
+    },
+    {
+      "s": 24.66,
+      "e": 25.98,
+      "sp": "M",
+      "en": "We need new batteries.",
+      "ko": "새 건전지가 필요해."
+    },
+    {
+      "s": 26.92,
+      "e": 27.76,
+      "sp": "W",
+      "en": "I'll bring some.",
+      "ko": "내가 몇 개 챙길게."
+    },
+    {
+      "s": 28.7,
+      "e": 30.26,
+      "sp": "W",
+      "en": "How about the car servicing?",
+      "ko": "자동차 점검은 어때?"
+    },
+    {
+      "s": 31.12,
+      "e": 31.74,
+      "sp": "M",
+      "en": "It's done.",
+      "ko": "다 끝났어."
+    },
+    {
+      "s": 32.5,
+      "e": 35.04,
+      "sp": "M",
+      "en": "I'm going to pack our kids' boots now.",
+      "ko": "지금 아이들 등산화 챙기려고."
+    },
+    {
+      "s": 35.58,
+      "e": 36.08,
+      "sp": "W",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 36.86,
+      "e": 41.68,
+      "sp": "W",
+      "en": "And while you're at it, could you also prepare some snacks for the kids?",
+      "ko": "하는 김에 아이들 간식도 좀 준비해 줄래?"
+    },
+    {
+      "s": 42.42,
+      "e": 44.56,
+      "sp": "W",
+      "en": "They're going to get hungry during the hike.",
+      "ko": "등산하는 동안 배고파할 거잖아."
+    },
+    {
+      "s": 45.04,
+      "e": 45.38,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "알았어."
+    },
+    {
+      "s": 46.0,
+      "e": 48.4,
+      "sp": "M",
+      "en": "I'll pack some fruit and energy bars.",
+      "ko": "과일이랑 에너지 바 좀 챙길게."
+    },
+    {
+      "s": 49.18,
+      "e": 49.46,
+      "sp": "W",
+      "en": "Perfect.",
+      "ko": "완벽해."
+    },
+    {
+      "s": 50.06,
+      "e": 50.56,
+      "sp": "W",
+      "en": "Thanks, honey.",
+      "ko": "고마워, 여보."
+    }
+  ],
+  "glossary": {
+    "pack": "챙기다",
+    "flashlight": "손전등",
+    "hike": "등산/하이킹",
+    "checked": "확인했다",
+    "dim": "흐릿한/어두운",
+    "batteries": "건전지",
+    "servicing": "점검/정비",
+    "boots": "부츠/등산화",
+    "prepare": "준비하다",
+    "snacks": "간식",
+    "hungry": "배고픈",
+    "fruit": "과일",
+    "energy": "에너지",
+    "bars": "바"
+  },
+  "vocab": [
+    {
+      "w": "flashlight",
+      "ko": "손전등"
+    },
+    {
+      "w": "dim",
+      "ko": "흐릿한, 어두운"
+    },
+    {
+      "w": "car servicing",
+      "ko": "자동차 정비/점검"
+    },
+    {
+      "w": "while you're at it",
+      "ko": "하는 김에"
+    },
+    {
+      "w": "energy bar",
+      "ko": "에너지 바"
+    },
+    {
+      "w": "prepare",
+      "ko": "준비하다"
+    }
+  ],
+  "key": [
+    "flashlight",
+    "dim",
+    "batteries",
+    "servicing",
+    "boots",
+    "snacks"
+  ],
+  "notes": [
+    "완료 항목: 자동차 점검",
+    "남자 담당: 아이들 등산화, 과일·에너지 바 간식",
+    "여자 담당: 손전등용 새 건전지"
+  ]
+}

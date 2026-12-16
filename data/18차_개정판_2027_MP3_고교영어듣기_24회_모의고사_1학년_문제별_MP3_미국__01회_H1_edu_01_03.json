@@ -1,0 +1,186 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_03",
+  "category": "01회",
+  "name": "H1_edu_01_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_03.mp3",
+  "title": "한국어 수업 요일 정하기",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 8.52,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.64,
+      "e": 16.54,
+      "sp": "W",
+      "en": "Aaron, the cultural center near our office has started offering Korean language classes on weekday evenings.",
+      "ko": "에런, 우리 사무실 근처 문화센터에서 평일 저녁에 한국어 수업을 개설했어."
+    },
+    {
+      "s": 17.24,
+      "e": 17.96,
+      "sp": "M",
+      "en": "That's great.",
+      "ko": "잘됐네."
+    },
+    {
+      "s": 18.74,
+      "e": 19.78,
+      "sp": "M",
+      "en": "I need to learn Korean.",
+      "ko": "나 한국어 배워야 하거든."
+    },
+    {
+      "s": 20.6,
+      "e": 24.08,
+      "sp": "M",
+      "en": "You know, our company works a lot with Korean companies.",
+      "ko": "알다시피 우리 회사가 한국 회사들과 일을 많이 하잖아."
+    },
+    {
+      "s": 24.96,
+      "e": 28.08,
+      "sp": "W",
+      "en": "And as you know, I'm a big fan of K-pop.",
+      "ko": "그리고 알다시피 나는 K-팝 열렬한 팬이잖아."
+    },
+    {
+      "s": 28.5,
+      "e": 30.02,
+      "sp": "W",
+      "en": "Let's take a class together.",
+      "ko": "같이 수업 듣자."
+    },
+    {
+      "s": 30.02,
+      "e": 31.12,
+      "sp": "M",
+      "en": "Good idea.",
+      "ko": "좋은 생각이야."
+    },
+    {
+      "s": 31.96,
+      "e": 35.22,
+      "sp": "M",
+      "en": "I go to a fitness center on Mondays and Thursdays.",
+      "ko": "나는 월요일이랑 목요일에 헬스장에 가."
+    },
+    {
+      "s": 35.88,
+      "e": 36.58,
+      "sp": "M",
+      "en": "How about you?",
+      "ko": "너는?"
+    },
+    {
+      "s": 37.34,
+      "e": 39.34,
+      "sp": "W",
+      "en": "I go to a fitness center, too.",
+      "ko": "나도 헬스장에 가."
+    },
+    {
+      "s": 40.04,
+      "e": 41.44,
+      "sp": "W",
+      "en": "But I can change the dates.",
+      "ko": "하지만 요일은 바꿀 수 있어."
+    },
+    {
+      "s": 42.3,
+      "e": 44.62,
+      "sp": "W",
+      "en": "I have a cooking class on Wednesdays, though.",
+      "ko": "그런데 수요일에는 요리 수업이 있어."
+    },
+    {
+      "s": 45.24,
+      "e": 47.2,
+      "sp": "M",
+      "en": "I usually have plans on Fridays.",
+      "ko": "나는 보통 금요일에 약속이 있어."
+    },
+    {
+      "s": 48.0,
+      "e": 50.12,
+      "sp": "W",
+      "en": "I think we're both free Tuesday evenings.",
+      "ko": "화요일 저녁은 둘 다 시간 되는 것 같아."
+    },
+    {
+      "s": 50.8,
+      "e": 51.24,
+      "sp": "M",
+      "en": "Perfect.",
+      "ko": "완벽해."
+    },
+    {
+      "s": 51.9,
+      "e": 52.96,
+      "sp": "M",
+      "en": "Let's go sign up.",
+      "ko": "등록하러 가자."
+    }
+  ],
+  "glossary": {
+    "cultural": "문화의",
+    "center": "센터",
+    "office": "사무실",
+    "offering": "제공하는",
+    "language": "언어",
+    "weekday": "평일",
+    "evenings": "저녁",
+    "company": "회사",
+    "fitness": "피트니스, 체력 단련",
+    "change": "바꾸다",
+    "dates": "날짜, 요일",
+    "cooking": "요리",
+    "usually": "보통",
+    "plans": "약속, 계획",
+    "free": "시간이 있는",
+    "perfect": "완벽한"
+  },
+  "vocab": [
+    {
+      "w": "cultural center",
+      "ko": "문화센터"
+    },
+    {
+      "w": "offer a class",
+      "ko": "수업을 개설하다"
+    },
+    {
+      "w": "weekday",
+      "ko": "평일"
+    },
+    {
+      "w": "a big fan of",
+      "ko": "~의 열렬한 팬"
+    },
+    {
+      "w": "fitness center",
+      "ko": "헬스장, 피트니스 센터"
+    },
+    {
+      "w": "sign up",
+      "ko": "등록하다, 신청하다"
+    }
+  ],
+  "key": [
+    "korean",
+    "weekday",
+    "mondays",
+    "thursdays",
+    "wednesdays",
+    "fridays",
+    "tuesday"
+  ],
+  "notes": [
+    "남자 일정: 월·목요일 헬스장, 금요일 약속.",
+    "여자 일정: 수요일 요리 수업(헬스장 요일은 변경 가능).",
+    "두 사람 모두 가능한 평일 저녁은 화요일(Tuesday evenings)이다."
+  ]
+}

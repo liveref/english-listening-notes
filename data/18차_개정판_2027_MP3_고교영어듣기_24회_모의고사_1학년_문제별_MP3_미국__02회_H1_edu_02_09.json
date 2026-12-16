@@ -1,0 +1,207 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_09",
+  "category": "02회",
+  "name": "H1_edu_02_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_09.mp3",
+  "title": "임시 비밀번호 이메일 전달 부탁",
+  "lines": [
+    {
+      "s": 1.1,
+      "e": 8.32,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 13.38,
+      "e": 14.02,
+      "sp": "M",
+      "en": "Hello.",
+      "ko": "여보세요."
+    },
+    {
+      "s": 14.78,
+      "e": 15.5,
+      "sp": "W",
+      "en": "Hi honey,",
+      "ko": "여보,"
+    },
+    {
+      "s": 15.96,
+      "e": 16.32,
+      "sp": "W",
+      "en": "listen,",
+      "ko": "들어 봐요,"
+    },
+    {
+      "s": 16.82,
+      "e": 20.82,
+      "sp": "W",
+      "en": "I've just found a beautiful dress on bestdeal.com.",
+      "ko": "bestdeal.com에서 예쁜 원피스를 방금 찾았어요."
+    },
+    {
+      "s": 21.38,
+      "e": 23.4,
+      "sp": "W",
+      "en": "You have an account on that website,",
+      "ko": "당신 그 웹사이트에 계정 있죠,"
+    },
+    {
+      "s": 23.88,
+      "e": 24.36,
+      "sp": "W",
+      "en": "don't you?",
+      "ko": "그렇죠?"
+    },
+    {
+      "s": 24.94,
+      "e": 25.38,
+      "sp": "M",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 25.9,
+      "e": 28.16,
+      "sp": "M",
+      "en": "John123 is the ID,",
+      "ko": "아이디가 John123인데,"
+    },
+    {
+      "s": 28.62,
+      "e": 31.4,
+      "sp": "M",
+      "en": "but I'm not sure what the password was.",
+      "ko": "비밀번호가 뭐였는지는 잘 모르겠네."
+    },
+    {
+      "s": 31.4,
+      "e": 37.64,
+      "sp": "M",
+      "en": "Try either Smith-7704 or Mary00.",
+      "ko": "Smith-7704 아니면 Mary00을 입력해 봐."
+    },
+    {
+      "s": 38.32,
+      "e": 38.8,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "알겠어요."
+    },
+    {
+      "s": 40.22,
+      "e": 41.94,
+      "sp": "W",
+      "en": "Neither of them is working.",
+      "ko": "둘 다 안 되는데요."
+    },
+    {
+      "s": 42.76,
+      "e": 44.56,
+      "sp": "M",
+      "en": "I can't think of any other passwords.",
+      "ko": "다른 비밀번호는 생각이 안 나는데."
+    },
+    {
+      "s": 45.88,
+      "e": 48.4,
+      "sp": "M",
+      "en": "Why don't you get a temporary password instead?",
+      "ko": "대신 임시 비밀번호를 발급받는 게 어때?"
+    },
+    {
+      "s": 48.98,
+      "e": 49.8,
+      "sp": "W",
+      "en": "Good idea.",
+      "ko": "좋은 생각이에요."
+    },
+    {
+      "s": 50.56,
+      "e": 53.54,
+      "sp": "W",
+      "en": "It could take us forever to come up with the right one.",
+      "ko": "맞는 걸 생각해 내려면 한세월 걸릴 거예요."
+    },
+    {
+      "s": 54.74,
+      "e": 59.4,
+      "sp": "W",
+      "en": "I've just requested one, and it has been sent to your email address.",
+      "ko": "방금 요청했고 당신 이메일 주소로 발송됐대요."
+    },
+    {
+      "s": 59.4,
+      "e": 62.08,
+      "sp": "W",
+      "en": "Could you forward the email to me?",
+      "ko": "그 이메일 나한테 전달해 줄 수 있어요?"
+    },
+    {
+      "s": 62.48,
+      "e": 64.66,
+      "sp": "M",
+      "en": "Sure, I'll check for it right away.",
+      "ko": "물론이지, 지금 바로 확인해 볼게."
+    },
+    {
+      "s": 65.04,
+      "e": 65.68,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "고마워요."
+    }
+  ],
+  "glossary": {
+    "dress": "원피스, 드레스",
+    "account": "계정",
+    "website": "웹사이트",
+    "password": "비밀번호",
+    "neither": "둘 다 ~아닌",
+    "temporary": "임시의",
+    "instead": "대신에",
+    "forever": "영원히, 아주 오래",
+    "requested": "요청했다",
+    "email": "이메일",
+    "address": "주소",
+    "forward": "전달하다"
+  },
+  "vocab": [
+    {
+      "w": "account",
+      "ko": "계정"
+    },
+    {
+      "w": "neither of",
+      "ko": "둘 중 어느 것도 ~아닌"
+    },
+    {
+      "w": "temporary password",
+      "ko": "임시 비밀번호"
+    },
+    {
+      "w": "come up with",
+      "ko": "생각해 내다, 떠올리다"
+    },
+    {
+      "w": "request",
+      "ko": "요청하다"
+    },
+    {
+      "w": "forward",
+      "ko": "(이메일 등을) 전달하다"
+    }
+  ],
+  "key": [
+    "account",
+    "password",
+    "temporary",
+    "email",
+    "forward"
+  ],
+  "notes": [
+    "bestdeal.com 계정 아이디는 John123이지만 두 가지 비밀번호 후보 모두 작동하지 않는다.",
+    "여자는 남편 이메일로 발송된 임시 비밀번호 메일을 자신에게 전달해 달라고 부탁한다."
+  ]
+}

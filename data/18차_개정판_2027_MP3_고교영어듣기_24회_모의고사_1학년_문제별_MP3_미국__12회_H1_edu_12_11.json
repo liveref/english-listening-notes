@@ -1,0 +1,140 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_11",
+  "category": "12회",
+  "name": "H1_edu_12_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_11.mp3",
+  "title": "블랙스톤 요양원 모금 행사 성공",
+  "lines": [
+    {
+      "s": 9.48,
+      "e": 12.12,
+      "sp": "W",
+      "en": "Hello listeners,",
+      "ko": "안녕하세요, 청취자 여러분,"
+    },
+    {
+      "s": 12.78,
+      "e": 17.32,
+      "sp": "W",
+      "en": "I'm Caroline Newton with Blackstone Radio Nightly News.",
+      "ko": "블랙스톤 라디오 야간 뉴스의 캐롤라인 뉴턴입니다."
+    },
+    {
+      "s": 18.38,
+      "e": 24.44,
+      "sp": "W",
+      "en": "Our first story is about the success of the Blackstone Homebox Event.",
+      "ko": "첫 번째 소식은 블랙스톤 홈박스 행사의 성공에 관한 것입니다."
+    },
+    {
+      "s": 25.28,
+      "e": 32.06,
+      "sp": "W",
+      "en": "The event aimed to raise funds for construction of the new Blackstone Nursing Home.",
+      "ko": "이 행사는 새 블랙스톤 요양원 건설을 위한 기금을 마련하는 것이 목표였습니다."
+    },
+    {
+      "s": 33.0,
+      "e": 34.24,
+      "sp": "W",
+      "en": "As of this morning,",
+      "ko": "오늘 아침 기준으로,"
+    },
+    {
+      "s": 34.76,
+      "e": 40.6,
+      "sp": "W",
+      "en": "the fundraising goal of $100,000 has already been surpassed.",
+      "ko": "모금 목표액인 10만 달러가 이미 초과 달성되었습니다."
+    },
+    {
+      "s": 41.84,
+      "e": 46.26,
+      "sp": "W",
+      "en": "The box was to stay open online for one week,",
+      "ko": "모금함은 온라인에서 일주일 동안 열릴 예정이었으나,"
+    },
+    {
+      "s": 46.82,
+      "e": 49.82,
+      "sp": "W",
+      "en": "but it has now closed a day early.",
+      "ko": "하루 일찍 마감되었습니다."
+    },
+    {
+      "s": 50.82,
+      "e": 53.9,
+      "sp": "W",
+      "en": "Donations will be managed by the City Committee.",
+      "ko": "기부금은 시 위원회에서 관리할 예정입니다."
+    },
+    {
+      "s": 54.96,
+      "e": 59.02,
+      "sp": "W",
+      "en": "The construction of the Nursing Home will start later this year.",
+      "ko": "요양원 건설은 올해 후반에 시작될 것입니다."
+    },
+    {
+      "s": 59.8,
+      "e": 62.42,
+      "sp": "W",
+      "en": "Now on to our next story.",
+      "ko": "이제 다음 소식으로 넘어가겠습니다."
+    }
+  ],
+  "glossary": {
+    "success": "성공",
+    "aim": "목표로 하다",
+    "raise": "모으다",
+    "fund": "기금",
+    "construction": "건설",
+    "nursing": "요양/간호",
+    "goal": "목표",
+    "surpass": "초과하다/뛰어넘다",
+    "online": "온라인",
+    "early": "일찍",
+    "donation": "기부금",
+    "manage": "관리하다",
+    "committee": "위원회"
+  },
+  "vocab": [
+    {
+      "w": "raise funds",
+      "ko": "기금을 모으다"
+    },
+    {
+      "w": "nursing home",
+      "ko": "요양원"
+    },
+    {
+      "w": "as of",
+      "ko": "~부로/기준으로"
+    },
+    {
+      "w": "surpass",
+      "ko": "초과 달성하다"
+    },
+    {
+      "w": "donation",
+      "ko": "기부금"
+    },
+    {
+      "w": "city committee",
+      "ko": "시 위원회"
+    }
+  ],
+  "key": [
+    "fundraising",
+    "100,000",
+    "surpassed",
+    "early",
+    "committee",
+    "construction"
+  ],
+  "notes": [
+    "목적: 새 블랙스톤 요양원 건설 기금 마련",
+    "실적: 목표액 $100,000 초과 달성으로 1주일 예정 모금 하루 조기 마감",
+    "관리 및 착공: 시 위원회(City Committee) 관리, 올해 후반 건설 시작"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_17",
+  "category": "02회",
+  "name": "H1_edu_02_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_17.mp3",
+  "title": "진로 탐색 방법 조언",
+  "lines": [
+    {
+      "s": 14.4,
+      "e": 15.1,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 15.7,
+      "e": 19.24,
+      "sp": "M",
+      "en": "I want to work at an international organisation.",
+      "ko": "나는 국제기구에서 일하고 싶어."
+    },
+    {
+      "s": 20.16,
+      "e": 21.22,
+      "sp": "W",
+      "en": "That sounds wonderful.",
+      "ko": "정말 멋지다."
+    },
+    {
+      "s": 22.4,
+      "e": 25.44,
+      "sp": "W",
+      "en": "I wish I knew what job I wanted in the future!",
+      "ko": "나도 장래에 무슨 직업을 갖고 싶은지 알았으면 좋겠어!"
+    },
+    {
+      "s": 26.14,
+      "e": 30.12,
+      "sp": "M",
+      "en": "Then why don't you make a list of the things you like,",
+      "ko": "그럼 네가 좋아하는 것들과,"
+    },
+    {
+      "s": 30.12,
+      "e": 32.5,
+      "sp": "M",
+      "en": "and the things you're good at.",
+      "ko": "잘하는 것들의 목록을 만들어 보는 게 어때?"
+    },
+    {
+      "s": 32.9,
+      "e": 34.34,
+      "sp": "W",
+      "en": "Is that what you did?",
+      "ko": "너도 그렇게 했어?"
+    },
+    {
+      "s": 34.84,
+      "e": 35.34,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 36.04,
+      "e": 40.7,
+      "sp": "M",
+      "en": "I looked at the list and then did some research on different jobs.",
+      "ko": "목록을 보면서 여러 직업에 대해 조사를 좀 했거든."
+    },
+    {
+      "s": 41.44,
+      "e": 44.48,
+      "sp": "W",
+      "en": "It sounds like you put a lot of effort into it.",
+      "ko": "정말 노력을 많이 들인 것 같네."
+    },
+    {
+      "s": 44.98,
+      "e": 45.76,
+      "sp": "M",
+      "en": "That's right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 46.44,
+      "e": 50.54,
+      "sp": "W",
+      "en": "Do you think I can figure out what I want to do in the future too?",
+      "ko": "나도 앞으로 뭘 하고 싶은지 알아낼 수 있을까?"
+    }
+  ],
+  "glossary": {
+    "international": "국제적인",
+    "organisation": "기구, 조직",
+    "wonderful": "멋진",
+    "future": "미래, 장래",
+    "list": "목록",
+    "research": "조사",
+    "different": "다양한, 다른",
+    "effort": "노력",
+    "figure": "알아내다",
+    "work": "일하다",
+    "job": "직업"
+  },
+  "vocab": [
+    {
+      "w": "international organisation",
+      "ko": "국제기구"
+    },
+    {
+      "w": "make a list",
+      "ko": "목록을 작성하다"
+    },
+    {
+      "w": "be good at",
+      "ko": "~을 잘하다"
+    },
+    {
+      "w": "do research on",
+      "ko": "~에 대해 조사하다"
+    },
+    {
+      "w": "put effort into",
+      "ko": "~에 노력을 들이다"
+    },
+    {
+      "w": "figure out",
+      "ko": "알아내다, 이해하다"
+    }
+  ],
+  "key": [
+    "international",
+    "organisation",
+    "list",
+    "research",
+    "effort",
+    "figure"
+  ],
+  "notes": [
+    "남자는 국제기구에서 일하는 것이 꿈이다.",
+    "진로가 고민인 여자에게 좋아하고 잘하는 것의 목록을 작성한 뒤 직업을 조사해 보라고 조언한다."
+  ]
+}

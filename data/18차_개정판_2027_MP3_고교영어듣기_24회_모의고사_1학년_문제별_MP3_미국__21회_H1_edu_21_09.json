@@ -1,0 +1,179 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_09",
+  "category": "21회",
+  "name": "H1_edu_21_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_09.mp3",
+  "title": "저녁 손님맞이 후 뒷정리",
+  "lines": [
+    {
+      "s": 2.88,
+      "e": 3.48,
+      "sp": "W",
+      "en": "Well,",
+      "ko": "음,"
+    },
+    {
+      "s": 11.12,
+      "e": 12.56,
+      "sp": "W",
+      "en": "I think it went well.",
+      "ko": "잘 끝난 것 같아."
+    },
+    {
+      "s": 13.4,
+      "e": 14.66,
+      "sp": "M",
+      "en": "It was a great dinner.",
+      "ko": "정말 멋진 저녁이었어."
+    },
+    {
+      "s": 15.38,
+      "e": 16.22,
+      "sp": "W",
+      "en": "It sure was.",
+      "ko": "그러게 말이야."
+    },
+    {
+      "s": 16.84,
+      "e": 18.96,
+      "sp": "W",
+      "en": "Your colleagues are really nice people.",
+      "ko": "당신 동료들 정말 좋은 사람들이더라."
+    },
+    {
+      "s": 19.38,
+      "e": 20.26,
+      "sp": "M",
+      "en": "Yes, they are.",
+      "ko": "응, 그래."
+    },
+    {
+      "s": 21.02,
+      "e": 23.04,
+      "sp": "M",
+      "en": "But it's so tiring to be a host.",
+      "ko": "그래도 집주인 노릇 하는 건 정말 피곤하네."
+    },
+    {
+      "s": 23.84,
+      "e": 24.46,
+      "sp": "M",
+      "en": "Are you okay?",
+      "ko": "괜찮아?"
+    },
+    {
+      "s": 25.1,
+      "e": 30.02,
+      "sp": "W",
+      "en": "I'm tired too, but we still need to clean this all up before bed.",
+      "ko": "나도 피곤하지만 자기 전에 이거 다 치워야지."
+    },
+    {
+      "s": 30.48,
+      "e": 30.82,
+      "sp": "M",
+      "en": "Right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 31.46,
+      "e": 32.5,
+      "sp": "M",
+      "en": "Where should we start?",
+      "ko": "어디서부터 시작할까?"
+    },
+    {
+      "s": 33.5,
+      "e": 37.16,
+      "sp": "W",
+      "en": "I'll do the dishes and put the tablecloths in the washing machine.",
+      "ko": "내가 설거지하고 식탁보를 세탁기에 넣을게."
+    },
+    {
+      "s": 37.68,
+      "e": 39.08,
+      "sp": "M",
+      "en": "Then I'll mop the floor.",
+      "ko": "그럼 나는 바닥을 닦을게."
+    },
+    {
+      "s": 40.02,
+      "e": 41.32,
+      "sp": "M",
+      "en": "Is there anything else to do?",
+      "ko": "또 할 거 있어?"
+    },
+    {
+      "s": 41.78,
+      "e": 44.84,
+      "sp": "W",
+      "en": "We need to gather the food waste and take it out.",
+      "ko": "음식물 쓰레기를 모아서 버려야 해."
+    },
+    {
+      "s": 45.68,
+      "e": 46.3,
+      "sp": "W",
+      "en": "Could you do that?",
+      "ko": "그거 좀 해 줄래?"
+    },
+    {
+      "s": 46.8,
+      "e": 47.44,
+      "sp": "M",
+      "en": "No problem.",
+      "ko": "문제없어."
+    }
+  ],
+  "glossary": {
+    "colleagues": "동료들",
+    "tiring": "피곤한",
+    "host": "주최자, 집주인",
+    "clean": "치우다",
+    "dishes": "설거지",
+    "tablecloths": "식탁보",
+    "washing": "세탁",
+    "mop": "걸레질하다",
+    "floor": "바닥",
+    "gather": "모으다",
+    "waste": "쓰레기"
+  },
+  "vocab": [
+    {
+      "w": "colleague",
+      "ko": "동료"
+    },
+    {
+      "w": "clean up",
+      "ko": "치우다, 정리하다"
+    },
+    {
+      "w": "do the dishes",
+      "ko": "설거지하다"
+    },
+    {
+      "w": "tablecloth",
+      "ko": "식탁보"
+    },
+    {
+      "w": "mop the floor",
+      "ko": "바닥을 대걸레로 닦다"
+    },
+    {
+      "w": "food waste",
+      "ko": "음식물 쓰레기"
+    }
+  ],
+  "key": [
+    "colleagues",
+    "dishes",
+    "tablecloths",
+    "mop",
+    "food waste"
+  ],
+  "notes": [
+    "부부가 남편 동료들과의 저녁 모임 후 뒷정리를 나누어 맡는다.",
+    "아내 역할: 설거지하기, 식탁보를 세탁기에 넣기",
+    "남편 역할: 바닥 닦기, 음식물 쓰레기 모아 버리기"
+  ]
+}

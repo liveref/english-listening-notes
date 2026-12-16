@@ -1,0 +1,224 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_06",
+  "category": "10회",
+  "name": "H1_edu_10_06.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_06.mp3",
+  "title": "표정이 감정에 미치는 영향",
+  "lines": [
+    {
+      "s": 0.88,
+      "e": 3.48,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 7.78,
+      "e": 8.42,
+      "sp": "W",
+      "en": "Mason,",
+      "ko": "메이슨,"
+    },
+    {
+      "s": 10.16,
+      "e": 11.08,
+      "sp": "W",
+      "en": "is something wrong?",
+      "ko": "무슨 일 있어?"
+    },
+    {
+      "s": 11.84,
+      "e": 13.32,
+      "sp": "W",
+      "en": "You look a bit under the weather.",
+      "ko": "몸이 좀 안 좋아 보이네."
+    },
+    {
+      "s": 14.1,
+      "e": 15.04,
+      "sp": "M",
+      "en": "Thanks for asking,",
+      "ko": "물어봐 줘서 고마워,"
+    },
+    {
+      "s": 15.52,
+      "e": 17.0,
+      "sp": "M",
+      "en": "but I'm totally fine.",
+      "ko": "하지만 난 완전히 괜찮아."
+    },
+    {
+      "s": 17.72,
+      "e": 18.92,
+      "sp": "M",
+      "en": "I'm not sick at all.",
+      "ko": "전혀 안 아파."
+    },
+    {
+      "s": 19.54,
+      "e": 23.2,
+      "sp": "W",
+      "en": "You were frowning, so I thought you had a headache or something.",
+      "ko": "네가 인상을 찌푸리고 있어서 두통이나 다른 데가 아픈 줄 알았어."
+    },
+    {
+      "s": 23.82,
+      "e": 24.46,
+      "sp": "M",
+      "en": "I was?",
+      "ko": "내가 그랬어?"
+    },
+    {
+      "s": 25.1,
+      "e": 28.08,
+      "sp": "M",
+      "en": "I didn't even realize that I was frowning.",
+      "ko": "인상 쓰고 있었다는 것도 몰랐네."
+    },
+    {
+      "s": 28.08,
+      "e": 32.24,
+      "sp": "W",
+      "en": "Well, I've recently noticed that you frown a lot.",
+      "ko": "음, 최근에 네가 인상을 자주 쓰는 걸 알아챘어."
+    },
+    {
+      "s": 32.88,
+      "e": 35.62,
+      "sp": "W",
+      "en": "You shouldn't do that since it could make you feel depressed.",
+      "ko": "우울해질 수도 있으니까 그러지 않는 게 좋아."
+    },
+    {
+      "s": 36.48,
+      "e": 36.76,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 37.46,
+      "e": 39.58,
+      "sp": "M",
+      "en": "How can frowning make me feel depressed?",
+      "ko": "인상 쓰는 게 어떻게 우울하게 만들 수 있어?"
+    },
+    {
+      "s": 40.44,
+      "e": 44.98,
+      "sp": "W",
+      "en": "Studies have shown that facial expressions heavily influence your emotions.",
+      "ko": "연구 결과에 따르면 표정이 감정에 큰 영향을 미친대."
+    },
+    {
+      "s": 45.68,
+      "e": 45.98,
+      "sp": "M",
+      "en": "Wow.",
+      "ko": "와."
+    },
+    {
+      "s": 46.72,
+      "e": 47.96,
+      "sp": "M",
+      "en": "I didn't know that.",
+      "ko": "그건 몰랐네."
+    },
+    {
+      "s": 48.42,
+      "e": 48.98,
+      "sp": "W",
+      "en": "It's true.",
+      "ko": "사실이야."
+    },
+    {
+      "s": 49.74,
+      "e": 52.42,
+      "sp": "W",
+      "en": "It means that frowning could make you feel depressed.",
+      "ko": "그러니까 인상을 찌푸리면 우울감을 느낄 수 있다는 거지."
+    },
+    {
+      "s": 53.04,
+      "e": 53.66,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "알겠어."
+    },
+    {
+      "s": 54.62,
+      "e": 55.3,
+      "sp": "M",
+      "en": "From now on,",
+      "ko": "앞으로는,"
+    },
+    {
+      "s": 55.78,
+      "e": 57.8,
+      "sp": "M",
+      "en": "I'll try to stop frowning as much.",
+      "ko": "인상 쓰는 걸 최대한 줄여보려고 노력할게."
+    }
+  ],
+  "glossary": {
+    "wrong": "잘못된",
+    "weather": "날씨",
+    "totally": "완전히",
+    "sick": "아픈",
+    "frowning": "인상을 찌푸리는",
+    "headache": "두통",
+    "realize": "깨닫다",
+    "recently": "최근에",
+    "noticed": "알아챘다",
+    "depressed": "우울한",
+    "studies": "연구",
+    "facial": "얼굴의",
+    "expressions": "표정",
+    "heavily": "크게, 심하게",
+    "influence": "영향을 미치다",
+    "emotions": "감정"
+  },
+  "vocab": [
+    {
+      "w": "under the weather",
+      "ko": "몸 상태가 안 좋은, 컨디션이 저조한"
+    },
+    {
+      "w": "frown",
+      "ko": "인상을 찌푸리다"
+    },
+    {
+      "w": "notice",
+      "ko": "알아차리다"
+    },
+    {
+      "w": "depressed",
+      "ko": "우울한"
+    },
+    {
+      "w": "facial expression",
+      "ko": "얼굴 표정"
+    },
+    {
+      "w": "influence",
+      "ko": "영향을 미치다"
+    },
+    {
+      "w": "from now on",
+      "ko": "지금부터, 앞으로는"
+    }
+  ],
+  "key": [
+    "frowning",
+    "depressed",
+    "facial",
+    "expressions",
+    "influence",
+    "emotions"
+  ],
+  "notes": [
+    "여자는 메이슨이 자주 인상을 찌푸리는 모습을 보고 건강을 걱정함.",
+    "표정이 감정에 큰 영향을 미치며, 찌푸린 표정은 우울감을 유발할 수 있음.",
+    "메이슨은 앞으로 인상 쓰는 습관을 고치기로 함."
+  ]
+}

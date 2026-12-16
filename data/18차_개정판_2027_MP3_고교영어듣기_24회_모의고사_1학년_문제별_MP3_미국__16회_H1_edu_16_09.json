@@ -1,0 +1,228 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_09",
+  "category": "16회",
+  "name": "H1_edu_16_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_09.mp3",
+  "title": "요리 영상 배경음악 부탁",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 9.58,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.62,
+      "e": 11.28,
+      "sp": "M",
+      "en": "Meghan,",
+      "ko": "메건,"
+    },
+    {
+      "s": 11.86,
+      "e": 13.34,
+      "sp": "M",
+      "en": "can I ask you something?",
+      "ko": "뭐 좀 부탁해도 될까?"
+    },
+    {
+      "s": 13.96,
+      "e": 14.4,
+      "sp": "W",
+      "en": "Sure,",
+      "ko": "물론이지,"
+    },
+    {
+      "s": 15.04,
+      "e": 17.2,
+      "sp": "W",
+      "en": "is it about our group science project?",
+      "ko": "우리 조 과학 프로젝트 때문이야?"
+    },
+    {
+      "s": 17.92,
+      "e": 18.28,
+      "sp": "M",
+      "en": "No,",
+      "ko": "아니,"
+    },
+    {
+      "s": 18.88,
+      "e": 22.16,
+      "sp": "M",
+      "en": "come to think of it, we have that to discuss too.",
+      "ko": "생각해 보니 그것도 논의해야 하긴 하네."
+    },
+    {
+      "s": 22.78,
+      "e": 23.84,
+      "sp": "W",
+      "en": "What's on your mind?",
+      "ko": "무슨 생각 중인데?"
+    },
+    {
+      "s": 24.56,
+      "e": 29.5,
+      "sp": "M",
+      "en": "Well, I'm making a video for an online contest with some of my friends.",
+      "ko": "음, 친구들이랑 온라인 대회용 영상을 만들고 있거든."
+    },
+    {
+      "s": 30.32,
+      "e": 32.16,
+      "sp": "W",
+      "en": "Ooh, what's it about?",
+      "ko": "오, 무슨 내용인데?"
+    },
+    {
+      "s": 32.9,
+      "e": 32.9,
+      "sp": "W",
+      "en": "School?",
+      "ko": "학교?"
+    },
+    {
+      "s": 33.82,
+      "e": 33.82,
+      "sp": "W",
+      "en": "Football?",
+      "ko": "축구?"
+    },
+    {
+      "s": 34.58,
+      "e": 35.12,
+      "sp": "M",
+      "en": "No,",
+      "ko": "아니,"
+    },
+    {
+      "s": 35.6,
+      "e": 36.88,
+      "sp": "M",
+      "en": "don't laugh.",
+      "ko": "웃지 마."
+    },
+    {
+      "s": 37.46,
+      "e": 38.94,
+      "sp": "M",
+      "en": "It's about home cooking.",
+      "ko": "집밥 요리에 관한 거야."
+    },
+    {
+      "s": 39.7,
+      "e": 40.86,
+      "sp": "W",
+      "en": "Why would I laugh?",
+      "ko": "내가 왜 웃어?"
+    },
+    {
+      "s": 41.6,
+      "e": 42.36,
+      "sp": "W",
+      "en": "It sounds fun.",
+      "ko": "재미있을 것 같은데."
+    },
+    {
+      "s": 43.16,
+      "e": 45.34,
+      "sp": "W",
+      "en": "But I know nothing about cooking.",
+      "ko": "근데 난 요리에 대해 아무것도 몰라."
+    },
+    {
+      "s": 45.96,
+      "e": 47.24,
+      "sp": "M",
+      "en": "We have that covered.",
+      "ko": "요리는 우리가 다 준비했어."
+    },
+    {
+      "s": 48.08,
+      "e": 51.68,
+      "sp": "M",
+      "en": "But we just can't decide on background music.",
+      "ko": "그런데 배경음악을 정하지 못하고 있어."
+    },
+    {
+      "s": 52.36,
+      "e": 54.94,
+      "sp": "M",
+      "en": "And I've heard that you're good at selecting music.",
+      "ko": "네가 음악을 잘 고른다고 들었거든."
+    },
+    {
+      "s": 55.68,
+      "e": 56.88,
+      "sp": "M",
+      "en": "Could you help us out?",
+      "ko": "좀 도와줄 수 있을까?"
+    },
+    {
+      "s": 57.74,
+      "e": 59.24,
+      "sp": "W",
+      "en": "Sure, I can do that.",
+      "ko": "물론이지, 도와줄게."
+    },
+    {
+      "s": 59.8,
+      "e": 60.2,
+      "sp": "M",
+      "en": "Great.",
+      "ko": "고마워."
+    }
+  ],
+  "glossary": {
+    "science": "과학",
+    "project": "프로젝트",
+    "discuss": "논의하다",
+    "contest": "대회",
+    "laugh": "웃다",
+    "home cooking": "집밥, 가정 요리",
+    "covered": "준비된, 해결된",
+    "decide on": "~을 결정하다",
+    "background music": "배경음악",
+    "select": "고르다, 선곡하다"
+  },
+  "vocab": [
+    {
+      "w": "come to think of it",
+      "ko": "생각해 보니"
+    },
+    {
+      "w": "on one's mind",
+      "ko": "마음에 걸리는, 생각하는"
+    },
+    {
+      "w": "have it covered",
+      "ko": "해결/준비해 두다"
+    },
+    {
+      "w": "background music",
+      "ko": "배경음악"
+    },
+    {
+      "w": "be good at",
+      "ko": "~을 잘하다"
+    },
+    {
+      "w": "help out",
+      "ko": "도와주다"
+    }
+  ],
+  "key": [
+    "video",
+    "contest",
+    "cooking",
+    "background music",
+    "selecting",
+    "help"
+  ],
+  "notes": [
+    "남자는 친구들과 온라인 대회용 ‘집밥 요리’ 영상을 제작 중임.",
+    "요리는 이미 해결되었으나 배경음악을 정하지 못한 상태.",
+    "음악 선곡을 잘하는 메건에게 배경음악 선정을 부탁해 승낙을 받음."
+  ]
+}

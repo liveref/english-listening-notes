@@ -1,0 +1,209 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_07",
+  "category": "13회",
+  "name": "H1_edu_13_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_07.mp3",
+  "title": "미술관 입장권 및 오디오 가이드",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 10.73,
+      "sp": "W",
+      "en": "Welcome to Shepherd Museum of Art.",
+      "ko": "셰퍼드 미술관에 오신 것을 환영합니다."
+    },
+    {
+      "s": 11.51,
+      "e": 12.63,
+      "sp": "W",
+      "en": "How may I help you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 13.11,
+      "e": 13.45,
+      "sp": "M",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 14.01,
+      "e": 15.83,
+      "sp": "M",
+      "en": "I'd like to buy admission tickets.",
+      "ko": "입장권을 사고 싶습니다."
+    },
+    {
+      "s": 16.47,
+      "e": 16.91,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "네."
+    },
+    {
+      "s": 17.63,
+      "e": 19.65,
+      "sp": "W",
+      "en": "How many tickets do you need?",
+      "ko": "몇 장이 필요하신가요?"
+    },
+    {
+      "s": 20.45,
+      "e": 23.43,
+      "sp": "M",
+      "en": "Two adult tickets and one child ticket, please.",
+      "ko": "성인 두 장과 어린이 한 장 주세요."
+    },
+    {
+      "s": 24.37,
+      "e": 29.11,
+      "sp": "W",
+      "en": "It's $10 for an adult and $5 for a child.",
+      "ko": "성인은 10달러이고 어린이는 5달러입니다."
+    },
+    {
+      "s": 29.11,
+      "e": 30.09,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 30.65,
+      "e": 32.35,
+      "sp": "M",
+      "en": "Do you have any guided tours?",
+      "ko": "가이드 투어가 있나요?"
+    },
+    {
+      "s": 33.09,
+      "e": 33.61,
+      "sp": "W",
+      "en": "We do,",
+      "ko": "있기는 한데,"
+    },
+    {
+      "s": 34.25,
+      "e": 36.15,
+      "sp": "W",
+      "en": "but today's sessions are over.",
+      "ko": "오늘 회차는 끝났습니다."
+    },
+    {
+      "s": 36.99,
+      "e": 38.63,
+      "sp": "W",
+      "en": "We have an audio guide though.",
+      "ko": "대신 오디오 가이드는 있습니다."
+    },
+    {
+      "s": 39.15,
+      "e": 39.35,
+      "sp": "M",
+      "en": "Cool.",
+      "ko": "좋네요."
+    },
+    {
+      "s": 40.11,
+      "e": 40.61,
+      "sp": "M",
+      "en": "Is it free?",
+      "ko": "무료인가요?"
+    },
+    {
+      "s": 41.37,
+      "e": 42.35,
+      "sp": "W",
+      "en": "I'm afraid not.",
+      "ko": "죄송하지만 아닙니다."
+    },
+    {
+      "s": 42.99,
+      "e": 44.87,
+      "sp": "W",
+      "en": "It's $2 for an adult.",
+      "ko": "성인은 2달러입니다."
+    },
+    {
+      "s": 45.65,
+      "e": 47.07,
+      "sp": "W",
+      "en": "There's no fee for a child.",
+      "ko": "어린이는 요금이 없습니다."
+    },
+    {
+      "s": 47.65,
+      "e": 48.25,
+      "sp": "M",
+      "en": "All right.",
+      "ko": "좋습니다."
+    },
+    {
+      "s": 48.89,
+      "e": 52.49,
+      "sp": "M",
+      "en": "I'll take two for adults and one for a child.",
+      "ko": "성인용 두 개와 어린이용 하나를 할게요."
+    },
+    {
+      "s": 53.41,
+      "e": 54.65,
+      "sp": "M",
+      "en": "Here's my credit card.",
+      "ko": "여기 신용카드 있습니다."
+    }
+  ],
+  "glossary": {
+    "museum": "미술관, 박물관",
+    "admission": "입장",
+    "ticket": "표",
+    "adult": "성인",
+    "child": "어린이",
+    "guided": "가이드가 있는",
+    "tour": "투어",
+    "session": "회차, 시간",
+    "audio": "오디오",
+    "free": "무료의",
+    "fee": "요금",
+    "credit": "신용"
+  },
+  "vocab": [
+    {
+      "w": "admission ticket",
+      "ko": "입장권"
+    },
+    {
+      "w": "guided tour",
+      "ko": "가이드 투어"
+    },
+    {
+      "w": "session",
+      "ko": "회차, 시간"
+    },
+    {
+      "w": "audio guide",
+      "ko": "오디오 가이드"
+    },
+    {
+      "w": "I'm afraid not",
+      "ko": "유감이지만 그렇지 않습니다"
+    },
+    {
+      "w": "no fee",
+      "ko": "무료, 요금 없음"
+    }
+  ],
+  "key": [
+    "admission",
+    "adult",
+    "child",
+    "guided",
+    "audio",
+    "fee"
+  ],
+  "notes": [
+    "입장권: 성인 $10 × 2 + 어린이 $5 × 1 = $25",
+    "오디오 가이드: 성인 $2 × 2 + 어린이 $0 × 1 = $4 (오늘 가이드 투어는 종료)",
+    "총 결제 금액: $25 + $4 = $29"
+  ]
+}

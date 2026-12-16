@@ -1,0 +1,183 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_10",
+  "category": "04회",
+  "name": "H1_edu_04_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_10.mp3",
+  "title": "책상용 스탠드 구매 조건",
+  "lines": [
+    {
+      "s": 11.3,
+      "e": 16.8,
+      "sp": "W",
+      "en": "I'm browsing for a new desk lamp online.",
+      "ko": "온라인으로 새 책상 스탠드를 둘러보고 있어."
+    },
+    {
+      "s": 17.82,
+      "e": 19.58,
+      "sp": "W",
+      "en": "Can you help me find one?",
+      "ko": "하나 찾는 거 도와줄 수 있어?"
+    },
+    {
+      "s": 20.1,
+      "e": 20.52,
+      "sp": "M",
+      "en": "Absolutely.",
+      "ko": "당연하지."
+    },
+    {
+      "s": 21.7,
+      "e": 25.16,
+      "sp": "M",
+      "en": "What kind of brightness are you looking for?",
+      "ko": "어떤 밝기를 찾고 있어?"
+    },
+    {
+      "s": 25.16,
+      "e": 27.46,
+      "sp": "W",
+      "en": "Well, considering my workspace,",
+      "ko": "음, 내 작업 공간을 생각해 보면,"
+    },
+    {
+      "s": 28.2,
+      "e": 32.1,
+      "sp": "W",
+      "en": "a lamp with adjustable brightness levels would be ideal.",
+      "ko": "밝기 단계가 조절되는 스탠드가 이상적일 것 같아."
+    },
+    {
+      "s": 32.54,
+      "e": 33.34,
+      "sp": "M",
+      "en": "Good point.",
+      "ko": "좋은 생각이야."
+    },
+    {
+      "s": 33.98,
+      "e": 40.32,
+      "sp": "M",
+      "en": "Also, one with a flexible neck would be useful for directing light where you need it.",
+      "ko": "그리고 목 부분이 유연하게 꺾이는 제품이 필요한 곳에 빛을 비추기 좋을 거야."
+    },
+    {
+      "s": 40.82,
+      "e": 41.94,
+      "sp": "W",
+      "en": "Excellent suggestion.",
+      "ko": "아주 좋은 제안이네."
+    },
+    {
+      "s": 42.88,
+      "e": 45.5,
+      "sp": "M",
+      "en": "Let's narrow it down to these two models.",
+      "ko": "이 두 모델로 좁혀 보자."
+    },
+    {
+      "s": 46.4,
+      "e": 47.8,
+      "sp": "M",
+      "en": "What's your budget for this?",
+      "ko": "예산은 얼마로 생각하고 있어?"
+    },
+    {
+      "s": 48.34,
+      "e": 51.2,
+      "sp": "W",
+      "en": "I'd prefer not to exceed $30.",
+      "ko": "30달러는 넘지 않았으면 좋겠어."
+    },
+    {
+      "s": 51.2,
+      "e": 53.2,
+      "sp": "M",
+      "en": "In that case,",
+      "ko": "그렇다면,"
+    },
+    {
+      "s": 53.74,
+      "e": 55.72,
+      "sp": "M",
+      "en": "this one fits within your budget.",
+      "ko": "이 제품이 네 예산에 맞네."
+    },
+    {
+      "s": 56.28,
+      "e": 56.78,
+      "sp": "W",
+      "en": "Alright.",
+      "ko": "좋아."
+    },
+    {
+      "s": 57.58,
+      "e": 60.36,
+      "sp": "W",
+      "en": "I'll go ahead and purchase this lamp then.",
+      "ko": "그럼 이 스탠드로 바로 구매해야겠다."
+    }
+  ],
+  "glossary": {
+    "browsing": "둘러보는",
+    "desk": "책상",
+    "lamp": "스탠드, 전등",
+    "absolutely": "물론이지",
+    "brightness": "밝기",
+    "considering": "고려하면",
+    "workspace": "작업 공간",
+    "adjustable": "조절 가능한",
+    "levels": "단계",
+    "ideal": "이상적인",
+    "flexible": "유연한",
+    "neck": "목, 연결대",
+    "directing": "향하게 하는",
+    "budget": "예산",
+    "exceed": "초과하다",
+    "purchase": "구매하다"
+  },
+  "vocab": [
+    {
+      "w": "browse",
+      "ko": "둘러보다, 검색하다"
+    },
+    {
+      "w": "adjustable",
+      "ko": "조절 가능한"
+    },
+    {
+      "w": "flexible",
+      "ko": "유연한, 잘 구부러지는"
+    },
+    {
+      "w": "narrow down",
+      "ko": "(후보를) 좁히다"
+    },
+    {
+      "w": "budget",
+      "ko": "예산"
+    },
+    {
+      "w": "exceed",
+      "ko": "초과하다, 넘다"
+    },
+    {
+      "w": "go ahead",
+      "ko": "계속 진행하다"
+    }
+  ],
+  "key": [
+    "brightness",
+    "adjustable",
+    "flexible",
+    "neck",
+    "narrow",
+    "budget",
+    "exceed"
+  ],
+  "notes": [
+    "구매 품목: 온라인 책상 스탠드(desk lamp)",
+    "기능 조건: 밝기 단계 조절 가능(adjustable brightness) + 유연한 목(flexible neck)",
+    "예산 조건: $30 초과 불가 (fits within $30 budget)"
+  ]
+}

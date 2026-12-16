@@ -1,0 +1,178 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_01",
+  "category": "18회",
+  "name": "H1_edu_18_01.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_01.mp3",
+  "title": "안나 생일 케이크 고르기",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 7.57,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 8.37,
+      "e": 11.79,
+      "sp": "W",
+      "en": "John, let's choose a cake for Anna's birthday.",
+      "ko": "존, 안나 생일 케이크를 고르자."
+    },
+    {
+      "s": 12.57,
+      "e": 13.05,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "좋아,"
+    },
+    {
+      "s": 13.67,
+      "e": 14.03,
+      "sp": "M",
+      "en": "wow,",
+      "ko": "와,"
+    },
+    {
+      "s": 14.71,
+      "e": 17.01,
+      "sp": "M",
+      "en": "there are so many cakes in here.",
+      "ko": "여기 케이크가 정말 많다."
+    },
+    {
+      "s": 17.65,
+      "e": 18.99,
+      "sp": "W",
+      "en": "Which shape do you like?",
+      "ko": "어떤 모양이 마음에 들어?"
+    },
+    {
+      "s": 19.67,
+      "e": 19.91,
+      "sp": "M",
+      "en": "Well,",
+      "ko": "글쎄,"
+    },
+    {
+      "s": 20.45,
+      "e": 21.97,
+      "sp": "M",
+      "en": "the round one looks good.",
+      "ko": "둥근 모양이 괜찮아 보이네."
+    },
+    {
+      "s": 22.43,
+      "e": 22.77,
+      "sp": "W",
+      "en": "True,",
+      "ko": "그러네,"
+    },
+    {
+      "s": 23.33,
+      "e": 27.81,
+      "sp": "W",
+      "en": "what do you think about the heart decoration in the middle of this cake?",
+      "ko": "이 케이크 가운데 있는 하트 장식은 어때?"
+    },
+    {
+      "s": 28.25,
+      "e": 29.25,
+      "sp": "M",
+      "en": "It looks good.",
+      "ko": "괜찮아 보여."
+    },
+    {
+      "s": 30.03,
+      "e": 30.95,
+      "sp": "M",
+      "en": "Anna loves hearts.",
+      "ko": "안나가 하트를 좋아하잖아."
+    },
+    {
+      "s": 31.55,
+      "e": 33.73,
+      "sp": "W",
+      "en": "We can write something on it, can't we?",
+      "ko": "위에 문구도 쓸 수 있지?"
+    },
+    {
+      "s": 34.19,
+      "e": 35.43,
+      "sp": "M",
+      "en": "Of course we can.",
+      "ko": "당연히 쓸 수 있지."
+    },
+    {
+      "s": 35.99,
+      "e": 38.41,
+      "sp": "M",
+      "en": "Let's put congratulations on it.",
+      "ko": "\"congratulations\"라고 쓰자."
+    },
+    {
+      "s": 38.71,
+      "e": 39.05,
+      "sp": "W",
+      "en": "Great,",
+      "ko": "좋아,"
+    },
+    {
+      "s": 39.79,
+      "e": 40.75,
+      "sp": "W",
+      "en": "Anna will love it.",
+      "ko": "안나가 정말 좋아할 거야."
+    }
+  ],
+  "glossary": {
+    "choose": "고르다",
+    "cake": "케이크",
+    "birthday": "생일",
+    "shape": "모양",
+    "round": "둥근",
+    "heart": "하트",
+    "decoration": "장식",
+    "middle": "가운데",
+    "write": "쓰다",
+    "congratulations": "축하합니다"
+  },
+  "vocab": [
+    {
+      "w": "choose",
+      "ko": "선택하다, 고르다"
+    },
+    {
+      "w": "shape",
+      "ko": "모양"
+    },
+    {
+      "w": "round",
+      "ko": "둥근"
+    },
+    {
+      "w": "decoration",
+      "ko": "장식"
+    },
+    {
+      "w": "in the middle of",
+      "ko": "~의 한가운데에"
+    },
+    {
+      "w": "congratulations",
+      "ko": "축하합니다"
+    }
+  ],
+  "key": [
+    "cake",
+    "birthday",
+    "round",
+    "heart",
+    "decoration",
+    "congratulations"
+  ],
+  "notes": [
+    "안나의 생일 케이크로 둥근 모양(round)에 가운데 하트 장식이 있는 케이크를 골랐다.",
+    "케이크 위에는 \"congratulations\"라는 문구를 넣기로 했다."
+  ]
+}

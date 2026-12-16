@@ -1,0 +1,166 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_08",
+  "category": "14회",
+  "name": "H1_edu_14_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_08.mp3",
+  "title": "기내 승객과 승무원의 대화",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 7.26,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 8.28,
+      "e": 9.34,
+      "sp": "W",
+      "en": "Excuse me.",
+      "ko": "실례합니다."
+    },
+    {
+      "s": 10.0,
+      "e": 12.5,
+      "sp": "W",
+      "en": "May I have a bottle of water, please?",
+      "ko": "물 한 병 주실 수 있을까요?"
+    },
+    {
+      "s": 13.02,
+      "e": 13.36,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 14.14,
+      "e": 15.72,
+      "sp": "M",
+      "en": "I'll get you one right away.",
+      "ko": "바로 가져다 드리겠습니다."
+    },
+    {
+      "s": 16.38,
+      "e": 17.06,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    },
+    {
+      "s": 17.84,
+      "e": 19.3,
+      "sp": "W",
+      "en": "When do we take off?",
+      "ko": "언제 이륙하나요?"
+    },
+    {
+      "s": 19.94,
+      "e": 21.3,
+      "sp": "M",
+      "en": "In a couple of minutes.",
+      "ko": "몇 분 뒤에요."
+    },
+    {
+      "s": 22.04,
+      "e": 23.54,
+      "sp": "M",
+      "en": "Fasten your seatbelt, please.",
+      "ko": "안전벨트를 매 주세요."
+    },
+    {
+      "s": 24.18,
+      "e": 24.64,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 25.54,
+      "e": 26.68,
+      "sp": "W",
+      "en": "And one more thing.",
+      "ko": "그리고 한 가지 더요."
+    },
+    {
+      "s": 27.32,
+      "e": 29.38,
+      "sp": "W",
+      "en": "When do we arrive in Chicago?",
+      "ko": "시카고에는 언제 도착하나요?"
+    },
+    {
+      "s": 29.38,
+      "e": 33.82,
+      "sp": "M",
+      "en": "We'll arrive around 2 p.m. local time.",
+      "ko": "현지 시간으로 오후 2시쯤 도착합니다."
+    },
+    {
+      "s": 34.32,
+      "e": 35.0,
+      "sp": "W",
+      "en": "Thanks a lot.",
+      "ko": "정말 감사합니다."
+    },
+    {
+      "s": 35.64,
+      "e": 36.68,
+      "sp": "M",
+      "en": "Enjoy your flight.",
+      "ko": "즐거운 비행 되세요."
+    }
+  ],
+  "glossary": {
+    "bottle": "병",
+    "take": "이륙하다",
+    "couple": "몇, 둘",
+    "minute": "분",
+    "fasten": "매다",
+    "seatbelt": "안전벨트",
+    "arrive": "도착하다",
+    "local": "현지의",
+    "flight": "비행",
+    "right": "바로, 즉시"
+  },
+  "vocab": [
+    {
+      "w": "a bottle of water",
+      "ko": "물 한 병"
+    },
+    {
+      "w": "take off",
+      "ko": "이륙하다"
+    },
+    {
+      "w": "in a couple of minutes",
+      "ko": "몇 분 후에"
+    },
+    {
+      "w": "fasten your seatbelt",
+      "ko": "안전벨트를 매다"
+    },
+    {
+      "w": "local time",
+      "ko": "현지 시간"
+    },
+    {
+      "w": "enjoy your flight",
+      "ko": "즐거운 비행 되세요"
+    }
+  ],
+  "key": [
+    "water",
+    "take",
+    "fasten",
+    "seatbelt",
+    "chicago",
+    "local",
+    "flight"
+  ],
+  "notes": [
+    "관계: 비행기 승객(여)과 객실 승무원(남)",
+    "이륙 예정: 몇 분 뒤(안전벨트 착용 요청)",
+    "시카고 도착: 현지 시간 오후 2시경"
+  ]
+}

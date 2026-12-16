@@ -1,0 +1,173 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_08",
+  "category": "06회",
+  "name": "H1_edu_06_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_08.mp3",
+  "title": "호텔 조식 도시락과 모닝콜",
+  "lines": [
+    {
+      "s": 1.01,
+      "e": 8.07,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 8.63,
+      "e": 9.43,
+      "sp": "W",
+      "en": "Good evening.",
+      "ko": "안녕하세요, 좋은 저녁입니다."
+    },
+    {
+      "s": 10.15,
+      "e": 11.59,
+      "sp": "W",
+      "en": "What can I do for you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 12.15,
+      "e": 16.05,
+      "sp": "M",
+      "en": "I was wondering if you could pack me a breakfast box for tomorrow morning.",
+      "ko": "내일 아침에 먹을 조식 도시락을 싸 주실 수 있을지 궁금해서요."
+    },
+    {
+      "s": 16.87,
+      "e": 18.21,
+      "sp": "M",
+      "en": "My flight has been changed.",
+      "ko": "제 비행기 일정이 바뀌었거든요."
+    },
+    {
+      "s": 18.99,
+      "e": 20.23,
+      "sp": "W",
+      "en": "Your room number, please?",
+      "ko": "객실 번호가 어떻게 되시나요?"
+    },
+    {
+      "s": 20.93,
+      "e": 22.07,
+      "sp": "M",
+      "en": "It's 601.",
+      "ko": "601호입니다."
+    },
+    {
+      "s": 22.49,
+      "e": 23.53,
+      "sp": "W",
+      "en": "No problem, sir.",
+      "ko": "문제없습니다, 손님."
+    },
+    {
+      "s": 24.31,
+      "e": 25.99,
+      "sp": "W",
+      "en": "Breakfast is included with your room.",
+      "ko": "조식은 객실에 포함되어 있습니다."
+    },
+    {
+      "s": 26.61,
+      "e": 27.85,
+      "sp": "W",
+      "en": "At what time do you need it?",
+      "ko": "몇 시에 필요하신가요?"
+    },
+    {
+      "s": 28.35,
+      "e": 30.09,
+      "sp": "M",
+      "en": "I'll check out by 7am.",
+      "ko": "오전 7시까지 체크아웃할 겁니다."
+    },
+    {
+      "s": 30.85,
+      "e": 31.41,
+      "sp": "W",
+      "en": "Alright,",
+      "ko": "알겠습니다,"
+    },
+    {
+      "s": 31.91,
+      "e": 35.59,
+      "sp": "W",
+      "en": "I'll make sure the meal box is ready for pick-up when you check out.",
+      "ko": "체크아웃하실 때 받아 가실 수 있게 도시락을 준비해 두겠습니다."
+    },
+    {
+      "s": 36.09,
+      "e": 36.85,
+      "sp": "W",
+      "en": "Anything else?",
+      "ko": "다른 도움이 필요하신가요?"
+    },
+    {
+      "s": 37.43,
+      "e": 40.81,
+      "sp": "M",
+      "en": "Could you give me a wake-up call at 6:30 tomorrow morning?",
+      "ko": "내일 아침 6시 30분에 모닝콜 좀 부탁드려도 될까요?"
+    },
+    {
+      "s": 41.27,
+      "e": 41.61,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "물론입니다."
+    }
+  ],
+  "glossary": {
+    "pack": "포장하다, 싸다",
+    "breakfast": "아침 식사, 조식",
+    "flight": "항공편",
+    "change": "바꾸다",
+    "included": "포함된",
+    "check": "체크아웃하다",
+    "meal": "식사",
+    "pick-up": "수령, 픽업",
+    "wake-up": "잠을 깨우는",
+    "call": "전화"
+  },
+  "vocab": [
+    {
+      "w": "I was wondering if ~",
+      "ko": "~인지 궁금합니다(정중한 요청)"
+    },
+    {
+      "w": "breakfast box",
+      "ko": "조식 도시락"
+    },
+    {
+      "w": "be included with",
+      "ko": "~에 포함되다"
+    },
+    {
+      "w": "check out",
+      "ko": "체크아웃하다"
+    },
+    {
+      "w": "ready for pick-up",
+      "ko": "수령 준비가 된"
+    },
+    {
+      "w": "wake-up call",
+      "ko": "모닝콜"
+    }
+  ],
+  "key": [
+    "breakfast",
+    "box",
+    "601",
+    "7am",
+    "pick-up",
+    "wake-up",
+    "6:30"
+  ],
+  "notes": [
+    "601호 투숙객이 항공편 변경으로 내일 아침 조식 도시락을 요청함.",
+    "조식은 객실 요금에 포함되어 있으며 오전 7시 체크아웃 시 수령 예정.",
+    "추가 요청: 내일 오전 6시 30분 모닝콜."
+  ]
+}

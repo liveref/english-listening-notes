@@ -1,0 +1,175 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_18",
+  "category": "19회",
+  "name": "H1_edu_19_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_18.mp3",
+  "title": "아랫집 이웃에게 보답하기",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 10.58,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.64,
+      "e": 12.36,
+      "sp": "W",
+      "en": "Andy,",
+      "ko": "앤디,"
+    },
+    {
+      "s": 13.02,
+      "e": 17.32,
+      "sp": "W",
+      "en": "a lady downstairs brought over some toys for Jackson today.",
+      "ko": "오늘 아랫집 아주머니가 잭슨 주라고 장난감을 좀 가져다주셨어."
+    },
+    {
+      "s": 17.88,
+      "e": 18.54,
+      "sp": "M",
+      "en": "Oh, really?",
+      "ko": "아, 정말?"
+    },
+    {
+      "s": 19.4,
+      "e": 21.32,
+      "sp": "M",
+      "en": "Her family just moved in, right?",
+      "ko": "그 집 가족 막 이사 왔지, 그렇지?"
+    },
+    {
+      "s": 21.86,
+      "e": 22.36,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 23.38,
+      "e": 26.14,
+      "sp": "W",
+      "en": "She said she saw me with Jackson yesterday,",
+      "ko": "어제 내가 잭슨이랑 같이 있는 걸 보셨대,"
+    },
+    {
+      "s": 26.74,
+      "e": 28.7,
+      "sp": "W",
+      "en": "and her son is the same age.",
+      "ko": "자기 아들이랑 같은 또래라고 하시더라고."
+    },
+    {
+      "s": 28.7,
+      "e": 33.46,
+      "sp": "M",
+      "en": "I guess she had some toys her son didn't use anymore.",
+      "ko": "아들이 더 이상 안 쓰는 장난감이 좀 있었나 보네."
+    },
+    {
+      "s": 34.26,
+      "e": 36.14,
+      "sp": "M",
+      "en": "That was very nice of her.",
+      "ko": "정말 친절하시네."
+    },
+    {
+      "s": 36.84,
+      "e": 40.72,
+      "sp": "W",
+      "en": "The toys are really nice, and Jackson loves them.",
+      "ko": "장난감이 정말 좋아서 잭슨도 아주 좋아해."
+    },
+    {
+      "s": 41.5,
+      "e": 45.8,
+      "sp": "W",
+      "en": "But it was so sudden, and I didn't give her anything in return.",
+      "ko": "그런데 너무 갑작스러워서 답례로 아무것도 드리지 못했어."
+    },
+    {
+      "s": 46.82,
+      "e": 47.76,
+      "sp": "W",
+      "en": "What should I do?",
+      "ko": "어쩌면 좋을까?"
+    },
+    {
+      "s": 48.48,
+      "e": 52.62,
+      "sp": "M",
+      "en": "Why don't you invite her and her son over for dessert tomorrow?",
+      "ko": "내일 그분과 아들을 집에 초대해서 디저트 대접하는 게 어때?"
+    },
+    {
+      "s": 53.42,
+      "e": 54.9,
+      "sp": "W",
+      "en": "That's a good idea.",
+      "ko": "좋은 생각이야."
+    },
+    {
+      "s": 55.64,
+      "e": 59.3,
+      "sp": "M",
+      "en": "They will love your homemade brownies and lemon meringue cookies.",
+      "ko": "네가 직접 만든 브라우니랑 레몬 머랭 쿠키를 정말 좋아하실 거야."
+    }
+  ],
+  "glossary": {
+    "downstairs": "아랫층의",
+    "brought": "가져왔다",
+    "toys": "장난감",
+    "moved": "이사했다",
+    "age": "나이",
+    "sudden": "갑작스러운",
+    "return": "답례",
+    "invite": "초대하다",
+    "dessert": "디저트",
+    "tomorrow": "내일",
+    "homemade": "수제의",
+    "brownies": "브라우니",
+    "cookies": "쿠키"
+  },
+  "vocab": [
+    {
+      "w": "downstairs",
+      "ko": "아래층에"
+    },
+    {
+      "w": "move in",
+      "ko": "이사 들어오다"
+    },
+    {
+      "w": "anymore",
+      "ko": "더 이상"
+    },
+    {
+      "w": "in return",
+      "ko": "답례로, 보답으로"
+    },
+    {
+      "w": "invite",
+      "ko": "초대하다"
+    },
+    {
+      "w": "homemade",
+      "ko": "직접 만든, 수제의"
+    }
+  ],
+  "key": [
+    "downstairs",
+    "toys",
+    "sudden",
+    "invite",
+    "dessert",
+    "homemade"
+  ],
+  "notes": [
+    "상황: 새로 이사 온 아랫집 이웃이 잭슨에게 장난감을 선물함",
+    "고민: 갑작스러워 답례를 못 해 걱정",
+    "남자 제안: 내일 디저트(수제 브라우니, 레몬 머랭 쿠키)에 초대"
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_19",
+  "category": "08회",
+  "name": "H1_edu_08_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_19.mp3",
+  "title": "주말 스키 제안",
+  "lines": [
+    {
+      "s": 13.9,
+      "e": 16.08,
+      "sp": "M",
+      "en": "It was a lot of fun.",
+      "ko": "정말 재미있었어."
+    },
+    {
+      "s": 16.72,
+      "e": 18.92,
+      "sp": "W",
+      "en": "Was this your first time to go skiing?",
+      "ko": "스키 타러 간 게 이번이 처음이었어?"
+    },
+    {
+      "s": 19.38,
+      "e": 22.04,
+      "sp": "M",
+      "en": "Yes, I had a hard time at first,",
+      "ko": "응, 처음에는 좀 힘들었는데,"
+    },
+    {
+      "s": 22.6,
+      "e": 26.52,
+      "sp": "M",
+      "en": "but after several tries, I finally got the hang of it.",
+      "ko": "몇 번 시도하니까 마침내 요령을 터득했어."
+    },
+    {
+      "s": 26.9,
+      "e": 29.32,
+      "sp": "W",
+      "en": "I'd like to learn how to ski too.",
+      "ko": "나도 스키 타는 법 배우고 싶다."
+    },
+    {
+      "s": 29.32,
+      "e": 31.3,
+      "sp": "W",
+      "en": "Do you think I could handle it?",
+      "ko": "내가 잘 해낼 수 있을까?"
+    },
+    {
+      "s": 31.78,
+      "e": 33.36,
+      "sp": "M",
+      "en": "Oh, I'm sure that you could.",
+      "ko": "오, 넌 분명 잘할 수 있을 거야."
+    },
+    {
+      "s": 33.88,
+      "e": 37.2,
+      "sp": "W",
+      "en": "I wish I had the chance to learn how to ski too.",
+      "ko": "나도 스키 배울 기회가 있었으면 좋겠다."
+    },
+    {
+      "s": 37.78,
+      "e": 40.58,
+      "sp": "M",
+      "en": "Hey, I'm going skiing again this weekend.",
+      "ko": "야, 나 이번 주말에 스키 또 타러 갈 거야."
+    },
+    {
+      "s": 41.4,
+      "e": 42.62,
+      "sp": "M",
+      "en": "Would you like to go with me?",
+      "ko": "같이 갈래?"
+    }
+  ],
+  "glossary": {
+    "skiing": "스키 타기",
+    "several": "여러",
+    "tries": "시도",
+    "finally": "마침내",
+    "hang": "요령",
+    "learn": "배우다",
+    "handle": "해내다/다루다",
+    "chance": "기회",
+    "weekend": "주말",
+    "together": "함께"
+  },
+  "vocab": [
+    {
+      "w": "have a hard time",
+      "ko": "어려움을 겪다"
+    },
+    {
+      "w": "several",
+      "ko": "몇몇의, 여러"
+    },
+    {
+      "w": "get the hang of",
+      "ko": "~의 요령을 터득하다"
+    },
+    {
+      "w": "handle",
+      "ko": "다루다, 해내다"
+    },
+    {
+      "w": "chance",
+      "ko": "기회"
+    },
+    {
+      "w": "finally",
+      "ko": "마침내, 드디어"
+    }
+  ],
+  "key": [
+    "skiing",
+    "tries",
+    "hang",
+    "handle",
+    "chance",
+    "weekend"
+  ],
+  "notes": [
+    "남자가 첫 스키에서 몇 번의 시도 끝에 요령을 터득함",
+    "배우고 싶어 하는 여자에게 이번 주말 동행을 제안"
+  ]
+}

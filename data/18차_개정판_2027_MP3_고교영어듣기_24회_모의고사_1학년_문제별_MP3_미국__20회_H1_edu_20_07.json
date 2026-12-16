@@ -1,0 +1,201 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_07",
+  "category": "20회",
+  "name": "H1_edu_20_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_07.mp3",
+  "title": "태국 마사지 예약 금액",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 1.52,
+      "sp": "M",
+      "en": "Hello,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 12.65,
+      "e": 14.93,
+      "sp": "M",
+      "en": "this is Golden Rose Spa and Wellness.",
+      "ko": "골든 로즈 스파 앤 웰니스입니다."
+    },
+    {
+      "s": 15.63,
+      "e": 19.37,
+      "sp": "W",
+      "en": "Hello, I'd like to make a reservation for a Thai massage.",
+      "ko": "안녕하세요, 태국 마사지 예약을 하고 싶어요."
+    },
+    {
+      "s": 19.81,
+      "e": 21.01,
+      "sp": "M",
+      "en": "For a Thai treatment,",
+      "ko": "태국 마사지 프로그램은,"
+    },
+    {
+      "s": 21.49,
+      "e": 26.49,
+      "sp": "M",
+      "en": "we have A course for $60 and B course for $90.",
+      "ko": "A코스가 60달러, B코스가 90달러입니다."
+    },
+    {
+      "s": 27.17,
+      "e": 30.05,
+      "sp": "W",
+      "en": "Why is B course $30 more expensive?",
+      "ko": "왜 B코스가 30달러 더 비싼가요?"
+    },
+    {
+      "s": 30.85,
+      "e": 33.19,
+      "sp": "M",
+      "en": "It is 30 minutes longer than A course.",
+      "ko": "A코스보다 30분 더 깁니다."
+    },
+    {
+      "s": 33.73,
+      "e": 36.43,
+      "sp": "W",
+      "en": "Then I'll take B course at 1 p.m.",
+      "ko": "그럼 이번 주 목요일 오후 1시에 B코스로"
+    },
+    {
+      "s": 36.71,
+      "e": 36.99,
+      "sp": "W",
+      "en": "this Thursday.",
+      "ko": "예약할게요."
+    },
+    {
+      "s": 38.05,
+      "e": 40.27,
+      "sp": "M",
+      "en": "If you book between 2 p.m.",
+      "ko": "평일 오후 2시에서"
+    },
+    {
+      "s": 40.43,
+      "e": 41.23,
+      "sp": "M",
+      "en": "and 5 p.m.",
+      "ko": "5시 사이에"
+    },
+    {
+      "s": 41.29,
+      "e": 41.81,
+      "sp": "M",
+      "en": "on weekdays,",
+      "ko": "예약하시면,"
+    },
+    {
+      "s": 42.35,
+      "e": 44.05,
+      "sp": "M",
+      "en": "you can get 20% off.",
+      "ko": "20% 할인을 받으실 수 있습니다."
+    },
+    {
+      "s": 44.75,
+      "e": 45.77,
+      "sp": "W",
+      "en": "That's good to know.",
+      "ko": "좋은 정보네요."
+    },
+    {
+      "s": 46.45,
+      "e": 48.67,
+      "sp": "W",
+      "en": "Then please book me at 2 p.m.",
+      "ko": "그럼 대신 오후 2시로"
+    },
+    {
+      "s": 48.75,
+      "e": 49.05,
+      "sp": "W",
+      "en": "instead.",
+      "ko": "예약해 주세요."
+    },
+    {
+      "s": 49.59,
+      "e": 50.17,
+      "sp": "M",
+      "en": "Sure thing.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 51.05,
+      "e": 51.87,
+      "sp": "M",
+      "en": "May I have your name?",
+      "ko": "성함을 알려 주시겠어요?"
+    },
+    {
+      "s": 52.63,
+      "e": 53.35,
+      "sp": "W",
+      "en": "It's Sandra Kit.",
+      "ko": "산드라 킷입니다."
+    },
+    {
+      "s": 54.01,
+      "e": 54.41,
+      "sp": "M",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "reservation": "예약",
+    "massage": "마사지",
+    "treatment": "관리/시술",
+    "course": "코스",
+    "expensive": "비싼",
+    "minutes": "분",
+    "longer": "더 긴",
+    "thursday": "목요일",
+    "between": "사이에",
+    "weekdays": "평일",
+    "instead": "대신에"
+  },
+  "vocab": [
+    {
+      "w": "make a reservation",
+      "ko": "예약하다"
+    },
+    {
+      "w": "treatment",
+      "ko": "치료, 관리 프로그램"
+    },
+    {
+      "w": "on weekdays",
+      "ko": "평일에"
+    },
+    {
+      "w": "20% off",
+      "ko": "20% 할인"
+    },
+    {
+      "w": "sure thing",
+      "ko": "물론이죠"
+    },
+    {
+      "w": "expensive",
+      "ko": "비싼"
+    }
+  ],
+  "key": [
+    "reservation",
+    "course",
+    "expensive",
+    "weekdays",
+    "instead"
+  ],
+  "notes": [
+    "가격: A코스 $60 / B코스 $90 (30분 더 김)",
+    "할인 조건: 평일 오후 2시~5시 예약 시 20% 할인",
+    "최종 선택: 목요일 오후 2시, B코스",
+    "결제 금액: $90 × 0.8 = $72"
+  ]
+}

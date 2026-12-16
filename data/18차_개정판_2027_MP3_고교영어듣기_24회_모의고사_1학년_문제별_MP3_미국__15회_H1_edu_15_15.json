@@ -1,0 +1,189 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_15",
+  "category": "15회",
+  "name": "H1_edu_15_15.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_15.mp3",
+  "title": "상황별 짧은 대화 5가지",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 2.05,
+      "sp": "N",
+      "en": "1.",
+      "ko": "1."
+    },
+    {
+      "s": 9.85,
+      "e": 12.73,
+      "sp": "M",
+      "en": "Do you want to have some noodles for lunch?",
+      "ko": "점심으로 국수 먹을래?"
+    },
+    {
+      "s": 13.29,
+      "e": 16.77,
+      "sp": "W",
+      "en": "Sure, I know a good restaurant near here.",
+      "ko": "좋아, 이 근처에 좋은 식당을 알아."
+    },
+    {
+      "s": 17.53,
+      "e": 18.29,
+      "sp": "N",
+      "en": "2.",
+      "ko": "2."
+    },
+    {
+      "s": 19.05,
+      "e": 19.99,
+      "sp": "M",
+      "en": "Be careful,",
+      "ko": "조심해,"
+    },
+    {
+      "s": 20.79,
+      "e": 22.63,
+      "sp": "M",
+      "en": "there's something boiling on the stove.",
+      "ko": "가스레인지에서 뭔가 끓고 있어."
+    },
+    {
+      "s": 23.51,
+      "e": 25.73,
+      "sp": "W",
+      "en": "Oh, I didn't know you were cooking.",
+      "ko": "아, 네가 요리하고 있는 줄 몰랐어."
+    },
+    {
+      "s": 26.89,
+      "e": 27.61,
+      "sp": "N",
+      "en": "3.",
+      "ko": "3."
+    },
+    {
+      "s": 28.19,
+      "e": 31.45,
+      "sp": "M",
+      "en": "Will you pass me the chopsticks next to you?",
+      "ko": "네 옆에 있는 젓가락 좀 건네줄래?"
+    },
+    {
+      "s": 32.05,
+      "e": 32.61,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "알겠어,"
+    },
+    {
+      "s": 33.11,
+      "e": 33.89,
+      "sp": "W",
+      "en": "here you are.",
+      "ko": "여기 있어."
+    },
+    {
+      "s": 34.99,
+      "e": 35.71,
+      "sp": "N",
+      "en": "4.",
+      "ko": "4."
+    },
+    {
+      "s": 36.39,
+      "e": 38.39,
+      "sp": "M",
+      "en": "How was your dinner last night?",
+      "ko": "어젯밤 저녁 식사 어땠어?"
+    },
+    {
+      "s": 39.17,
+      "e": 39.63,
+      "sp": "W",
+      "en": "Interesting.",
+      "ko": "흥미로웠어."
+    },
+    {
+      "s": 40.49,
+      "e": 43.19,
+      "sp": "W",
+      "en": "I tried using chopsticks for the first time.",
+      "ko": "처음으로 젓가락을 사용해 봤거든."
+    },
+    {
+      "s": 44.41,
+      "e": 45.13,
+      "sp": "N",
+      "en": "5.",
+      "ko": "5."
+    },
+    {
+      "s": 45.81,
+      "e": 48.31,
+      "sp": "M",
+      "en": "Shall we sit on the bench under the tree?",
+      "ko": "나무 아래 벤치에 앉을까?"
+    },
+    {
+      "s": 49.07,
+      "e": 51.67,
+      "sp": "W",
+      "en": "Yes, I'm getting tired from walking.",
+      "ko": "응, 걷다 보니 피곤해지네."
+    }
+  ],
+  "glossary": {
+    "noodle": "국수",
+    "lunch": "점심",
+    "restaurant": "식당",
+    "careful": "조심하는",
+    "boil": "끓다",
+    "stove": "가스레인지, 화로",
+    "pass": "건네주다",
+    "chopsticks": "젓가락",
+    "dinner": "저녁 식사",
+    "interesting": "흥미로운",
+    "bench": "벤치",
+    "tired": "피곤한"
+  },
+  "vocab": [
+    {
+      "w": "be careful",
+      "ko": "조심하다"
+    },
+    {
+      "w": "boil",
+      "ko": "끓다"
+    },
+    {
+      "w": "pass",
+      "ko": "건네주다"
+    },
+    {
+      "w": "chopsticks",
+      "ko": "젓가락"
+    },
+    {
+      "w": "for the first time",
+      "ko": "처음으로"
+    },
+    {
+      "w": "get tired",
+      "ko": "피곤해지다"
+    }
+  ],
+  "key": [
+    "noodles",
+    "boiling",
+    "stove",
+    "chopsticks",
+    "bench",
+    "walking"
+  ],
+  "notes": [
+    "1번: 점심으로 국수를 먹으러 가자는 대화.",
+    "2번: 가스레인지에서 끓는 음식을 조심하라는 대화.",
+    "3번: 옆에 있는 젓가락을 건네 달라는 대화.",
+    "4번: 처음 젓가락을 써 본 저녁 식사 후기 / 5번: 나무 아래 벤치에서 쉬자는 대화."
+  ]
+}

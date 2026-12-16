@@ -1,0 +1,222 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_10",
+  "category": "17회",
+  "name": "H1_edu_17_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_10.mp3",
+  "title": "출퇴근용 새 백팩 고르기",
+  "lines": [
+    {
+      "s": 13.06,
+      "e": 20.58,
+      "sp": "W",
+      "en": "I'm trying to pick a new backpack for work, but I can't decide which one to get.",
+      "ko": "직장에 들고 다닐 새 백팩을 고르려는데 어떤 걸 살지 못 정하겠어."
+    },
+    {
+      "s": 21.12,
+      "e": 21.7,
+      "sp": "M",
+      "en": "Alright,",
+      "ko": "좋아,"
+    },
+    {
+      "s": 22.48,
+      "e": 23.02,
+      "sp": "M",
+      "en": "first,",
+      "ko": "먼저,"
+    },
+    {
+      "s": 23.56,
+      "e": 25.1,
+      "sp": "M",
+      "en": "what size do you want?",
+      "ko": "어떤 크기를 원해?"
+    },
+    {
+      "s": 25.6,
+      "e": 26.0,
+      "sp": "M",
+      "en": "Small,",
+      "ko": "작은 거,"
+    },
+    {
+      "s": 26.66,
+      "e": 27.02,
+      "sp": "M",
+      "en": "medium,",
+      "ko": "중간 거,"
+    },
+    {
+      "s": 27.72,
+      "e": 28.08,
+      "sp": "M",
+      "en": "or large?",
+      "ko": "아니면 큰 거?"
+    },
+    {
+      "s": 28.08,
+      "e": 31.56,
+      "sp": "W",
+      "en": "I usually have a lot to carry,",
+      "ko": "나는 평소 들고 다닐 게 많아서,"
+    },
+    {
+      "s": 32.06,
+      "e": 35.26,
+      "sp": "W",
+      "en": "so a small one won't meet my daily needs.",
+      "ko": "작은 건 내 일상적인 필요를 못 채울 거야."
+    },
+    {
+      "s": 35.96,
+      "e": 36.5,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "알겠어,"
+    },
+    {
+      "s": 36.98,
+      "e": 38.18,
+      "sp": "M",
+      "en": "that makes sense.",
+      "ko": "일리가 있네."
+    },
+    {
+      "s": 38.94,
+      "e": 41.2,
+      "sp": "M",
+      "en": "Do you want a pocket for your laptop?",
+      "ko": "노트북을 넣을 주머니가 필요해?"
+    },
+    {
+      "s": 41.9,
+      "e": 42.38,
+      "sp": "W",
+      "en": "Definitely.",
+      "ko": "당연하지."
+    },
+    {
+      "s": 43.22,
+      "e": 50.56,
+      "sp": "W",
+      "en": "I always carry my laptop and some documents for work, so I really need that pocket.",
+      "ko": "항상 업무용 노트북이랑 서류를 들고 다녀서 그 주머니가 꼭 필요해."
+    },
+    {
+      "s": 51.36,
+      "e": 51.78,
+      "sp": "M",
+      "en": "Got it.",
+      "ko": "알겠어."
+    },
+    {
+      "s": 52.28,
+      "e": 54.38,
+      "sp": "M",
+      "en": "How about a water bottle holder?",
+      "ko": "물병 거치대는 어때?"
+    },
+    {
+      "s": 55.18,
+      "e": 56.42,
+      "sp": "M",
+      "en": "That might come in handy.",
+      "ko": "유용할 수도 있어."
+    },
+    {
+      "s": 56.42,
+      "e": 57.6,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 58.06,
+      "e": 59.42,
+      "sp": "W",
+      "en": "I'd like that too.",
+      "ko": "그것도 있으면 좋겠어."
+    },
+    {
+      "s": 60.12,
+      "e": 61.68,
+      "sp": "W",
+      "en": "It's convenient when commuting.",
+      "ko": "출퇴근할 때 편리하거든."
+    },
+    {
+      "s": 62.48,
+      "e": 62.96,
+      "sp": "M",
+      "en": "Perfect.",
+      "ko": "완벽해."
+    },
+    {
+      "s": 63.84,
+      "e": 65.36,
+      "sp": "M",
+      "en": "Let's choose that one.",
+      "ko": "그럼 저걸로 고르자."
+    }
+  ],
+  "glossary": {
+    "backpack": "백팩, 배낭",
+    "decide": "결정하다",
+    "size": "크기",
+    "small": "작은",
+    "medium": "중간",
+    "large": "큰",
+    "carry": "들고 다니다",
+    "daily": "일상의",
+    "needs": "필요",
+    "pocket": "주머니",
+    "laptop": "노트북",
+    "definitely": "확실히, 물론",
+    "documents": "서류들",
+    "holder": "거치대, 홀더",
+    "handy": "유용한",
+    "convenient": "편리한",
+    "commuting": "출퇴근하는 것"
+  },
+  "vocab": [
+    {
+      "w": "meet one's needs",
+      "ko": "필요를 충족하다"
+    },
+    {
+      "w": "make sense",
+      "ko": "일리가 있다"
+    },
+    {
+      "w": "definitely",
+      "ko": "확실히, 물론"
+    },
+    {
+      "w": "document",
+      "ko": "서류, 문서"
+    },
+    {
+      "w": "come in handy",
+      "ko": "유용하게 쓰이다"
+    },
+    {
+      "w": "commute",
+      "ko": "출퇴근하다"
+    }
+  ],
+  "key": [
+    "backpack",
+    "size",
+    "pocket",
+    "laptop",
+    "documents",
+    "holder",
+    "commuting"
+  ],
+  "notes": [
+    "직장용 백팩 조건 1: 작은 크기는 제외(들고 다닐 것이 많음).",
+    "조건 2: 업무용 노트북과 서류를 넣을 노트북 주머니 필수.",
+    "조건 3: 출퇴근 시 편리한 물병 거치대(water bottle holder) 포함."
+  ]
+}

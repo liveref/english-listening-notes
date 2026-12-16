@@ -1,0 +1,147 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_19",
+  "category": "19회",
+  "name": "H1_edu_19_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_19.mp3",
+  "title": "밤에 라면 먹는 습관",
+  "lines": [
+    {
+      "s": 13.2,
+      "e": 17.62,
+      "sp": "M",
+      "en": "I'm boiling some water to cook instant noodles, Mom.",
+      "ko": "엄마, 라면 끓이려고 물 끓이고 있어요."
+    },
+    {
+      "s": 18.1,
+      "e": 18.68,
+      "sp": "W",
+      "en": "What?",
+      "ko": "뭐?"
+    },
+    {
+      "s": 19.18,
+      "e": 20.78,
+      "sp": "W",
+      "en": "Didn't you have your dinner already?",
+      "ko": "너 이미 저녁 먹지 않았니?"
+    },
+    {
+      "s": 21.38,
+      "e": 22.28,
+      "sp": "M",
+      "en": "Yes, I did,",
+      "ko": "네, 먹었죠,"
+    },
+    {
+      "s": 22.8,
+      "e": 25.34,
+      "sp": "M",
+      "en": "but I feel really hungry at night.",
+      "ko": "하지만 밤에 너무 배고픈 걸요."
+    },
+    {
+      "s": 25.74,
+      "e": 33.18,
+      "sp": "W",
+      "en": "You know, eating late at night is bad for your health, and you will also gain weight if you keep eating high-calorie food.",
+      "ko": "밤늦게 먹는 건 건강에 안 좋고, 고칼로리 음식을 계속 먹으면 살도 찔 거야."
+    },
+    {
+      "s": 33.8,
+      "e": 34.24,
+      "sp": "M",
+      "en": "Mom,",
+      "ko": "엄마,"
+    },
+    {
+      "s": 34.72,
+      "e": 36.44,
+      "sp": "M",
+      "en": "I can't just stop eating.",
+      "ko": "그냥 무작정 안 먹을 순 없어요."
+    },
+    {
+      "s": 37.38,
+      "e": 39.68,
+      "sp": "M",
+      "en": "I am starving after I study hard.",
+      "ko": "열심히 공부하고 나면 너무 배고프단 말이에요."
+    },
+    {
+      "s": 40.46,
+      "e": 43.78,
+      "sp": "W",
+      "en": "Why don't you slowly reduce how often you eat at night?",
+      "ko": "밤에 먹는 횟수를 천천히 줄여 보는 게 어때?"
+    },
+    {
+      "s": 44.32,
+      "e": 45.04,
+      "sp": "M",
+      "en": "I'll try,",
+      "ko": "노력해 볼게요,"
+    },
+    {
+      "s": 45.6,
+      "e": 49.1,
+      "sp": "M",
+      "en": "but what should I do if I feel really hungry at night?",
+      "ko": "그래도 밤에 정말 배고프면 어떡하죠?"
+    }
+  ],
+  "glossary": {
+    "boiling": "끓이는",
+    "water": "물",
+    "instant": "인스턴트",
+    "noodles": "면/라면",
+    "dinner": "저녁 식사",
+    "hungry": "배고픈",
+    "health": "건강",
+    "gain": "얻다",
+    "weight": "체중",
+    "calorie": "칼로리",
+    "starving": "몹시 배고픈",
+    "slowly": "천천히",
+    "reduce": "줄이다"
+  },
+  "vocab": [
+    {
+      "w": "boil",
+      "ko": "끓이다"
+    },
+    {
+      "w": "instant noodles",
+      "ko": "라면"
+    },
+    {
+      "w": "gain weight",
+      "ko": "살이 찌다"
+    },
+    {
+      "w": "high-calorie",
+      "ko": "고칼로리의"
+    },
+    {
+      "w": "starving",
+      "ko": "몹시 배고픈"
+    },
+    {
+      "w": "reduce",
+      "ko": "줄이다"
+    }
+  ],
+  "key": [
+    "noodles",
+    "health",
+    "weight",
+    "calorie",
+    "starving",
+    "reduce"
+  ],
+  "notes": [
+    "상황: 아들이 저녁 식사 후 공부하고 나서 밤에 라면을 끓이려 함",
+    "엄마 걱정: 야식은 건강에 해롭고 체중 증가 유발",
+    "엄마 조언: 야식 횟수를 천천히 줄여 볼 것"
+  ]
+}

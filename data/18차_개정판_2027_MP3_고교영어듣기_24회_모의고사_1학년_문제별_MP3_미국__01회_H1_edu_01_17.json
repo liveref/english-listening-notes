@@ -1,0 +1,193 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_17",
+  "category": "01회",
+  "name": "H1_edu_01_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_17.mp3",
+  "title": "고양이 쇼 참가 등록",
+  "lines": [
+    {
+      "s": 3.5,
+      "e": 4.1,
+      "sp": "M",
+      "en": "Hello,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 11.62,
+      "e": 15.0,
+      "sp": "M",
+      "en": "is this where I register for the cat show this weekend?",
+      "ko": "이번 주말 고양이 쇼 등록하는 곳이 여기인가요?"
+    },
+    {
+      "s": 15.68,
+      "e": 16.04,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "네,"
+    },
+    {
+      "s": 16.62,
+      "e": 18.24,
+      "sp": "W",
+      "en": "have you filled out the form?",
+      "ko": "신청서는 작성하셨나요?"
+    },
+    {
+      "s": 19.04,
+      "e": 20.94,
+      "sp": "M",
+      "en": "No, where do I get one?",
+      "ko": "아니요, 어디서 받나요?"
+    },
+    {
+      "s": 21.44,
+      "e": 22.22,
+      "sp": "W",
+      "en": "I have some,",
+      "ko": "제가 좀 갖고 있습니다,"
+    },
+    {
+      "s": 22.9,
+      "e": 23.62,
+      "sp": "W",
+      "en": "here you go.",
+      "ko": "여기 있습니다."
+    },
+    {
+      "s": 24.2,
+      "e": 27.62,
+      "sp": "M",
+      "en": "Thank you, I have my cat's photo right here.",
+      "ko": "감사합니다, 고양이 사진도 여기 가져왔어요."
+    },
+    {
+      "s": 28.02,
+      "e": 29.2,
+      "sp": "M",
+      "en": "Should I give it to you?",
+      "ko": "드릴까요?"
+    },
+    {
+      "s": 29.2,
+      "e": 34.48,
+      "sp": "W",
+      "en": "After you're done filling out the form, attach the picture to it.",
+      "ko": "신청서 작성을 마치신 뒤 거기에 사진을 붙여 주세요."
+    },
+    {
+      "s": 34.96,
+      "e": 36.1,
+      "sp": "W",
+      "en": "Here's a stapler.",
+      "ko": "여기 스테이플러 있습니다."
+    },
+    {
+      "s": 36.86,
+      "e": 37.24,
+      "sp": "M",
+      "en": "Alright,",
+      "ko": "알겠습니다,"
+    },
+    {
+      "s": 37.7,
+      "e": 38.0,
+      "sp": "M",
+      "en": "thanks.",
+      "ko": "감사합니다."
+    },
+    {
+      "s": 38.98,
+      "e": 39.12,
+      "sp": "M",
+      "en": "Wait,",
+      "ko": "잠깐만요,"
+    },
+    {
+      "s": 39.64,
+      "e": 41.64,
+      "sp": "M",
+      "en": "is there a registration fee?",
+      "ko": "참가 등록비가 있나요?"
+    },
+    {
+      "s": 42.16,
+      "e": 42.56,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "네,"
+    },
+    {
+      "s": 43.28,
+      "e": 46.08,
+      "sp": "W",
+      "en": "it's $50 for each cat.",
+      "ko": "고양이 한 마리당 50달러입니다."
+    },
+    {
+      "s": 46.84,
+      "e": 49.78,
+      "sp": "M",
+      "en": "Oh, I don't have money with me right now.",
+      "ko": "아, 지금 당장 돈이 없는데요."
+    },
+    {
+      "s": 50.44,
+      "e": 51.26,
+      "sp": "M",
+      "en": "What can I do?",
+      "ko": "어떻게 하면 될까요?"
+    }
+  ],
+  "glossary": {
+    "register": "등록하다",
+    "weekend": "주말",
+    "form": "신청서, 양식",
+    "photo": "사진",
+    "attach": "붙이다, 첨부하다",
+    "picture": "사진",
+    "stapler": "스테이플러",
+    "registration": "등록",
+    "fee": "요금, 비용",
+    "money": "돈"
+  },
+  "vocab": [
+    {
+      "w": "register for",
+      "ko": "~에 등록하다"
+    },
+    {
+      "w": "fill out",
+      "ko": "(양식을) 작성하다"
+    },
+    {
+      "w": "attach",
+      "ko": "붙이다, 첨부하다"
+    },
+    {
+      "w": "stapler",
+      "ko": "스테이플러"
+    },
+    {
+      "w": "registration fee",
+      "ko": "등록비, 참가비"
+    },
+    {
+      "w": "for each",
+      "ko": "각각, ~당"
+    }
+  ],
+  "key": [
+    "register",
+    "form",
+    "photo",
+    "stapler",
+    "registration",
+    "50"
+  ],
+  "notes": [
+    "남자는 이번 주말 열리는 고양이 쇼에 등록하려 한다.",
+    "신청서를 작성한 뒤 스테이플러로 고양이 사진을 붙여야 한다.",
+    "등록비는 고양이 한 마리당 $50인데, 남자는 지금 돈이 없어 해결 방법을 묻는다."
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_09",
+  "category": "03회",
+  "name": "H1_edu_03_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_09.mp3",
+  "title": "금고 열쇠 배송 부탁",
+  "lines": [
+    {
+      "s": 1.1,
+      "e": 8.32,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.14,
+      "e": 11.6,
+      "sp": "M",
+      "en": "Sophie, is Anna in today?",
+      "ko": "소피, 오늘 안나 출근했나요?"
+    },
+    {
+      "s": 12.0,
+      "e": 14.32,
+      "sp": "W",
+      "en": "No, she just called in sick.",
+      "ko": "아니요, 방금 병가 냈어요."
+    },
+    {
+      "s": 15.06,
+      "e": 18.86,
+      "sp": "M",
+      "en": "She... I need a key that Anna has to open the safe.",
+      "ko": "아, 금고를 열려면 안나가 가진 열쇠가 필요한데요."
+    },
+    {
+      "s": 19.94,
+      "e": 21.12,
+      "sp": "M",
+      "en": "Do you know where she lives?",
+      "ko": "그녀가 어디 사는지 아세요?"
+    },
+    {
+      "s": 21.74,
+      "e": 22.4,
+      "sp": "W",
+      "en": "No,",
+      "ko": "아니요,"
+    },
+    {
+      "s": 22.9,
+      "e": 25.92,
+      "sp": "W",
+      "en": "but I can look up her address in the employee records.",
+      "ko": "하지만 직원 기록에서 주소를 찾아볼 수 있어요."
+    },
+    {
+      "s": 26.84,
+      "e": 28.96,
+      "sp": "W",
+      "en": "Are you going to collect the key yourself?",
+      "ko": "직접 열쇠를 가지러 가실 건가요?"
+    },
+    {
+      "s": 29.58,
+      "e": 30.92,
+      "sp": "M",
+      "en": "Any better ideas?",
+      "ko": "더 좋은 생각 있나요?"
+    },
+    {
+      "s": 31.66,
+      "e": 35.1,
+      "sp": "W",
+      "en": "Why don't you use the express delivery service?",
+      "ko": "특급 배송 서비스를 이용해 보시는 건 어때요?"
+    },
+    {
+      "s": 35.8,
+      "e": 36.42,
+      "sp": "M",
+      "en": "Good idea.",
+      "ko": "좋은 생각이네요."
+    },
+    {
+      "s": 38.08,
+      "e": 40.52,
+      "sp": "M",
+      "en": "I haven't used that service before.",
+      "ko": "그 서비스를 전에 써 본 적이 없어요."
+    },
+    {
+      "s": 41.34,
+      "e": 43.16,
+      "sp": "M",
+      "en": "Could you arrange the delivery for me?",
+      "ko": "배송 준비 좀 대신 해 주실 수 있나요?"
+    },
+    {
+      "s": 43.7,
+      "e": 44.32,
+      "sp": "W",
+      "en": "No problem.",
+      "ko": "문제없어요."
+    },
+    {
+      "s": 44.94,
+      "e": 45.12,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "고마워요."
+    },
+    {
+      "s": 45.88,
+      "e": 49.58,
+      "sp": "M",
+      "en": "I'll call Anna and let her know we are sending someone to pick up the key.",
+      "ko": "안나에게 전화해서 열쇠를 수거하러 사람을 보낸다고 알려 둘게요."
+    }
+  ],
+  "glossary": {
+    "today": "오늘",
+    "sick": "아픈",
+    "key": "열쇠",
+    "safe": "금고",
+    "lives": "살다",
+    "address": "주소",
+    "employee": "직원",
+    "records": "기록",
+    "collect": "수거하다, 받아오다",
+    "express": "특급의",
+    "delivery": "배송",
+    "service": "서비스",
+    "arrange": "마련하다, 준비하다",
+    "sending": "보내는"
+  },
+  "vocab": [
+    {
+      "w": "call in sick",
+      "ko": "병결로 결근을 알리다"
+    },
+    {
+      "w": "safe",
+      "ko": "금고"
+    },
+    {
+      "w": "look up",
+      "ko": "(정보를) 찾아보다"
+    },
+    {
+      "w": "employee records",
+      "ko": "직원 기록"
+    },
+    {
+      "w": "express delivery",
+      "ko": "특급 배송"
+    },
+    {
+      "w": "arrange",
+      "ko": "준비하다, 수배하다"
+    }
+  ],
+  "key": [
+    "sick",
+    "safe",
+    "address",
+    "employee",
+    "express",
+    "delivery",
+    "arrange"
+  ],
+  "notes": [
+    "상황: 안나가 병가로 결근했는데, 금고를 열기 위해 그녀의 열쇠가 필요함",
+    "해결책: 직원 기록에서 안나의 주소를 확인해 특급 배송(express delivery) 이용",
+    "남자의 부탁: 여자에게 특급 배송 수배(arrange) 요청 → 남자는 안나에게 전화 예정"
+  ]
+}

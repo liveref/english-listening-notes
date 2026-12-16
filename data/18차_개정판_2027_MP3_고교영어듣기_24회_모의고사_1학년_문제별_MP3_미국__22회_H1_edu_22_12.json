@@ -1,0 +1,146 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_12",
+  "category": "22회",
+  "name": "H1_edu_22_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_12.mp3",
+  "title": "피아노 박물관 관람 안내",
+  "lines": [
+    {
+      "s": 1.04,
+      "e": 10.44,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.82,
+      "e": 12.78,
+      "sp": "W",
+      "en": "Hello visitors,",
+      "ko": "방문객 여러분, 안녕하세요,"
+    },
+    {
+      "s": 13.62,
+      "e": 16.54,
+      "sp": "W",
+      "en": "welcome to the Flower Piano Museum,",
+      "ko": "플라워 피아노 박물관에 오신 것을 환영합니다,"
+    },
+    {
+      "s": 17.34,
+      "e": 23.5,
+      "sp": "W",
+      "en": "the only piano museum in the country that's open to the public free of charge.",
+      "ko": "국내에서 유일하게 대중에게 무료로 개방되는 피아노 박물관입니다."
+    },
+    {
+      "s": 24.34,
+      "e": 30.3,
+      "sp": "W",
+      "en": "We have a beautiful collection of pianos from the 19th century on display.",
+      "ko": "19세기 아름다운 피아노 컬렉션을 전시하고 있습니다."
+    },
+    {
+      "s": 31.38,
+      "e": 36.28,
+      "sp": "W",
+      "en": "There are guided tours twice every day at 1 p.m.",
+      "ko": "매일 오후 1시와"
+    },
+    {
+      "s": 36.62,
+      "e": 37.54,
+      "sp": "W",
+      "en": "and 4 p.m.",
+      "ko": "오후 4시에 두 차례 가이드 투어가 있습니다."
+    },
+    {
+      "s": 38.34,
+      "e": 38.74,
+      "sp": "W",
+      "en": "Also,",
+      "ko": "또한,"
+    },
+    {
+      "s": 39.2,
+      "e": 43.36,
+      "sp": "W",
+      "en": "there is a concert every Saturday at 11 a.m.",
+      "ko": "매주 토요일 오전 11시에 콘서트가 열립니다."
+    },
+    {
+      "s": 44.06,
+      "e": 47.3,
+      "sp": "W",
+      "en": "put on by students from the local music school.",
+      "ko": "지역 음악학교 학생들이 무대를 꾸밉니다."
+    },
+    {
+      "s": 47.3,
+      "e": 54.28,
+      "sp": "W",
+      "en": "Please note that some rooms may not be accessible when classes are taking place.",
+      "ko": "수업이 진행 중일 때는 일부 전시실에 출입할 수 없을 수 있습니다."
+    },
+    {
+      "s": 55.22,
+      "e": 56.14,
+      "sp": "W",
+      "en": "Enjoy your visit!",
+      "ko": "즐거운 관람 되세요!"
+    }
+  ],
+  "glossary": {
+    "visitors": "방문객들",
+    "museum": "박물관",
+    "public": "대중",
+    "collection": "소장품, 컬렉션",
+    "century": "세기",
+    "display": "전시",
+    "guided": "안내되는",
+    "concert": "콘서트",
+    "saturday": "토요일",
+    "local": "지역의",
+    "accessible": "출입 가능한"
+  },
+  "vocab": [
+    {
+      "w": "free of charge",
+      "ko": "무료로"
+    },
+    {
+      "w": "on display",
+      "ko": "전시 중인"
+    },
+    {
+      "w": "guided tour",
+      "ko": "가이드 투어"
+    },
+    {
+      "w": "put on",
+      "ko": "(공연을) 무대에 올리다"
+    },
+    {
+      "w": "take place",
+      "ko": "열리다, 진행되다"
+    },
+    {
+      "w": "accessible",
+      "ko": "접근/출입 가능한"
+    }
+  ],
+  "key": [
+    "free of charge",
+    "19th century",
+    "1 p.m.",
+    "4 p.m.",
+    "Saturday",
+    "11 a.m."
+  ],
+  "notes": [
+    "국내 유일 무료 개방 피아노 박물관(19세기 피아노 전시)",
+    "가이드 투어: 매일 오후 1시, 오후 4시 (1일 2회)",
+    "콘서트: 매주 토요일 오전 11시 (지역 음악학교 학생 공연)",
+    "수업 진행 시 일부 전시실 출입 제한"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_09",
+  "category": "10회",
+  "name": "H1_edu_10_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_09.mp3",
+  "title": "구피 어항 꾸미기",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 18.04,
+      "sp": "M",
+      "en": "I got some guppies from my friend, so I'm decorating a fishbowl.",
+      "ko": "친구한테 구피를 몇 마리 받아서 어항을 꾸미고 있어."
+    },
+    {
+      "s": 18.58,
+      "e": 19.08,
+      "sp": "W",
+      "en": "Wow,",
+      "ko": "와,"
+    },
+    {
+      "s": 19.72,
+      "e": 20.9,
+      "sp": "W",
+      "en": "they are so beautiful.",
+      "ko": "정말 예쁘다."
+    },
+    {
+      "s": 21.86,
+      "e": 23.9,
+      "sp": "W",
+      "en": "What are you going to put in the fishbowl?",
+      "ko": "어항 안에 뭘 넣을 거야?"
+    },
+    {
+      "s": 24.38,
+      "e": 26.62,
+      "sp": "M",
+      "en": "I've prepared some pebbles, decorations,",
+      "ko": "자갈이랑 장식품,"
+    },
+    {
+      "s": 27.54,
+      "e": 28.38,
+      "sp": "M",
+      "en": "and water plants.",
+      "ko": "그리고 수초를 좀 준비했어."
+    },
+    {
+      "s": 29.1,
+      "e": 33.06,
+      "sp": "W",
+      "en": "I think we should put some seashells in the fishbowl, too.",
+      "ko": "어항에 조개껍데기도 좀 넣으면 좋을 것 같아."
+    },
+    {
+      "s": 33.78,
+      "e": 35.82,
+      "sp": "W",
+      "en": "I'm sure there are some on the shelf.",
+      "ko": "선반 위에 분명 좀 있을 거야."
+    },
+    {
+      "s": 36.38,
+      "e": 37.84,
+      "sp": "M",
+      "en": "That's a great idea,",
+      "ko": "좋은 생각이네,"
+    },
+    {
+      "s": 38.48,
+      "e": 40.88,
+      "sp": "M",
+      "en": "but I need to wash the fishbowl first.",
+      "ko": "그런데 먼저 어항부터 씻어야 해."
+    },
+    {
+      "s": 41.7,
+      "e": 42.78,
+      "sp": "W",
+      "en": "Do you need some help?",
+      "ko": "도움 필요해?"
+    },
+    {
+      "s": 43.46,
+      "e": 44.48,
+      "sp": "M",
+      "en": "That would be great.",
+      "ko": "도와주면 고맙지."
+    },
+    {
+      "s": 45.36,
+      "e": 47.12,
+      "sp": "M",
+      "en": "Can you bring me the seashells?",
+      "ko": "조개껍데기 좀 가져다줄 수 있어?"
+    },
+    {
+      "s": 47.54,
+      "e": 48.12,
+      "sp": "W",
+      "en": "Of course,",
+      "ko": "물론이지,"
+    },
+    {
+      "s": 48.64,
+      "e": 49.8,
+      "sp": "W",
+      "en": "I'll do that for you.",
+      "ko": "내가 가져다줄게."
+    },
+    {
+      "s": 50.24,
+      "e": 50.54,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 51.52,
+      "e": 52.86,
+      "sp": "M",
+      "en": "I'll wash the fishbowl.",
+      "ko": "난 어항을 씻을게."
+    }
+  ],
+  "glossary": {
+    "guppies": "구피(열대어)",
+    "decorating": "꾸미는",
+    "fishbowl": "어항",
+    "beautiful": "아름다운",
+    "prepared": "준비했다",
+    "pebbles": "자갈",
+    "decorations": "장식품",
+    "plants": "식물",
+    "seashells": "조개껍데기",
+    "shelf": "선반",
+    "wash": "씻다",
+    "bring": "가져오다"
+  },
+  "vocab": [
+    {
+      "w": "guppy",
+      "ko": "구피(소형 열대어)"
+    },
+    {
+      "w": "decorate",
+      "ko": "꾸미다, 장식하다"
+    },
+    {
+      "w": "fishbowl",
+      "ko": "어항"
+    },
+    {
+      "w": "pebble",
+      "ko": "조약돌, 자갈"
+    },
+    {
+      "w": "water plant",
+      "ko": "수초"
+    },
+    {
+      "w": "seashell",
+      "ko": "조개껍데기"
+    }
+  ],
+  "key": [
+    "guppies",
+    "fishbowl",
+    "pebbles",
+    "plants",
+    "seashells",
+    "wash"
+  ],
+  "notes": [
+    "남자는 친구에게 받은 구피를 위해 자갈, 장식품, 수초로 어항을 꾸미려 함.",
+    "남자가 어항을 씻는 동안 여자가 선반 위 조개껍데기를 가져다주기로 함."
+  ]
+}

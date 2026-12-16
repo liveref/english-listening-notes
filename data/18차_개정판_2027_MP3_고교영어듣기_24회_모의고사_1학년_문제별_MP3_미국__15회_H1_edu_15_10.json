@@ -1,0 +1,204 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_10",
+  "category": "15회",
+  "name": "H1_edu_15_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_10.mp3",
+  "title": "선글라스 고르기",
+  "lines": [
+    {
+      "s": 1.17,
+      "e": 8.39,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 8.39,
+      "e": 8.39,
+      "sp": "M",
+      "en": "Hello,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 10.25,
+      "e": 12.65,
+      "sp": "M",
+      "en": "I would like to buy a pair of sunglasses.",
+      "ko": "선글라스를 하나 사고 싶습니다."
+    },
+    {
+      "s": 13.59,
+      "e": 13.89,
+      "sp": "W",
+      "en": "Sure,",
+      "ko": "네,"
+    },
+    {
+      "s": 14.41,
+      "e": 17.49,
+      "sp": "W",
+      "en": "do you have any particular model in mind?",
+      "ko": "특별히 생각해 두신 모델이 있으신가요?"
+    },
+    {
+      "s": 17.97,
+      "e": 19.01,
+      "sp": "M",
+      "en": "No, not really.",
+      "ko": "아니요, 딱히 없습니다."
+    },
+    {
+      "s": 19.85,
+      "e": 22.83,
+      "sp": "M",
+      "en": "Can you recommend one that suits my face shape?",
+      "ko": "제 얼굴형에 어울리는 걸 추천해 주실 수 있나요?"
+    },
+    {
+      "s": 23.35,
+      "e": 23.69,
+      "sp": "W",
+      "en": "Sure,",
+      "ko": "물론이죠,"
+    },
+    {
+      "s": 24.21,
+      "e": 25.99,
+      "sp": "W",
+      "en": "you have a round face.",
+      "ko": "얼굴이 둥근 편이시네요."
+    },
+    {
+      "s": 26.71,
+      "e": 30.79,
+      "sp": "W",
+      "en": "I think that rectangular frames would be your best choice.",
+      "ko": "직사각형 테가 가장 좋은 선택일 것 같습니다."
+    },
+    {
+      "s": 30.79,
+      "e": 31.69,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "알겠습니다,"
+    },
+    {
+      "s": 32.15,
+      "e": 33.43,
+      "sp": "M",
+      "en": "I'll follow your advice.",
+      "ko": "조언대로 하겠습니다."
+    },
+    {
+      "s": 34.31,
+      "e": 36.97,
+      "sp": "M",
+      "en": "I also want a pair with brown lenses.",
+      "ko": "그리고 갈색 렌즈가 있는 걸 원해요."
+    },
+    {
+      "s": 37.73,
+      "e": 38.63,
+      "sp": "W",
+      "en": "Let's see.",
+      "ko": "어디 봅시다."
+    },
+    {
+      "s": 39.95,
+      "e": 42.05,
+      "sp": "W",
+      "en": "Why don't you try these on?",
+      "ko": "이걸 한번 써 보시겠어요?"
+    },
+    {
+      "s": 42.61,
+      "e": 43.71,
+      "sp": "M",
+      "en": "They look nice,",
+      "ko": "괜찮아 보이네요,"
+    },
+    {
+      "s": 44.35,
+      "e": 47.23,
+      "sp": "M",
+      "en": "but I'm not willing to spend more than $90.",
+      "ko": "하지만 90달러 이상은 쓰고 싶지 않아요."
+    },
+    {
+      "s": 48.03,
+      "e": 50.69,
+      "sp": "W",
+      "en": "Then how about this model?",
+      "ko": "그럼 이 모델은 어떠세요?"
+    },
+    {
+      "s": 51.39,
+      "e": 51.65,
+      "sp": "M",
+      "en": "Perfect,",
+      "ko": "완벽하네요,"
+    },
+    {
+      "s": 52.21,
+      "e": 52.93,
+      "sp": "M",
+      "en": "I'll try those.",
+      "ko": "그걸로 써 볼게요."
+    }
+  ],
+  "glossary": {
+    "sunglasses": "선글라스",
+    "particular": "특정한, 특별한",
+    "recommend": "추천하다",
+    "suit": "어울리다",
+    "face shape": "얼굴형",
+    "round": "둥근",
+    "rectangular": "직사각형의",
+    "frame": "안경테",
+    "advice": "조언",
+    "brown": "갈색의",
+    "lens": "렌즈",
+    "try on": "착용해 보다",
+    "willing": "기꺼이 ~하는",
+    "spend": "(돈을) 쓰다"
+  },
+  "vocab": [
+    {
+      "w": "a pair of sunglasses",
+      "ko": "선글라스 한 개"
+    },
+    {
+      "w": "in mind",
+      "ko": "염두에 둔"
+    },
+    {
+      "w": "face shape",
+      "ko": "얼굴형"
+    },
+    {
+      "w": "rectangular frame",
+      "ko": "직사각형 테"
+    },
+    {
+      "w": "try on",
+      "ko": "써 보다, 입어 보다"
+    },
+    {
+      "w": "be willing to",
+      "ko": "기꺼이 ~하려 하다"
+    }
+  ],
+  "key": [
+    "sunglasses",
+    "round",
+    "rectangular",
+    "brown",
+    "lenses",
+    "budget"
+  ],
+  "notes": [
+    "조건 1: 둥근 얼굴형에 어울리는 직사각형 테(rectangular frames).",
+    "조건 2: 갈색 렌즈(brown lenses).",
+    "조건 3: 가격은 $90 이하."
+  ]
+}

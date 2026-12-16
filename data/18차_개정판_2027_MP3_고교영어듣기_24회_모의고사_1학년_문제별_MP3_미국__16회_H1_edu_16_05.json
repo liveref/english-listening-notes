@@ -1,0 +1,172 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_05",
+  "category": "16회",
+  "name": "H1_edu_16_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_05.mp3",
+  "title": "사진첩 표지 디자인 변경",
+  "lines": [
+    {
+      "s": 2.01,
+      "e": 2.71,
+      "sp": "W",
+      "en": "Hello!",
+      "ko": "안녕하세요!"
+    },
+    {
+      "s": 20.57,
+      "e": 24.93,
+      "sp": "W",
+      "en": "I ordered a set of eight photo albums for my family yesterday,",
+      "ko": "어제 가족용으로 사진첩 8권 세트를 주문했는데,"
+    },
+    {
+      "s": 25.59,
+      "e": 28.15,
+      "sp": "W",
+      "en": "and I'd like to change the design of the cover.",
+      "ko": "표지 디자인을 변경하고 싶어요."
+    },
+    {
+      "s": 28.61,
+      "e": 29.07,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "네."
+    },
+    {
+      "s": 29.75,
+      "e": 30.75,
+      "sp": "M",
+      "en": "Your name, please?",
+      "ko": "성함이 어떻게 되시나요?"
+    },
+    {
+      "s": 31.07,
+      "e": 32.01,
+      "sp": "W",
+      "en": "Helen Adams.",
+      "ko": "헬렌 애덤스입니다."
+    },
+    {
+      "s": 35.58,
+      "e": 36.3,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "네."
+    },
+    {
+      "s": 37.0,
+      "e": 39.26,
+      "sp": "M",
+      "en": "How would you like to change the design?",
+      "ko": "디자인을 어떻게 변경하시겠어요?"
+    },
+    {
+      "s": 40.0,
+      "e": 40.68,
+      "sp": "W",
+      "en": "Originally,",
+      "ko": "원래는,"
+    },
+    {
+      "s": 41.22,
+      "e": 46.06,
+      "sp": "W",
+      "en": "I selected Design B, but I want to change it to Design C.",
+      "ko": "디자인 B를 선택했는데, 디자인 C로 바꾸고 싶어요."
+    },
+    {
+      "s": 46.84,
+      "e": 47.38,
+      "sp": "M",
+      "en": "I see.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 47.98,
+      "e": 51.88,
+      "sp": "M",
+      "en": "And do you want that design to be applied to all eight albums?",
+      "ko": "그리고 8권 모두에 그 디자인을 적용하기를 원하시나요?"
+    },
+    {
+      "s": 52.5,
+      "e": 53.3,
+      "sp": "W",
+      "en": "Yes, please.",
+      "ko": "네, 그렇게 해 주세요."
+    },
+    {
+      "s": 54.24,
+      "e": 57.88,
+      "sp": "W",
+      "en": "Will this make my order take more time to complete?",
+      "ko": "이렇게 하면 주문이 완성되는 데 시간이 더 걸리나요?"
+    },
+    {
+      "s": 57.88,
+      "e": 59.34,
+      "sp": "M",
+      "en": "Not at all.",
+      "ko": "전혀 그렇지 않습니다."
+    },
+    {
+      "s": 60.28,
+      "e": 64.88,
+      "sp": "M",
+      "en": "Your photo albums will be ready for pickup as originally planned.",
+      "ko": "사진첩은 원래 계획대로 수령하실 수 있을 것입니다."
+    }
+  ],
+  "glossary": {
+    "order": "주문하다",
+    "photo album": "사진첩",
+    "cover": "표지",
+    "originally": "원래",
+    "select": "선택하다",
+    "apply": "적용하다",
+    "complete": "완성하다",
+    "not at all": "전혀 아니다",
+    "pickup": "수령, 픽업",
+    "plan": "계획하다"
+  },
+  "vocab": [
+    {
+      "w": "photo album",
+      "ko": "사진첩"
+    },
+    {
+      "w": "cover",
+      "ko": "표지"
+    },
+    {
+      "w": "originally",
+      "ko": "원래, 처음에"
+    },
+    {
+      "w": "select",
+      "ko": "선택하다"
+    },
+    {
+      "w": "be applied to",
+      "ko": "~에 적용되다"
+    },
+    {
+      "w": "pickup",
+      "ko": "수령, 찾기"
+    }
+  ],
+  "key": [
+    "eight",
+    "photo albums",
+    "cover",
+    "design b",
+    "design c",
+    "pickup"
+  ],
+  "notes": [
+    "주문자: 헬렌 애덤스 (가족용 사진첩 8권 세트).",
+    "변경 내용: 8권 모두 표지 디자인 B → 디자인 C로 변경.",
+    "일정 영향: 변경으로 인한 추가 지연 없이 원래 계획대로 수령 가능."
+  ]
+}

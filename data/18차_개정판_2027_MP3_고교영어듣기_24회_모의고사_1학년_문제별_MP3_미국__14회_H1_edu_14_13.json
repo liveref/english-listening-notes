@@ -1,0 +1,191 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_13",
+  "category": "14회",
+  "name": "H1_edu_14_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_13.mp3",
+  "title": "공연 촬영 준비 및 배터리 충전",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 17.01,
+      "sp": "W",
+      "en": "I think so.",
+      "ko": "그럴 것 같아."
+    },
+    {
+      "s": 17.77,
+      "e": 20.15,
+      "sp": "W",
+      "en": "I checked the stage lights this morning.",
+      "ko": "오늘 아침에 무대 조명을 확인했어."
+    },
+    {
+      "s": 21.01,
+      "e": 22.75,
+      "sp": "W",
+      "en": "They're all properly installed.",
+      "ko": "모두 제대로 설치돼 있더라."
+    },
+    {
+      "s": 23.91,
+      "e": 24.07,
+      "sp": "M",
+      "en": "Great.",
+      "ko": "좋아."
+    },
+    {
+      "s": 24.87,
+      "e": 26.03,
+      "sp": "M",
+      "en": "How about the microphones?",
+      "ko": "마이크는 어때?"
+    },
+    {
+      "s": 27.03,
+      "e": 28.39,
+      "sp": "W",
+      "en": "I've checked them too.",
+      "ko": "그것도 확인했어."
+    },
+    {
+      "s": 29.21,
+      "e": 31.25,
+      "sp": "W",
+      "en": "All of them are in good condition.",
+      "ko": "전부 상태가 좋아."
+    },
+    {
+      "s": 32.03,
+      "e": 32.45,
+      "sp": "M",
+      "en": "Perfect.",
+      "ko": "완벽하네."
+    },
+    {
+      "s": 33.33,
+      "e": 39.97,
+      "sp": "M",
+      "en": "We're going to record the concert and then upload the video to the school website, right?",
+      "ko": "공연을 녹화해서 학교 웹사이트에 영상을 올릴 거지, 그렇지?"
+    },
+    {
+      "s": 40.49,
+      "e": 40.93,
+      "sp": "W",
+      "en": "Yeah.",
+      "ko": "응."
+    },
+    {
+      "s": 41.75,
+      "e": 42.11,
+      "sp": "W",
+      "en": "Oh,",
+      "ko": "오,"
+    },
+    {
+      "s": 42.67,
+      "e": 46.63,
+      "sp": "W",
+      "en": "I don't think the camera battery is fully charged though.",
+      "ko": "그런데 카메라 배터리가 완전히 충전되진 않은 것 같아."
+    },
+    {
+      "s": 47.19,
+      "e": 48.09,
+      "sp": "M",
+      "en": "Don't worry.",
+      "ko": "걱정 마."
+    },
+    {
+      "s": 48.51,
+      "e": 49.99,
+      "sp": "M",
+      "en": "I'll charge it right away.",
+      "ko": "내가 바로 충전할게."
+    },
+    {
+      "s": 50.55,
+      "e": 51.05,
+      "sp": "W",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 51.71,
+      "e": 56.07,
+      "sp": "W",
+      "en": "I'll go and choose a spot to record the concert from now.",
+      "ko": "난 이제 가서 공연 촬영할 자리를 고를게."
+    },
+    {
+      "s": 56.87,
+      "e": 57.43,
+      "sp": "M",
+      "en": "Good thinking.",
+      "ko": "좋은 생각이야."
+    },
+    {
+      "s": 58.47,
+      "e": 60.71,
+      "sp": "M",
+      "en": "We need a clear view of the stage.",
+      "ko": "무대가 잘 보이는 시야가 필요하니까."
+    }
+  ],
+  "glossary": {
+    "stage": "무대",
+    "light": "조명",
+    "properly": "제대로",
+    "install": "설치하다",
+    "microphone": "마이크",
+    "condition": "상태",
+    "record": "녹화하다",
+    "concert": "공연",
+    "upload": "업로드하다",
+    "battery": "배터리",
+    "charge": "충전하다",
+    "spot": "자리",
+    "clear": "선명한",
+    "view": "시야"
+  },
+  "vocab": [
+    {
+      "w": "properly installed",
+      "ko": "제대로 설치된"
+    },
+    {
+      "w": "in good condition",
+      "ko": "상태가 좋은"
+    },
+    {
+      "w": "upload",
+      "ko": "업로드하다"
+    },
+    {
+      "w": "fully charged",
+      "ko": "완전 충전된"
+    },
+    {
+      "w": "clear view",
+      "ko": "탁 트인 시야"
+    },
+    {
+      "w": "stage lights",
+      "ko": "무대 조명"
+    }
+  ],
+  "key": [
+    "stage",
+    "lights",
+    "microphones",
+    "record",
+    "battery",
+    "charge",
+    "spot"
+  ],
+  "notes": [
+    "점검 완료: 무대 조명 및 마이크 상태 양호",
+    "남자 할 일: 카메라 배터리 즉시 충전",
+    "여자 할 일: 무대가 잘 보이는 촬영 장소 선정"
+  ]
+}

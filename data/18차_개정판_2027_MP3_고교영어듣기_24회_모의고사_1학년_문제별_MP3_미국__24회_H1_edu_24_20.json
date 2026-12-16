@@ -1,0 +1,141 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_20",
+  "category": "24회",
+  "name": "H1_edu_24_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_20.mp3",
+  "title": "파티 음식 알레르기 확인",
+  "lines": [
+    {
+      "s": 0.78,
+      "e": 1.02,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.34,
+      "e": 18.38,
+      "sp": "M",
+      "en": "Todd and his wife, Eleanor, are throwing a party to celebrate Eleanor's promotion at work.",
+      "ko": "토드와 그의 아내 엘리너는 엘리너의 직장 승진을 축하하기 위해 파티를 열려고 합니다."
+    },
+    {
+      "s": 19.1,
+      "e": 21.24,
+      "sp": "M",
+      "en": "Since they both are very busy,",
+      "ko": "두 사람 모두 매우 바쁘기 때문에,"
+    },
+    {
+      "s": 21.88,
+      "e": 24.06,
+      "sp": "M",
+      "en": "they plan to hire a catering service.",
+      "ko": "출장 뷔페 서비스를 고용할 계획입니다."
+    },
+    {
+      "s": 24.06,
+      "e": 26.82,
+      "sp": "M",
+      "en": "While counting the number of guests,",
+      "ko": "손님 수를 세던 중,"
+    },
+    {
+      "s": 27.58,
+      "e": 32.16,
+      "sp": "M",
+      "en": "Todd realizes that he's never met some of Eleanor's guests from work.",
+      "ko": "토드는 엘리너의 직장 손님 중 일부를 한 번도 만나 본 적이 없다는 걸 깨닫습니다."
+    },
+    {
+      "s": 32.98,
+      "e": 38.66,
+      "sp": "M",
+      "en": "He feels the necessity to know if they have food allergies before selecting the menu.",
+      "ko": "그는 메뉴를 선택하기 전에 그들에게 음식 알레르기가 있는지 알아야 할 필요성을 느낍니다."
+    },
+    {
+      "s": 39.66,
+      "e": 40.0,
+      "sp": "M",
+      "en": "So,",
+      "ko": "그래서,"
+    },
+    {
+      "s": 40.8,
+      "e": 46.0,
+      "sp": "M",
+      "en": "he would like to ask Eleanor to check if her colleagues have any food allergies.",
+      "ko": "그는 엘리너에게 동료 중 음식 알레르기가 있는 사람이 있는지 확인해 달라고 부탁하려 합니다."
+    },
+    {
+      "s": 47.4,
+      "e": 48.16,
+      "sp": "M",
+      "en": "In this situation,",
+      "ko": "이런 상황에서,"
+    },
+    {
+      "s": 48.88,
+      "e": 51.94,
+      "sp": "M",
+      "en": "what would Todd most likely say to Eleanor?",
+      "ko": "토드는 엘리너에게 어떤 말을 가장 할 것 같습니까?"
+    }
+  ],
+  "glossary": {
+    "throw a party": "파티를 열다",
+    "celebrate": "축하하다",
+    "promotion": "승진",
+    "hire": "고용하다",
+    "catering": "출장 뷔페",
+    "guest": "손님",
+    "realize": "깨닫다",
+    "necessity": "필요성",
+    "allergy": "알레르기",
+    "select": "선택하다",
+    "colleague": "동료"
+  },
+  "vocab": [
+    {
+      "w": "throw a party",
+      "ko": "파티를 열다"
+    },
+    {
+      "w": "celebrate",
+      "ko": "축하하다"
+    },
+    {
+      "w": "promotion",
+      "ko": "승진"
+    },
+    {
+      "w": "catering service",
+      "ko": "출장 뷔페 서비스"
+    },
+    {
+      "w": "necessity",
+      "ko": "필요성"
+    },
+    {
+      "w": "food allergy",
+      "ko": "음식 알레르기"
+    },
+    {
+      "w": "colleague",
+      "ko": "직장 동료"
+    }
+  ],
+  "key": [
+    "promotion",
+    "catering service",
+    "guests",
+    "food allergies",
+    "colleagues"
+  ],
+  "notes": [
+    "파티 목적: 엘리너의 직장 승진 축하 (출장 뷔페 이용)",
+    "토드의 고민: 처음 보는 엘리너 직장 동료들의 음식 알레르기 여부 미파악",
+    "요청할 내용: 메뉴 선정 전 동료들의 음식 알레르기 확인 부탁"
+  ]
+}

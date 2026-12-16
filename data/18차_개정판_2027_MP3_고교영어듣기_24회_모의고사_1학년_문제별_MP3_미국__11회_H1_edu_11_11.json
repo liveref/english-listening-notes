@@ -1,0 +1,128 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_11",
+  "category": "11회",
+  "name": "H1_edu_11_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_11.mp3",
+  "title": "축제 3점슛 대회 안내",
+  "lines": [
+    {
+      "s": 9.27,
+      "e": 10.63,
+      "sp": "M",
+      "en": "Hello students.",
+      "ko": "안녕하세요, 학생 여러분."
+    },
+    {
+      "s": 11.55,
+      "e": 13.01,
+      "sp": "M",
+      "en": "Are you enjoying the festival?",
+      "ko": "축제를 즐기고 계신가요?"
+    },
+    {
+      "s": 14.07,
+      "e": 15.75,
+      "sp": "M",
+      "en": "If you're up for a challenge,",
+      "ko": "도전해 보고 싶으시다면,"
+    },
+    {
+      "s": 16.35,
+      "e": 17.53,
+      "sp": "M",
+      "en": "here's your chance.",
+      "ko": "여기 기회가 있습니다."
+    },
+    {
+      "s": 18.53,
+      "e": 29.01,
+      "sp": "M",
+      "en": "Starting at 3 p.m., we will be holding a three-point shooting contest at the basketball court in front of the school gates.",
+      "ko": "오후 3시부터 교문 앞 농구 코트에서 3점슛 대회를 개최합니다."
+    },
+    {
+      "s": 29.91,
+      "e": 38.59,
+      "sp": "M",
+      "en": "Contestants will each be given 60 seconds to score as many three-point shots as possible.",
+      "ko": "참가자들에게는 가능한 한 많은 3점슛을 성공시킬 수 있도록 각각 60초가 주어집니다."
+    },
+    {
+      "s": 39.61,
+      "e": 49.29,
+      "sp": "M",
+      "en": "The contestant who scores the most baskets will win first prize and receive a gift card worth 50,000 won.",
+      "ko": "가장 많은 골을 넣은 참가자가 1등을 차지하여 5만 원 상당의 상품권을 받게 됩니다."
+    },
+    {
+      "s": 50.37,
+      "e": 53.23,
+      "sp": "M",
+      "en": "Come participate and show off your skills.",
+      "ko": "참가하셔서 실력을 뽐내보세요."
+    },
+    {
+      "s": 54.05,
+      "e": 56.05,
+      "sp": "M",
+      "en": "We'll be waiting for you.",
+      "ko": "기다리고 있겠습니다."
+    }
+  ],
+  "glossary": {
+    "festival": "축제",
+    "challenge": "도전",
+    "chance": "기회",
+    "contest": "대회",
+    "basketball": "농구",
+    "court": "코트/경기장",
+    "gate": "문/교문",
+    "contestant": "참가자",
+    "second": "초",
+    "score": "득점하다",
+    "basket": "바스켓/골",
+    "prize": "상",
+    "receive": "받다",
+    "worth": "~의 가치가 있는",
+    "participate": "참가하다",
+    "skill": "실력/기술"
+  },
+  "vocab": [
+    {
+      "w": "be up for a challenge",
+      "ko": "도전할 의향이 있다"
+    },
+    {
+      "w": "three-point shooting contest",
+      "ko": "3점슛 대회"
+    },
+    {
+      "w": "contestant",
+      "ko": "참가자"
+    },
+    {
+      "w": "as many ~ as possible",
+      "ko": "가능한 한 많은 ~"
+    },
+    {
+      "w": "gift card",
+      "ko": "상품권"
+    },
+    {
+      "w": "show off",
+      "ko": "뽐내다/자랑하다"
+    }
+  ],
+  "key": [
+    "contest",
+    "basketball",
+    "60",
+    "prize",
+    "50,000"
+  ],
+  "notes": [
+    "일시 및 장소: 오후 3시, 교문 앞 농구 코트",
+    "규칙: 참가자별 60초 동안 3점슛 최대한 많이 득점",
+    "1등 상품: 50,000원 상당 상품권"
+  ]
+}

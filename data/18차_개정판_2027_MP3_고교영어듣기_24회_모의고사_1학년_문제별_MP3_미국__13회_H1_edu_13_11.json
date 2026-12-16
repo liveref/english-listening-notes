@@ -1,0 +1,139 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_11",
+  "category": "13회",
+  "name": "H1_edu_13_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_11.mp3",
+  "title": "우주 과학 주간 행사 안내",
+  "lines": [
+    {
+      "s": 10.22,
+      "e": 11.74,
+      "sp": "W",
+      "en": "Hello students!",
+      "ko": "안녕하세요, 학생 여러분!"
+    },
+    {
+      "s": 12.34,
+      "e": 14.28,
+      "sp": "W",
+      "en": "This is your science teacher Ms.",
+      "ko": "과학 선생님 그린입니다."
+    },
+    {
+      "s": 14.56,
+      "e": 14.6,
+      "sp": "W",
+      "en": "Green.",
+      "ko": "(그린)"
+    },
+    {
+      "s": 15.62,
+      "e": 19.88,
+      "sp": "W",
+      "en": "Space Science Week will be held from November 2nd to 6th.",
+      "ko": "우주 과학 주간이 11월 2일부터 6일까지 열립니다."
+    },
+    {
+      "s": 20.5,
+      "e": 26.54,
+      "sp": "W",
+      "en": "Space Science specialists from our community have been invited to hold many fun programs.",
+      "ko": "지역사회의 우주 과학 전문가들을 초청해 여러 재미있는 프로그램을 진행합니다."
+    },
+    {
+      "s": 27.58,
+      "e": 29.74,
+      "sp": "W",
+      "en": "There will be lectures on space science,",
+      "ko": "우주 과학 강연과,"
+    },
+    {
+      "s": 30.2,
+      "e": 30.74,
+      "sp": "W",
+      "en": "stargazing,",
+      "ko": "별 관측,"
+    },
+    {
+      "s": 31.48,
+      "e": 33.84,
+      "sp": "W",
+      "en": "space model building and many more.",
+      "ko": "우주 모형 만들기 등 다양한 행사가 있습니다."
+    },
+    {
+      "s": 34.62,
+      "e": 41.38,
+      "sp": "W",
+      "en": "Also, movies such as Interstellar and The Martian will be shown at the end of every evening.",
+      "ko": "또한 매일 저녁 마지막에는 인터스텔라, 마션 같은 영화가 상영됩니다."
+    },
+    {
+      "s": 42.3,
+      "e": 46.12,
+      "sp": "W",
+      "en": "I hope this will be a memorable experience for all of you.",
+      "ko": "여러분 모두에게 기억에 남는 경험이 되기를 바랍니다."
+    },
+    {
+      "s": 46.84,
+      "e": 47.24,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "science": "과학",
+    "hold": "개최하다",
+    "november": "11월",
+    "specialist": "전문가",
+    "community": "지역사회",
+    "invite": "초대하다",
+    "lecture": "강연",
+    "stargazing": "별 관측",
+    "model": "모형",
+    "evening": "저녁",
+    "memorable": "기억에 남는",
+    "experience": "경험"
+  },
+  "vocab": [
+    {
+      "w": "be held",
+      "ko": "개최되다"
+    },
+    {
+      "w": "specialist",
+      "ko": "전문가"
+    },
+    {
+      "w": "lecture",
+      "ko": "강연, 강의"
+    },
+    {
+      "w": "stargazing",
+      "ko": "별 관측"
+    },
+    {
+      "w": "model building",
+      "ko": "모형 제작"
+    },
+    {
+      "w": "memorable",
+      "ko": "기억에 남는"
+    }
+  ],
+  "key": [
+    "space",
+    "november",
+    "specialists",
+    "lectures",
+    "stargazing",
+    "movies"
+  ],
+  "notes": [
+    "기간: 11월 2일~6일(November 2nd to 6th)",
+    "프로그램: 우주 과학 강연, 별 관측, 우주 모형 만들기 등",
+    "매일 저녁: 인터스텔라, 마션 등 영화 상영"
+  ]
+}

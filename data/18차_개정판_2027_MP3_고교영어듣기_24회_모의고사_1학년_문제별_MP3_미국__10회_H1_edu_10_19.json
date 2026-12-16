@@ -1,0 +1,142 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_19",
+  "category": "10회",
+  "name": "H1_edu_10_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_19.mp3",
+  "title": "과학 프로젝트 마감 앞당겨짐",
+  "lines": [
+    {
+      "s": 10.92,
+      "e": 12.26,
+      "sp": "W",
+      "en": "Hey, John,",
+      "ko": "야, 존,"
+    },
+    {
+      "s": 12.94,
+      "e": 18.02,
+      "sp": "W",
+      "en": "did you hear that the deadline for our science project was moved up?",
+      "ko": "우리 과학 프로젝트 마감이 앞당겨졌다는 거 들었어?"
+    },
+    {
+      "s": 18.74,
+      "e": 19.04,
+      "sp": "M",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 19.56,
+      "e": 24.72,
+      "sp": "M",
+      "en": "the teacher changed the date to next Monday instead of next Friday.",
+      "ko": "선생님이 날짜를 다음 주 금요일 대신 다음 주 월요일로 바꾸셨대."
+    },
+    {
+      "s": 25.48,
+      "e": 29.84,
+      "sp": "W",
+      "en": "I'm really worried because we still have a lot to do.",
+      "ko": "아직 할 게 많아서 정말 걱정이야."
+    },
+    {
+      "s": 30.63,
+      "e": 36.1,
+      "sp": "M",
+      "en": "Well, I think we have no other choice but to work on it over the weekend.",
+      "ko": "글쎄, 주말에 하는 것 말고는 다른 선택지가 없는 것 같아."
+    },
+    {
+      "s": 36.74,
+      "e": 37.28,
+      "sp": "W",
+      "en": "You're right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 38.08,
+      "e": 40.72,
+      "sp": "W",
+      "en": "We have to finish the presentation slides.",
+      "ko": "발표 슬라이드를 끝내야 해."
+    },
+    {
+      "s": 41.88,
+      "e": 43.6,
+      "sp": "M",
+      "en": "Where do you want to meet up?",
+      "ko": "어디서 만날까?"
+    },
+    {
+      "s": 44.22,
+      "e": 48.78,
+      "sp": "W",
+      "en": "Why don't we meet at the library at 10 a.m. on Saturday?",
+      "ko": "토요일 오전 10시에 도서관에서 만나는 거 어때?"
+    },
+    {
+      "s": 49.96,
+      "e": 51.18,
+      "sp": "W",
+      "en": "Can you bring your laptop?",
+      "ko": "네 노트북 가져올 수 있어?"
+    }
+  ],
+  "glossary": {
+    "deadline": "마감일",
+    "science": "과학",
+    "project": "프로젝트",
+    "changed": "바꾸었다",
+    "monday": "월요일",
+    "friday": "금요일",
+    "worried": "걱정하는",
+    "choice": "선택",
+    "weekend": "주말",
+    "finish": "끝내다",
+    "presentation": "발표",
+    "slides": "슬라이드",
+    "library": "도서관",
+    "saturday": "토요일",
+    "laptop": "노트북"
+  },
+  "vocab": [
+    {
+      "w": "deadline",
+      "ko": "마감 기한"
+    },
+    {
+      "w": "move up",
+      "ko": "(일정을) 앞당기다"
+    },
+    {
+      "w": "instead of",
+      "ko": "~ 대신에"
+    },
+    {
+      "w": "have no choice but to",
+      "ko": "~할 수밖에 없다"
+    },
+    {
+      "w": "presentation slides",
+      "ko": "발표 슬라이드"
+    },
+    {
+      "w": "meet up",
+      "ko": "만나다"
+    }
+  ],
+  "key": [
+    "deadline",
+    "project",
+    "monday",
+    "friday",
+    "weekend",
+    "library",
+    "laptop"
+  ],
+  "notes": [
+    "과학 프로젝트 마감이 다음 주 금요일에서 다음 주 월요일로 앞당겨짐.",
+    "토요일 오전 10시에 도서관에서 만나 발표 슬라이드를 마무리하기로 함."
+  ]
+}

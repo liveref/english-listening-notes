@@ -1,0 +1,161 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_18",
+  "category": "01회",
+  "name": "H1_edu_01_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_18.mp3",
+  "title": "스마트폰 보다가 부딪힌 사고",
+  "lines": [
+    {
+      "s": 9.92,
+      "e": 12.52,
+      "sp": "M",
+      "en": "What happened to your right eye?",
+      "ko": "오른쪽 눈이 왜 그래?"
+    },
+    {
+      "s": 13.12,
+      "e": 15.6,
+      "sp": "M",
+      "en": "The skin around your eye is black and blue.",
+      "ko": "눈 주위 피부가 시퍼렇게 멍들었잖아."
+    },
+    {
+      "s": 16.26,
+      "e": 16.82,
+      "sp": "W",
+      "en": "Well,",
+      "ko": "그게,"
+    },
+    {
+      "s": 17.3,
+      "e": 19.96,
+      "sp": "W",
+      "en": "I walked into an electricity pole.",
+      "ko": "걸어가다가 전봇대에 부딪혔어."
+    },
+    {
+      "s": 20.46,
+      "e": 21.02,
+      "sp": "M",
+      "en": "You're kidding.",
+      "ko": "장난이지."
+    },
+    {
+      "s": 21.66,
+      "e": 22.72,
+      "sp": "M",
+      "en": "How did that happen?",
+      "ko": "어쩌다가 그렇게 된 거야?"
+    },
+    {
+      "s": 23.36,
+      "e": 27.6,
+      "sp": "W",
+      "en": "I was reading the news on my mobile phone while walking.",
+      "ko": "걸어가면서 휴대폰으로 뉴스를 읽고 있었거든."
+    },
+    {
+      "s": 27.6,
+      "e": 31.02,
+      "sp": "M",
+      "en": "Didn't you see the electricity pole ahead of you?",
+      "ko": "앞에 전봇대가 있는 걸 못 봤어?"
+    },
+    {
+      "s": 31.4,
+      "e": 31.76,
+      "sp": "W",
+      "en": "No,",
+      "ko": "응,"
+    },
+    {
+      "s": 32.3,
+      "e": 35.54,
+      "sp": "W",
+      "en": "I was concentrating on reading a news story.",
+      "ko": "뉴스 기사 읽는 데 집중하고 있었거든."
+    },
+    {
+      "s": 36.04,
+      "e": 39.0,
+      "sp": "M",
+      "en": "Oh, it's lucky that you didn't hurt your head.",
+      "ko": "어휴, 머리 안 다친 게 다행이네."
+    },
+    {
+      "s": 39.44,
+      "e": 40.18,
+      "sp": "W",
+      "en": "I know,",
+      "ko": "그러게,"
+    },
+    {
+      "s": 40.72,
+      "e": 43.9,
+      "sp": "W",
+      "en": "but I felt so ashamed of what I did.",
+      "ko": "근데 내 행동이 너무 창피했어."
+    },
+    {
+      "s": 44.74,
+      "e": 47.36,
+      "sp": "W",
+      "en": "I think I'm addicted to my smartphone.",
+      "ko": "나 스마트폰에 중독된 것 같아."
+    }
+  ],
+  "glossary": {
+    "happened": "일어났다",
+    "skin": "피부",
+    "electricity": "전기",
+    "pole": "기둥",
+    "kidding": "농담하는",
+    "mobile": "휴대용의",
+    "walking": "걷는",
+    "ahead": "앞에",
+    "concentrating": "집중하는",
+    "lucky": "다행인, 운 좋은",
+    "hurt": "다치게 하다",
+    "ashamed": "부끄러운, 창피한",
+    "addicted": "중독된",
+    "smartphone": "스마트폰"
+  },
+  "vocab": [
+    {
+      "w": "black and blue",
+      "ko": "시퍼렇게 멍든"
+    },
+    {
+      "w": "walk into",
+      "ko": "~에 부딪히다"
+    },
+    {
+      "w": "electricity pole",
+      "ko": "전봇대"
+    },
+    {
+      "w": "concentrate on",
+      "ko": "~에 집중하다"
+    },
+    {
+      "w": "be ashamed of",
+      "ko": "~을 부끄러워하다"
+    },
+    {
+      "w": "be addicted to",
+      "ko": "~에 중독되다"
+    }
+  ],
+  "key": [
+    "eye",
+    "electricity",
+    "pole",
+    "news",
+    "ashamed",
+    "addicted"
+  ],
+  "notes": [
+    "여자는 걸으며 스마트폰으로 뉴스를 읽다 전봇대에 부딪혀 오른쪽 눈 주위에 멍이 들었다.",
+    "머리를 다치지는 않았지만, 스스로 스마트폰 중독 같다며 부끄러워한다."
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_15",
+  "category": "22회",
+  "name": "H1_edu_22_15.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_15.mp3",
+  "title": "공항 보안 검색과 운동 상황",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 2.0,
+      "sp": "N",
+      "en": "1.",
+      "ko": "1번."
+    },
+    {
+      "s": 8.8,
+      "e": 12.88,
+      "sp": "M",
+      "en": "Make sure to stretch before you start weightlifting.",
+      "ko": "역기 운동 시작하기 전에 꼭 스트레칭하세요."
+    },
+    {
+      "s": 13.44,
+      "e": 16.08,
+      "sp": "W",
+      "en": "Can you show me how to stretch my arms?",
+      "ko": "팔 스트레칭하는 법을 보여 주실래요?"
+    },
+    {
+      "s": 16.86,
+      "e": 17.62,
+      "sp": "N",
+      "en": "2.",
+      "ko": "2번."
+    },
+    {
+      "s": 18.06,
+      "e": 20.42,
+      "sp": "M",
+      "en": "Do you have anything to declare?",
+      "ko": "신고하실 물건이 있으신가요?"
+    },
+    {
+      "s": 20.94,
+      "e": 23.48,
+      "sp": "W",
+      "en": "No, I have nothing to declare.",
+      "ko": "아니요, 신고할 것 없습니다."
+    },
+    {
+      "s": 24.28,
+      "e": 25.08,
+      "sp": "N",
+      "en": "3.",
+      "ko": "3번."
+    },
+    {
+      "s": 25.54,
+      "e": 28.22,
+      "sp": "M",
+      "en": "Please put your bag in the basket.",
+      "ko": "가방을 바구니에 넣어 주세요."
+    },
+    {
+      "s": 28.22,
+      "e": 31.26,
+      "sp": "W",
+      "en": "Should I take off my watch, too?",
+      "ko": "시계도 벗어야 할까요?"
+    },
+    {
+      "s": 32.32,
+      "e": 32.74,
+      "sp": "N",
+      "en": "4.",
+      "ko": "4번."
+    },
+    {
+      "s": 33.46,
+      "e": 33.92,
+      "sp": "M",
+      "en": "Ma'am,",
+      "ko": "손님,"
+    },
+    {
+      "s": 34.6,
+      "e": 39.9,
+      "sp": "M",
+      "en": "you can't carry any liquids over 100 milliliters on the plane.",
+      "ko": "기내에는 100밀리리터가 넘는 액체류를 반입하실 수 없습니다."
+    },
+    {
+      "s": 40.54,
+      "e": 40.92,
+      "sp": "W",
+      "en": "Really?",
+      "ko": "정말요?"
+    },
+    {
+      "s": 41.58,
+      "e": 42.78,
+      "sp": "W",
+      "en": "I didn't know that.",
+      "ko": "몰랐어요."
+    },
+    {
+      "s": 43.62,
+      "e": 44.38,
+      "sp": "N",
+      "en": "5.",
+      "ko": "5번."
+    },
+    {
+      "s": 44.78,
+      "e": 47.26,
+      "sp": "M",
+      "en": "What is the purpose of your visit?",
+      "ko": "방문 목적이 무엇입니까?"
+    },
+    {
+      "s": 47.92,
+      "e": 49.14,
+      "sp": "W",
+      "en": "I'm going on a trip.",
+      "ko": "여행 갑니다."
+    }
+  ],
+  "glossary": {
+    "stretch": "스트레칭하다",
+    "weightlifting": "역도, 웨이트",
+    "declare": "신고하다",
+    "basket": "바구니",
+    "liquids": "액체류",
+    "milliliters": "밀리리터",
+    "plane": "비행기",
+    "purpose": "목적",
+    "trip": "여행"
+  },
+  "vocab": [
+    {
+      "w": "weightlifting",
+      "ko": "웨이트 트레이닝, 역도"
+    },
+    {
+      "w": "have ~ to declare",
+      "ko": "신고할 ~이 있다"
+    },
+    {
+      "w": "take off",
+      "ko": "벗다, 빼다"
+    },
+    {
+      "w": "liquid",
+      "ko": "액체"
+    },
+    {
+      "w": "purpose of visit",
+      "ko": "방문 목적"
+    }
+  ],
+  "key": [
+    "weightlifting",
+    "declare",
+    "basket",
+    "100 milliliters",
+    "purpose"
+  ],
+  "notes": [
+    "1번: 운동 전 스트레칭 / 2번: 세관 신고 / 3번: 보안검색대 바구니",
+    "4번: 기내 액체류 100mL 제한 / 5번: 입국심사 방문 목적"
+  ]
+}

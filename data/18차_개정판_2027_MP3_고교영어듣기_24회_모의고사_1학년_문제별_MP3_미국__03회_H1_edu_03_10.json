@@ -1,0 +1,186 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_10",
+  "category": "03회",
+  "name": "H1_edu_03_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_10.mp3",
+  "title": "바비큐 그릴 온라인 주문",
+  "lines": [
+    {
+      "s": 10.33,
+      "e": 14.55,
+      "sp": "W",
+      "en": "I'm looking at barbeque grills online.",
+      "ko": "온라인으로 바비큐 그릴을 보고 있어."
+    },
+    {
+      "s": 15.41,
+      "e": 18.05,
+      "sp": "W",
+      "en": "I want to get one for our party next week.",
+      "ko": "다음 주 파티 때 쓰려고 하나 사고 싶어."
+    },
+    {
+      "s": 18.55,
+      "e": 20.61,
+      "sp": "M",
+      "en": "Didn't we buy one last year?",
+      "ko": "작년에 하나 사지 않았어?"
+    },
+    {
+      "s": 21.21,
+      "e": 26.23,
+      "sp": "W",
+      "en": "Yes, but the one burner grill I bought last year was too small.",
+      "ko": "응, 그런데 작년에 산 버너 1개짜리 그릴은 너무 작았어."
+    },
+    {
+      "s": 26.69,
+      "e": 28.15,
+      "sp": "M",
+      "en": "We need a bigger one.",
+      "ko": "더 큰 게 필요하네."
+    },
+    {
+      "s": 28.15,
+      "e": 28.89,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "좋아,"
+    },
+    {
+      "s": 29.39,
+      "e": 31.87,
+      "sp": "M",
+      "en": "let's order one with more burners then.",
+      "ko": "그럼 버너가 더 많은 걸로 주문하자."
+    },
+    {
+      "s": 32.51,
+      "e": 34.05,
+      "sp": "M",
+      "en": "How about the fuel type?",
+      "ko": "연료 방식은 어떤 걸로 할까?"
+    },
+    {
+      "s": 34.61,
+      "e": 37.33,
+      "sp": "W",
+      "en": "I prefer ones that are fueled by gas.",
+      "ko": "나는 가스를 연료로 쓰는 게 더 좋아."
+    },
+    {
+      "s": 37.95,
+      "e": 39.47,
+      "sp": "W",
+      "en": "Charcoal is quite expensive.",
+      "ko": "숯은 꽤 비싸거든."
+    },
+    {
+      "s": 40.21,
+      "e": 40.45,
+      "sp": "M",
+      "en": "True.",
+      "ko": "맞아."
+    },
+    {
+      "s": 41.27,
+      "e": 44.47,
+      "sp": "M",
+      "en": "Oh, we can choose the color of the cover too.",
+      "ko": "아, 덮개 색상도 고를 수 있네."
+    },
+    {
+      "s": 45.05,
+      "e": 46.89,
+      "sp": "W",
+      "en": "I think black would be safest.",
+      "ko": "검은색이 가장 무난할 것 같아."
+    },
+    {
+      "s": 47.79,
+      "e": 49.03,
+      "sp": "W",
+      "en": "Even if it gets stained,",
+      "ko": "얼룩이 묻더라도"
+    },
+    {
+      "s": 49.49,
+      "e": 50.51,
+      "sp": "W",
+      "en": "it won't stand out.",
+      "ko": "눈에 띄지 않을 테니까."
+    },
+    {
+      "s": 51.05,
+      "e": 53.95,
+      "sp": "M",
+      "en": "Well, then there's only one option left.",
+      "ko": "음, 그럼 선택지가 하나밖에 안 남았네."
+    },
+    {
+      "s": 54.49,
+      "e": 55.63,
+      "sp": "M",
+      "en": "Let's order it now.",
+      "ko": "지금 주문하자."
+    }
+  ],
+  "glossary": {
+    "barbeque": "바비큐",
+    "grills": "그릴",
+    "online": "온라인으로",
+    "party": "파티",
+    "burner": "버너",
+    "bigger": "더 큰",
+    "order": "주문하다",
+    "fuel": "연료",
+    "type": "유형",
+    "prefer": "선호하다",
+    "gas": "가스",
+    "charcoal": "숯",
+    "expensive": "비싼",
+    "cover": "덮개",
+    "safest": "가장 안전한, 무난한",
+    "stained": "얼룩진"
+  },
+  "vocab": [
+    {
+      "w": "barbeque grill",
+      "ko": "바비큐 그릴"
+    },
+    {
+      "w": "burner",
+      "ko": "버너, 화구"
+    },
+    {
+      "w": "fuel type",
+      "ko": "연료 유형"
+    },
+    {
+      "w": "charcoal",
+      "ko": "숯"
+    },
+    {
+      "w": "get stained",
+      "ko": "얼룩지다"
+    },
+    {
+      "w": "stand out",
+      "ko": "눈에 띄다"
+    }
+  ],
+  "key": [
+    "burner",
+    "fuel",
+    "gas",
+    "charcoal",
+    "cover",
+    "black",
+    "stained"
+  ],
+  "notes": [
+    "구매 목적: 다음 주 파티용 바비큐 그릴 온라인 구매",
+    "크기/버너: 기존 1버너는 작았으므로 버너가 더 많은 제품 선택",
+    "연료 및 색상: 숯은 비싸므로 가스(gas) 방식, 얼룩 티가 안 나는 검은색(black) 덮개"
+  ]
+}

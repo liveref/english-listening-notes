@@ -1,0 +1,209 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_02",
+  "category": "13회",
+  "name": "H1_edu_13_02.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_02.mp3",
+  "title": "맨발 걷기의 건강상 이점",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 9.19,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.99,
+      "e": 10.79,
+      "sp": "M",
+      "en": "Amy,",
+      "ko": "에이미,"
+    },
+    {
+      "s": 11.47,
+      "e": 12.37,
+      "sp": "M",
+      "en": "what are you reading?",
+      "ko": "뭐 읽고 있어?"
+    },
+    {
+      "s": 13.17,
+      "e": 14.49,
+      "sp": "W",
+      "en": "I'm reading a magazine.",
+      "ko": "잡지를 읽고 있어."
+    },
+    {
+      "s": 15.65,
+      "e": 20.09,
+      "sp": "W",
+      "en": "There is an interesting article in it about walking barefoot.",
+      "ko": "그 안에 맨발 걷기에 관한 흥미로운 기사가 있거든."
+    },
+    {
+      "s": 20.73,
+      "e": 21.35,
+      "sp": "W",
+      "en": "Apparently,",
+      "ko": "보아하니,"
+    },
+    {
+      "s": 22.07,
+      "e": 23.67,
+      "sp": "W",
+      "en": "there are many health benefits.",
+      "ko": "건강상 이점이 많대."
+    },
+    {
+      "s": 24.57,
+      "e": 26.63,
+      "sp": "M",
+      "en": "You mean walking barefoot outside?",
+      "ko": "밖에서 맨발로 걷는 걸 말하는 거야?"
+    },
+    {
+      "s": 27.63,
+      "e": 28.33,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 29.01,
+      "e": 30.49,
+      "sp": "W",
+      "en": "According to the article,",
+      "ko": "기사에 따르면,"
+    },
+    {
+      "s": 31.25,
+      "e": 35.93,
+      "sp": "W",
+      "en": "the electrons present in the Earth help enhance our immune system.",
+      "ko": "지구에 존재하는 전자가 우리의 면역 체계를 강화하는 데 도움을 준대."
+    },
+    {
+      "s": 36.47,
+      "e": 37.25,
+      "sp": "M",
+      "en": "That's interesting.",
+      "ko": "흥미롭네."
+    },
+    {
+      "s": 38.19,
+      "e": 46.33,
+      "sp": "M",
+      "en": "Oh, it also says that it increases oxygen levels, reducing chronic or acute pain in your body.",
+      "ko": "오, 산소 수치를 높여서 몸의 만성 또는 급성 통증을 줄여 준다고도 나와 있네."
+    },
+    {
+      "s": 47.19,
+      "e": 52.91,
+      "sp": "W",
+      "en": "The most interesting part for me is that walking barefoot strengthens your feet,",
+      "ko": "나한테 가장 흥미로운 부분은 맨발 걷기가 발을 강화해서,"
+    },
+    {
+      "s": 53.41,
+      "e": 55.25,
+      "sp": "W",
+      "en": "improving overall posture.",
+      "ko": "전반적인 자세를 개선해 준다는 거야."
+    },
+    {
+      "s": 55.25,
+      "e": 59.87,
+      "sp": "M",
+      "en": "Good posture is really important for your back and neck.",
+      "ko": "바른 자세는 허리와 목에 정말 중요하지."
+    },
+    {
+      "s": 60.59,
+      "e": 61.25,
+      "sp": "W",
+      "en": "That's right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 61.95,
+      "e": 65.23,
+      "sp": "W",
+      "en": "Since walking barefoot can help us stay healthy,",
+      "ko": "맨발 걷기가 건강을 유지하는 데 도움이 되니까,"
+    },
+    {
+      "s": 65.73,
+      "e": 67.43,
+      "sp": "W",
+      "en": "let's go out and try it.",
+      "ko": "밖에 나가서 해 보자."
+    }
+  ],
+  "glossary": {
+    "magazine": "잡지",
+    "article": "기사",
+    "barefoot": "맨발의",
+    "apparently": "보아하니",
+    "benefit": "이점",
+    "electron": "전자",
+    "present": "존재하는",
+    "enhance": "강화하다",
+    "immune": "면역의",
+    "oxygen": "산소",
+    "reduce": "줄이다",
+    "chronic": "만성적인",
+    "acute": "급성의",
+    "pain": "통증",
+    "strengthen": "강화하다",
+    "overall": "전반적인",
+    "posture": "자세"
+  },
+  "vocab": [
+    {
+      "w": "barefoot",
+      "ko": "맨발의, 맨발로"
+    },
+    {
+      "w": "apparently",
+      "ko": "보아하니, 듣기로는"
+    },
+    {
+      "w": "according to",
+      "ko": "~에 따르면"
+    },
+    {
+      "w": "enhance",
+      "ko": "향상하다, 강화하다"
+    },
+    {
+      "w": "immune system",
+      "ko": "면역 체계"
+    },
+    {
+      "w": "chronic",
+      "ko": "만성적인"
+    },
+    {
+      "w": "acute",
+      "ko": "급성의"
+    },
+    {
+      "w": "overall posture",
+      "ko": "전반적인 자세"
+    }
+  ],
+  "key": [
+    "barefoot",
+    "electrons",
+    "immune",
+    "oxygen",
+    "chronic",
+    "acute",
+    "posture"
+  ],
+  "notes": [
+    "효과 1: 지구의 전자가 면역 체계 강화에 도움",
+    "효과 2: 산소 수치 증가 및 만성·급성 통증 완화",
+    "효과 3: 발 강화 및 전반적인 자세 개선(허리·목 건강)"
+  ]
+}

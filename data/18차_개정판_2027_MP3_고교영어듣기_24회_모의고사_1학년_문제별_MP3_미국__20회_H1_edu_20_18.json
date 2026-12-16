@@ -1,0 +1,171 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_18",
+  "category": "20회",
+  "name": "H1_edu_20_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_18.mp3",
+  "title": "깜빡이는 전구 교체하기",
+  "lines": [
+    {
+      "s": 0.88,
+      "e": 9.78,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.62,
+      "e": 13.52,
+      "sp": "W",
+      "en": "Dad, the light bulb in my room is flickering.",
+      "ko": "아빠, 제 방 전구가 깜빡거려요."
+    },
+    {
+      "s": 14.24,
+      "e": 17.06,
+      "sp": "M",
+      "en": "Try turning the light off and then turn it back on.",
+      "ko": "불을 껐다가 다시 켜 보렴."
+    },
+    {
+      "s": 17.78,
+      "e": 18.9,
+      "sp": "W",
+      "en": "I already did that.",
+      "ko": "이미 해 봤어요."
+    },
+    {
+      "s": 19.36,
+      "e": 19.96,
+      "sp": "W",
+      "en": "It's still flickering.",
+      "ko": "그래도 계속 깜빡거려요."
+    },
+    {
+      "s": 20.96,
+      "e": 22.14,
+      "sp": "W",
+      "en": "Can you help me change it?",
+      "ko": "갈아 끼우는 것 좀 도와주실래요?"
+    },
+    {
+      "s": 22.72,
+      "e": 23.04,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 24.0,
+      "e": 26.06,
+      "sp": "M",
+      "en": "Let me turn off the fuse box first.",
+      "ko": "먼저 두꺼비집(차단기)부터 내리자."
+    },
+    {
+      "s": 26.76,
+      "e": 27.32,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "네."
+    },
+    {
+      "s": 28.0,
+      "e": 30.26,
+      "sp": "W",
+      "en": "Can I try changing the bulb this time?",
+      "ko": "이번엔 제가 직접 전구를 갈아 봐도 될까요?"
+    },
+    {
+      "s": 30.26,
+      "e": 30.96,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "그래."
+    },
+    {
+      "s": 31.68,
+      "e": 33.44,
+      "sp": "M",
+      "en": "Do you have anything to stand on?",
+      "ko": "올라설 만한 게 있니?"
+    },
+    {
+      "s": 33.94,
+      "e": 35.12,
+      "sp": "W",
+      "en": "I'll use my chair.",
+      "ko": "제 의자를 쓸게요."
+    },
+    {
+      "s": 35.74,
+      "e": 36.06,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "그래."
+    },
+    {
+      "s": 36.82,
+      "e": 37.5,
+      "sp": "M",
+      "en": "Be careful.",
+      "ko": "조심하렴."
+    },
+    {
+      "s": 38.14,
+      "e": 40.32,
+      "sp": "M",
+      "en": "I'll hold on to the chair from down here.",
+      "ko": "아빠가 아래에서 의자를 잡아 줄게."
+    }
+  ],
+  "glossary": {
+    "bulb": "전구",
+    "flickering": "깜빡이는",
+    "already": "이미",
+    "change": "교체하다",
+    "fuse": "퓨즈/차단기",
+    "box": "함",
+    "stand": "서다",
+    "chair": "의자",
+    "careful": "조심하는",
+    "hold": "잡다"
+  },
+  "vocab": [
+    {
+      "w": "light bulb",
+      "ko": "전구"
+    },
+    {
+      "w": "flicker",
+      "ko": "깜빡거리다"
+    },
+    {
+      "w": "fuse box",
+      "ko": "두꺼비집, 배전반"
+    },
+    {
+      "w": "stand on",
+      "ko": "~위에 올라서다"
+    },
+    {
+      "w": "hold on to",
+      "ko": "~을 붙잡다"
+    },
+    {
+      "w": "change",
+      "ko": "교체하다, 바꾸다"
+    }
+  ],
+  "key": [
+    "bulb",
+    "flickering",
+    "fuse",
+    "chair",
+    "careful"
+  ],
+  "notes": [
+    "문제: 딸 방 전구가 껐다 켜도 계속 깜빡거림",
+    "안전 조치: 작업 전 차단기(fuse box) 내리기",
+    "역할: 딸이 의자 위에서 교체하고, 아빠는 아래에서 의자를 잡아 줌"
+  ]
+}

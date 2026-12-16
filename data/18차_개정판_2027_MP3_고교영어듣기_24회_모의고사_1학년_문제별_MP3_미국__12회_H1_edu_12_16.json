@@ -1,0 +1,169 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_16",
+  "category": "12회",
+  "name": "H1_edu_12_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_16.mp3",
+  "title": "콘서트 앞자리 티켓 당첨",
+  "lines": [
+    {
+      "s": 19.76,
+      "e": 22.7,
+      "sp": "W",
+      "en": "It's not just a prize, Peter.",
+      "ko": "그냥 상품이 아니야, 피터."
+    },
+    {
+      "s": 23.32,
+      "e": 26.76,
+      "sp": "W",
+      "en": "I won two front row tickets to the Beverly Five concert.",
+      "ko": "베벌리 파이브 콘서트 앞자리 티켓 두 장에 당첨됐어."
+    },
+    {
+      "s": 26.76,
+      "e": 27.86,
+      "sp": "M",
+      "en": "Lucky you!",
+      "ko": "운도 좋다!"
+    },
+    {
+      "s": 28.46,
+      "e": 30.34,
+      "sp": "M",
+      "en": "How did you get your hands on those?",
+      "ko": "그걸 어떻게 구했어?"
+    },
+    {
+      "s": 30.86,
+      "e": 33.74,
+      "sp": "W",
+      "en": "I was the station's 100th caller of the week.",
+      "ko": "내가 그 방송국의 이번 주 100번째 전화 연결자였거든."
+    },
+    {
+      "s": 34.38,
+      "e": 38.76,
+      "sp": "W",
+      "en": "They asked me to choose between the concert tickets and a deluxe massage chair.",
+      "ko": "콘서트 티켓이랑 고급 안마의자 중에서 고르라고 하더라고."
+    },
+    {
+      "s": 39.26,
+      "e": 40.38,
+      "sp": "M",
+      "en": "Well, that's a no-brainer.",
+      "ko": "뭐, 그건 고민할 필요도 없지."
+    },
+    {
+      "s": 40.96,
+      "e": 42.06,
+      "sp": "M",
+      "en": "Of course you want the tickets.",
+      "ko": "당연히 티켓을 골라야지."
+    },
+    {
+      "s": 42.8,
+      "e": 44.68,
+      "sp": "M",
+      "en": "The Beverly Five is your favorite band.",
+      "ko": "베벌리 파이브는 네가 제일 좋아하는 밴드잖아."
+    },
+    {
+      "s": 45.4,
+      "e": 51.76,
+      "sp": "W",
+      "en": "I've been following the band's tours for years, but I've never gotten a chance to see them until now.",
+      "ko": "몇 년째 밴드 투어를 따라다녔지만 지금까지 한 번도 볼 기회가 없었거든."
+    },
+    {
+      "s": 52.3,
+      "e": 53.02,
+      "sp": "M",
+      "en": "Same here.",
+      "ko": "나도 그래."
+    },
+    {
+      "s": 53.76,
+      "e": 57.46,
+      "sp": "M",
+      "en": "I tried to book a seat, but the event was sold out in a matter of minutes.",
+      "ko": "예매해 보려고 했는데 몇 분 만에 매진되더라고."
+    },
+    {
+      "s": 58.2,
+      "e": 58.54,
+      "sp": "W",
+      "en": "You know,",
+      "ko": "있잖아,"
+    },
+    {
+      "s": 59.06,
+      "e": 60.6,
+      "sp": "W",
+      "en": "I have two tickets, Peter.",
+      "ko": "나 티켓 두 장 있거든, 피터."
+    },
+    {
+      "s": 61.22,
+      "e": 62.46,
+      "sp": "W",
+      "en": "Why don't you come with me?",
+      "ko": "나랑 같이 가는 게 어때?"
+    }
+  ],
+  "glossary": {
+    "prize": "상품/경품",
+    "front": "앞의",
+    "row": "열/줄",
+    "concert": "콘서트",
+    "lucky": "운이 좋은",
+    "station": "방송국",
+    "caller": "전화 건 사람",
+    "choose": "고르다",
+    "deluxe": "고급의",
+    "massage": "안마",
+    "band": "밴드",
+    "tour": "투어/순회공연",
+    "book": "예매하다",
+    "sold": "팔린"
+  },
+  "vocab": [
+    {
+      "w": "front row ticket",
+      "ko": "맨 앞줄 티켓"
+    },
+    {
+      "w": "get one's hands on",
+      "ko": "~을 손에 넣다"
+    },
+    {
+      "w": "no-brainer",
+      "ko": "고민할 필요도 없는 쉬운 선택"
+    },
+    {
+      "w": "follow a tour",
+      "ko": "투어를 따라다니다"
+    },
+    {
+      "w": "in a matter of minutes",
+      "ko": "몇 분 만에"
+    },
+    {
+      "w": "be sold out",
+      "ko": "매진되다"
+    }
+  ],
+  "key": [
+    "tickets",
+    "concert",
+    "100th",
+    "massage",
+    "chair",
+    "sold"
+  ],
+  "notes": [
+    "당첨 경위: 라디오 방송국 이번 주 100번째 전화 연결자",
+    "선택: 고급 안마의자 대신 Beverly Five 콘서트 앞자리 티켓 2장 선택",
+    "제안: 예매에 실패한 피터(Peter)에게 동행 제안"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_02",
+  "category": "03회",
+  "name": "H1_edu_03_02.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_02.mp3",
+  "title": "부모님과의 여행 장점",
+  "lines": [
+    {
+      "s": 10.61,
+      "e": 15.53,
+      "sp": "M",
+      "en": "It was great.",
+      "ko": "정말 좋았어."
+    },
+    {
+      "s": 16.13,
+      "e": 18.53,
+      "sp": "M",
+      "en": "I had some quality time with them.",
+      "ko": "부모님과 뜻깊은 시간을 보냈거든."
+    },
+    {
+      "s": 19.05,
+      "e": 19.55,
+      "sp": "W",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 20.31,
+      "e": 24.57,
+      "sp": "W",
+      "en": "As for me, I prefer to go on trips with my friends.",
+      "ko": "나는 친구들이랑 여행 가는 게 더 좋던데."
+    },
+    {
+      "s": 25.03,
+      "e": 30.67,
+      "sp": "M",
+      "en": "There are more advantages to traveling with your parents than you might think.",
+      "ko": "생각보다 부모님과 여행하는 장점이 많아."
+    },
+    {
+      "s": 30.67,
+      "e": 34.91,
+      "sp": "W",
+      "en": "You mean like having time for a good conversation?",
+      "ko": "좋은 대화를 나눌 시간이 있다는 것 같은 거?"
+    },
+    {
+      "s": 36.03,
+      "e": 39.09,
+      "sp": "W",
+      "en": "I guess we're all so busy most of the time.",
+      "ko": "다들 평소에는 너무 바쁘긴 하니까."
+    },
+    {
+      "s": 39.63,
+      "e": 40.15,
+      "sp": "M",
+      "en": "Exactly.",
+      "ko": "맞아."
+    },
+    {
+      "s": 41.41,
+      "e": 41.41,
+      "sp": "M",
+      "en": "Besides,",
+      "ko": "게다가,"
+    },
+    {
+      "s": 42.15,
+      "e": 44.27,
+      "sp": "M",
+      "en": "it's safe if you're with your parents.",
+      "ko": "부모님이랑 함께 있으면 안전하기도 해."
+    },
+    {
+      "s": 44.91,
+      "e": 45.63,
+      "sp": "W",
+      "en": "You're right.",
+      "ko": "네 말이 맞아."
+    },
+    {
+      "s": 46.39,
+      "e": 51.71,
+      "sp": "W",
+      "en": "And it'll be a good memory when we become adults and move away from home.",
+      "ko": "그리고 우리가 어른이 되어 집을 떠나면 좋은 추억이 될 거야."
+    },
+    {
+      "s": 52.37,
+      "e": 54.19,
+      "sp": "M",
+      "en": "That's also a good point.",
+      "ko": "그것도 좋은 지적이다."
+    },
+    {
+      "s": 54.95,
+      "e": 58.65,
+      "sp": "W",
+      "en": "It looks like I should travel with my parents more often.",
+      "ko": "앞으로 부모님과 여행을 더 자주 가야겠네."
+    }
+  ],
+  "glossary": {
+    "quality": "질 좋은, 뜻깊은",
+    "prefer": "선호하다",
+    "trips": "여행",
+    "advantages": "장점",
+    "traveling": "여행하기",
+    "conversation": "대화",
+    "busy": "바쁜",
+    "exactly": "정확히, 맞아",
+    "besides": "게다가",
+    "safe": "안전한",
+    "memory": "추억",
+    "adults": "어른",
+    "move": "이사하다, 떠나다",
+    "point": "요점, 지적",
+    "often": "자주"
+  },
+  "vocab": [
+    {
+      "w": "quality time",
+      "ko": "뜻깊고 소중한 시간"
+    },
+    {
+      "w": "as for me",
+      "ko": "나로서는, 내 경우에는"
+    },
+    {
+      "w": "advantage",
+      "ko": "장점, 이점"
+    },
+    {
+      "w": "besides",
+      "ko": "게다가, 그뿐만 아니라"
+    },
+    {
+      "w": "move away",
+      "ko": "(다른 곳으로) 떠나다, 이사하다"
+    },
+    {
+      "w": "a good point",
+      "ko": "좋은 지적, 타당한 의견"
+    }
+  ],
+  "key": [
+    "quality",
+    "advantages",
+    "conversation",
+    "safe",
+    "memory",
+    "adults",
+    "often"
+  ],
+  "notes": [
+    "화자 의견 변화: 친구와의 여행을 선호하던 여자가 부모님과의 여행 장점에 공감",
+    "부모님과의 여행 장점: 좋은 대화 시간, 안전함, 어른이 된 후의 좋은 추억",
+    "결론: 여자가 부모님과 더 자주 여행을 가야겠다고 다짐"
+  ]
+}

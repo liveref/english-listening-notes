@@ -1,0 +1,204 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_07",
+  "category": "14회",
+  "name": "H1_edu_14_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_07.mp3",
+  "title": "세일 중인 러닝화 구매",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 1.53,
+      "sp": "W",
+      "en": "Hello.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 8.87,
+      "e": 10.25,
+      "sp": "M",
+      "en": "Can I help you with anything?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 11.17,
+      "e": 11.49,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 12.01,
+      "e": 14.35,
+      "sp": "W",
+      "en": "I'm looking for a pair of running shoes.",
+      "ko": "러닝화 한 켤레를 찾고 있어요."
+    },
+    {
+      "s": 15.13,
+      "e": 17.11,
+      "sp": "M",
+      "en": "Do you have any brands in mind?",
+      "ko": "생각해 두신 브랜드가 있으신가요?"
+    },
+    {
+      "s": 17.85,
+      "e": 19.01,
+      "sp": "W",
+      "en": "Nothing in particular.",
+      "ko": "특별히 없어요."
+    },
+    {
+      "s": 19.95,
+      "e": 21.77,
+      "sp": "W",
+      "en": "I just want something practical.",
+      "ko": "그냥 실용적인 걸 원해요."
+    },
+    {
+      "s": 22.59,
+      "e": 23.93,
+      "sp": "M",
+      "en": "How about these ones?",
+      "ko": "이 제품은 어떠세요?"
+    },
+    {
+      "s": 24.85,
+      "e": 28.49,
+      "sp": "M",
+      "en": "They're great for running and one of our best sellers.",
+      "ko": "달리기에 좋고 저희 베스트셀러 중 하나입니다."
+    },
+    {
+      "s": 29.35,
+      "e": 30.25,
+      "sp": "W",
+      "en": "I like them.",
+      "ko": "마음에 들어요."
+    },
+    {
+      "s": 31.09,
+      "e": 31.97,
+      "sp": "W",
+      "en": "How much are they?",
+      "ko": "얼마인가요?"
+    },
+    {
+      "s": 32.59,
+      "e": 38.41,
+      "sp": "M",
+      "en": "They're $75, but we're offering a $20 discount this weekend.",
+      "ko": "75달러인데 이번 주말에는 20달러 할인해 드리고 있습니다."
+    },
+    {
+      "s": 39.13,
+      "e": 39.61,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "좋네요."
+    },
+    {
+      "s": 40.33,
+      "e": 43.47,
+      "sp": "W",
+      "en": "I also have a coupon for $5 off.",
+      "ko": "5달러 할인 쿠폰도 있어요."
+    },
+    {
+      "s": 44.15,
+      "e": 44.99,
+      "sp": "W",
+      "en": "Can I use it?",
+      "ko": "사용할 수 있나요?"
+    },
+    {
+      "s": 45.41,
+      "e": 45.77,
+      "sp": "M",
+      "en": "Sorry.",
+      "ko": "죄송합니다."
+    },
+    {
+      "s": 46.31,
+      "e": 48.39,
+      "sp": "M",
+      "en": "It's not valid for sale items.",
+      "ko": "세일 상품에는 적용되지 않습니다."
+    },
+    {
+      "s": 49.21,
+      "e": 50.61,
+      "sp": "M",
+      "en": "Do you need anything else?",
+      "ko": "다른 필요하신 것 있으세요?"
+    },
+    {
+      "s": 51.41,
+      "e": 52.49,
+      "sp": "W",
+      "en": "No, that's it.",
+      "ko": "아니요, 그게 다예요."
+    },
+    {
+      "s": 53.05,
+      "e": 54.31,
+      "sp": "W",
+      "en": "Here's my credit card.",
+      "ko": "여기 신용카드 있어요."
+    }
+  ],
+  "glossary": {
+    "running": "러닝",
+    "shoes": "신발",
+    "brand": "브랜드",
+    "particular": "특별한",
+    "practical": "실용적인",
+    "seller": "잘 팔리는 제품",
+    "offer": "제공하다",
+    "discount": "할인",
+    "weekend": "주말",
+    "coupon": "쿠폰",
+    "valid": "유효한",
+    "sale": "세일",
+    "item": "품목",
+    "credit": "신용"
+  },
+  "vocab": [
+    {
+      "w": "in mind",
+      "ko": "염두에 둔"
+    },
+    {
+      "w": "nothing in particular",
+      "ko": "특별한 건 없다"
+    },
+    {
+      "w": "practical",
+      "ko": "실용적인"
+    },
+    {
+      "w": "best seller",
+      "ko": "가장 잘 팔리는 상품"
+    },
+    {
+      "w": "discount",
+      "ko": "할인"
+    },
+    {
+      "w": "valid",
+      "ko": "유효한"
+    }
+  ],
+  "key": [
+    "running",
+    "practical",
+    "discount",
+    "coupon",
+    "valid",
+    "sale"
+  ],
+  "notes": [
+    "정가: $75 / 주말 할인: -$20 → $55",
+    "쿠폰: $5 할인 쿠폰이 있으나 세일 상품 적용 불가(not valid)",
+    "최종 결제 금액: $55"
+  ]
+}

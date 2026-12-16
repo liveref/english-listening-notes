@@ -1,0 +1,220 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_02",
+  "category": "08회",
+  "name": "H1_edu_08_02.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_02.mp3",
+  "title": "숙면을 위한 습관 조언",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 8.3,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.1,
+      "e": 9.9,
+      "sp": "W",
+      "en": "Chris,",
+      "ko": "크리스,"
+    },
+    {
+      "s": 10.58,
+      "e": 11.64,
+      "sp": "W",
+      "en": "you look sleepy.",
+      "ko": "너 졸려 보인다."
+    },
+    {
+      "s": 12.5,
+      "e": 15.06,
+      "sp": "M",
+      "en": "I didn't get much sleep last night.",
+      "ko": "어젯밤에 잠을 잘 못 잤어."
+    },
+    {
+      "s": 15.7,
+      "e": 16.2,
+      "sp": "M",
+      "en": "These days,",
+      "ko": "요즘,"
+    },
+    {
+      "s": 16.72,
+      "e": 18.8,
+      "sp": "M",
+      "en": "I have trouble falling asleep.",
+      "ko": "잠드는 데 어려움을 겪고 있어."
+    },
+    {
+      "s": 19.7,
+      "e": 20.08,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "그렇구나."
+    },
+    {
+      "s": 21.02,
+      "e": 23.4,
+      "sp": "W",
+      "en": "Do you take naps during the day?",
+      "ko": "낮에 낮잠을 자니?"
+    },
+    {
+      "s": 23.98,
+      "e": 24.28,
+      "sp": "M",
+      "en": "Yeah,",
+      "ko": "응,"
+    },
+    {
+      "s": 24.8,
+      "e": 27.16,
+      "sp": "M",
+      "en": "I usually take a nap after lunch.",
+      "ko": "보통 점심 먹고 낮잠을 자."
+    },
+    {
+      "s": 27.16,
+      "e": 28.5,
+      "sp": "W",
+      "en": "Well,",
+      "ko": "음,"
+    },
+    {
+      "s": 28.98,
+      "e": 31.16,
+      "sp": "W",
+      "en": "if you stay awake all day,",
+      "ko": "하루 종일 깨어 있으면,"
+    },
+    {
+      "s": 31.82,
+      "e": 35.68,
+      "sp": "W",
+      "en": "you'll be able to fall asleep more quickly at night.",
+      "ko": "밤에 더 빨리 잠들 수 있을 거야."
+    },
+    {
+      "s": 36.24,
+      "e": 36.9,
+      "sp": "M",
+      "en": "You're right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 37.58,
+      "e": 39.06,
+      "sp": "M",
+      "en": "What else might be helpful?",
+      "ko": "또 뭐가 도움이 될까?"
+    },
+    {
+      "s": 39.86,
+      "e": 43.72,
+      "sp": "W",
+      "en": "You should try to avoid caffeine before bedtime.",
+      "ko": "자기 전에는 카페인을 피하려고 노력해야 해."
+    },
+    {
+      "s": 44.32,
+      "e": 47.46,
+      "sp": "M",
+      "en": "That would mean coffee and chocolate, right?",
+      "ko": "커피나 초콜릿 같은 거 말이지, 그렇지?"
+    },
+    {
+      "s": 48.1,
+      "e": 52.02,
+      "sp": "M",
+      "en": "And do you think a nice warm shower would help, too?",
+      "ko": "그리고 따뜻한 샤워도 도움이 될까?"
+    },
+    {
+      "s": 52.5,
+      "e": 53.08,
+      "sp": "W",
+      "en": "Of course.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 53.92,
+      "e": 55.12,
+      "sp": "W",
+      "en": "It relaxes you.",
+      "ko": "긴장을 풀어 주거든."
+    },
+    {
+      "s": 55.12,
+      "e": 56.1,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "알았어."
+    },
+    {
+      "s": 56.76,
+      "e": 59.52,
+      "sp": "M",
+      "en": "I'm going to try these things starting tonight.",
+      "ko": "오늘 밤부터 이것들을 실천해 볼게."
+    }
+  ],
+  "glossary": {
+    "sleepy": "졸린",
+    "trouble": "어려움",
+    "asleep": "잠든",
+    "naps": "낮잠",
+    "lunch": "점심",
+    "awake": "깨어 있는",
+    "quickly": "빨리",
+    "helpful": "도움이 되는",
+    "avoid": "피하다",
+    "caffeine": "카페인",
+    "bedtime": "취침 시간",
+    "coffee": "커피",
+    "chocolate": "초콜릿",
+    "warm": "따뜻한",
+    "shower": "샤워",
+    "relaxes": "긴장을 풀어 주다"
+  },
+  "vocab": [
+    {
+      "w": "have trouble -ing",
+      "ko": "~하는 데 어려움을 겪다"
+    },
+    {
+      "w": "take a nap",
+      "ko": "낮잠을 자다"
+    },
+    {
+      "w": "stay awake",
+      "ko": "깨어 있다"
+    },
+    {
+      "w": "avoid",
+      "ko": "피하다"
+    },
+    {
+      "w": "caffeine",
+      "ko": "카페인"
+    },
+    {
+      "w": "relax",
+      "ko": "긴장을 풀다, 쉬게 하다"
+    }
+  ],
+  "key": [
+    "sleepy",
+    "naps",
+    "awake",
+    "caffeine",
+    "bedtime",
+    "warm",
+    "shower"
+  ],
+  "notes": [
+    "남자의 고민: 요즘 밤에 잠드는 데 어려움을 겪음",
+    "여자의 조언: 낮잠 줄이기, 취침 전 카페인(커피·초콜릿) 피하기, 따뜻한 샤워"
+  ]
+}

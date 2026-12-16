@@ -1,0 +1,132 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_20",
+  "category": "06회",
+  "name": "H1_edu_06_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_20.mp3",
+  "title": "수프 냄비 지켜봐 달라고 부탁",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 10.91,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.73,
+      "e": 18.35,
+      "sp": "M",
+      "en": "Claire is cooking soup in the kitchen and her brother Jack is watching TV in the living room.",
+      "ko": "클레어는 부엌에서 수프를 끓이고 있고 남동생 잭은 거실에서 TV를 보고 있습니다."
+    },
+    {
+      "s": 19.15,
+      "e": 19.55,
+      "sp": "M",
+      "en": "Suddenly,",
+      "ko": "갑자기,"
+    },
+    {
+      "s": 20.07,
+      "e": 24.31,
+      "sp": "M",
+      "en": "Claire realizes that she forgot to send an important email.",
+      "ko": "클레어는 중요한 이메일을 보내는 걸 깜빡했다는 걸 깨닫습니다."
+    },
+    {
+      "s": 24.95,
+      "e": 31.09,
+      "sp": "M",
+      "en": "She wants to go straight to her room and send the email because it won't take long to do.",
+      "ko": "오래 걸리지 않을 것이므로 곧장 방에 가서 이메일을 보내고 싶어 합니다."
+    },
+    {
+      "s": 31.95,
+      "e": 34.89,
+      "sp": "M",
+      "en": "She also wants to let her pot of soup boil,",
+      "ko": "그녀는 또한 수프 냄비가 계속 끓게 두고 싶지만,"
+    },
+    {
+      "s": 35.59,
+      "e": 40.89,
+      "sp": "M",
+      "en": "but she is concerned about leaving the pot on the stove without watching it.",
+      "ko": "지켜보지 않은 채 가스레인지 위에 냄비를 두고 자리를 비우는 것이 걱정됩니다."
+    },
+    {
+      "s": 41.71,
+      "e": 46.47,
+      "sp": "M",
+      "en": "So she decides to ask her brother to watch it for a short while.",
+      "ko": "그래서 그녀는 남동생에게 잠시 동안만 냄비를 지켜봐 달라고 부탁하기로 결심합니다."
+    },
+    {
+      "s": 47.35,
+      "e": 48.01,
+      "sp": "M",
+      "en": "In this situation,",
+      "ko": "이러한 상황에서,"
+    },
+    {
+      "s": 48.77,
+      "e": 51.51,
+      "sp": "M",
+      "en": "what would Claire most likely say to Jack?",
+      "ko": "클레어는 잭에게 무엇이라고 말할 가능성이 가장 높을까요?"
+    }
+  ],
+  "glossary": {
+    "soup": "수프",
+    "kitchen": "부엌",
+    "living": "거실의",
+    "suddenly": "갑자기",
+    "realize": "깨닫다",
+    "important": "중요한",
+    "straight": "곧장",
+    "pot": "냄비",
+    "boil": "끓다",
+    "concerned": "걱정하는",
+    "stove": "가스레인지",
+    "watch": "지켜보다",
+    "while": "잠시"
+  },
+  "vocab": [
+    {
+      "w": "realize",
+      "ko": "깨닫다"
+    },
+    {
+      "w": "go straight to",
+      "ko": "~로 곧장 가다"
+    },
+    {
+      "w": "boil",
+      "ko": "끓다"
+    },
+    {
+      "w": "be concerned about",
+      "ko": "~에 대해 걱정하다"
+    },
+    {
+      "w": "stove",
+      "ko": "가스레인지, 화덕"
+    },
+    {
+      "w": "for a short while",
+      "ko": "잠시 동안"
+    }
+  ],
+  "key": [
+    "soup",
+    "email",
+    "boil",
+    "concerned",
+    "stove",
+    "watch"
+  ],
+  "notes": [
+    "클레어는 수프를 끓이다가 급히 보낼 이메일이 생각남.",
+    "냄비를 가스레인지에 그대로 두기가 걱정되어 TV를 보던 남동생 잭에게 잠시 지켜봐 달라고 부탁하려는 상황임."
+  ]
+}

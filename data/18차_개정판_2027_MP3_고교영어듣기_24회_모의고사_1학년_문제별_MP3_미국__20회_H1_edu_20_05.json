@@ -1,0 +1,229 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_05",
+  "category": "20회",
+  "name": "H1_edu_20_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_05.mp3",
+  "title": "보건교사의 학부모 연락",
+  "lines": [
+    {
+      "s": 0.88,
+      "e": 9.6,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 14.82,
+      "e": 15.44,
+      "sp": "M",
+      "en": "Hello.",
+      "ko": "여보세요."
+    },
+    {
+      "s": 16.06,
+      "e": 17.04,
+      "sp": "W",
+      "en": "Hello, Mr.",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 17.2,
+      "e": 17.28,
+      "sp": "W",
+      "en": "Kim.",
+      "ko": "김 선생님."
+    },
+    {
+      "s": 18.0,
+      "e": 18.9,
+      "sp": "W",
+      "en": "I'm the school nurse.",
+      "ko": "저는 학교 보건교사입니다."
+    },
+    {
+      "s": 19.56,
+      "e": 20.76,
+      "sp": "W",
+      "en": "I'm calling about Tommy.",
+      "ko": "토미 때문에 전화드렸습니다."
+    },
+    {
+      "s": 21.38,
+      "e": 22.02,
+      "sp": "M",
+      "en": "Oh, yes.",
+      "ko": "아, 네."
+    },
+    {
+      "s": 22.56,
+      "e": 24.34,
+      "sp": "M",
+      "en": "Did something happen to Tommy?",
+      "ko": "토미에게 무슨 일이 생겼나요?"
+    },
+    {
+      "s": 25.08,
+      "e": 31.48,
+      "sp": "W",
+      "en": "Well, he came in after his PE class, saying he sprained his finger while playing basketball.",
+      "ko": "음, 체육 수업 후에 농구하다가 손가락을 삐었다며 왔어요."
+    },
+    {
+      "s": 32.08,
+      "e": 34.1,
+      "sp": "W",
+      "en": "His finger is very swollen,",
+      "ko": "손가락이 많이 부어서,"
+    },
+    {
+      "s": 34.68,
+      "e": 38.02,
+      "sp": "W",
+      "en": "so I think he needs to go to the doctor for a checkup.",
+      "ko": "병원에 가서 진료를 받아 봐야 할 것 같습니다."
+    },
+    {
+      "s": 38.42,
+      "e": 39.2,
+      "sp": "M",
+      "en": "Oh, no.",
+      "ko": "아이쿠."
+    },
+    {
+      "s": 39.88,
+      "e": 40.24,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말요?"
+    },
+    {
+      "s": 41.22,
+      "e": 43.16,
+      "sp": "M",
+      "en": "I will be there as soon as possible,",
+      "ko": "가능한 한 빨리 가겠습니다만,"
+    },
+    {
+      "s": 43.72,
+      "e": 46.86,
+      "sp": "M",
+      "en": "but it is going to take me at least an hour.",
+      "ko": "적어도 한 시간은 걸릴 것 같습니다."
+    },
+    {
+      "s": 47.56,
+      "e": 48.06,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 48.7,
+      "e": 50.44,
+      "sp": "W",
+      "en": "Tommy seems to be in pain,",
+      "ko": "토미가 많이 아파하는 것 같아서요,"
+    },
+    {
+      "s": 50.96,
+      "e": 55.9,
+      "sp": "W",
+      "en": "so would it be okay if I gave him a painkiller while we are waiting for you?",
+      "ko": "기다리는 동안 진통제를 줘도 괜찮을까요?"
+    },
+    {
+      "s": 56.18,
+      "e": 57.88,
+      "sp": "M",
+      "en": "Yes, that would be fine.",
+      "ko": "네, 그렇게 해 주세요."
+    },
+    {
+      "s": 58.48,
+      "e": 59.04,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 59.58,
+      "e": 60.2,
+      "sp": "W",
+      "en": "See you soon.",
+      "ko": "곧 뵙겠습니다."
+    },
+    {
+      "s": 60.2,
+      "e": 61.38,
+      "sp": "M",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    },
+    {
+      "s": 61.86,
+      "e": 64.1,
+      "sp": "M",
+      "en": "I will be there as soon as possible.",
+      "ko": "최대한 빨리 가겠습니다."
+    }
+  ],
+  "glossary": {
+    "nurse": "보건교사",
+    "happen": "일어나다",
+    "class": "수업",
+    "sprained": "삐었다",
+    "finger": "손가락",
+    "basketball": "농구",
+    "swollen": "부은",
+    "doctor": "의사",
+    "checkup": "검진/진료",
+    "possible": "가능한",
+    "least": "적어도",
+    "pain": "고통",
+    "painkiller": "진통제",
+    "waiting": "기다리는"
+  },
+  "vocab": [
+    {
+      "w": "school nurse",
+      "ko": "학교 보건교사"
+    },
+    {
+      "w": "PE class",
+      "ko": "체육 수업"
+    },
+    {
+      "w": "sprain",
+      "ko": "삐다, 접질리다"
+    },
+    {
+      "w": "swollen",
+      "ko": "부어오른"
+    },
+    {
+      "w": "checkup",
+      "ko": "진료, 검진"
+    },
+    {
+      "w": "at least",
+      "ko": "적어도"
+    },
+    {
+      "w": "painkiller",
+      "ko": "진통제"
+    }
+  ],
+  "key": [
+    "nurse",
+    "sprained",
+    "finger",
+    "swollen",
+    "checkup",
+    "painkiller"
+  ],
+  "notes": [
+    "연락 목적: 토미의 부상 소식 전달 및 진통제 투여 동의 요청",
+    "부상 경위: 체육 시간에 농구하다가 손가락을 삠 (심하게 부음)",
+    "도착 예정: 아빠 도착까지 최소 1시간 소요"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_15",
+  "category": "04회",
+  "name": "H1_edu_04_15.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_15.mp3",
+  "title": "카페 상황별 대화 고르기",
+  "lines": [
+    {
+      "s": 1.01,
+      "e": 7.89,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.11,
+      "e": 9.77,
+      "sp": "N",
+      "en": "One.",
+      "ko": "1번."
+    },
+    {
+      "s": 10.63,
+      "e": 11.59,
+      "sp": "W",
+      "en": "Excuse me.",
+      "ko": "실례합니다."
+    },
+    {
+      "s": 12.05,
+      "e": 13.77,
+      "sp": "W",
+      "en": "Where can I find the restroom?",
+      "ko": "화장실은 어디에 있나요?"
+    },
+    {
+      "s": 14.55,
+      "e": 15.99,
+      "sp": "M",
+      "en": "It's right behind you.",
+      "ko": "바로 뒤에 있습니다."
+    },
+    {
+      "s": 17.27,
+      "e": 17.85,
+      "sp": "N",
+      "en": "Two.",
+      "ko": "2번."
+    },
+    {
+      "s": 18.79,
+      "e": 21.21,
+      "sp": "W",
+      "en": "Do you want me to get you some hot tea?",
+      "ko": "따뜻한 차 좀 가져다 드릴까요?"
+    },
+    {
+      "s": 21.85,
+      "e": 22.79,
+      "sp": "M",
+      "en": "That would be nice.",
+      "ko": "그러면 좋겠네요."
+    },
+    {
+      "s": 23.51,
+      "e": 23.93,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    },
+    {
+      "s": 24.85,
+      "e": 25.51,
+      "sp": "N",
+      "en": "Three.",
+      "ko": "3번."
+    },
+    {
+      "s": 26.47,
+      "e": 28.99,
+      "sp": "W",
+      "en": "How long will it take to get my order?",
+      "ko": "주문한 거 나오는 데 얼마나 걸리나요?"
+    },
+    {
+      "s": 29.75,
+      "e": 31.95,
+      "sp": "M",
+      "en": "It will be ready in five minutes.",
+      "ko": "5분 안에 준비됩니다."
+    },
+    {
+      "s": 33.39,
+      "e": 33.95,
+      "sp": "N",
+      "en": "Four.",
+      "ko": "4번."
+    },
+    {
+      "s": 34.69,
+      "e": 37.23,
+      "sp": "W",
+      "en": "Could I get the Wi-Fi password, please?",
+      "ko": "와이파이 비밀번호 좀 알려 주실 수 있나요?"
+    },
+    {
+      "s": 38.05,
+      "e": 40.73,
+      "sp": "M",
+      "en": "You can find it on the bottom of your receipt.",
+      "ko": "영수증 하단에서 확인하실 수 있습니다."
+    },
+    {
+      "s": 42.15,
+      "e": 42.71,
+      "sp": "N",
+      "en": "Five.",
+      "ko": "5번."
+    },
+    {
+      "s": 43.65,
+      "e": 46.47,
+      "sp": "W",
+      "en": "I'd like to have a cup of hot chocolate, please.",
+      "ko": "핫초코 한 잔 주세요."
+    },
+    {
+      "s": 46.99,
+      "e": 48.79,
+      "sp": "M",
+      "en": "Would you like whipped cream on it?",
+      "ko": "휘핑크림 올려 드릴까요?"
+    }
+  ],
+  "glossary": {
+    "restroom": "화장실",
+    "behind": "뒤에",
+    "order": "주문",
+    "minutes": "분",
+    "password": "비밀번호",
+    "bottom": "맨 아래",
+    "receipt": "영수증",
+    "chocolate": "초콜릿",
+    "whipped": "휘핑한",
+    "cream": "크림"
+  },
+  "vocab": [
+    {
+      "w": "restroom",
+      "ko": "화장실"
+    },
+    {
+      "w": "how long will it take?",
+      "ko": "얼마나 걸릴까요?"
+    },
+    {
+      "w": "Wi-Fi password",
+      "ko": "와이파이 비밀번호"
+    },
+    {
+      "w": "on the bottom of",
+      "ko": "~의 맨 아래에"
+    },
+    {
+      "w": "receipt",
+      "ko": "영수증"
+    },
+    {
+      "w": "whipped cream",
+      "ko": "휘핑크림"
+    }
+  ],
+  "key": [
+    "restroom",
+    "order",
+    "minutes",
+    "password",
+    "receipt",
+    "cream"
+  ],
+  "notes": [
+    "1번: 화장실 위치 문의 / 2번: 따뜻한 차 제공 제안",
+    "3번: 주문 대기 시간 확인(5분) / 4번: 와이파이 비밀번호(영수증 하단)",
+    "5번: 핫초코 주문 및 휘핑크림 추가 여부 확인"
+  ]
+}

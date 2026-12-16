@@ -1,0 +1,174 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_14",
+  "category": "06회",
+  "name": "H1_edu_06_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_14.mp3",
+  "title": "모기 물림 예방 방법",
+  "lines": [
+    {
+      "s": 0.78,
+      "e": 8.96,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.94,
+      "e": 12.36,
+      "sp": "W",
+      "en": "Mosquitoes are annoying insects,",
+      "ko": "모기는 성가신 곤충입니다,"
+    },
+    {
+      "s": 12.96,
+      "e": 17.42,
+      "sp": "W",
+      "en": "especially because their bites cause itchiness and discomfort.",
+      "ko": "특히 물렸을 때 가려움과 불편함을 유발하기 때문이죠."
+    },
+    {
+      "s": 18.16,
+      "e": 22.54,
+      "sp": "W",
+      "en": "Here are some ways you can help prevent mosquito bites.",
+      "ko": "모기에 물리는 것을 예방하는 데 도움이 되는 몇 가지 방법을 알려드릴게요."
+    },
+    {
+      "s": 24.16,
+      "e": 27.66,
+      "sp": "W",
+      "en": "First, try rubbing some peppermint oil on your skin.",
+      "ko": "첫째, 피부에 페퍼민트 오일을 조금 발라 보세요."
+    },
+    {
+      "s": 27.66,
+      "e": 30.4,
+      "sp": "W",
+      "en": "It's a natural insecticide,",
+      "ko": "그것은 천연 살충제여서,"
+    },
+    {
+      "s": 31.1,
+      "e": 32.76,
+      "sp": "W",
+      "en": "which keeps mosquitoes away.",
+      "ko": "모기를 쫓아내 줍니다."
+    },
+    {
+      "s": 33.62,
+      "e": 36.28,
+      "sp": "W",
+      "en": "Also, use an electric fan.",
+      "ko": "또한 선풍기를 사용하세요."
+    },
+    {
+      "s": 37.36,
+      "e": 38.96,
+      "sp": "W",
+      "en": "Mosquitoes are bad flyers,",
+      "ko": "모기는 비행을 잘 못하기 때문에,"
+    },
+    {
+      "s": 39.68,
+      "e": 42.1,
+      "sp": "W",
+      "en": "so the wind will help blow them away.",
+      "ko": "바람이 모기를 날려 보내는 데 도움이 됩니다."
+    },
+    {
+      "s": 43.14,
+      "e": 43.6,
+      "sp": "W",
+      "en": "Finally,",
+      "ko": "마지막으로,"
+    },
+    {
+      "s": 44.24,
+      "e": 50.06,
+      "sp": "W",
+      "en": "mosquitoes are mainly attracted to strong scents, so make sure to take a shower.",
+      "ko": "모기는 주로 강한 냄새에 끌리므로 꼭 샤워를 하세요."
+    },
+    {
+      "s": 51.24,
+      "e": 55.12,
+      "sp": "W",
+      "en": "Keep these tips in mind, and you'll get fewer mosquito bites.",
+      "ko": "이 요령들을 기억하시면 모기에 덜 물릴 수 있을 거예요."
+    },
+    {
+      "s": 55.66,
+      "e": 56.68,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    }
+  ],
+  "glossary": {
+    "mosquito": "모기",
+    "annoying": "성가신, 짜증 나는",
+    "insect": "곤충",
+    "bite": "물림, 물린 자국",
+    "cause": "유발하다",
+    "itchiness": "가려움",
+    "discomfort": "불편함",
+    "prevent": "예방하다",
+    "rub": "문지르다, 바르다",
+    "peppermint": "페퍼민트",
+    "natural": "천연의",
+    "insecticide": "살충제",
+    "electric": "전기의",
+    "fan": "선풍기",
+    "flyer": "비행자, 나는 것",
+    "attract": "끌어들이다",
+    "scent": "냄새, 향기"
+  },
+  "vocab": [
+    {
+      "w": "itchiness",
+      "ko": "가려움"
+    },
+    {
+      "w": "discomfort",
+      "ko": "불편함"
+    },
+    {
+      "w": "prevent",
+      "ko": "예방하다"
+    },
+    {
+      "w": "insecticide",
+      "ko": "살충제"
+    },
+    {
+      "w": "keep ~ away",
+      "ko": "~을 가까이 오지 못하게 하다"
+    },
+    {
+      "w": "electric fan",
+      "ko": "선풍기"
+    },
+    {
+      "w": "be attracted to",
+      "ko": "~에 끌리다"
+    },
+    {
+      "w": "keep in mind",
+      "ko": "명심하다, 기억하다"
+    }
+  ],
+  "key": [
+    "mosquitoes",
+    "peppermint",
+    "oil",
+    "insecticide",
+    "fan",
+    "scents",
+    "shower"
+  ],
+  "notes": [
+    "① 천연 살충제 역할을 하는 페퍼민트 오일을 피부에 바르기.",
+    "② 비행 능력이 약한 모기를 쫓기 위해 선풍기 틀기.",
+    "③ 모기가 강한 냄새에 끌리므로 샤워하기."
+  ]
+}

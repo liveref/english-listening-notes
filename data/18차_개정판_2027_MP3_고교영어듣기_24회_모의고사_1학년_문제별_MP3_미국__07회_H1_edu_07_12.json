@@ -1,0 +1,175 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_12",
+  "category": "07회",
+  "name": "H1_edu_07_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_12.mp3",
+  "title": "마리나 베이 현장 학습",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 9.1,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.92,
+      "e": 11.46,
+      "sp": "M",
+      "en": "Hello first graders.",
+      "ko": "안녕하세요, 1학년 여러분."
+    },
+    {
+      "s": 12.14,
+      "e": 13.12,
+      "sp": "M",
+      "en": "This is Ted Wilson,",
+      "ko": "저는 테드 윌슨,"
+    },
+    {
+      "s": 13.68,
+      "e": 14.58,
+      "sp": "M",
+      "en": "your school principal.",
+      "ko": "여러분의 교장 선생님입니다."
+    },
+    {
+      "s": 15.64,
+      "e": 17.86,
+      "sp": "M",
+      "en": "I want to tell you about next week's event.",
+      "ko": "다음 주 행사에 대해 안내해 드리겠습니다."
+    },
+    {
+      "s": 18.72,
+      "e": 21.86,
+      "sp": "M",
+      "en": "We're taking a field trip to Marina Bay next Friday,",
+      "ko": "다음 주 금요일에 마리나 베이로 현장 학습을 갑니다."
+    },
+    {
+      "s": 22.6,
+      "e": 24.6,
+      "sp": "M",
+      "en": "September 29th.",
+      "ko": "9월 29일입니다."
+    },
+    {
+      "s": 24.6,
+      "e": 26.88,
+      "sp": "M",
+      "en": "The school bus leaves at 9 a.m. sharp,",
+      "ko": "스쿨버스는 오전 9시 정각에 출발하니,"
+    },
+    {
+      "s": 27.44,
+      "e": 29.08,
+      "sp": "M",
+      "en": "so please don't be late.",
+      "ko": "늦지 않도록 주의해 주세요."
+    },
+    {
+      "s": 29.78,
+      "e": 33.12,
+      "sp": "M",
+      "en": "It'll take us about an hour and a half to get to the bay.",
+      "ko": "만에 도착하는 데 약 1시간 30분 정도 걸립니다."
+    },
+    {
+      "s": 34.04,
+      "e": 34.84,
+      "sp": "M",
+      "en": "After the tour,",
+      "ko": "견학 후에는,"
+    },
+    {
+      "s": 35.46,
+      "e": 39.3,
+      "sp": "M",
+      "en": "we'll participate in a local program and help clean up the beach.",
+      "ko": "지역 프로그램에 참여해 해변 청소를 도울 예정입니다."
+    },
+    {
+      "s": 40.18,
+      "e": 41.4,
+      "sp": "M",
+      "en": "Lunch will be provided,",
+      "ko": "점심은 제공되니까,"
+    },
+    {
+      "s": 41.98,
+      "e": 44.54,
+      "sp": "M",
+      "en": "so just bring your hat and wear comfortable shoes.",
+      "ko": "모자만 챙기고 편한 신발을 신고 오세요."
+    },
+    {
+      "s": 45.56,
+      "e": 47.36,
+      "sp": "M",
+      "en": "I hope you will enjoy the field trip.",
+      "ko": "즐거운 현장 학습이 되길 바랍니다."
+    }
+  ],
+  "glossary": {
+    "graders": "학년생들",
+    "principal": "교장",
+    "event": "행사",
+    "field": "현장",
+    "trip": "학습/여행",
+    "friday": "금요일",
+    "september": "9월",
+    "leaves": "출발하다",
+    "sharp": "정각에",
+    "late": "늦은",
+    "half": "절반",
+    "tour": "견학/투어",
+    "participate": "참여하다",
+    "local": "지역의",
+    "clean": "청소하다",
+    "beach": "해변",
+    "provided": "제공된",
+    "comfortable": "편안한"
+  },
+  "vocab": [
+    {
+      "w": "principal",
+      "ko": "교장 선생님"
+    },
+    {
+      "w": "field trip",
+      "ko": "현장 학습"
+    },
+    {
+      "w": "9 a.m. sharp",
+      "ko": "오전 9시 정각에"
+    },
+    {
+      "w": "an hour and a half",
+      "ko": "1시간 30분"
+    },
+    {
+      "w": "participate in",
+      "ko": "~에 참여하다"
+    },
+    {
+      "w": "be provided",
+      "ko": "제공되다"
+    }
+  ],
+  "key": [
+    "marina",
+    "bay",
+    "september",
+    "sharp",
+    "beach",
+    "lunch",
+    "provided"
+  ],
+  "notes": [
+    "일시: 9월 29일 금요일, 오전 9시 정각 스쿨버스 출발",
+    "이동 시간: 약 1시간 30분 (마리나 베이)",
+    "일정: 견학 후 지역 해변 청소 프로그램 참여",
+    "점심 제공, 모자와 편한 신발 준비"
+  ]
+}

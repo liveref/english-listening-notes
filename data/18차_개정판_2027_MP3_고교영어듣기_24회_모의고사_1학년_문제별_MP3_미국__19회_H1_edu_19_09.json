@@ -1,0 +1,183 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_09",
+  "category": "19회",
+  "name": "H1_edu_19_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_09.mp3",
+  "title": "외식 축하를 위한 택시 호출",
+  "lines": [
+    {
+      "s": 12.97,
+      "e": 14.87,
+      "sp": "M",
+      "en": "How was your day?",
+      "ko": "오늘 하루 어땠어?"
+    },
+    {
+      "s": 15.67,
+      "e": 17.37,
+      "sp": "M",
+      "en": "How did your presentation go?",
+      "ko": "발표는 잘됐어?"
+    },
+    {
+      "s": 17.97,
+      "e": 19.37,
+      "sp": "W",
+      "en": "I think it went well.",
+      "ko": "잘된 것 같아."
+    },
+    {
+      "s": 19.99,
+      "e": 25.21,
+      "sp": "W",
+      "en": "I was able to convince our client to sign a long-term contract with us.",
+      "ko": "고객사를 설득해서 장기 계약을 맺게 했거든."
+    },
+    {
+      "s": 25.81,
+      "e": 26.69,
+      "sp": "M",
+      "en": "That's terrific.",
+      "ko": "정말 대단하다."
+    },
+    {
+      "s": 27.51,
+      "e": 30.21,
+      "sp": "M",
+      "en": "I'm so happy that your hard work paid off.",
+      "ko": "네 노력이 결실을 봐서 정말 기뻐."
+    },
+    {
+      "s": 30.91,
+      "e": 31.27,
+      "sp": "W",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 32.01,
+      "e": 34.43,
+      "sp": "W",
+      "en": "I'm in the mood for a celebration tonight.",
+      "ko": "오늘 밤엔 축하할 기분이야."
+    },
+    {
+      "s": 35.23,
+      "e": 35.83,
+      "sp": "M",
+      "en": "Of course.",
+      "ko": "당연하지."
+    },
+    {
+      "s": 36.57,
+      "e": 38.67,
+      "sp": "M",
+      "en": "Why don't we eat out tonight then?",
+      "ko": "그럼 오늘 저녁에 외식하는 게 어때?"
+    },
+    {
+      "s": 39.17,
+      "e": 39.51,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "좋아."
+    },
+    {
+      "s": 40.33,
+      "e": 43.83,
+      "sp": "W",
+      "en": "We should go to that new restaurant near Central Park.",
+      "ko": "센트럴 파크 근처에 새로 생긴 그 식당에 가자."
+    },
+    {
+      "s": 44.49,
+      "e": 44.85,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "좋아."
+    },
+    {
+      "s": 45.55,
+      "e": 46.79,
+      "sp": "M",
+      "en": "While I go get ready,",
+      "ko": "내가 준비하러 간 사이에,"
+    },
+    {
+      "s": 47.47,
+      "e": 49.31,
+      "sp": "M",
+      "en": "can you call a taxi for us please?",
+      "ko": "우리 택시 좀 불러 줄 수 있어?"
+    },
+    {
+      "s": 50.17,
+      "e": 50.83,
+      "sp": "W",
+      "en": "Good idea.",
+      "ko": "좋은 생각이야."
+    },
+    {
+      "s": 51.47,
+      "e": 52.13,
+      "sp": "W",
+      "en": "I'm on it.",
+      "ko": "바로 할게."
+    }
+  ],
+  "glossary": {
+    "presentation": "발표",
+    "convince": "설득하다",
+    "client": "고객",
+    "sign": "서명하다",
+    "contract": "계약",
+    "terrific": "아주 멋진",
+    "celebration": "축하",
+    "tonight": "오늘 밤",
+    "restaurant": "식당",
+    "ready": "준비된",
+    "taxi": "택시"
+  },
+  "vocab": [
+    {
+      "w": "convince",
+      "ko": "설득하다"
+    },
+    {
+      "w": "long-term contract",
+      "ko": "장기 계약"
+    },
+    {
+      "w": "terrific",
+      "ko": "아주 훌륭한"
+    },
+    {
+      "w": "pay off",
+      "ko": "결실을 맺다, 성과를 내다"
+    },
+    {
+      "w": "be in the mood for",
+      "ko": "~할 기분이다"
+    },
+    {
+      "w": "eat out",
+      "ko": "외식하다"
+    },
+    {
+      "w": "be on it",
+      "ko": "바로 처리하다"
+    }
+  ],
+  "key": [
+    "presentation",
+    "convince",
+    "contract",
+    "celebration",
+    "taxi"
+  ],
+  "notes": [
+    "축하 이유: 여자가 발표에 성공해 고객사와 장기 계약 체결",
+    "계획: 센트럴 파크 근처 새 식당에서 외식",
+    "부탁: 남자가 준비하는 동안 여자가 택시 호출하기로 함"
+  ]
+}

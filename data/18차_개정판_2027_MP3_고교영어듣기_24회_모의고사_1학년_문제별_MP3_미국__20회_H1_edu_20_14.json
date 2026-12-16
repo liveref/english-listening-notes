@@ -1,0 +1,159 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_14",
+  "category": "20회",
+  "name": "H1_edu_20_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_14.mp3",
+  "title": "등산 필수 준비물 안내",
+  "lines": [
+    {
+      "s": 1.07,
+      "e": 9.55,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.77,
+      "e": 11.79,
+      "sp": "M",
+      "en": "Hello listeners,",
+      "ko": "청취자 여러분 안녕하세요,"
+    },
+    {
+      "s": 12.75,
+      "e": 14.91,
+      "sp": "M",
+      "en": "this is Chris from The Mountaineers.",
+      "ko": "더 마운티니어스의 크리스입니다."
+    },
+    {
+      "s": 15.59,
+      "e": 18.31,
+      "sp": "M",
+      "en": "Hiking is a popular outdoor activity.",
+      "ko": "등산은 인기 있는 야외 활동입니다."
+    },
+    {
+      "s": 19.23,
+      "e": 23.65,
+      "sp": "M",
+      "en": "Experiencing nature provides profound mental and physical benefits.",
+      "ko": "자연을 경험하는 것은 정신적·신체적으로 깊은 이점을 제공합니다."
+    },
+    {
+      "s": 24.43,
+      "e": 28.19,
+      "sp": "M",
+      "en": "Today, I will tell you the essentials about going hiking.",
+      "ko": "오늘은 등산에 관한 필수 사항을 알려 드리겠습니다."
+    },
+    {
+      "s": 29.16,
+      "e": 30.01,
+      "sp": "M",
+      "en": "First of all,",
+      "ko": "먼저,"
+    },
+    {
+      "s": 30.55,
+      "e": 35.63,
+      "sp": "M",
+      "en": "it is important to have a first aid kit and know how to use the items in it.",
+      "ko": "구급상자를 챙기고 그 안의 물품 사용법을 아는 것이 중요합니다."
+    },
+    {
+      "s": 36.49,
+      "e": 36.89,
+      "sp": "M",
+      "en": "Second,",
+      "ko": "둘째,"
+    },
+    {
+      "s": 37.37,
+      "e": 42.81,
+      "sp": "M",
+      "en": "carry extra clothes because conditions on the mountain can suddenly turn wet,",
+      "ko": "산의 날씨는 갑자기 비가 오고,"
+    },
+    {
+      "s": 43.65,
+      "e": 43.97,
+      "sp": "M",
+      "en": "windy,",
+      "ko": "바람이 불고,"
+    },
+    {
+      "s": 44.51,
+      "e": 44.95,
+      "sp": "M",
+      "en": "and chilly.",
+      "ko": "쌀쌀해질 수 있으므로 여벌 옷을 챙기세요."
+    },
+    {
+      "s": 46.05,
+      "e": 49.39,
+      "sp": "M",
+      "en": "Keep these items in your backpack and enjoy hiking!",
+      "ko": "이 물품들을 배낭에 넣고 등산을 즐기세요!"
+    }
+  ],
+  "glossary": {
+    "hiking": "등산",
+    "popular": "인기 있는",
+    "outdoor": "야외의",
+    "activity": "활동",
+    "experiencing": "경험하는",
+    "profound": "깊은",
+    "mental": "정신적인",
+    "physical": "신체적인",
+    "benefits": "이점",
+    "essentials": "필수품",
+    "kit": "키트/상자",
+    "carry": "휴대하다",
+    "extra": "여분의",
+    "conditions": "날씨/상황",
+    "suddenly": "갑자기",
+    "windy": "바람 부는",
+    "chilly": "쌀쌀한",
+    "backpack": "배낭"
+  },
+  "vocab": [
+    {
+      "w": "profound",
+      "ko": "깊은, 심오한"
+    },
+    {
+      "w": "benefit",
+      "ko": "이점, 혜택"
+    },
+    {
+      "w": "essential",
+      "ko": "필수품, 핵심"
+    },
+    {
+      "w": "first aid kit",
+      "ko": "구급상자"
+    },
+    {
+      "w": "chilly",
+      "ko": "쌀쌀한"
+    },
+    {
+      "w": "backpack",
+      "ko": "배낭"
+    }
+  ],
+  "key": [
+    "hiking",
+    "profound",
+    "benefits",
+    "essentials",
+    "chilly",
+    "backpack"
+  ],
+  "notes": [
+    "주제: 등산 시 꼭 챙겨야 할 필수 준비물",
+    "필수품 1: 구급상자(first aid kit) 및 사용법 숙지",
+    "필수품 2: 갑작스러운 날씨 변화에 대비한 여벌 옷(extra clothes)"
+  ]
+}

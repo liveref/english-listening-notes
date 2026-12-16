@@ -1,0 +1,216 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_15",
+  "category": "21회",
+  "name": "H1_edu_21_15.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_15.mp3",
+  "title": "버스 탑승 및 교통 상황 대화",
+  "lines": [
+    {
+      "s": 0.82,
+      "e": 7.74,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 7.94,
+      "e": 9.94,
+      "sp": "M",
+      "en": "One. Sorry.",
+      "ko": "1번. 죄송합니다."
+    },
+    {
+      "s": 10.52,
+      "e": 12.64,
+      "sp": "M",
+      "en": "You can't bring your drink onto the bus.",
+      "ko": "버스에 음료를 들고 타실 수 없습니다."
+    },
+    {
+      "s": 13.26,
+      "e": 13.68,
+      "sp": "W",
+      "en": "Oh.",
+      "ko": "아."
+    },
+    {
+      "s": 14.0,
+      "e": 14.96,
+      "sp": "W",
+      "en": "I didn't know that.",
+      "ko": "몰랐어요."
+    },
+    {
+      "s": 15.44,
+      "e": 17.08,
+      "sp": "W",
+      "en": "I'll finish it quickly outside.",
+      "ko": "밖에서 빨리 마시고 탈게요."
+    },
+    {
+      "s": 18.24,
+      "e": 18.92,
+      "sp": "N",
+      "en": "Two.",
+      "ko": "2번."
+    },
+    {
+      "s": 19.76,
+      "e": 21.02,
+      "sp": "M",
+      "en": "How can I help you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 21.56,
+      "e": 21.9,
+      "sp": "W",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 22.44,
+      "e": 25.08,
+      "sp": "W",
+      "en": "I'd like to buy two tickets to Busan.",
+      "ko": "부산행 표 두 장 사고 싶습니다."
+    },
+    {
+      "s": 26.06,
+      "e": 26.74,
+      "sp": "N",
+      "en": "Three.",
+      "ko": "3번."
+    },
+    {
+      "s": 27.32,
+      "e": 29.6,
+      "sp": "M",
+      "en": "Which is the faster way home?",
+      "ko": "집에 가는 더 빠른 길이 뭐야?"
+    },
+    {
+      "s": 29.6,
+      "e": 31.52,
+      "sp": "M",
+      "en": "Subway or bus?",
+      "ko": "지하철이야 버스야?"
+    },
+    {
+      "s": 32.22,
+      "e": 34.08,
+      "sp": "W",
+      "en": "I think the bus is faster.",
+      "ko": "버스가 더 빠른 것 같아."
+    },
+    {
+      "s": 35.42,
+      "e": 36.1,
+      "sp": "N",
+      "en": "Four.",
+      "ko": "4번."
+    },
+    {
+      "s": 36.96,
+      "e": 39.42,
+      "sp": "M",
+      "en": "Don't cross the street on a red light.",
+      "ko": "빨간불에 길 건너지 마세요."
+    },
+    {
+      "s": 40.0,
+      "e": 40.3,
+      "sp": "W",
+      "en": "Sorry.",
+      "ko": "죄송해요."
+    },
+    {
+      "s": 40.98,
+      "e": 42.24,
+      "sp": "W",
+      "en": "I won't do it again.",
+      "ko": "다시 안 그럴게요."
+    },
+    {
+      "s": 43.5,
+      "e": 44.18,
+      "sp": "N",
+      "en": "Five.",
+      "ko": "5번."
+    },
+    {
+      "s": 45.18,
+      "e": 47.9,
+      "sp": "M",
+      "en": "Your transit card doesn't have enough on it.",
+      "ko": "교통카드 잔액이 부족합니다."
+    },
+    {
+      "s": 48.48,
+      "e": 49.52,
+      "sp": "W",
+      "en": "Oh, I'm sorry.",
+      "ko": "아, 죄송합니다."
+    },
+    {
+      "s": 50.16,
+      "e": 52.36,
+      "sp": "W",
+      "en": "Can I pay in cash instead?",
+      "ko": "대신 현금으로 내도 될까요?"
+    }
+  ],
+  "glossary": {
+    "drink": "음료",
+    "quickly": "빨리",
+    "outside": "밖에서",
+    "tickets": "표, 티켓",
+    "faster": "더 빠른",
+    "subway": "지하철",
+    "cross": "건너다",
+    "street": "길, 거리",
+    "transit": "교통, 환승",
+    "enough": "충분한",
+    "cash": "현금",
+    "instead": "대신에"
+  },
+  "vocab": [
+    {
+      "w": "bring onto",
+      "ko": "~안으로 가져오다"
+    },
+    {
+      "w": "cross the street",
+      "ko": "길을 건너다"
+    },
+    {
+      "w": "red light",
+      "ko": "빨간불"
+    },
+    {
+      "w": "transit card",
+      "ko": "교통카드"
+    },
+    {
+      "w": "pay in cash",
+      "ko": "현금으로 결제하다"
+    },
+    {
+      "w": "instead",
+      "ko": "대신에"
+    }
+  ],
+  "key": [
+    "drink",
+    "bus",
+    "tickets",
+    "red light",
+    "transit card",
+    "cash"
+  ],
+  "notes": [
+    "1번: 버스 내 음료 반입 제지 / 2번: 부산행 표 2장 구매",
+    "3번: 지하철·버스 속도 비교 / 4번: 빨간불 무단횡단 제지",
+    "5번: 교통카드 잔액 부족으로 현금 결제 문의"
+  ]
+}

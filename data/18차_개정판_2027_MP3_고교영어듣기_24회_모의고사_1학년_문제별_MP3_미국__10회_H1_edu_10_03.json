@@ -1,0 +1,185 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_03",
+  "category": "10회",
+  "name": "H1_edu_10_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_03.mp3",
+  "title": "영화 관람 요일 정하기",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 7.29,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 8.25,
+      "e": 8.77,
+      "sp": "W",
+      "en": "Kevin,",
+      "ko": "케빈,"
+    },
+    {
+      "s": 9.45,
+      "e": 13.39,
+      "sp": "W",
+      "en": "do you want to go and see the new movie in the Hero of the World series?",
+      "ko": "'히어로 오브 더 월드' 시리즈 새 영화 보러 갈래?"
+    },
+    {
+      "s": 14.07,
+      "e": 15.89,
+      "sp": "W",
+      "en": "I have a discount coupon for two.",
+      "ko": "나한테 2인용 할인 쿠폰이 있어."
+    },
+    {
+      "s": 16.33,
+      "e": 17.15,
+      "sp": "M",
+      "en": "Sounds great.",
+      "ko": "좋지."
+    },
+    {
+      "s": 18.13,
+      "e": 19.73,
+      "sp": "M",
+      "en": "It's being released on Tuesday.",
+      "ko": "화요일에 개봉하더라."
+    },
+    {
+      "s": 20.77,
+      "e": 22.05,
+      "sp": "M",
+      "en": "Do you want to go on that day?",
+      "ko": "그날 갈래?"
+    },
+    {
+      "s": 22.77,
+      "e": 25.91,
+      "sp": "W",
+      "en": "I think there will be too many people on the first day.",
+      "ko": "개봉 첫날엔 사람이 너무 많을 것 같아."
+    },
+    {
+      "s": 26.67,
+      "e": 27.51,
+      "sp": "W",
+      "en": "How about Wednesday?",
+      "ko": "수요일은 어때?"
+    },
+    {
+      "s": 28.31,
+      "e": 30.15,
+      "sp": "M",
+      "en": "I have a family dinner that day.",
+      "ko": "그날은 가족 저녁 식사가 있어."
+    },
+    {
+      "s": 30.95,
+      "e": 31.71,
+      "sp": "W",
+      "en": "What about Saturday?",
+      "ko": "토요일은 어때?"
+    },
+    {
+      "s": 32.63,
+      "e": 35.73,
+      "sp": "W",
+      "en": "I am afraid my coupon can only be used on a weekday.",
+      "ko": "미안하지만 내 쿠폰은 평일에만 쓸 수 있어."
+    },
+    {
+      "s": 36.63,
+      "e": 36.99,
+      "sp": "M",
+      "en": "I see.",
+      "ko": "알았어."
+    },
+    {
+      "s": 37.99,
+      "e": 39.41,
+      "sp": "M",
+      "en": "Then are you free on Thursday?",
+      "ko": "그럼 목요일엔 시간 돼?"
+    },
+    {
+      "s": 40.35,
+      "e": 42.91,
+      "sp": "M",
+      "en": "I'm playing basketball with my friends on Friday.",
+      "ko": "금요일엔 친구들이랑 농구를 하거든."
+    },
+    {
+      "s": 43.75,
+      "e": 44.95,
+      "sp": "W",
+      "en": "Sure, that's perfect.",
+      "ko": "응, 완벽해."
+    },
+    {
+      "s": 45.77,
+      "e": 47.53,
+      "sp": "W",
+      "en": "Let's look at the movie times now.",
+      "ko": "지금 영화 상영 시간 확인해 보자."
+    }
+  ],
+  "glossary": {
+    "movie": "영화",
+    "series": "시리즈",
+    "discount": "할인",
+    "coupon": "쿠폰",
+    "released": "개봉되는",
+    "tuesday": "화요일",
+    "wednesday": "수요일",
+    "family": "가족",
+    "dinner": "저녁 식사",
+    "saturday": "토요일",
+    "weekday": "평일",
+    "free": "시간이 되는",
+    "thursday": "목요일",
+    "basketball": "농구",
+    "friday": "금요일",
+    "times": "시간"
+  },
+  "vocab": [
+    {
+      "w": "discount coupon",
+      "ko": "할인 쿠폰"
+    },
+    {
+      "w": "be released",
+      "ko": "(영화 등이) 개봉하다"
+    },
+    {
+      "w": "family dinner",
+      "ko": "가족 저녁 식사"
+    },
+    {
+      "w": "weekday",
+      "ko": "평일"
+    },
+    {
+      "w": "be free",
+      "ko": "시간이 비다, 한가하다"
+    },
+    {
+      "w": "movie times",
+      "ko": "영화 상영 시간"
+    }
+  ],
+  "key": [
+    "coupon",
+    "tuesday",
+    "wednesday",
+    "weekday",
+    "thursday",
+    "friday"
+  ],
+  "notes": [
+    "화요일은 개봉 첫날이라 혼잡, 수요일은 가족 식사, 금요일은 농구 일정이 있음.",
+    "할인 쿠폰은 평일에만 사용 가능하므로 주말(토요일)은 제외됨.",
+    "두 사람은 목요일에 영화를 보러 가기로 결정함."
+  ]
+}

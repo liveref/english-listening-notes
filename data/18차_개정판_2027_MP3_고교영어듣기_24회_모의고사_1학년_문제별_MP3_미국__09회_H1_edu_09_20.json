@@ -1,0 +1,151 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_20",
+  "category": "09회",
+  "name": "H1_edu_09_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_20.mp3",
+  "title": "영화 시간 변경 요청하기",
+  "lines": [
+    {
+      "s": 0.88,
+      "e": 11.16,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 12.48,
+      "e": 14.48,
+      "sp": "N",
+      "en": "Jamin is going to the movies.",
+      "ko": "재민이는 영화를 보러 가고 있습니다."
+    },
+    {
+      "s": 15.56,
+      "e": 21.32,
+      "sp": "N",
+      "en": "His friend Min-ho gets to the theater before him and buys two tickets in advance.",
+      "ko": "그의 친구 민호는 그보다 먼저 극장에 도착해 미리 표 두 장을 삽니다."
+    },
+    {
+      "s": 22.62,
+      "e": 24.64,
+      "sp": "N",
+      "en": "But when they meet at the theater,",
+      "ko": "하지만 그들이 극장에서 만났을 때,"
+    },
+    {
+      "s": 25.3,
+      "e": 30.72,
+      "sp": "N",
+      "en": "Jamin feels so hungry that he wants to have dinner before the movie starts.",
+      "ko": "재민이는 너무 배가 고파서 영화가 시작하기 전에 저녁을 먹고 싶어집니다."
+    },
+    {
+      "s": 31.44,
+      "e": 32.16,
+      "sp": "N",
+      "en": "However,",
+      "ko": "그러나,"
+    },
+    {
+      "s": 32.84,
+      "e": 35.98,
+      "sp": "N",
+      "en": "there's not enough time for dinner before the movie.",
+      "ko": "영화 전에 저녁을 먹을 시간이 충분하지 않습니다."
+    },
+    {
+      "s": 36.94,
+      "e": 37.36,
+      "sp": "N",
+      "en": "So,",
+      "ko": "그래서,"
+    },
+    {
+      "s": 37.88,
+      "e": 44.16,
+      "sp": "N",
+      "en": "Jamin would like to ask Min-ho if they can change the movie tickets to the next show.",
+      "ko": "재민이는 민호에게 영화 표를 다음 회차로 바꿀 수 있을지 물어보고 싶습니다."
+    },
+    {
+      "s": 45.32,
+      "e": 46.14,
+      "sp": "N",
+      "en": "In this situation,",
+      "ko": "이 상황에서,"
+    },
+    {
+      "s": 47.02,
+      "e": 50.28,
+      "sp": "N",
+      "en": "what would Jamin most likely say to Min-ho?",
+      "ko": "재민이가 민호에게 가장 할 법한 말은 무엇입니까?"
+    },
+    {
+      "s": 50.28,
+      "e": 51.92,
+      "sp": "N",
+      "en": "Min-ho,",
+      "ko": "민호야,"
+    }
+  ],
+  "glossary": {
+    "movies": "영화",
+    "friend": "친구",
+    "theater": "극장",
+    "before": "~전에",
+    "buys": "사다",
+    "tickets": "표",
+    "advance": "미리",
+    "meet": "만나다",
+    "hungry": "배고픈",
+    "dinner": "저녁 식사",
+    "starts": "시작하다",
+    "however": "그러나",
+    "enough": "충분한",
+    "change": "바꾸다",
+    "situation": "상황",
+    "likely": "할 법한"
+  },
+  "vocab": [
+    {
+      "w": "go to the movies",
+      "ko": "영화를 보러 가다"
+    },
+    {
+      "w": "in advance",
+      "ko": "미리, 사전에"
+    },
+    {
+      "w": "so ~ that",
+      "ko": "너무 ~해서 ...하다"
+    },
+    {
+      "w": "change ~ to",
+      "ko": "~을 ...로 바꾸다"
+    },
+    {
+      "w": "most likely",
+      "ko": "가장 ~할 것 같은"
+    },
+    {
+      "w": "theater",
+      "ko": "극장, 영화관"
+    }
+  ],
+  "key": [
+    "theater",
+    "advance",
+    "hungry",
+    "dinner",
+    "tickets",
+    "next",
+    "show"
+  ],
+  "notes": [
+    "민호가 먼저 극장에 도착해 영화 표 2장을 미리 구매한 상황임.",
+    "재민이는 영화 전에 저녁을 먹고 싶지만 시간이 부족함.",
+    "영화 표를 다음 상영 회차로 바꿀 수 있을지 물어보는 상황임."
+  ]
+}

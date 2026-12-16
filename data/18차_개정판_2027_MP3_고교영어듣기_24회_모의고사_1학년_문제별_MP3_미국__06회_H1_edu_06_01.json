@@ -1,0 +1,184 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_01",
+  "category": "06회",
+  "name": "H1_edu_06_01.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_01.mp3",
+  "title": "가족 여행 사진 앨범",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 8.64,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.68,
+      "e": 10.04,
+      "sp": "W",
+      "en": "Neil,",
+      "ko": "닐,"
+    },
+    {
+      "s": 10.66,
+      "e": 14.94,
+      "sp": "W",
+      "en": "I'm thinking of making a photo album of our last family trip.",
+      "ko": "지난 가족 여행 사진 앨범을 만들까 생각 중이에요."
+    },
+    {
+      "s": 15.56,
+      "e": 16.12,
+      "sp": "M",
+      "en": "Good idea.",
+      "ko": "좋은 생각이에요."
+    },
+    {
+      "s": 17.18,
+      "e": 18.98,
+      "sp": "M",
+      "en": "Can we design our own album?",
+      "ko": "우리가 직접 앨범을 디자인할 수 있어요?"
+    },
+    {
+      "s": 19.54,
+      "e": 20.0,
+      "sp": "W",
+      "en": "Of course.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 20.98,
+      "e": 23.16,
+      "sp": "W",
+      "en": "I'd like a rectangular one.",
+      "ko": "저는 직사각형 모양으로 하고 싶어요."
+    },
+    {
+      "s": 23.64,
+      "e": 24.22,
+      "sp": "W",
+      "en": "What do you think?",
+      "ko": "어떻게 생각해요?"
+    },
+    {
+      "s": 24.94,
+      "e": 26.52,
+      "sp": "M",
+      "en": "I like that idea, too.",
+      "ko": "저도 그 생각 좋아요."
+    },
+    {
+      "s": 26.52,
+      "e": 30.36,
+      "sp": "M",
+      "en": "A heart-shaped album wouldn't hold many photos.",
+      "ko": "하트 모양 앨범은 사진이 많이 안 들어가거든요."
+    },
+    {
+      "s": 31.3,
+      "e": 37.22,
+      "sp": "W",
+      "en": "And how about putting an image of animals on the cover of the photo album?",
+      "ko": "그리고 앨범 표지에 동물 이미지를 넣는 건 어때요?"
+    },
+    {
+      "s": 37.98,
+      "e": 40.88,
+      "sp": "W",
+      "en": "Since our kids love animals so much.",
+      "ko": "우리 아이들이 동물을 정말 좋아하니까요."
+    },
+    {
+      "s": 41.66,
+      "e": 42.64,
+      "sp": "M",
+      "en": "Great idea.",
+      "ko": "아주 좋은 생각이에요."
+    },
+    {
+      "s": 43.56,
+      "e": 46.24,
+      "sp": "M",
+      "en": "And we should add a title at the top.",
+      "ko": "그리고 위쪽에 제목도 넣어야죠."
+    },
+    {
+      "s": 47.08,
+      "e": 48.38,
+      "sp": "W",
+      "en": "What do you have in mind?",
+      "ko": "생각해 둔 게 있어요?"
+    },
+    {
+      "s": 49.1,
+      "e": 51.46,
+      "sp": "M",
+      "en": "I think 'Family Trip' would be good.",
+      "ko": "'Family Trip(가족 여행)'이 좋을 것 같아요."
+    },
+    {
+      "s": 52.06,
+      "e": 53.18,
+      "sp": "W",
+      "en": "It sounds perfect.",
+      "ko": "완벽하게 들리네요."
+    }
+  ],
+  "glossary": {
+    "album": "앨범",
+    "family": "가족",
+    "trip": "여행",
+    "design": "디자인하다",
+    "rectangular": "직사각형의",
+    "heart-shaped": "하트 모양의",
+    "hold": "담다, 수용하다",
+    "image": "이미지, 그림",
+    "animal": "동물",
+    "cover": "표지",
+    "add": "추가하다",
+    "title": "제목",
+    "top": "위쪽",
+    "mind": "마음, 생각",
+    "perfect": "완벽한"
+  },
+  "vocab": [
+    {
+      "w": "photo album",
+      "ko": "사진 앨범"
+    },
+    {
+      "w": "rectangular",
+      "ko": "직사각형의"
+    },
+    {
+      "w": "heart-shaped",
+      "ko": "하트 모양의"
+    },
+    {
+      "w": "hold photos",
+      "ko": "사진을 담다"
+    },
+    {
+      "w": "have in mind",
+      "ko": "염두에 두다, 생각하다"
+    },
+    {
+      "w": "sound perfect",
+      "ko": "완벽해 들리다"
+    }
+  ],
+  "key": [
+    "album",
+    "rectangular",
+    "heart-shaped",
+    "animals",
+    "cover",
+    "title"
+  ],
+  "notes": [
+    "부부가 지난 가족 여행 사진을 담을 맞춤형 앨범을 디자인 중임.",
+    "모양: 하트 모양 대신 사진을 많이 담을 수 있는 직사각형 선택.",
+    "표지 디자인: 아이들이 좋아하는 동물 이미지 + 상단 제목 'Family Trip'."
+  ]
+}

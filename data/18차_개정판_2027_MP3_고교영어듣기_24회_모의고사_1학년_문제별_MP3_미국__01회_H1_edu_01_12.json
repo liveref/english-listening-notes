@@ -1,0 +1,135 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_12",
+  "category": "01회",
+  "name": "H1_edu_01_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_12.mp3",
+  "title": "로봇 엑스포 행사 안내",
+  "lines": [
+    {
+      "s": 9.46,
+      "e": 11.3,
+      "sp": "W",
+      "en": "Hello everyone,",
+      "ko": "여러분 안녕하세요,"
+    },
+    {
+      "s": 11.96,
+      "e": 14.0,
+      "sp": "W",
+      "en": "welcome to the Robot Expo.",
+      "ko": "로봇 엑스포에 오신 것을 환영합니다."
+    },
+    {
+      "s": 15.1,
+      "e": 18.12,
+      "sp": "W",
+      "en": "I'm Janet Lee, the Director of this event.",
+      "ko": "저는 이 행사의 책임자 재닛 리입니다."
+    },
+    {
+      "s": 19.02,
+      "e": 25.22,
+      "sp": "W",
+      "en": "The Robot Expo is held annually to bring together everyone who is into robots,",
+      "ko": "로봇 엑스포는 로봇에 관심 있는 모든 사람이 모이는 연례행사이며,"
+    },
+    {
+      "s": 25.76,
+      "e": 29.32,
+      "sp": "W",
+      "en": "people from about 20 different countries participate.",
+      "ko": "약 20개국에서 온 사람들이 참여합니다."
+    },
+    {
+      "s": 30.32,
+      "e": 35.28,
+      "sp": "W",
+      "en": "We exhibit robots developed by both professionals and amateurs.",
+      "ko": "전문가와 아마추어가 개발한 로봇을 모두 전시합니다."
+    },
+    {
+      "s": 36.38,
+      "e": 41.72,
+      "sp": "W",
+      "en": "The robots are then rated by visitors and awards are given on the last day.",
+      "ko": "로봇들은 관람객의 평가를 거쳐 마지막 날 시상이 이루어집니다."
+    },
+    {
+      "s": 42.34,
+      "e": 47.28,
+      "sp": "W",
+      "en": "Everyone is welcome to come and experience these fantastic robots for free.",
+      "ko": "누구나 오셔서 멋진 로봇들을 무료로 체험하실 수 있습니다."
+    },
+    {
+      "s": 47.98,
+      "e": 53.46,
+      "sp": "W",
+      "en": "If you have children, we have programs where they can try and make their own robots.",
+      "ko": "자녀가 있으시다면 직접 로봇을 만들어 보는 프로그램도 준비되어 있습니다."
+    },
+    {
+      "s": 54.2,
+      "e": 56.5,
+      "sp": "W",
+      "en": "Explore and have a good time.",
+      "ko": "둘러보시고 즐거운 시간 보내세요."
+    }
+  ],
+  "glossary": {
+    "director": "책임자, 감독",
+    "annually": "매년",
+    "countries": "국가들",
+    "participate": "참가하다",
+    "exhibit": "전시하다",
+    "developed": "개발된",
+    "professionals": "전문가들",
+    "amateurs": "아마추어들",
+    "rated": "평가된다",
+    "visitors": "방문객들",
+    "awards": "상",
+    "experience": "체험하다",
+    "fantastic": "환상적인, 멋진",
+    "programs": "프로그램들",
+    "explore": "탐험하다, 둘러보다"
+  },
+  "vocab": [
+    {
+      "w": "annually",
+      "ko": "매년"
+    },
+    {
+      "w": "be into",
+      "ko": "~에 푹 빠져 있다, 관심이 많다"
+    },
+    {
+      "w": "participate",
+      "ko": "참여하다"
+    },
+    {
+      "w": "exhibit",
+      "ko": "전시하다"
+    },
+    {
+      "w": "rate",
+      "ko": "평가하다"
+    },
+    {
+      "w": "for free",
+      "ko": "무료로"
+    }
+  ],
+  "key": [
+    "expo",
+    "annually",
+    "20",
+    "professionals",
+    "amateurs",
+    "free"
+  ],
+  "notes": [
+    "약 20개국에서 참가하며 매년 개최되는 연례 로봇 엑스포이다.",
+    "전문가와 아마추어가 만든 로봇이 전시되며, 관람객 평가 후 마지막 날 시상한다.",
+    "입장 및 체험은 무료(for free)이며 어린이용 로봇 제작 프로그램도 운영한다."
+  ]
+}

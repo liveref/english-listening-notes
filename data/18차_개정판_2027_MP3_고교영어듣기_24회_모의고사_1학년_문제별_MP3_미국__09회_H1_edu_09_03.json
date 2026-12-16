@@ -1,0 +1,213 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_03",
+  "category": "09회",
+  "name": "H1_edu_09_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_03.mp3",
+  "title": "사진전 방문 날짜 정하기",
+  "lines": [
+    {
+      "s": 0.82,
+      "e": 7.02,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 7.88,
+      "e": 8.6,
+      "sp": "W",
+      "en": "Evan,",
+      "ko": "에반,"
+    },
+    {
+      "s": 9.2,
+      "e": 12.84,
+      "sp": "W",
+      "en": "I'm so sorry, but I need to work late tomorrow.",
+      "ko": "정말 미안하지만, 내일 야근을 해야 해."
+    },
+    {
+      "s": 13.7,
+      "e": 14.48,
+      "sp": "M",
+      "en": "Don't worry,",
+      "ko": "걱정하지 마,"
+    },
+    {
+      "s": 15.1,
+      "e": 18.22,
+      "sp": "M",
+      "en": "we can put off our date until next week.",
+      "ko": "우리 데이트는 다음 주로 미루면 돼."
+    },
+    {
+      "s": 18.88,
+      "e": 25.36,
+      "sp": "W",
+      "en": "But I know how much you are looking forward to visiting the modern history photo exhibition.",
+      "ko": "하지만 네가 현대사 사진전을 얼마나 기대하고 있는지 아는데."
+    },
+    {
+      "s": 25.36,
+      "e": 27.08,
+      "sp": "M",
+      "en": "It's okay.",
+      "ko": "괜찮아."
+    },
+    {
+      "s": 27.82,
+      "e": 31.78,
+      "sp": "M",
+      "en": "We've still got some time before the exhibition ends.",
+      "ko": "전시회가 끝나기 전까지 아직 시간이 좀 있어."
+    },
+    {
+      "s": 32.04,
+      "e": 32.4,
+      "sp": "W",
+      "en": "Good.",
+      "ko": "다행이다."
+    },
+    {
+      "s": 33.14,
+      "e": 34.72,
+      "sp": "W",
+      "en": "Until when does it run?",
+      "ko": "언제까지 하는데?"
+    },
+    {
+      "s": 35.5,
+      "e": 36.92,
+      "sp": "M",
+      "en": "Until next Friday.",
+      "ko": "다음 주 금요일까지야."
+    },
+    {
+      "s": 37.8,
+      "e": 40.96,
+      "sp": "M",
+      "en": "But the gallery is closed every Monday.",
+      "ko": "그런데 미술관은 매주 월요일에 휴관이야."
+    },
+    {
+      "s": 41.48,
+      "e": 45.3,
+      "sp": "M",
+      "en": "And there's also a public holiday next Wednesday.",
+      "ko": "그리고 다음 주 수요일은 공휴일이야."
+    },
+    {
+      "s": 45.86,
+      "e": 46.62,
+      "sp": "W",
+      "en": "Let's see.",
+      "ko": "어디 보자."
+    },
+    {
+      "s": 47.32,
+      "e": 50.38,
+      "sp": "W",
+      "en": "I think I'll be busy until next Tuesday.",
+      "ko": "나는 다음 주 화요일까지는 바쁠 것 같아."
+    },
+    {
+      "s": 51.3,
+      "e": 53.22,
+      "sp": "W",
+      "en": "Does Thursday work for you?",
+      "ko": "목요일 어때?"
+    },
+    {
+      "s": 53.22,
+      "e": 54.22,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 54.86,
+      "e": 55.9,
+      "sp": "M",
+      "en": "That's good for me.",
+      "ko": "나한테 좋아."
+    },
+    {
+      "s": 56.44,
+      "e": 56.68,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "좋아."
+    },
+    {
+      "s": 57.24,
+      "e": 58.4,
+      "sp": "W",
+      "en": "Let's go that day.",
+      "ko": "그날 가자."
+    }
+  ],
+  "glossary": {
+    "sorry": "미안한",
+    "work": "일하다",
+    "late": "늦게",
+    "tomorrow": "내일",
+    "worry": "걱정하다",
+    "date": "데이트",
+    "until": "~까지",
+    "modern": "현대의",
+    "history": "역사",
+    "photo": "사진",
+    "exhibition": "전시회",
+    "ends": "끝나다",
+    "run": "운영되다, 열리다",
+    "gallery": "미술관",
+    "closed": "문을 닫은",
+    "public": "공공의",
+    "holiday": "공휴일",
+    "busy": "바쁜",
+    "thursday": "목요일"
+  },
+  "vocab": [
+    {
+      "w": "put off",
+      "ko": "미루다, 연기하다"
+    },
+    {
+      "w": "look forward to",
+      "ko": "~을 학수고대하다"
+    },
+    {
+      "w": "modern history",
+      "ko": "현대사"
+    },
+    {
+      "w": "exhibition",
+      "ko": "전시회"
+    },
+    {
+      "w": "gallery",
+      "ko": "미술관, 화랑"
+    },
+    {
+      "w": "public holiday",
+      "ko": "공휴일"
+    },
+    {
+      "w": "work for someone",
+      "ko": "(시간이) ~에게 괜찮다"
+    }
+  ],
+  "key": [
+    "exhibition",
+    "monday",
+    "wednesday",
+    "holiday",
+    "tuesday",
+    "thursday"
+  ],
+  "notes": [
+    "현대사 사진전은 다음 주 금요일까지 열리며 매주 월요일 휴관임.",
+    "다음 주 수요일은 공휴일이고, 여자는 화요일까지 바쁨.",
+    "두 사람은 다음 주 목요일에 사진전을 보러 가기로 함."
+  ]
+}

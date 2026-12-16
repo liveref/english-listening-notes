@@ -1,0 +1,169 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_07",
+  "category": "15회",
+  "name": "H1_edu_15_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_07.mp3",
+  "title": "카페 주문 및 할인 계산",
+  "lines": [
+    {
+      "s": 7.44,
+      "e": 9.44,
+      "sp": "M",
+      "en": "Welcome to Moon Box.",
+      "ko": "Moon Box에 오신 것을 환영합니다."
+    },
+    {
+      "s": 10.26,
+      "e": 11.72,
+      "sp": "M",
+      "en": "May I take your order?",
+      "ko": "주문 도와드릴까요?"
+    },
+    {
+      "s": 12.42,
+      "e": 15.78,
+      "sp": "W",
+      "en": "Yes, how much is a hot vanilla latte?",
+      "ko": "네, 따뜻한 바닐라 라떼가 얼마인가요?"
+    },
+    {
+      "s": 16.46,
+      "e": 18.96,
+      "sp": "M",
+      "en": "It is $3 .50 a cup.",
+      "ko": "한 잔에 3달러 50센트입니다."
+    },
+    {
+      "s": 19.4,
+      "e": 19.8,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "알겠어요,"
+    },
+    {
+      "s": 20.32,
+      "e": 21.72,
+      "sp": "W",
+      "en": "I'll have two of those.",
+      "ko": "그걸로 두 잔 주세요."
+    },
+    {
+      "s": 22.4,
+      "e": 26.26,
+      "sp": "M",
+      "en": "May I suggest our cheesecake to go with your latte's?",
+      "ko": "라떼와 함께 드실 치즈케이크도 추천해 드려도 될까요?"
+    },
+    {
+      "s": 26.94,
+      "e": 28.5,
+      "sp": "M",
+      "en": "It is on promotion today.",
+      "ko": "오늘 할인 행사 중이에요."
+    },
+    {
+      "s": 28.5,
+      "e": 29.48,
+      "sp": "W",
+      "en": "Really?",
+      "ko": "정말요?"
+    },
+    {
+      "s": 30.48,
+      "e": 31.5,
+      "sp": "W",
+      "en": "How much is a slice?",
+      "ko": "한 조각에 얼마예요?"
+    },
+    {
+      "s": 32.48,
+      "e": 32.94,
+      "sp": "M",
+      "en": "Normally,",
+      "ko": "원래는,"
+    },
+    {
+      "s": 33.4,
+      "e": 34.14,
+      "sp": "M",
+      "en": "it is $3,",
+      "ko": "3달러인데,"
+    },
+    {
+      "s": 34.8,
+      "e": 37.26,
+      "sp": "M",
+      "en": "but you get a dollar off today.",
+      "ko": "오늘은 1달러 할인됩니다."
+    },
+    {
+      "s": 38.0,
+      "e": 41.16,
+      "sp": "W",
+      "en": "Then I'll have a slice of cheesecake as well.",
+      "ko": "그럼 치즈케이크도 한 조각 주세요."
+    },
+    {
+      "s": 41.96,
+      "e": 43.14,
+      "sp": "W",
+      "en": "Here's my credit card.",
+      "ko": "여기 제 신용카드입니다."
+    }
+  ],
+  "glossary": {
+    "order": "주문",
+    "vanilla latte": "바닐라 라떼",
+    "cup": "잔",
+    "suggest": "제안하다, 추천하다",
+    "cheesecake": "치즈케이크",
+    "promotion": "판촉, 할인 행사",
+    "slice": "조각",
+    "normally": "보통, 원래는",
+    "dollar": "달러",
+    "credit card": "신용카드"
+  },
+  "vocab": [
+    {
+      "w": "take an order",
+      "ko": "주문을 받다"
+    },
+    {
+      "w": "go with",
+      "ko": "~와 잘 어울리다"
+    },
+    {
+      "w": "on promotion",
+      "ko": "할인 행사 중인"
+    },
+    {
+      "w": "a slice of",
+      "ko": "~ 한 조각"
+    },
+    {
+      "w": "normally",
+      "ko": "원래는, 보통은"
+    },
+    {
+      "w": "get a dollar off",
+      "ko": "1달러 할인받다"
+    },
+    {
+      "w": "as well",
+      "ko": "~도 또한"
+    }
+  ],
+  "key": [
+    "latte",
+    "two",
+    "cheesecake",
+    "promotion",
+    "slice",
+    "discount"
+  ],
+  "notes": [
+    "따뜻한 바닐라 라떼: 1잔 $3.50 × 2잔 = $7.00.",
+    "치즈케이크 1조각: 정가 $3.00 - 행사 할인 $1.00 = $2.00.",
+    "총 결제 금액: $7.00 + $2.00 = $9.00 (신용카드 결제)."
+  ]
+}

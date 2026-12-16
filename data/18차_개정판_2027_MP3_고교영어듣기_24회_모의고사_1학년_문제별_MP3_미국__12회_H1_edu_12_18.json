@@ -1,0 +1,159 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_18",
+  "category": "12회",
+  "name": "H1_edu_12_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_18.mp3",
+  "title": "다리 부상 회복 중 클라이밍 고민",
+  "lines": [
+    {
+      "s": 17.16,
+      "e": 22.78,
+      "sp": "M",
+      "en": "I'm thinking of taking it up.",
+      "ko": "나 그거 시작해 볼까 생각 중이야."
+    },
+    {
+      "s": 23.62,
+      "e": 25.74,
+      "sp": "M",
+      "en": "You said it's great for building muscles.",
+      "ko": "근육 키우는 데 좋다고 했잖아."
+    },
+    {
+      "s": 26.66,
+      "e": 27.46,
+      "sp": "W",
+      "en": "That's true.",
+      "ko": "맞아."
+    },
+    {
+      "s": 27.46,
+      "e": 31.3,
+      "sp": "W",
+      "en": "But aren't you still recovering from a leg injury?",
+      "ko": "그런데 너 아직 다리 부상에서 회복 중 아니야?"
+    },
+    {
+      "s": 31.94,
+      "e": 33.04,
+      "sp": "M",
+      "en": "It's almost healed.",
+      "ko": "거의 다 나았어."
+    },
+    {
+      "s": 34.12,
+      "e": 37.86,
+      "sp": "M",
+      "en": "Wouldn't indoor rock climbing speed up the recovery process?",
+      "ko": "실내 암벽등반이 회복 과정을 앞당겨 주지 않을까?"
+    },
+    {
+      "s": 38.56,
+      "e": 39.84,
+      "sp": "W",
+      "en": "I don't know.",
+      "ko": "글쎄다."
+    },
+    {
+      "s": 40.38,
+      "e": 41.28,
+      "sp": "W",
+      "en": "It's vigorous exercise.",
+      "ko": "그건 격렬한 운동이잖아."
+    },
+    {
+      "s": 42.54,
+      "e": 45.12,
+      "sp": "W",
+      "en": "I'm afraid it might make your injury worse.",
+      "ko": "부상이 더 악화될까 봐 걱정돼."
+    },
+    {
+      "s": 45.94,
+      "e": 47.14,
+      "sp": "W",
+      "en": "Have you talked to your doctor?",
+      "ko": "의사 선생님과 상의해 봤어?"
+    },
+    {
+      "s": 47.76,
+      "e": 48.02,
+      "sp": "M",
+      "en": "No.",
+      "ko": "아니."
+    },
+    {
+      "s": 48.8,
+      "e": 49.04,
+      "sp": "M",
+      "en": "Actually,",
+      "ko": "사실,"
+    },
+    {
+      "s": 49.64,
+      "e": 51.78,
+      "sp": "M",
+      "en": "I'm just bored of doing nothing.",
+      "ko": "그냥 아무것도 안 하니까 심심해서 그래."
+    },
+    {
+      "s": 52.38,
+      "e": 54.06,
+      "sp": "M",
+      "en": "I thought climbing would help.",
+      "ko": "클라이밍이 도움이 될 줄 알았어."
+    }
+  ],
+  "glossary": {
+    "muscle": "근육",
+    "recover": "회복하다",
+    "injury": "부상",
+    "healed": "치유된/나은",
+    "indoor": "실내의",
+    "climbing": "암벽등반",
+    "process": "과정",
+    "vigorous": "격렬한",
+    "exercise": "운동",
+    "worse": "더 나쁜",
+    "doctor": "의사",
+    "bored": "지루한"
+  },
+  "vocab": [
+    {
+      "w": "take up",
+      "ko": "(취미/운동을) 시작하다"
+    },
+    {
+      "w": "build muscles",
+      "ko": "근육을 키우다"
+    },
+    {
+      "w": "recover from",
+      "ko": "~에서 회복하다"
+    },
+    {
+      "w": "speed up",
+      "ko": "속도를 높이다/앞당기다"
+    },
+    {
+      "w": "vigorous exercise",
+      "ko": "격렬한 운동"
+    },
+    {
+      "w": "be bored of",
+      "ko": "~에 지루해하다"
+    }
+  ],
+  "key": [
+    "climbing",
+    "muscles",
+    "injury",
+    "vigorous",
+    "doctor"
+  ],
+  "notes": [
+    "남자 생각: 심심하고 근육 키우는 데 좋을 것 같아 실내 암벽등반 시작 고민",
+    "여자 우려: 격렬한 운동이라 다리 부상이 악화될 수 있음",
+    "현재 상태: 의사 상담은 아직 안 한 상태"
+  ]
+}

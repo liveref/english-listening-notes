@@ -1,0 +1,229 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_03",
+  "category": "23회",
+  "name": "H1_edu_23_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_03.mp3",
+  "title": "미술 전시회 만남 시간 정하기",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 4.92,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 12.78,
+      "e": 13.76,
+      "sp": "W",
+      "en": "Hey Henry,",
+      "ko": "안녕, 헨리,"
+    },
+    {
+      "s": 14.54,
+      "e": 20.46,
+      "sp": "W",
+      "en": "I wanted to talk to you about going to the art exhibition for our group project.",
+      "ko": "우리 조별 과제 때문에 미술 전시회에 가는 것에 대해 이야기하고 싶었어."
+    },
+    {
+      "s": 21.1,
+      "e": 23.3,
+      "sp": "W",
+      "en": "We said we would meet tomorrow,",
+      "ko": "내일 만나기로 했는데,"
+    },
+    {
+      "s": 23.96,
+      "e": 26.24,
+      "sp": "W",
+      "en": "but we didn't decide on a time.",
+      "ko": "시간을 안 정했잖아."
+    },
+    {
+      "s": 26.86,
+      "e": 27.34,
+      "sp": "M",
+      "en": "Alright,",
+      "ko": "그래,"
+    },
+    {
+      "s": 28.42,
+      "e": 30.08,
+      "sp": "M",
+      "en": "what time do you want to meet?",
+      "ko": "몇 시에 만나고 싶어?"
+    },
+    {
+      "s": 30.78,
+      "e": 31.04,
+      "sp": "W",
+      "en": "Well,",
+      "ko": "음,"
+    },
+    {
+      "s": 31.52,
+      "e": 34.4,
+      "sp": "W",
+      "en": "I was thinking we should meet after lunch.",
+      "ko": "점심 먹고 나서 만나는 게 어떨까 싶었어."
+    },
+    {
+      "s": 34.4,
+      "e": 37.42,
+      "sp": "W",
+      "en": "So, maybe around 1pm?",
+      "ko": "그러니까 오후 1시쯤?"
+    },
+    {
+      "s": 38.26,
+      "e": 41.76,
+      "sp": "M",
+      "en": "Actually, I have a doctor's appointment at 2pm.",
+      "ko": "사실 오후 2시에 병원 예약이 있어."
+    },
+    {
+      "s": 42.58,
+      "e": 44.48,
+      "sp": "M",
+      "en": "What are the viewing hours for the exhibition?",
+      "ko": "전시회 관람 시간이 어떻게 돼?"
+    },
+    {
+      "s": 45.38,
+      "e": 46.32,
+      "sp": "W",
+      "en": "Let's see.",
+      "ko": "어디 보자."
+    },
+    {
+      "s": 46.98,
+      "e": 51.14,
+      "sp": "W",
+      "en": "It opens at 10am and closes at 6pm.",
+      "ko": "오전 10시에 열어서 오후 6시에 닫아."
+    },
+    {
+      "s": 51.84,
+      "e": 52.34,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "좋아,"
+    },
+    {
+      "s": 53.02,
+      "e": 54.08,
+      "sp": "M",
+      "en": "if you don't mind,",
+      "ko": "네가 괜찮다면,"
+    },
+    {
+      "s": 54.68,
+      "e": 56.78,
+      "sp": "M",
+      "en": "how about meeting at 11am?",
+      "ko": "오전 11시에 만나는 건 어때?"
+    },
+    {
+      "s": 57.7,
+      "e": 59.04,
+      "sp": "M",
+      "en": "We can go to the exhibition,",
+      "ko": "전시회에 갔다가,"
+    },
+    {
+      "s": 60.0,
+      "e": 60.94,
+      "sp": "M",
+      "en": "grab lunch together,",
+      "ko": "같이 점심을 먹고,"
+    },
+    {
+      "s": 61.48,
+      "e": 64.78,
+      "sp": "M",
+      "en": "and after that, I could go to my appointment.",
+      "ko": "그다음에 나는 병원 예약에 가면 될 것 같아."
+    },
+    {
+      "s": 65.44,
+      "e": 66.74,
+      "sp": "W",
+      "en": "Sure, why not?",
+      "ko": "그래, 좋지!"
+    },
+    {
+      "s": 67.64,
+      "e": 68.24,
+      "sp": "M",
+      "en": "See you tomorrow.",
+      "ko": "내일 봐."
+    },
+    {
+      "s": 68.9,
+      "e": 69.26,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "응,"
+    },
+    {
+      "s": 69.74,
+      "e": 70.06,
+      "sp": "W",
+      "en": "bye.",
+      "ko": "안녕."
+    }
+  ],
+  "glossary": {
+    "exhibition": "전시회",
+    "group": "조, 그룹",
+    "project": "과제, 프로젝트",
+    "decide": "결정하다",
+    "lunch": "점심",
+    "actually": "사실은",
+    "appointment": "예약, 약속",
+    "viewing": "관람",
+    "hours": "운영 시간",
+    "mind": "꺼리다",
+    "grab": "간단히 먹다, 잡다",
+    "together": "함께"
+  },
+  "vocab": [
+    {
+      "w": "art exhibition",
+      "ko": "미술 전시회"
+    },
+    {
+      "w": "decide on",
+      "ko": "~을 결정하다"
+    },
+    {
+      "w": "doctor's appointment",
+      "ko": "병원 예약"
+    },
+    {
+      "w": "viewing hours",
+      "ko": "관람 시간"
+    },
+    {
+      "w": "if you don't mind",
+      "ko": "괜찮으시다면"
+    },
+    {
+      "w": "grab lunch",
+      "ko": "점심을 간단히 먹다"
+    }
+  ],
+  "key": [
+    "exhibition",
+    "1pm",
+    "appointment",
+    "2pm",
+    "11am"
+  ],
+  "notes": [
+    "전시회 운영 시간: 오전 10시 ~ 오후 6시",
+    "남자 일정: 오후 2시 병원 예약으로 오후 1시 만남 불가",
+    "최종 약속 시간: 내일 오전 11시 (관람 후 점심 식사)"
+  ]
+}

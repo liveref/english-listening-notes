@@ -1,0 +1,176 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_15",
+  "category": "24회",
+  "name": "H1_edu_24_15.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_15.mp3",
+  "title": "상황별 짧은 대화 모음",
+  "lines": [
+    {
+      "s": 9.12,
+      "e": 11.94,
+      "sp": "W",
+      "en": "I think I need to start working out.",
+      "ko": "나 운동을 시작해야 할 것 같아."
+    },
+    {
+      "s": 12.46,
+      "e": 14.16,
+      "sp": "M",
+      "en": "How about jogging every morning?",
+      "ko": "매일 아침 조깅하는 건 어때?"
+    },
+    {
+      "s": 15.0,
+      "e": 15.56,
+      "sp": "N",
+      "en": "Two.",
+      "ko": "2번."
+    },
+    {
+      "s": 16.36,
+      "e": 17.94,
+      "sp": "W",
+      "en": "What is happening over there?",
+      "ko": "저기서 무슨 일이 벌어지고 있는 거야?"
+    },
+    {
+      "s": 18.48,
+      "e": 20.62,
+      "sp": "M",
+      "en": "I think there is an accident on the road.",
+      "ko": "도로에 사고가 난 것 같아."
+    },
+    {
+      "s": 21.72,
+      "e": 22.2,
+      "sp": "N",
+      "en": "Three.",
+      "ko": "3번."
+    },
+    {
+      "s": 22.96,
+      "e": 25.1,
+      "sp": "W",
+      "en": "What do you want to be when you grow up?",
+      "ko": "너 커서 뭐가 되고 싶어?"
+    },
+    {
+      "s": 25.62,
+      "e": 28.36,
+      "sp": "M",
+      "en": "I want to become an athlete and run the marathon.",
+      "ko": "운동선수가 돼서 마라톤을 뛰고 싶어."
+    },
+    {
+      "s": 29.64,
+      "e": 30.2,
+      "sp": "N",
+      "en": "Four.",
+      "ko": "4번."
+    },
+    {
+      "s": 30.8,
+      "e": 33.56,
+      "sp": "W",
+      "en": "Finally, I think the road is clearing up.",
+      "ko": "드디어 도로 정체가 풀리는 것 같네."
+    },
+    {
+      "s": 33.84,
+      "e": 34.66,
+      "sp": "M",
+      "en": "That's good to hear.",
+      "ko": "잘됐네."
+    },
+    {
+      "s": 35.14,
+      "e": 36.36,
+      "sp": "M",
+      "en": "I can't stand traffic.",
+      "ko": "난 교통체증 정말 못 참겠어."
+    },
+    {
+      "s": 37.48,
+      "e": 38.04,
+      "sp": "N",
+      "en": "Five.",
+      "ko": "5번."
+    },
+    {
+      "s": 38.86,
+      "e": 39.54,
+      "sp": "W",
+      "en": "How wonderful.",
+      "ko": "정말 멋지다."
+    },
+    {
+      "s": 40.44,
+      "e": 41.5,
+      "sp": "W",
+      "en": "You made it to the end.",
+      "ko": "끝까지 해냈네."
+    },
+    {
+      "s": 42.06,
+      "e": 42.56,
+      "sp": "M",
+      "en": "I'm exhausted,",
+      "ko": "완전 기진맥진했지만,"
+    },
+    {
+      "s": 43.34,
+      "e": 44.66,
+      "sp": "M",
+      "en": "but really proud of myself.",
+      "ko": "스스로가 정말 자랑스러워."
+    }
+  ],
+  "glossary": {
+    "work out": "운동하다",
+    "jog": "조깅하다",
+    "accident": "사고",
+    "athlete": "운동선수",
+    "clear up": "풀리다, 해소되다",
+    "traffic": "교통체증",
+    "exhausted": "기진맥진한",
+    "proud": "자랑스러운"
+  },
+  "vocab": [
+    {
+      "w": "work out",
+      "ko": "운동하다"
+    },
+    {
+      "w": "accident",
+      "ko": "사고"
+    },
+    {
+      "w": "athlete",
+      "ko": "운동선수"
+    },
+    {
+      "w": "clear up",
+      "ko": "(정체 등이) 해소되다"
+    },
+    {
+      "w": "can't stand",
+      "ko": "~을 견딜 수 없다"
+    },
+    {
+      "w": "exhausted",
+      "ko": "기진맥진한"
+    }
+  ],
+  "key": [
+    "working out",
+    "accident",
+    "marathon",
+    "traffic",
+    "exhausted"
+  ],
+  "notes": [
+    "1번: 아침 조깅 제안, 2번: 도로 사고 목격",
+    "3번: 마라톤 선수 장래 희망, 4번: 도로 정체 해소",
+    "5번: 끝까지 완주한 뒤의 뿌듯함"
+  ]
+}

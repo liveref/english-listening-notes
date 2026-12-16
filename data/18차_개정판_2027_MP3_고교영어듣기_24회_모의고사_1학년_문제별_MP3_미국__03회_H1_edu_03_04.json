@@ -1,0 +1,200 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_04",
+  "category": "03회",
+  "name": "H1_edu_03_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_04.mp3",
+  "title": "이웃을 위한 장보기",
+  "lines": [
+    {
+      "s": 3.65,
+      "e": 4.51,
+      "sp": "M",
+      "en": "Hey, Lisa,",
+      "ko": "안녕, 리사,"
+    },
+    {
+      "s": 12.47,
+      "e": 13.77,
+      "sp": "M",
+      "en": "where are you off to?",
+      "ko": "어디 가는 길이야?"
+    },
+    {
+      "s": 14.47,
+      "e": 15.05,
+      "sp": "W",
+      "en": "Hi, Tom.",
+      "ko": "안녕, 톰."
+    },
+    {
+      "s": 15.87,
+      "e": 17.19,
+      "sp": "W",
+      "en": "I'm heading to the farmers'",
+      "ko": "농산물 직거래"
+    },
+    {
+      "s": 17.81,
+      "e": 17.89,
+      "sp": "W",
+      "en": "market.",
+      "ko": "시장에 가고 있어."
+    },
+    {
+      "s": 18.35,
+      "e": 18.81,
+      "sp": "M",
+      "en": "Again?",
+      "ko": "또?"
+    },
+    {
+      "s": 19.91,
+      "e": 23.17,
+      "sp": "M",
+      "en": "Didn't you buy a bunch of fresh produce last weekend?",
+      "ko": "지난 주말에 신선한 농산물을 잔뜩 사지 않았어?"
+    },
+    {
+      "s": 23.93,
+      "e": 24.51,
+      "sp": "W",
+      "en": "I did.",
+      "ko": "그랬지."
+    },
+    {
+      "s": 25.29,
+      "e": 27.47,
+      "sp": "W",
+      "en": "The fruits and veggies were so delicious.",
+      "ko": "과일이랑 채소가 정말 맛있었거든."
+    },
+    {
+      "s": 28.19,
+      "e": 30.43,
+      "sp": "M",
+      "en": "Then why are you going there today?",
+      "ko": "그럼 오늘은 왜 가는 거야?"
+    },
+    {
+      "s": 30.43,
+      "e": 35.71,
+      "sp": "W",
+      "en": "My neighbor asked me to pick up some organic eggs for her.",
+      "ko": "이웃분이 유기농 달걀 좀 사다 달라고 부탁하셨어."
+    },
+    {
+      "s": 36.33,
+      "e": 37.91,
+      "sp": "W",
+      "en": "She's unable to go herself.",
+      "ko": "직접 가실 수가 없어서."
+    },
+    {
+      "s": 38.73,
+      "e": 39.65,
+      "sp": "M",
+      "en": "Who's your neighbor?",
+      "ko": "이웃이 누군데?"
+    },
+    {
+      "s": 40.23,
+      "e": 40.41,
+      "sp": "W",
+      "en": "Jessica,",
+      "ko": "제시카야,"
+    },
+    {
+      "s": 41.09,
+      "e": 43.05,
+      "sp": "W",
+      "en": "from the apartment across the hall.",
+      "ko": "복도 맞은편 아파트에 사는."
+    },
+    {
+      "s": 43.73,
+      "e": 45.31,
+      "sp": "W",
+      "en": "She's been really busy lately.",
+      "ko": "요즘 정말 바쁘시거든."
+    },
+    {
+      "s": 46.05,
+      "e": 48.99,
+      "sp": "M",
+      "en": "Oh, she needs your help with her groceries.",
+      "ko": "아, 장보는 데 네 도움이 필요한 거구나."
+    },
+    {
+      "s": 50.27,
+      "e": 50.53,
+      "sp": "W",
+      "en": "Exactly.",
+      "ko": "맞아."
+    }
+  ],
+  "glossary": {
+    "heading": "향하는",
+    "market": "시장",
+    "bunch": "다발, 많은 양",
+    "fresh": "신선한",
+    "produce": "농산물",
+    "delicious": "맛있는",
+    "neighbor": "이웃",
+    "organic": "유기농의",
+    "eggs": "달걀",
+    "unable": "할 수 없는",
+    "apartment": "아파트",
+    "across": "건너편에",
+    "hall": "복도",
+    "lately": "최근에",
+    "groceries": "식료품"
+  },
+  "vocab": [
+    {
+      "w": "be off to",
+      "ko": "~로 떠나다, 가고 있다"
+    },
+    {
+      "w": "head to",
+      "ko": "~로 향하다"
+    },
+    {
+      "w": "farmers' market",
+      "ko": "농산물 직거래 시장"
+    },
+    {
+      "w": "produce",
+      "ko": "농산물"
+    },
+    {
+      "w": "organic",
+      "ko": "유기농의"
+    },
+    {
+      "w": "pick up",
+      "ko": "사 오다, 들러서 찾다"
+    },
+    {
+      "w": "across the hall",
+      "ko": "복도 맞은편에"
+    },
+    {
+      "w": "groceries",
+      "ko": "식료품"
+    }
+  ],
+  "key": [
+    "market",
+    "produce",
+    "neighbor",
+    "organic",
+    "eggs",
+    "lately",
+    "groceries"
+  ],
+  "notes": [
+    "여자의 목적지: 농산물 직거래 시장(farmers' market)",
+    "방문 이유: 복도 맞은편 이웃 Jessica가 요즘 바빠서 유기농 달걀 구매를 부탁함",
+    "지난 주말에도 직접 가서 과일과 채소를 구매했었음"
+  ]
+}

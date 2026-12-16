@@ -1,0 +1,171 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_08",
+  "category": "20회",
+  "name": "H1_edu_20_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_08.mp3",
+  "title": "자동차 정비소 점검 요청",
+  "lines": [
+    {
+      "s": 8.94,
+      "e": 9.98,
+      "sp": "M",
+      "en": "Hi there.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 10.32,
+      "e": 11.68,
+      "sp": "M",
+      "en": "How can I help you today?",
+      "ko": "오늘 어떻게 오셨나요?"
+    },
+    {
+      "s": 12.34,
+      "e": 12.68,
+      "sp": "W",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 13.3,
+      "e": 17.52,
+      "sp": "W",
+      "en": "I'm here because my car has been making strange noises lately.",
+      "ko": "요즘 제 차에서 이상한 소리가 나서 왔어요."
+    },
+    {
+      "s": 18.18,
+      "e": 19.88,
+      "sp": "M",
+      "en": "Let me take a look at it.",
+      "ko": "한번 살펴볼게요."
+    },
+    {
+      "s": 21.04,
+      "e": 23.68,
+      "sp": "M",
+      "en": "Have you noticed any other issues with it?",
+      "ko": "다른 문제는 없으셨나요?"
+    },
+    {
+      "s": 24.02,
+      "e": 27.2,
+      "sp": "W",
+      "en": "Actually, it's been losing power when I accelerate.",
+      "ko": "사실 가속할 때 힘이 떨어지는 느낌이 들었어요."
+    },
+    {
+      "s": 27.92,
+      "e": 29.92,
+      "sp": "M",
+      "en": "How long has this been happening?",
+      "ko": "이런 증상이 얼마나 됐나요?"
+    },
+    {
+      "s": 29.92,
+      "e": 32.8,
+      "sp": "W",
+      "en": "I'd say for about a week now.",
+      "ko": "일주일 정도 된 것 같아요."
+    },
+    {
+      "s": 33.32,
+      "e": 33.72,
+      "sp": "M",
+      "en": "Alright.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 34.42,
+      "e": 37.98,
+      "sp": "M",
+      "en": "I'll conduct a thorough inspection and see what's going on.",
+      "ko": "꼼꼼하게 점검해서 원인이 뭔지 확인해 볼게요."
+    },
+    {
+      "s": 38.52,
+      "e": 40.7,
+      "sp": "W",
+      "en": "Please make sure to check everything.",
+      "ko": "전부 다 꼼꼼히 봐 주세요."
+    },
+    {
+      "s": 41.32,
+      "e": 41.92,
+      "sp": "M",
+      "en": "Don't worry.",
+      "ko": "걱정하지 마세요."
+    },
+    {
+      "s": 42.42,
+      "e": 44.84,
+      "sp": "M",
+      "en": "I'll do my best to diagnose the problem.",
+      "ko": "문제를 정확히 진단하도록 최선을 다하겠습니다."
+    },
+    {
+      "s": 45.64,
+      "e": 46.88,
+      "sp": "W",
+      "en": "Thank you for your help.",
+      "ko": "도와주셔서 감사합니다."
+    }
+  ],
+  "glossary": {
+    "strange": "이상한",
+    "noises": "소음",
+    "lately": "최근에",
+    "noticed": "알아챘다",
+    "issues": "문제",
+    "losing": "잃는",
+    "power": "출력/힘",
+    "accelerate": "가속하다",
+    "conduct": "수행하다",
+    "thorough": "철저한",
+    "inspection": "점검",
+    "diagnose": "진단하다"
+  },
+  "vocab": [
+    {
+      "w": "lately",
+      "ko": "최근에"
+    },
+    {
+      "w": "notice",
+      "ko": "알아차리다"
+    },
+    {
+      "w": "accelerate",
+      "ko": "가속하다"
+    },
+    {
+      "w": "conduct",
+      "ko": "실시하다"
+    },
+    {
+      "w": "thorough",
+      "ko": "철저한"
+    },
+    {
+      "w": "inspection",
+      "ko": "점검, 검사"
+    },
+    {
+      "w": "diagnose",
+      "ko": "진단하다"
+    }
+  ],
+  "key": [
+    "noises",
+    "losing",
+    "accelerate",
+    "thorough",
+    "inspection",
+    "diagnose"
+  ],
+  "notes": [
+    "관계: 자동차 정비사(남)와 고객(여)",
+    "증상: 이상한 소음, 가속 시 출력 저하",
+    "지속 기간: 약 1주일"
+  ]
+}

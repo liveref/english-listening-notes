@@ -1,0 +1,229 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_09",
+  "category": "13회",
+  "name": "H1_edu_13_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_09.mp3",
+  "title": "배구부 인터뷰 장소 추천 부탁",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 9.66,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.66,
+      "e": 11.36,
+      "sp": "W",
+      "en": "Mr.",
+      "ko": "벨 선생님,"
+    },
+    {
+      "s": 11.5,
+      "e": 11.62,
+      "sp": "W",
+      "en": "Bell,",
+      "ko": "(벨 선생님)"
+    },
+    {
+      "s": 12.12,
+      "e": 13.12,
+      "sp": "W",
+      "en": "do you have a minute?",
+      "ko": "잠깐 시간 있으세요?"
+    },
+    {
+      "s": 13.76,
+      "e": 14.34,
+      "sp": "M",
+      "en": "Sure, Mr.",
+      "ko": "물론이죠,"
+    },
+    {
+      "s": 14.64,
+      "e": 14.68,
+      "sp": "M",
+      "en": "Tree,",
+      "ko": "트리 선생님."
+    },
+    {
+      "s": 15.32,
+      "e": 16.06,
+      "sp": "M",
+      "en": "what's up?",
+      "ko": "무슨 일이세요?"
+    },
+    {
+      "s": 16.64,
+      "e": 17.18,
+      "sp": "W",
+      "en": "You know,",
+      "ko": "아시다시피,"
+    },
+    {
+      "s": 17.82,
+      "e": 20.32,
+      "sp": "W",
+      "en": "I'm coaching the school volleyball team,",
+      "ko": "제가 학교 배구부를 지도하고 있잖아요,"
+    },
+    {
+      "s": 20.84,
+      "e": 20.96,
+      "sp": "W",
+      "en": "right?",
+      "ko": "그렇죠?"
+    },
+    {
+      "s": 21.68,
+      "e": 22.18,
+      "sp": "M",
+      "en": "Of course.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 23.2,
+      "e": 26.84,
+      "sp": "M",
+      "en": "Oh, congratulations on winning the Cup, by the way.",
+      "ko": "아, 그런데 우승하신 것 축하드려요."
+    },
+    {
+      "s": 26.84,
+      "e": 27.86,
+      "sp": "W",
+      "en": "Thanks.",
+      "ko": "감사합니다."
+    },
+    {
+      "s": 28.68,
+      "e": 34.7,
+      "sp": "W",
+      "en": "Actually, a local broadcasting station is coming to our school to cover the story.",
+      "ko": "사실 지역 방송국에서 이 소식을 취재하러 학교에 오기로 했어요."
+    },
+    {
+      "s": 35.1,
+      "e": 35.4,
+      "sp": "M",
+      "en": "Wow,",
+      "ko": "와,"
+    },
+    {
+      "s": 35.88,
+      "e": 36.6,
+      "sp": "M",
+      "en": "that's great.",
+      "ko": "정말 잘됐네요."
+    },
+    {
+      "s": 37.4,
+      "e": 43.9,
+      "sp": "W",
+      "en": "The thing is, they asked for a spot other than the school gym to interview the students.",
+      "ko": "문제는 학생들을 인터뷰할 장소로 체육관 외의 곳을 요청했다는 거예요."
+    },
+    {
+      "s": 44.46,
+      "e": 47.02,
+      "sp": "M",
+      "en": "They're looking for another spot at school?",
+      "ko": "학교에서 다른 장소를 찾고 있는 건가요?"
+    },
+    {
+      "s": 47.72,
+      "e": 48.24,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 48.98,
+      "e": 50.82,
+      "sp": "W",
+      "en": "Can you recommend a nice place?",
+      "ko": "좋은 장소를 추천해 주실 수 있나요?"
+    },
+    {
+      "s": 51.48,
+      "e": 51.88,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 52.6,
+      "e": 55.18,
+      "sp": "M",
+      "en": "Let me think about it and get back to you.",
+      "ko": "생각해 보고 다시 연락드릴게요."
+    },
+    {
+      "s": 55.18,
+      "e": 56.2,
+      "sp": "W",
+      "en": "Thanks.",
+      "ko": "감사합니다."
+    },
+    {
+      "s": 57.08,
+      "e": 58.68,
+      "sp": "W",
+      "en": "That would be a big help.",
+      "ko": "큰 도움이 될 거예요."
+    }
+  ],
+  "glossary": {
+    "coach": "지도하다",
+    "volleyball": "배구",
+    "congratulations": "축하",
+    "local": "지역의",
+    "broadcasting": "방송",
+    "station": "방송국",
+    "cover": "취재하다",
+    "spot": "장소",
+    "gym": "체육관",
+    "interview": "인터뷰하다",
+    "recommend": "추천하다"
+  },
+  "vocab": [
+    {
+      "w": "do you have a minute",
+      "ko": "잠깐 시간 있나요"
+    },
+    {
+      "w": "congratulations on",
+      "ko": "~을 축하합니다"
+    },
+    {
+      "w": "local broadcasting station",
+      "ko": "지역 방송국"
+    },
+    {
+      "w": "cover the story",
+      "ko": "소식을 취재하다"
+    },
+    {
+      "w": "other than",
+      "ko": "~ 외에"
+    },
+    {
+      "w": "get back to",
+      "ko": "~에게 다시 연락하다"
+    }
+  ],
+  "key": [
+    "volleyball",
+    "broadcasting",
+    "cover",
+    "spot",
+    "gym",
+    "recommend"
+  ],
+  "notes": [
+    "배경: 학교 배구부가 대회에서 우승하여 지역 방송국이 취재 방문 예정",
+    "여자의 부탁: 체육관 외에 학생 인터뷰에 적합한 교내 장소 추천",
+    "남자의 답: 생각해 보고 다시 연락하기로 함"
+  ]
+}

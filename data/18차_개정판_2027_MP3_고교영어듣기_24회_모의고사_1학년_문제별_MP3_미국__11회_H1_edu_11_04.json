@@ -1,0 +1,157 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_04",
+  "category": "11회",
+  "name": "H1_edu_11_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_04.mp3",
+  "title": "식당에 두고 온 선글라스",
+  "lines": [
+    {
+      "s": 3.48,
+      "e": 4.46,
+      "sp": "M",
+      "en": "Hi, Emily.",
+      "ko": "안녕, 에밀리."
+    },
+    {
+      "s": 12.22,
+      "e": 13.16,
+      "sp": "M",
+      "en": "Where are you off to?",
+      "ko": "어디 가는 길이야?"
+    },
+    {
+      "s": 13.76,
+      "e": 15.98,
+      "sp": "W",
+      "en": "I'm headed to Golden Chopsticks.",
+      "ko": "골든 찹스틱스에 가는 중이야."
+    },
+    {
+      "s": 16.7,
+      "e": 17.18,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "오,"
+    },
+    {
+      "s": 17.64,
+      "e": 19.42,
+      "sp": "M",
+      "en": "I love their shrimp dumplings.",
+      "ko": "거기 새우 만두 정말 좋아하는데."
+    },
+    {
+      "s": 20.14,
+      "e": 22.2,
+      "sp": "M",
+      "en": "Are you going there for a late lunch?",
+      "ko": "늦은 점심 먹으러 가는 거야?"
+    },
+    {
+      "s": 22.78,
+      "e": 28.8,
+      "sp": "W",
+      "en": "No, I actually got takeout food from there earlier and had lunch in my office.",
+      "ko": "아니, 사실 아까 거기서 음식을 포장해서 사무실에서 점심을 먹었어."
+    },
+    {
+      "s": 28.8,
+      "e": 31.8,
+      "sp": "M",
+      "en": "Then why are you going back there now?",
+      "ko": "그럼 지금 왜 다시 가는 거야?"
+    },
+    {
+      "s": 32.42,
+      "e": 36.78,
+      "sp": "W",
+      "en": "They called to let me know that I left my sunglasses on the counter.",
+      "ko": "내가 선글라스를 카운터에 두고 왔다고 전화로 알려주더라고."
+    },
+    {
+      "s": 37.52,
+      "e": 39.68,
+      "sp": "M",
+      "en": "How did they get your contact details?",
+      "ko": "그쪽에서 네 연락처는 어떻게 알았어?"
+    },
+    {
+      "s": 40.4,
+      "e": 44.14,
+      "sp": "W",
+      "en": "They had my number from the takeout order I placed earlier.",
+      "ko": "아까 포장 주문할 때 남긴 번호를 알고 있었거든."
+    },
+    {
+      "s": 44.76,
+      "e": 45.16,
+      "sp": "M",
+      "en": "Alright.",
+      "ko": "아하."
+    },
+    {
+      "s": 46.02,
+      "e": 48.5,
+      "sp": "M",
+      "en": "Well, I'm glad you found your sunglasses.",
+      "ko": "어쨌든 선글라스 찾아서 다행이다."
+    }
+  ],
+  "glossary": {
+    "headed": "향하는",
+    "shrimp": "새우",
+    "dumpling": "만두",
+    "late": "늦은",
+    "lunch": "점심",
+    "takeout": "포장 음식",
+    "office": "사무실",
+    "sunglasses": "선글라스",
+    "counter": "카운터",
+    "contact": "연락처",
+    "details": "세부 정보",
+    "order": "주문",
+    "glad": "기쁜/다행인"
+  },
+  "vocab": [
+    {
+      "w": "be off to",
+      "ko": "~로 가다"
+    },
+    {
+      "w": "be headed to",
+      "ko": "~로 향하다"
+    },
+    {
+      "w": "takeout food",
+      "ko": "포장 음식"
+    },
+    {
+      "w": "let someone know",
+      "ko": "~에게 알려주다"
+    },
+    {
+      "w": "leave A on B",
+      "ko": "A를 B에 두고 오다"
+    },
+    {
+      "w": "contact details",
+      "ko": "연락처 정보"
+    },
+    {
+      "w": "place an order",
+      "ko": "주문하다"
+    }
+  ],
+  "key": [
+    "takeout",
+    "sunglasses",
+    "counter",
+    "contact",
+    "order"
+  ],
+  "notes": [
+    "에밀리는 이미 Golden Chopsticks에서 포장해 사무실에서 점심을 먹음",
+    "카운터에 두고 온 선글라스를 찾으러 다시 식당에 가는 중",
+    "식당이 포장 주문 시 남긴 전화번호로 연락함"
+  ]
+}

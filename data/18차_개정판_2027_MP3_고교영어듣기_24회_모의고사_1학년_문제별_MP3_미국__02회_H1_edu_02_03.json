@@ -1,0 +1,204 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_03",
+  "category": "02회",
+  "name": "H1_edu_02_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_03.mp3",
+  "title": "토요일 쇼핑 약속 시간",
+  "lines": [
+    {
+      "s": 0.88,
+      "e": 7.28,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 12.8,
+      "e": 13.44,
+      "sp": "W",
+      "en": "Hi, Bob.",
+      "ko": "안녕, 밥."
+    },
+    {
+      "s": 13.92,
+      "e": 14.6,
+      "sp": "W",
+      "en": "What's up?",
+      "ko": "무슨 일이야?"
+    },
+    {
+      "s": 15.12,
+      "e": 15.96,
+      "sp": "M",
+      "en": "Hi, Stacey.",
+      "ko": "안녕, 스테이시."
+    },
+    {
+      "s": 16.76,
+      "e": 20.06,
+      "sp": "M",
+      "en": "I was wondering if you could help me with something this Saturday.",
+      "ko": "이번 토요일에 좀 도와줄 수 있는지 궁금해서."
+    },
+    {
+      "s": 20.82,
+      "e": 22.44,
+      "sp": "W",
+      "en": "Oh, what is it?",
+      "ko": "오, 뭔데?"
+    },
+    {
+      "s": 23.08,
+      "e": 25.56,
+      "sp": "M",
+      "en": "I want to buy my sister a new backpack.",
+      "ko": "여동생에게 새 배낭을 사 주고 싶거든."
+    },
+    {
+      "s": 26.6,
+      "e": 28.14,
+      "sp": "M",
+      "en": "Can you help me choose one?",
+      "ko": "고르는 거 좀 도와줄 수 있어?"
+    },
+    {
+      "s": 28.68,
+      "e": 30.34,
+      "sp": "W",
+      "en": "I'd be happy to help you.",
+      "ko": "기꺼이 도와줄게."
+    },
+    {
+      "s": 30.88,
+      "e": 33.1,
+      "sp": "M",
+      "en": "Are you free at 1 p.m.?",
+      "ko": "오후 1시에 시간 돼?"
+    },
+    {
+      "s": 33.1,
+      "e": 37.04,
+      "sp": "W",
+      "en": "I'm meeting with my classmates for a school project then.",
+      "ko": "그때는 학교 과제 때문에 반 친구들을 만나야 해."
+    },
+    {
+      "s": 37.82,
+      "e": 39.56,
+      "sp": "W",
+      "en": "What about 3 p.m.?",
+      "ko": "오후 3시는 어때?"
+    },
+    {
+      "s": 39.56,
+      "e": 43.6,
+      "sp": "M",
+      "en": "I have to leave for my dentist appointment by 4 p.m.",
+      "ko": "오후 4시까지는 치과 예약 때문에 출발해야 해."
+    },
+    {
+      "s": 44.3,
+      "e": 46.18,
+      "sp": "M",
+      "en": "Do you think an hour is enough?",
+      "ko": "한 시간이면 충분할 것 같아?"
+    },
+    {
+      "s": 46.84,
+      "e": 48.02,
+      "sp": "W",
+      "en": "I'm not sure.",
+      "ko": "글쎄, 잘 모르겠네."
+    },
+    {
+      "s": 48.72,
+      "e": 50.3,
+      "sp": "W",
+      "en": "Let's meet at 6 p.m.",
+      "ko": "그럼 오후 6시에"
+    },
+    {
+      "s": 50.44,
+      "e": 50.56,
+      "sp": "W",
+      "en": "then.",
+      "ko": "만나자."
+    },
+    {
+      "s": 51.12,
+      "e": 54.12,
+      "sp": "W",
+      "en": "We can have dinner together and go shopping afterwards.",
+      "ko": "같이 저녁 먹고 나서 쇼핑하러 가면 되겠다."
+    },
+    {
+      "s": 55.04,
+      "e": 55.34,
+      "sp": "M",
+      "en": "Great.",
+      "ko": "좋아."
+    },
+    {
+      "s": 55.9,
+      "e": 57.42,
+      "sp": "M",
+      "en": "I will see you at the mall.",
+      "ko": "쇼핑몰에서 보자."
+    }
+  ],
+  "glossary": {
+    "wondering": "궁금해하는",
+    "saturday": "토요일",
+    "sister": "여동생",
+    "backpack": "배낭",
+    "choose": "고르다",
+    "classmates": "반 친구들",
+    "project": "과제, 프로젝트",
+    "leave": "출발하다, 떠나다",
+    "dentist": "치과 의사",
+    "appointment": "예약",
+    "enough": "충분한",
+    "dinner": "저녁 식사",
+    "afterwards": "그 후에",
+    "mall": "쇼핑몰"
+  },
+  "vocab": [
+    {
+      "w": "I was wondering if",
+      "ko": "~인지 궁금해서요"
+    },
+    {
+      "w": "backpack",
+      "ko": "배낭, 책가방"
+    },
+    {
+      "w": "dentist appointment",
+      "ko": "치과 예약"
+    },
+    {
+      "w": "afterwards",
+      "ko": "그 이후에"
+    },
+    {
+      "w": "mall",
+      "ko": "쇼핑몰"
+    },
+    {
+      "w": "classmate",
+      "ko": "반 친구, 급우"
+    }
+  ],
+  "key": [
+    "saturday",
+    "backpack",
+    "1",
+    "3",
+    "dentist",
+    "6"
+  ],
+  "notes": [
+    "오후 1시: 여자(Stacey)의 학교 프로젝트 모임.",
+    "오후 3시: 남자(Bob)가 오후 4시까지 치과에 가야 해서 시간이 부족함.",
+    "최종 약속 시각: 오후 6시(6 p.m.)에 쇼핑몰에서 만나 저녁 식사 후 쇼핑."
+  ]
+}

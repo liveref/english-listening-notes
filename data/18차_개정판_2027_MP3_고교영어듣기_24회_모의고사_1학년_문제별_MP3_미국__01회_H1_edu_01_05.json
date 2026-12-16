@@ -1,0 +1,235 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_05",
+  "category": "01회",
+  "name": "H1_edu_01_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_05.mp3",
+  "title": "공연 대타 가수 섭외 요청",
+  "lines": [
+    {
+      "s": 3.76,
+      "e": 4.42,
+      "sp": "M",
+      "en": "Hi, Amanda.",
+      "ko": "안녕, 아만다."
+    },
+    {
+      "s": 16.96,
+      "e": 18.16,
+      "sp": "M",
+      "en": "I'm one of the producers,",
+      "ko": "프로듀서 중 한 명인"
+    },
+    {
+      "s": 19.06,
+      "e": 19.44,
+      "sp": "M",
+      "en": "Nate Perry.",
+      "ko": "네이트 페리입니다."
+    },
+    {
+      "s": 20.42,
+      "e": 21.1,
+      "sp": "W",
+      "en": "Hi, Mr.",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 21.3,
+      "e": 21.44,
+      "sp": "W",
+      "en": "Perry.",
+      "ko": "페리 씨."
+    },
+    {
+      "s": 22.16,
+      "e": 23.56,
+      "sp": "W",
+      "en": "What can I do for you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 24.08,
+      "e": 25.0,
+      "sp": "M",
+      "en": "We have a situation.",
+      "ko": "문제가 좀 생겼어요."
+    },
+    {
+      "s": 26.16,
+      "e": 27.7,
+      "sp": "M",
+      "en": "The lead singer of the band,",
+      "ko": "밴드의 리드 보컬인,"
+    },
+    {
+      "s": 28.36,
+      "e": 28.82,
+      "sp": "M",
+      "en": "Red Flags,",
+      "ko": "레드 플래그스 말이에요,"
+    },
+    {
+      "s": 29.46,
+      "e": 30.82,
+      "sp": "M",
+      "en": "caught a bad cold.",
+      "ko": "독한 감기에 걸렸습니다."
+    },
+    {
+      "s": 31.68,
+      "e": 32.7,
+      "sp": "M",
+      "en": "He can't sing.",
+      "ko": "노래를 부를 수 없는 상태예요."
+    },
+    {
+      "s": 32.7,
+      "e": 34.34,
+      "sp": "W",
+      "en": "Oh, no.",
+      "ko": "오, 이런."
+    },
+    {
+      "s": 35.16,
+      "e": 38.58,
+      "sp": "W",
+      "en": "The band is supposed to headline tomorrow's live show.",
+      "ko": "그 밴드는 내일 라이브 공연의 메인 무대에 설 예정이잖아요."
+    },
+    {
+      "s": 39.24,
+      "e": 39.78,
+      "sp": "M",
+      "en": "I know.",
+      "ko": "알아요."
+    },
+    {
+      "s": 40.34,
+      "e": 43.5,
+      "sp": "M",
+      "en": "We need another musician who can fill in.",
+      "ko": "대타로 들어갈 다른 뮤지션이 필요합니다."
+    },
+    {
+      "s": 44.2,
+      "e": 46.4,
+      "sp": "M",
+      "en": "Do you think you can find someone?",
+      "ko": "누군가를 찾을 수 있을까요?"
+    },
+    {
+      "s": 47.0,
+      "e": 49.08,
+      "sp": "W",
+      "en": "This is so last minute.",
+      "ko": "정말 너무 촉박하네요."
+    },
+    {
+      "s": 49.86,
+      "e": 51.18,
+      "sp": "W",
+      "en": "I'll start making calls.",
+      "ko": "당장 전화를 돌려 볼게요."
+    },
+    {
+      "s": 51.9,
+      "e": 56.02,
+      "sp": "M",
+      "en": "I understand this is your first week as a casting manager.",
+      "ko": "캐스팅 매니저로 일한 지 첫 주라는 걸 잘 알고 있습니다."
+    },
+    {
+      "s": 56.6,
+      "e": 58.44,
+      "sp": "M",
+      "en": "I'm sorry this has happened.",
+      "ko": "이런 일이 생겨서 미안해요."
+    },
+    {
+      "s": 59.02,
+      "e": 59.78,
+      "sp": "W",
+      "en": "It's okay.",
+      "ko": "괜찮습니다."
+    },
+    {
+      "s": 60.48,
+      "e": 61.62,
+      "sp": "W",
+      "en": "I'll do my best.",
+      "ko": "최선을 다해 볼게요."
+    },
+    {
+      "s": 62.38,
+      "e": 64.36,
+      "sp": "W",
+      "en": "I'll let you know as soon as I can.",
+      "ko": "가능한 한 빨리 알려 드리겠습니다."
+    },
+    {
+      "s": 64.88,
+      "e": 65.52,
+      "sp": "M",
+      "en": "Thank you.",
+      "ko": "고마워요."
+    }
+  ],
+  "glossary": {
+    "producers": "프로듀서들",
+    "situation": "상황, 문제",
+    "lead": "주연의, 리드",
+    "singer": "가수",
+    "band": "밴드",
+    "caught": "걸렸다",
+    "cold": "감기",
+    "headline": "대표 무대를 장식하다",
+    "live": "생방송의, 라이브",
+    "show": "공연",
+    "musician": "음악가",
+    "fill": "채우다, 대신하다",
+    "minute": "분(촉박한 시간)",
+    "calls": "전화들",
+    "casting": "캐스팅, 섭외",
+    "manager": "매니저",
+    "happened": "일어났다"
+  },
+  "vocab": [
+    {
+      "w": "catch a bad cold",
+      "ko": "독한 감기에 걸리다"
+    },
+    {
+      "w": "be supposed to",
+      "ko": "~하기로 되어 있다"
+    },
+    {
+      "w": "headline",
+      "ko": "(공연의) 주연을 맡다"
+    },
+    {
+      "w": "fill in",
+      "ko": "대신하다, 대타를 서다"
+    },
+    {
+      "w": "last minute",
+      "ko": "막판의, 임박한"
+    },
+    {
+      "w": "casting manager",
+      "ko": "섭외 담당자, 캐스팅 매니저"
+    }
+  ],
+  "key": [
+    "producer",
+    "casting",
+    "manager",
+    "singer",
+    "cold",
+    "musician"
+  ],
+  "notes": [
+    "남자(Nate Perry)는 프로듀서, 여자(Amanda)는 입사 첫 주인 캐스팅 매니저이다.",
+    "밴드 Red Flags의 리드 보컬이 독감에 걸려 내일 라이브 공연에서 노래할 수 없다.",
+    "남자는 대신 무대에 설 다른 뮤지션을 급히 섭외해 달라고 요청한다."
+  ]
+}

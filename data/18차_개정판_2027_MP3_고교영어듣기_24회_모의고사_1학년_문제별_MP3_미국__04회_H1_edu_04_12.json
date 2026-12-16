@@ -1,0 +1,149 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_12",
+  "category": "04회",
+  "name": "H1_edu_04_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_12.mp3",
+  "title": "유니언 미술관 관람 안내",
+  "lines": [
+    {
+      "s": 10.52,
+      "e": 13.48,
+      "sp": "M",
+      "en": "Welcome to the Union Art Gallery.",
+      "ko": "유니언 미술관에 오신 것을 환영합니다."
+    },
+    {
+      "s": 14.48,
+      "e": 15.5,
+      "sp": "M",
+      "en": "I am Sam Mitchell,",
+      "ko": "저는 샘 미첼이며,"
+    },
+    {
+      "s": 16.28,
+      "e": 18.32,
+      "sp": "M",
+      "en": "the manager of this gallery.",
+      "ko": "이 미술관의 관장입니다."
+    },
+    {
+      "s": 19.2,
+      "e": 25.96,
+      "sp": "M",
+      "en": "Our gallery has three exhibition halls on the first and second floors.",
+      "ko": "저희 미술관은 1층과 2층에 세 개의 전시관을 갖추고 있습니다."
+    },
+    {
+      "s": 26.88,
+      "e": 30.66,
+      "sp": "M",
+      "en": "The gallery has over 100 masterpieces.",
+      "ko": "미술관에는 100점이 넘는 걸작이 소장되어 있습니다."
+    },
+    {
+      "s": 31.74,
+      "e": 34.66,
+      "sp": "M",
+      "en": "It also offers programs for visitors,",
+      "ko": "관람객을 위한 프로그램도 제공하는데요,"
+    },
+    {
+      "s": 35.56,
+      "e": 38.96,
+      "sp": "M",
+      "en": "such as art lectures and portrait painting.",
+      "ko": "미술 강연과 초상화 그리기 등이 있습니다."
+    },
+    {
+      "s": 39.7,
+      "e": 45.02,
+      "sp": "M",
+      "en": "Visitors can use the lockers in the basement for a small charge.",
+      "ko": "관람객분들은 소정의 요금을 내고 지하 사물함을 이용하실 수 있습니다."
+    },
+    {
+      "s": 46.2,
+      "e": 48.82,
+      "sp": "M",
+      "en": "A gift shop is located near the entrance.",
+      "ko": "기념품점은 입구 근처에 있습니다."
+    },
+    {
+      "s": 49.64,
+      "e": 57.52,
+      "sp": "M",
+      "en": "So, don't miss the chance to browse for some souvenirs on your way in or out.",
+      "ko": "그러니 들어오시거나 나가시는 길에 기념품을 둘러볼 기회를 놓치지 마세요."
+    },
+    {
+      "s": 58.4,
+      "e": 61.32,
+      "sp": "M",
+      "en": "Please enjoy your visit to our gallery.",
+      "ko": "저희 미술관에서 즐거운 관람 되시길 바랍니다."
+    },
+    {
+      "s": 62.18,
+      "e": 62.64,
+      "sp": "M",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "manager": "관장, 관리자",
+    "exhibition": "전시",
+    "halls": "전시관, 홀",
+    "floors": "층",
+    "masterpieces": "걸작",
+    "offers": "제공하다",
+    "visitors": "방문객",
+    "lectures": "강연",
+    "portrait": "초상화",
+    "lockers": "사물함",
+    "basement": "지하",
+    "charge": "요금",
+    "entrance": "입구",
+    "souvenirs": "기념품"
+  },
+  "vocab": [
+    {
+      "w": "exhibition hall",
+      "ko": "전시관"
+    },
+    {
+      "w": "masterpiece",
+      "ko": "걸작, 명작"
+    },
+    {
+      "w": "portrait",
+      "ko": "초상화"
+    },
+    {
+      "w": "basement",
+      "ko": "지하층"
+    },
+    {
+      "w": "for a small charge",
+      "ko": "소정의 요금으로"
+    },
+    {
+      "w": "souvenir",
+      "ko": "기념품"
+    }
+  ],
+  "key": [
+    "exhibition",
+    "masterpieces",
+    "lectures",
+    "portrait",
+    "lockers",
+    "basement",
+    "souvenirs"
+  ],
+  "notes": [
+    "시설 구성: 1·2층에 전시관 3개, 100점 이상의 걸작 소장",
+    "프로그램: 미술 강연 및 초상화 그리기 체험",
+    "편의시설: 지하 사물함(소정의 유료 요금), 입구 근처 기념품점"
+  ]
+}

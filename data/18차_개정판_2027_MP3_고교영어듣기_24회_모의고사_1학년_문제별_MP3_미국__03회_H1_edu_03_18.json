@@ -1,0 +1,169 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_18",
+  "category": "03회",
+  "name": "H1_edu_03_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_18.mp3",
+  "title": "시험 기간 교무실 출입 제한",
+  "lines": [
+    {
+      "s": 16.52,
+      "e": 18.86,
+      "sp": "M",
+      "en": "I'm stuck on the same question,",
+      "ko": "계속 같은 문제에서 막혀 있어,"
+    },
+    {
+      "s": 19.56,
+      "e": 20.88,
+      "sp": "M",
+      "en": "let's ask the teacher.",
+      "ko": "선생님께 여쭤보자."
+    },
+    {
+      "s": 21.7,
+      "e": 22.9,
+      "sp": "W",
+      "en": "Where are you going?",
+      "ko": "어디 가는 거야?"
+    },
+    {
+      "s": 23.64,
+      "e": 24.98,
+      "sp": "M",
+      "en": "To the teacher's office,",
+      "ko": "교무실에,"
+    },
+    {
+      "s": 25.58,
+      "e": 26.86,
+      "sp": "M",
+      "en": "we should find Mr.",
+      "ko": "쉬는 시간 끝나기 전에"
+    },
+    {
+      "s": 27.42,
+      "e": 29.28,
+      "sp": "M",
+      "en": "Chan before the break is over.",
+      "ko": "찬 선생님을 찾아야 해."
+    },
+    {
+      "s": 29.28,
+      "e": 32.56,
+      "sp": "W",
+      "en": "You can't enter the teacher's office,",
+      "ko": "교무실에는 들어갈 수 없어,"
+    },
+    {
+      "s": 33.24,
+      "e": 34.12,
+      "sp": "W",
+      "en": "did you forget?",
+      "ko": "잊어버렸어?"
+    },
+    {
+      "s": 34.96,
+      "e": 35.4,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "아,"
+    },
+    {
+      "s": 35.94,
+      "e": 39.08,
+      "sp": "M",
+      "en": "the midterm exam is only a week away,",
+      "ko": "중간고사가 일주일밖에 안 남았네,"
+    },
+    {
+      "s": 39.78,
+      "e": 40.38,
+      "sp": "M",
+      "en": "I forgot.",
+      "ko": "깜빡했어."
+    },
+    {
+      "s": 41.02,
+      "e": 41.6,
+      "sp": "W",
+      "en": "Yeah,",
+      "ko": "응,"
+    },
+    {
+      "s": 42.08,
+      "e": 46.2,
+      "sp": "W",
+      "en": "we can't go inside the office until the test is over.",
+      "ko": "시험이 끝날 때까지는 교무실 안에 못 들어가."
+    },
+    {
+      "s": 47.3,
+      "e": 49.54,
+      "sp": "M",
+      "en": "Then how should we solve this problem?",
+      "ko": "그럼 이 문제를 어떻게 풀어야 하지?"
+    },
+    {
+      "s": 50.5,
+      "e": 52.52,
+      "sp": "W",
+      "en": "Neither of us knows how to do it.",
+      "ko": "우리 둘 다 푸는 법을 모르잖아."
+    }
+  ],
+  "glossary": {
+    "stuck": "막힌, 꼼짝 못 하는",
+    "question": "문제, 질문",
+    "office": "사무실, 교무실",
+    "break": "쉬는 시간",
+    "enter": "들어가다",
+    "forget": "잊다",
+    "midterm": "중간고사",
+    "exam": "시험",
+    "week": "주",
+    "inside": "안으로",
+    "until": "~까지",
+    "solve": "풀다, 해결하다",
+    "neither": "둘 다 ~ 아닌"
+  },
+  "vocab": [
+    {
+      "w": "be stuck on",
+      "ko": "~에서 막히다"
+    },
+    {
+      "w": "teacher's office",
+      "ko": "교무실"
+    },
+    {
+      "w": "midterm exam",
+      "ko": "중간고사"
+    },
+    {
+      "w": "a week away",
+      "ko": "일주일 남은"
+    },
+    {
+      "w": "neither of us",
+      "ko": "우리 둘 다 아닌"
+    },
+    {
+      "w": "solve a problem",
+      "ko": "문제를 풀다, 해결하다"
+    }
+  ],
+  "key": [
+    "stuck",
+    "office",
+    "break",
+    "enter",
+    "midterm",
+    "exam",
+    "solve"
+  ],
+  "notes": [
+    "상황: 같은 문제에서 막혀 찬 선생님께 질문하러 교무실에 가려 함",
+    "제약: 중간고사가 일주일 남아 시험 종료 시까지 교무실 출입 금지",
+    "문제: 두 학생 모두 해당 문제의 풀이법을 모름"
+  ]
+}

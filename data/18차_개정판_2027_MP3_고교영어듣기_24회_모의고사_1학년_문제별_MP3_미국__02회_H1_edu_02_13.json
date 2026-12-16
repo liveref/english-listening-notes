@@ -1,0 +1,151 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_13",
+  "category": "02회",
+  "name": "H1_edu_02_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_13.mp3",
+  "title": "여름휴가 장소 정하기",
+  "lines": [
+    {
+      "s": 1.04,
+      "e": 8.8,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.62,
+      "e": 10.22,
+      "sp": "M",
+      "en": "Jenny,",
+      "ko": "제니,"
+    },
+    {
+      "s": 10.7,
+      "e": 14.06,
+      "sp": "M",
+      "en": "what do you want to do for our summer vacation this year?",
+      "ko": "올해 여름휴가에는 뭐 하고 싶어?"
+    },
+    {
+      "s": 14.66,
+      "e": 15.26,
+      "sp": "W",
+      "en": "Hmmm.",
+      "ko": "음."
+    },
+    {
+      "s": 16.06,
+      "e": 21.04,
+      "sp": "W",
+      "en": "I think we should take some time off to relax at a quiet and peaceful place.",
+      "ko": "조용하고 평화로운 곳에서 좀 쉬면서 시간을 보내면 좋겠어."
+    },
+    {
+      "s": 21.48,
+      "e": 24.62,
+      "sp": "M",
+      "en": "Like last year when we stayed at the hotel by the beach?",
+      "ko": "작년에 해변 근처 호텔에 머물렀던 것처럼?"
+    },
+    {
+      "s": 25.26,
+      "e": 25.6,
+      "sp": "W",
+      "en": "Exactly.",
+      "ko": "바로 그거야."
+    },
+    {
+      "s": 26.74,
+      "e": 29.12,
+      "sp": "W",
+      "en": "Do you think we can do that again this year?",
+      "ko": "올해도 또 그럴 수 있을까?"
+    },
+    {
+      "s": 29.12,
+      "e": 33.2,
+      "sp": "M",
+      "en": "I don't think we'll be able to get a reservation at this point.",
+      "ko": "지금 시점에선 예약하기 어려울 것 같아."
+    },
+    {
+      "s": 33.92,
+      "e": 38.16,
+      "sp": "M",
+      "en": "All the good hotels are probably already booked for the vacation period.",
+      "ko": "좋은 호텔들은 휴가철이라 아마 이미 다 예약됐을 거야."
+    },
+    {
+      "s": 38.78,
+      "e": 42.96,
+      "sp": "W",
+      "en": "Then how about going to your uncle's cabin by the lake instead?",
+      "ko": "그럼 대신 호숫가에 있는 당신 삼촌네 오두막에 가는 건 어때?"
+    },
+    {
+      "s": 44.14,
+      "e": 45.48,
+      "sp": "M",
+      "en": "That's a wonderful idea.",
+      "ko": "정말 좋은 생각이네."
+    },
+    {
+      "s": 46.18,
+      "e": 47.9,
+      "sp": "M",
+      "en": "I'll call and ask right away.",
+      "ko": "지금 바로 전화해서 여쭤볼게."
+    }
+  ],
+  "glossary": {
+    "vacation": "휴가",
+    "relax": "쉬다, 휴식하다",
+    "quiet": "조용한",
+    "peaceful": "평화로운",
+    "beach": "해변",
+    "reservation": "예약",
+    "booked": "예약된",
+    "period": "기간",
+    "uncle": "삼촌",
+    "cabin": "오두막",
+    "lake": "호수"
+  },
+  "vocab": [
+    {
+      "w": "take time off",
+      "ko": "시간을 내어 쉬다"
+    },
+    {
+      "w": "peaceful",
+      "ko": "평화로운"
+    },
+    {
+      "w": "get a reservation",
+      "ko": "예약을 하다"
+    },
+    {
+      "w": "at this point",
+      "ko": "이 시점에"
+    },
+    {
+      "w": "booked",
+      "ko": "예약이 완료된"
+    },
+    {
+      "w": "cabin",
+      "ko": "오두막"
+    }
+  ],
+  "key": [
+    "vacation",
+    "beach",
+    "reservation",
+    "booked",
+    "uncle",
+    "cabin"
+  ],
+  "notes": [
+    "부부는 작년처럼 조용한 곳에서 휴가를 보내고 싶어 하지만 해변 호텔은 예약이 어려울 것으로 본다.",
+    "대안으로 호숫가에 있는 남편 삼촌의 오두막(cabin by the lake)에 가기로 하고 바로 연락하기로 한다."
+  ]
+}

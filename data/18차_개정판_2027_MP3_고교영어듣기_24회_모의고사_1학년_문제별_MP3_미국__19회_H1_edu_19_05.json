@@ -1,0 +1,210 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_05",
+  "category": "19회",
+  "name": "H1_edu_19_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_05.mp3",
+  "title": "세미나 커피 구매 부탁",
+  "lines": [
+    {
+      "s": 1.83,
+      "e": 9.79,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 15.01,
+      "e": 15.99,
+      "sp": "M",
+      "en": "Hi, Tiffany.",
+      "ko": "안녕, 티파니."
+    },
+    {
+      "s": 16.75,
+      "e": 17.69,
+      "sp": "W",
+      "en": "Hello, Mark.",
+      "ko": "안녕, 마크."
+    },
+    {
+      "s": 18.43,
+      "e": 21.73,
+      "sp": "W",
+      "en": "Can I talk to you about our group seminar for a second?",
+      "ko": "우리 조별 세미나에 대해 잠깐 얘기할 수 있을까?"
+    },
+    {
+      "s": 22.33,
+      "e": 22.57,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 23.01,
+      "e": 23.55,
+      "sp": "M",
+      "en": "What's up?",
+      "ko": "무슨 일이야?"
+    },
+    {
+      "s": 24.09,
+      "e": 30.97,
+      "sp": "W",
+      "en": "Well, you remember that we need to buy coffee for the attendees to have before the seminar starts,",
+      "ko": "있잖아, 세미나 시작 전에 참석자들이 마실 커피를 사야 하는 거 기억하지,"
+    },
+    {
+      "s": 31.71,
+      "e": 31.83,
+      "sp": "W",
+      "en": "right?",
+      "ko": "그치?"
+    },
+    {
+      "s": 31.83,
+      "e": 34.65,
+      "sp": "M",
+      "en": "Yeah, you said you'd take care of it.",
+      "ko": "응, 네가 맡겠다고 했잖아."
+    },
+    {
+      "s": 34.97,
+      "e": 35.29,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 35.79,
+      "e": 36.89,
+      "sp": "W",
+      "en": "but unfortunately,",
+      "ko": "하지만 안타깝게도,"
+    },
+    {
+      "s": 37.51,
+      "e": 39.07,
+      "sp": "W",
+      "en": "I won't have enough time.",
+      "ko": "시간이 부족할 것 같아."
+    },
+    {
+      "s": 39.59,
+      "e": 42.05,
+      "sp": "W",
+      "en": "Could you pick up the coffee for me instead?",
+      "ko": "대신 커피 좀 사 와 줄 수 있을까?"
+    },
+    {
+      "s": 42.53,
+      "e": 43.99,
+      "sp": "M",
+      "en": "Sure, I can handle it.",
+      "ko": "그래, 내가 맡을게."
+    },
+    {
+      "s": 44.37,
+      "e": 46.75,
+      "sp": "M",
+      "en": "But may I ask why the sudden change?",
+      "ko": "그런데 갑자기 바뀐 이유를 물어도 될까?"
+    },
+    {
+      "s": 47.61,
+      "e": 51.49,
+      "sp": "W",
+      "en": "The beam projector in the seminar room is causing some problems.",
+      "ko": "세미나실의 빔 프로젝터에 문제가 좀 생겼거든."
+    },
+    {
+      "s": 52.15,
+      "e": 53.61,
+      "sp": "W",
+      "en": "I'm fixing it at the moment.",
+      "ko": "지금 고치는 중이야."
+    },
+    {
+      "s": 54.03,
+      "e": 55.11,
+      "sp": "M",
+      "en": "Oh, I see.",
+      "ko": "아, 그렇구나."
+    },
+    {
+      "s": 55.89,
+      "e": 57.17,
+      "sp": "W",
+      "en": "You focus on that.",
+      "ko": "너는 그거에 집중해."
+    },
+    {
+      "s": 57.17,
+      "e": 59.29,
+      "sp": "M",
+      "en": "I'll take care of the coffee.",
+      "ko": "커피는 내가 챙길게."
+    }
+  ],
+  "glossary": {
+    "seminar": "세미나",
+    "second": "잠깐",
+    "attendees": "참석자",
+    "starts": "시작하다",
+    "unfortunately": "안타깝게도",
+    "enough": "충분한",
+    "instead": "대신에",
+    "handle": "처리하다",
+    "sudden": "갑작스러운",
+    "change": "변화",
+    "projector": "프로젝터",
+    "causing": "일으키는",
+    "problems": "문제",
+    "fixing": "고치는",
+    "moment": "순간",
+    "focus": "집중하다"
+  },
+  "vocab": [
+    {
+      "w": "attendee",
+      "ko": "참석자"
+    },
+    {
+      "w": "take care of",
+      "ko": "~을 처리하다, 맡다"
+    },
+    {
+      "w": "unfortunately",
+      "ko": "안타깝게도"
+    },
+    {
+      "w": "pick up",
+      "ko": "사 오다, 챙기다"
+    },
+    {
+      "w": "handle",
+      "ko": "다루다, 처리하다"
+    },
+    {
+      "w": "sudden",
+      "ko": "갑작스러운"
+    },
+    {
+      "w": "at the moment",
+      "ko": "지금 당장"
+    }
+  ],
+  "key": [
+    "seminar",
+    "attendees",
+    "coffee",
+    "projector",
+    "fixing",
+    "focus"
+  ],
+  "notes": [
+    "부탁 내용: 세미나 참석자용 커피를 대신 사 와 주기",
+    "변경 이유: 여자가 세미나실 빔 프로젝터 고장을 수리 중",
+    "역할 분담: 여자(빔 프로젝터 수리) / 남자(커피 구매)"
+  ]
+}

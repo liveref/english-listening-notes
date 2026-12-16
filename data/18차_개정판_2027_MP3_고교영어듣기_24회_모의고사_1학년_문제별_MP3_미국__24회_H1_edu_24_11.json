@@ -1,0 +1,153 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_11",
+  "category": "24회",
+  "name": "H1_edu_24_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_11.mp3",
+  "title": "청소년 예술 축제 안내",
+  "lines": [
+    {
+      "s": 10.02,
+      "e": 11.64,
+      "sp": "W",
+      "en": "Hello listeners,",
+      "ko": "청취자 여러분 안녕하세요,"
+    },
+    {
+      "s": 12.16,
+      "e": 16.98,
+      "sp": "W",
+      "en": "I am very happy to announce the fifth Teen Arts Festival.",
+      "ko": "제5회 청소년 예술 축제를 알리게 되어 매우 기쁩니다."
+    },
+    {
+      "s": 18.08,
+      "e": 21.52,
+      "sp": "W",
+      "en": "It is held in early July every year.",
+      "ko": "매년 7월 초에 열립니다."
+    },
+    {
+      "s": 22.26,
+      "e": 33.96,
+      "sp": "W",
+      "en": "The purpose of this festival is to offer young people opportunities to display their talents, meet with professionals and attend master workshops.",
+      "ko": "이 축제의 목적은 청소년들에게 재능을 뽐내고 전문가들을 만나며 마스터 워크숍에 참석할 기회를 제공하는 것입니다."
+    },
+    {
+      "s": 34.8,
+      "e": 37.64,
+      "sp": "W",
+      "en": "The festival covers the areas of dance,",
+      "ko": "이 축제는 무용,"
+    },
+    {
+      "s": 38.32,
+      "e": 38.68,
+      "sp": "W",
+      "en": "theatre,",
+      "ko": "연극,"
+    },
+    {
+      "s": 39.28,
+      "e": 41.0,
+      "sp": "W",
+      "en": "music, photography,",
+      "ko": "음악, 사진,"
+    },
+    {
+      "s": 41.58,
+      "e": 43.68,
+      "sp": "W",
+      "en": "creative writing and arts.",
+      "ko": "문예 창작 및 미술 분야를 다룹니다."
+    },
+    {
+      "s": 44.74,
+      "e": 47.88,
+      "sp": "W",
+      "en": "It is open to all teenagers in the country.",
+      "ko": "전국의 모든 청소년에게 열려 있습니다."
+    },
+    {
+      "s": 48.78,
+      "e": 52.52,
+      "sp": "W",
+      "en": "It doesn't matter whether you are in school or not.",
+      "ko": "재학 중인지 여부는 중요하지 않습니다."
+    },
+    {
+      "s": 53.4,
+      "e": 56.02,
+      "sp": "W",
+      "en": "Go to our website and sign up now.",
+      "ko": "지금 웹사이트에 방문해서 신청하세요."
+    },
+    {
+      "s": 56.02,
+      "e": 58.8,
+      "sp": "W",
+      "en": "Don't miss this great chance.",
+      "ko": "이 좋은 기회를 놓치지 마세요."
+    }
+  ],
+  "glossary": {
+    "announce": "발표하다, 알리다",
+    "festival": "축제",
+    "purpose": "목적",
+    "offer": "제공하다",
+    "opportunity": "기회",
+    "display": "보여 주다, 발휘하다",
+    "talent": "재능",
+    "professional": "전문가",
+    "attend": "참석하다",
+    "photography": "사진(술)",
+    "creative writing": "문예 창작",
+    "sign up": "신청하다"
+  },
+  "vocab": [
+    {
+      "w": "announce",
+      "ko": "발표하다, 알리다"
+    },
+    {
+      "w": "purpose",
+      "ko": "목적"
+    },
+    {
+      "w": "opportunity",
+      "ko": "기회"
+    },
+    {
+      "w": "display",
+      "ko": "보여 주다, 전시하다"
+    },
+    {
+      "w": "professional",
+      "ko": "전문가"
+    },
+    {
+      "w": "attend",
+      "ko": "참석하다"
+    },
+    {
+      "w": "creative writing",
+      "ko": "문예 창작"
+    },
+    {
+      "w": "sign up",
+      "ko": "등록하다, 신청하다"
+    }
+  ],
+  "key": [
+    "Teen Arts Festival",
+    "early July",
+    "workshops",
+    "teenagers",
+    "website"
+  ],
+  "notes": [
+    "행사명 및 시기: 제5회 청소년 예술 축제, 매년 7월 초 개최",
+    "분야: 무용, 연극, 음악, 사진, 문예 창작, 미술",
+    "대상 및 신청: 전국 모든 청소년(재학 여부 무관), 웹사이트 신청"
+  ]
+}

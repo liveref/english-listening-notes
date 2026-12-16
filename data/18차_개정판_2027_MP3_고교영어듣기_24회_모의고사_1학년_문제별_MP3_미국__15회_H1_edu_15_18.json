@@ -1,0 +1,172 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_18",
+  "category": "15회",
+  "name": "H1_edu_15_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_18.mp3",
+  "title": "고장 난 TV 리모컨 원인",
+  "lines": [
+    {
+      "s": 11.06,
+      "e": 19.34,
+      "sp": "M",
+      "en": "The TV is fine.",
+      "ko": "TV는 괜찮아."
+    },
+    {
+      "s": 19.92,
+      "e": 22.34,
+      "sp": "W",
+      "en": "There's actually something wrong with the remote control.",
+      "ko": "사실 리모컨에 문제가 있는 거야."
+    },
+    {
+      "s": 23.0,
+      "e": 23.86,
+      "sp": "M",
+      "en": "Oh, I see.",
+      "ko": "아, 그렇구나."
+    },
+    {
+      "s": 24.88,
+      "e": 26.4,
+      "sp": "M",
+      "en": "The buttons aren't working properly.",
+      "ko": "버튼이 제대로 작동하지 않네."
+    },
+    {
+      "s": 27.36,
+      "e": 31.2,
+      "sp": "M",
+      "en": "You have to press on them really hard to make the remote work.",
+      "ko": "리모컨이 작동하게 하려면 버튼을 정말 세게 눌러야 해."
+    },
+    {
+      "s": 31.76,
+      "e": 32.4,
+      "sp": "W",
+      "en": "Yeah,",
+      "ko": "응,"
+    },
+    {
+      "s": 32.88,
+      "e": 34.1,
+      "sp": "W",
+      "en": "I replaced the batteries,",
+      "ko": "건전지를 교체해 봤는데,"
+    },
+    {
+      "s": 34.58,
+      "e": 36.1,
+      "sp": "W",
+      "en": "but that didn't solve the problem.",
+      "ko": "문제가 해결되지 않았어."
+    },
+    {
+      "s": 36.66,
+      "e": 37.14,
+      "sp": "M",
+      "en": "Hmm.",
+      "ko": "음."
+    },
+    {
+      "s": 37.88,
+      "e": 42.34,
+      "sp": "M",
+      "en": "I think I know what caused the remote control to stop working properly.",
+      "ko": "왜 리모컨이 제대로 작동하지 않게 됐는지 알 것 같아."
+    },
+    {
+      "s": 43.22,
+      "e": 44.0,
+      "sp": "W",
+      "en": "Oh, really?",
+      "ko": "아, 정말?"
+    },
+    {
+      "s": 44.66,
+      "e": 44.84,
+      "sp": "W",
+      "en": "What?",
+      "ko": "뭔데?"
+    },
+    {
+      "s": 45.42,
+      "e": 47.84,
+      "sp": "M",
+      "en": "I spilled soda on it a few days ago.",
+      "ko": "며칠 전에 그 위에 탄산음료를 쏟았거든."
+    },
+    {
+      "s": 48.6,
+      "e": 50.56,
+      "sp": "M",
+      "en": "That must have caused the problem.",
+      "ko": "그게 문제를 일으켰나 봐."
+    },
+    {
+      "s": 50.56,
+      "e": 52.04,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "알겠어."
+    },
+    {
+      "s": 52.9,
+      "e": 54.62,
+      "sp": "W",
+      "en": "Can you do something about it then?",
+      "ko": "그럼 그거에 대해 네가 어떻게 좀 해 줄 수 있어?"
+    }
+  ],
+  "glossary": {
+    "remote control": "리모컨",
+    "button": "버튼",
+    "properly": "제대로, 적절히",
+    "press": "누르다",
+    "replace": "교체하다",
+    "battery": "건전지, 배터리",
+    "solve": "해결하다",
+    "cause": "일으키다, 원인",
+    "spill": "쏟다",
+    "soda": "탄산음료"
+  },
+  "vocab": [
+    {
+      "w": "remote control",
+      "ko": "리모컨"
+    },
+    {
+      "w": "properly",
+      "ko": "제대로, 올바르게"
+    },
+    {
+      "w": "replace",
+      "ko": "교체하다"
+    },
+    {
+      "w": "solve a problem",
+      "ko": "문제를 해결하다"
+    },
+    {
+      "w": "cause",
+      "ko": "야기하다, 원인이 되다"
+    },
+    {
+      "w": "spill",
+      "ko": "쏟다, 엎지르다"
+    }
+  ],
+  "key": [
+    "remote",
+    "buttons",
+    "batteries",
+    "spilled",
+    "soda",
+    "problem"
+  ],
+  "notes": [
+    "TV 본체는 정상이나 리모컨 버튼이 제대로 눌리지 않음.",
+    "여자가 건전지를 교체해 보았으나 해결되지 않음.",
+    "남자가 며칠 전 리모컨에 탄산음료를 쏟았던 것이 고장 원인으로 추정됨."
+  ]
+}

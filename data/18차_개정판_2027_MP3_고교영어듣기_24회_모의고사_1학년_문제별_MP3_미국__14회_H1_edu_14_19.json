@@ -1,0 +1,159 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_19",
+  "category": "14회",
+  "name": "H1_edu_14_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_19.mp3",
+  "title": "저작권 무료 편집 앱 소개",
+  "lines": [
+    {
+      "s": 9.46,
+      "e": 10.08,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 17.2,
+      "e": 17.68,
+      "sp": "M",
+      "en": "Mrs.",
+      "ko": "스미스 선생님이,"
+    },
+    {
+      "s": 17.98,
+      "e": 21.9,
+      "sp": "M",
+      "en": "Smith confirmed that it was good enough to post on the school website.",
+      "ko": "학교 웹사이트에 올려도 될 만큼 좋다고 확인해 주셨어."
+    },
+    {
+      "s": 22.8,
+      "e": 26.82,
+      "sp": "W",
+      "en": "This is going to be a great promotion material for our club.",
+      "ko": "우리 동아리의 훌륭한 홍보 자료가 될 거야."
+    },
+    {
+      "s": 27.42,
+      "e": 28.16,
+      "sp": "M",
+      "en": "I hope so.",
+      "ko": "그랬으면 좋겠다."
+    },
+    {
+      "s": 28.16,
+      "e": 28.26,
+      "sp": "M",
+      "en": "Well,",
+      "ko": "음,"
+    },
+    {
+      "s": 28.76,
+      "e": 30.46,
+      "sp": "M",
+      "en": "I put a lot of effort into it.",
+      "ko": "거기에 노력을 많이 들였거든."
+    },
+    {
+      "s": 31.12,
+      "e": 32.12,
+      "sp": "W",
+      "en": "I can see that.",
+      "ko": "그게 보이네."
+    },
+    {
+      "s": 32.86,
+      "e": 36.98,
+      "sp": "W",
+      "en": "How did you manage to find all the music and special effects?",
+      "ko": "음악이랑 특수 효과는 다 어떻게 찾았어?"
+    },
+    {
+      "s": 37.68,
+      "e": 41.84,
+      "sp": "M",
+      "en": "There's an editing app that provides lots of copyright-free material.",
+      "ko": "저작권 무료 자료를 많이 제공하는 편집 앱이 있어."
+    },
+    {
+      "s": 42.62,
+      "e": 44.14,
+      "sp": "W",
+      "en": "Oh, that sounds useful.",
+      "ko": "오, 유용하겠다."
+    },
+    {
+      "s": 45.1,
+      "e": 48.52,
+      "sp": "W",
+      "en": "So you don't need to worry about copyright at all?",
+      "ko": "그럼 저작권 걱정은 전혀 안 해도 돼?"
+    },
+    {
+      "s": 49.18,
+      "e": 49.64,
+      "sp": "M",
+      "en": "That's right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 49.64,
+      "e": 54.1,
+      "sp": "M",
+      "en": "But you have to edit your whole video using only that app.",
+      "ko": "다만 영상 전체를 그 앱으로만 편집해야 해."
+    }
+  ],
+  "glossary": {
+    "confirm": "확인하다",
+    "post": "게시하다",
+    "promotion": "홍보",
+    "material": "자료",
+    "club": "동아리",
+    "effort": "노력",
+    "effect": "효과",
+    "editing": "편집",
+    "provide": "제공하다",
+    "copyright": "저작권",
+    "useful": "유용한"
+  },
+  "vocab": [
+    {
+      "w": "confirm",
+      "ko": "확인하다"
+    },
+    {
+      "w": "promotion material",
+      "ko": "홍보 자료"
+    },
+    {
+      "w": "put effort into",
+      "ko": "~에 노력을 들이다"
+    },
+    {
+      "w": "special effect",
+      "ko": "특수 효과"
+    },
+    {
+      "w": "copyright-free",
+      "ko": "저작권이 없는"
+    },
+    {
+      "w": "useful",
+      "ko": "유용한"
+    }
+  ],
+  "key": [
+    "promotion",
+    "club",
+    "music",
+    "effects",
+    "editing",
+    "copyright"
+  ],
+  "notes": [
+    "결과물: 동아리 홍보 영상(학교 웹사이트 게시 승인)",
+    "활용 도구: 저작권 무료 음악·특수 효과를 제공하는 편집 앱",
+    "조건: 저작권 면제를 위해 영상 전체를 해당 앱으로만 편집해야 함"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_04",
+  "category": "21회",
+  "name": "H1_edu_21_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_04.mp3",
+  "title": "발표 후 긴장으로 인한 복통",
+  "lines": [
+    {
+      "s": 11.42,
+      "e": 13.84,
+      "sp": "W",
+      "en": "We've finally finished our presentation.",
+      "ko": "드디어 우리 발표를 끝냈어."
+    },
+    {
+      "s": 14.66,
+      "e": 16.7,
+      "sp": "M",
+      "en": "Yeah, I'm glad it's over.",
+      "ko": "응, 끝나서 정말 다행이야."
+    },
+    {
+      "s": 17.42,
+      "e": 18.28,
+      "sp": "W",
+      "en": "Let's go for lunch.",
+      "ko": "점심 먹으러 가자."
+    },
+    {
+      "s": 18.8,
+      "e": 19.2,
+      "sp": "W",
+      "en": "I'm starving.",
+      "ko": "배고파 죽겠어."
+    },
+    {
+      "s": 19.96,
+      "e": 22.52,
+      "sp": "M",
+      "en": "Sorry, but I don't think I can.",
+      "ko": "미안하지만 못 갈 것 같아."
+    },
+    {
+      "s": 23.06,
+      "e": 23.62,
+      "sp": "W",
+      "en": "Why?",
+      "ko": "왜?"
+    },
+    {
+      "s": 24.22,
+      "e": 25.26,
+      "sp": "W",
+      "en": "Do you have to go home?",
+      "ko": "집에 가야 해?"
+    },
+    {
+      "s": 25.64,
+      "e": 26.0,
+      "sp": "M",
+      "en": "No.",
+      "ko": "아니."
+    },
+    {
+      "s": 26.64,
+      "e": 30.18,
+      "sp": "M",
+      "en": "Actually, I was so nervous about the presentation",
+      "ko": "사실 발표 때문에 너무 긴장해서"
+    },
+    {
+      "s": 30.18,
+      "e": 33.18,
+      "sp": "M",
+      "en": "that I've had a stomach ache since last night.",
+      "ko": "어젯밤부터 배가 아팠어."
+    },
+    {
+      "s": 33.72,
+      "e": 34.36,
+      "sp": "W",
+      "en": "Oh, no.",
+      "ko": "어머나."
+    },
+    {
+      "s": 35.06,
+      "e": 36.76,
+      "sp": "W",
+      "en": "I didn't know you were that nervous.",
+      "ko": "그렇게 긴장한 줄 몰랐네."
+    },
+    {
+      "s": 37.46,
+      "e": 38.8,
+      "sp": "W",
+      "en": "I hope you feel better soon.",
+      "ko": "얼른 나아졌으면 좋겠다."
+    },
+    {
+      "s": 39.3,
+      "e": 39.64,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 40.28,
+      "e": 43.28,
+      "sp": "M",
+      "en": "I think it'll get better now that it's all over.",
+      "ko": "이제 다 끝났으니 나아질 것 같아."
+    }
+  ],
+  "glossary": {
+    "finally": "드디어, 마침내",
+    "presentation": "발표",
+    "glad": "기쁜, 다행인",
+    "lunch": "점심",
+    "starving": "매우 배고픈",
+    "actually": "사실은",
+    "nervous": "긴장한",
+    "stomach": "배, 위",
+    "ache": "통증",
+    "better": "더 나은"
+  },
+  "vocab": [
+    {
+      "w": "presentation",
+      "ko": "발표"
+    },
+    {
+      "w": "be starving",
+      "ko": "몹시 배고프다"
+    },
+    {
+      "w": "so ~ that ...",
+      "ko": "너무 ~해서 …하다"
+    },
+    {
+      "w": "stomach ache",
+      "ko": "복통"
+    },
+    {
+      "w": "since last night",
+      "ko": "어젯밤부터"
+    },
+    {
+      "w": "now that",
+      "ko": "~이므로, 이제 ~했으니"
+    }
+  ],
+  "key": [
+    "presentation",
+    "lunch",
+    "starving",
+    "nervous",
+    "stomach ache"
+  ],
+  "notes": [
+    "두 사람은 발표를 마친 직후 대화를 나누고 있다.",
+    "여자는 점심을 먹자고 제안하지만 남자는 거절한다.",
+    "남자는 발표 긴장으로 어젯밤부터 복통을 앓고 있다."
+  ]
+}

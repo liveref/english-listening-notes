@@ -1,0 +1,190 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_05",
+  "category": "03회",
+  "name": "H1_edu_03_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_05.mp3",
+  "title": "인쇄업체 이름 문의",
+  "lines": [
+    {
+      "s": 2.48,
+      "e": 3.42,
+      "sp": "W",
+      "en": "Hello, George.",
+      "ko": "여보세요, 조지."
+    },
+    {
+      "s": 15.3,
+      "e": 15.8,
+      "sp": "W",
+      "en": "What's up?",
+      "ko": "무슨 일이야?"
+    },
+    {
+      "s": 16.48,
+      "e": 17.28,
+      "sp": "M",
+      "en": "Hi, Sujin.",
+      "ko": "안녕, 수진아."
+    },
+    {
+      "s": 17.74,
+      "e": 20.44,
+      "sp": "M",
+      "en": "You know I'm working on the school magazine,",
+      "ko": "내가 학교 잡지 작업하고 있는 거 알지?"
+    },
+    {
+      "s": 21.1,
+      "e": 21.22,
+      "sp": "M",
+      "en": "right?",
+      "ko": "그렇지?"
+    },
+    {
+      "s": 21.68,
+      "e": 22.12,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "그럼."
+    },
+    {
+      "s": 22.92,
+      "e": 23.88,
+      "sp": "W",
+      "en": "How is it going?",
+      "ko": "잘 돼 가고 있어?"
+    },
+    {
+      "s": 24.68,
+      "e": 28.38,
+      "sp": "W",
+      "en": "I remember that you were looking for a person to interview.",
+      "ko": "인터뷰할 사람 찾고 있던 거 기억나."
+    },
+    {
+      "s": 28.86,
+      "e": 32.92,
+      "sp": "M",
+      "en": "Yeah, I found the right person among the graduates.",
+      "ko": "응, 졸업생들 중에서 딱 맞는 분을 찾았어."
+    },
+    {
+      "s": 33.76,
+      "e": 35.22,
+      "sp": "W",
+      "en": "Hey, that's wonderful.",
+      "ko": "우와, 잘됐네."
+    },
+    {
+      "s": 36.22,
+      "e": 37.74,
+      "sp": "W",
+      "en": "I knew you would find someone.",
+      "ko": "누군가 찾을 줄 알았어."
+    },
+    {
+      "s": 38.38,
+      "e": 38.76,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 39.44,
+      "e": 41.62,
+      "sp": "M",
+      "en": "I called to ask you something else.",
+      "ko": "다른 걸 물어보려고 전화했어."
+    },
+    {
+      "s": 42.14,
+      "e": 42.96,
+      "sp": "W",
+      "en": "What is it?",
+      "ko": "뭔데?"
+    },
+    {
+      "s": 43.5,
+      "e": 47.08,
+      "sp": "M",
+      "en": "I forgot the name of the printing company that you recommended.",
+      "ko": "네가 추천해 줬던 인쇄업체 이름을 잊어버렸어."
+    },
+    {
+      "s": 47.8,
+      "e": 48.32,
+      "sp": "W",
+      "en": "Oh,",
+      "ko": "아,"
+    },
+    {
+      "s": 48.84,
+      "e": 49.8,
+      "sp": "W",
+      "en": "it's West Press.",
+      "ko": "웨스트 프레스야."
+    },
+    {
+      "s": 50.56,
+      "e": 52.0,
+      "sp": "M",
+      "en": "Thanks a lot, Sujin.",
+      "ko": "정말 고마워, 수진아."
+    }
+  ],
+  "glossary": {
+    "working": "작업하는",
+    "magazine": "잡지",
+    "remember": "기억하다",
+    "interview": "인터뷰하다",
+    "right": "적합한",
+    "among": "~ 중에서",
+    "graduates": "졸업생",
+    "wonderful": "훌륭한, 멋진",
+    "called": "전화했다",
+    "forgot": "잊어버렸다",
+    "printing": "인쇄",
+    "company": "회사, 업체",
+    "recommended": "추천했다"
+  },
+  "vocab": [
+    {
+      "w": "work on",
+      "ko": "~을 작업하다, 애쓰다"
+    },
+    {
+      "w": "school magazine",
+      "ko": "교지, 학교 잡지"
+    },
+    {
+      "w": "graduate",
+      "ko": "졸업생"
+    },
+    {
+      "w": "printing company",
+      "ko": "인쇄업체"
+    },
+    {
+      "w": "recommend",
+      "ko": "추천하다"
+    },
+    {
+      "w": "something else",
+      "ko": "다른 어떤 것"
+    }
+  ],
+  "key": [
+    "magazine",
+    "interview",
+    "graduates",
+    "forgot",
+    "printing",
+    "company",
+    "recommended"
+  ],
+  "notes": [
+    "남자의 근황: 학교 잡지 인터뷰 대상자를 졸업생 중에서 찾음",
+    "전화 용건: 수진이가 추천했던 인쇄업체 이름을 다시 물어보기 위함",
+    "인쇄업체 이름: West Press"
+  ]
+}

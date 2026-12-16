@@ -1,0 +1,222 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_02",
+  "category": "24회",
+  "name": "H1_edu_24_02.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_02.mp3",
+  "title": "감기 빨리 낫는 조언",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 7.91,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 8.69,
+      "e": 9.69,
+      "sp": "W",
+      "en": "Hey Marcus,",
+      "ko": "안녕, 마커스,"
+    },
+    {
+      "s": 10.45,
+      "e": 11.53,
+      "sp": "W",
+      "en": "you look terrible.",
+      "ko": "너 안색이 안 좋아 보여."
+    },
+    {
+      "s": 12.15,
+      "e": 12.85,
+      "sp": "W",
+      "en": "Are you alright?",
+      "ko": "괜찮아?"
+    },
+    {
+      "s": 13.37,
+      "e": 15.05,
+      "sp": "M",
+      "en": "No, I have a cold.",
+      "ko": "아니, 감기에 걸렸어."
+    },
+    {
+      "s": 15.79,
+      "e": 19.53,
+      "sp": "M",
+      "en": "I feel like getting in bed and never coming out again.",
+      "ko": "침대에 들어가서 다시는 나오고 싶지 않을 정도야."
+    },
+    {
+      "s": 20.15,
+      "e": 20.85,
+      "sp": "W",
+      "en": "Oh no,",
+      "ko": "이런,"
+    },
+    {
+      "s": 21.51,
+      "e": 23.07,
+      "sp": "W",
+      "en": "have you taken some medicine?",
+      "ko": "약은 좀 먹었어?"
+    },
+    {
+      "s": 23.75,
+      "e": 26.15,
+      "sp": "M",
+      "en": "Yes, I took some cold pills.",
+      "ko": "응, 감기약을 좀 먹었어."
+    },
+    {
+      "s": 26.79,
+      "e": 29.21,
+      "sp": "M",
+      "en": "I don't know what else to do though.",
+      "ko": "그래도 뭘 더 해야 할지 모르겠어."
+    },
+    {
+      "s": 29.21,
+      "e": 32.29,
+      "sp": "W",
+      "en": "Why don't you try eating some vegetables?",
+      "ko": "채소를 좀 먹어 보는 게 어때?"
+    },
+    {
+      "s": 33.29,
+      "e": 34.73,
+      "sp": "W",
+      "en": "They will help give you vitamins.",
+      "ko": "비타민을 보충하는 데 도움이 될 거야."
+    },
+    {
+      "s": 35.47,
+      "e": 36.49,
+      "sp": "M",
+      "en": "That's a good idea.",
+      "ko": "좋은 생각이네."
+    },
+    {
+      "s": 37.21,
+      "e": 38.51,
+      "sp": "M",
+      "en": "I love eating broccoli.",
+      "ko": "나 브로콜리 먹는 거 좋아하거든."
+    },
+    {
+      "s": 39.27,
+      "e": 41.93,
+      "sp": "W",
+      "en": "Also, you should drink lots of water.",
+      "ko": "그리고 물도 많이 마셔야 해."
+    },
+    {
+      "s": 42.43,
+      "e": 44.93,
+      "sp": "W",
+      "en": "Your body needs water to fight the cold.",
+      "ko": "몸이 감기와 싸우려면 물이 필요하거든."
+    },
+    {
+      "s": 45.57,
+      "e": 45.81,
+      "sp": "M",
+      "en": "Right,",
+      "ko": "맞아,"
+    },
+    {
+      "s": 46.27,
+      "e": 48.25,
+      "sp": "M",
+      "en": "I forgot I should do that.",
+      "ko": "그걸 까먹고 있었네."
+    },
+    {
+      "s": 48.83,
+      "e": 51.11,
+      "sp": "M",
+      "en": "I'll keep a big bottle in my bag.",
+      "ko": "가방에 큰 물병을 넣어 다녀야겠다."
+    },
+    {
+      "s": 51.73,
+      "e": 55.51,
+      "sp": "W",
+      "en": "The most important though is to get lots of rest.",
+      "ko": "하지만 제일 중요한 건 푹 쉬는 거야."
+    },
+    {
+      "s": 56.11,
+      "e": 57.77,
+      "sp": "W",
+      "en": "Go home and go to sleep.",
+      "ko": "집에 가서 자."
+    },
+    {
+      "s": 57.77,
+      "e": 60.75,
+      "sp": "M",
+      "en": "That sounds like a wonderful idea.",
+      "ko": "정말 좋은 생각 같아."
+    },
+    {
+      "s": 61.27,
+      "e": 62.39,
+      "sp": "M",
+      "en": "Thanks for your advice.",
+      "ko": "조언 고마워."
+    }
+  ],
+  "glossary": {
+    "terrible": "끔찍한, 아주 안 좋은",
+    "cold": "감기",
+    "medicine": "약",
+    "pill": "알약",
+    "vegetable": "채소",
+    "vitamin": "비타민",
+    "broccoli": "브로콜리",
+    "fight": "싸우다, 이겨내다",
+    "bottle": "병",
+    "important": "중요한",
+    "rest": "휴식",
+    "advice": "조언"
+  },
+  "vocab": [
+    {
+      "w": "look terrible",
+      "ko": "안색이 매우 안 좋아 보이다"
+    },
+    {
+      "w": "take medicine",
+      "ko": "약을 먹다"
+    },
+    {
+      "w": "vitamin",
+      "ko": "비타민"
+    },
+    {
+      "w": "fight the cold",
+      "ko": "감기와 싸우다"
+    },
+    {
+      "w": "get lots of rest",
+      "ko": "충분한 휴식을 취하다"
+    },
+    {
+      "w": "advice",
+      "ko": "조언, 충고"
+    }
+  ],
+  "key": [
+    "cold",
+    "vegetables",
+    "vitamins",
+    "water",
+    "rest"
+  ],
+  "notes": [
+    "남자의 상태: 감기약은 먹었으나 컨디션이 매우 나쁨",
+    "여자의 조언: 채소(비타민) 섭취, 수분 섭취, 충분한 휴식",
+    "가장 중요하다고 강조한 것: 집에 가서 푹 자고 쉬기"
+  ]
+}

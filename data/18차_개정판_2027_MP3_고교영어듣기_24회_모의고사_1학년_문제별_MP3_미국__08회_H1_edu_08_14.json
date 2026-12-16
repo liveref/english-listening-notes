@@ -1,0 +1,135 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_14",
+  "category": "08회",
+  "name": "H1_edu_08_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_14.mp3",
+  "title": "가정 내 의약품 보관법",
+  "lines": [
+    {
+      "s": 9.9,
+      "e": 11.46,
+      "sp": "W",
+      "en": "Hello listeners.",
+      "ko": "청취자 여러분, 안녕하세요."
+    },
+    {
+      "s": 12.34,
+      "e": 14.04,
+      "sp": "W",
+      "en": "This is Home and Health.",
+      "ko": "홈 앤 헬스입니다."
+    },
+    {
+      "s": 14.8,
+      "e": 21.26,
+      "sp": "W",
+      "en": "It is important to stock up on medicine for your family in case of an emergency.",
+      "ko": "응급 상황에 대비해 가족용 약을 구비해 두는 것이 중요합니다."
+    },
+    {
+      "s": 22.14,
+      "e": 25.82,
+      "sp": "W",
+      "en": "But how can you store medicine at home properly?",
+      "ko": "그렇다면 가정에서 약을 올바르게 보관하려면 어떻게 해야 할까요?"
+    },
+    {
+      "s": 26.86,
+      "e": 31.1,
+      "sp": "W",
+      "en": "First, store your medicine in a cool, dry place.",
+      "ko": "먼저 약을 서늘하고 건조한 곳에 보관하세요."
+    },
+    {
+      "s": 31.86,
+      "e": 36.42,
+      "sp": "W",
+      "en": "Pills and capsules are easily damaged by heat and moisture.",
+      "ko": "알약과 캡슐은 열과 습기에 쉽게 손상됩니다."
+    },
+    {
+      "s": 37.6,
+      "e": 39.84,
+      "sp": "W",
+      "en": "Also, get rid of old medicine.",
+      "ko": "또한 오래된 약은 버리세요."
+    },
+    {
+      "s": 40.7,
+      "e": 49.66,
+      "sp": "W",
+      "en": "Expired medicine can be less effective or even harmful because it may have undergone a change in chemical composition.",
+      "ko": "유통기한이 지난 약은 화학 성분 변화가 일어나 효과가 떨어지거나 해로울 수도 있습니다."
+    },
+    {
+      "s": 50.72,
+      "e": 55.4,
+      "sp": "W",
+      "en": "Please keep these tips in mind so you can store your medicine safely.",
+      "ko": "약을 안전하게 보관할 수 있도록 이 조언들을 명심해 주세요."
+    }
+  ],
+  "glossary": {
+    "listeners": "청취자들",
+    "stock": "비축하다",
+    "medicine": "약",
+    "emergency": "응급 상황",
+    "store": "보관하다",
+    "properly": "적절하게",
+    "cool": "서늘한",
+    "dry": "건조한",
+    "pills": "알약",
+    "capsules": "캡슐",
+    "damaged": "손상된",
+    "heat": "열",
+    "moisture": "습기",
+    "expired": "유통기한이 지난",
+    "effective": "효과적인",
+    "harmful": "해로운",
+    "chemical": "화학의",
+    "composition": "구성/성분"
+  },
+  "vocab": [
+    {
+      "w": "stock up on",
+      "ko": "~을 비축하다, 사 두다"
+    },
+    {
+      "w": "in case of",
+      "ko": "~의 경우에 대비해"
+    },
+    {
+      "w": "properly",
+      "ko": "적절하게, 올바르게"
+    },
+    {
+      "w": "moisture",
+      "ko": "습기"
+    },
+    {
+      "w": "get rid of",
+      "ko": "~을 없애다, 버리다"
+    },
+    {
+      "w": "expired",
+      "ko": "유통기한이 지난"
+    },
+    {
+      "w": "chemical composition",
+      "ko": "화학 성분"
+    }
+  ],
+  "key": [
+    "medicine",
+    "cool",
+    "dry",
+    "moisture",
+    "expired",
+    "harmful",
+    "chemical"
+  ],
+  "notes": [
+    "보관법 1: 열과 습기에 약하므로 서늘하고 건조한 곳에 보관",
+    "보관법 2: 유통기한 지난 약은 성분 변화·효과 저하 위험으로 폐기"
+  ]
+}

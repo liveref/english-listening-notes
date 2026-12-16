@@ -1,0 +1,208 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_13",
+  "category": "13회",
+  "name": "H1_edu_13_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_13.mp3",
+  "title": "저녁 식사 후 설거지와 빨래",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 9.63,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.67,
+      "e": 11.35,
+      "sp": "M",
+      "en": "Wow,",
+      "ko": "와,"
+    },
+    {
+      "s": 11.91,
+      "e": 13.41,
+      "sp": "M",
+      "en": "I'm really full, Mom.",
+      "ko": "엄마, 정말 배불러요."
+    },
+    {
+      "s": 13.93,
+      "e": 16.19,
+      "sp": "M",
+      "en": "I don't think I can finish this chicken.",
+      "ko": "이 치킨 다 못 먹을 것 같아요."
+    },
+    {
+      "s": 17.07,
+      "e": 18.23,
+      "sp": "W",
+      "en": "It's okay, Chad.",
+      "ko": "괜찮아, 채드."
+    },
+    {
+      "s": 19.03,
+      "e": 20.67,
+      "sp": "W",
+      "en": "Don't eat more than you can.",
+      "ko": "무리해서 먹지 마."
+    },
+    {
+      "s": 21.47,
+      "e": 22.99,
+      "sp": "W",
+      "en": "But, did you like the food?",
+      "ko": "그런데 음식은 맛있었니?"
+    },
+    {
+      "s": 23.51,
+      "e": 23.91,
+      "sp": "M",
+      "en": "Sure,",
+      "ko": "물론이죠,"
+    },
+    {
+      "s": 24.53,
+      "e": 27.25,
+      "sp": "M",
+      "en": "your baked chicken is always the best.",
+      "ko": "엄마 구운 치킨은 언제나 최고예요."
+    },
+    {
+      "s": 27.97,
+      "e": 28.83,
+      "sp": "W",
+      "en": "Thank you, dear.",
+      "ko": "고맙구나, 아들."
+    },
+    {
+      "s": 28.83,
+      "e": 32.95,
+      "sp": "W",
+      "en": "If you're full, why don't you take a walk outside?",
+      "ko": "배부르면 밖에 산책 좀 다녀오는 게 어때?"
+    },
+    {
+      "s": 33.67,
+      "e": 36.05,
+      "sp": "M",
+      "en": "I'd like to, but it's getting dark.",
+      "ko": "그러고 싶은데 어두워지고 있어요."
+    },
+    {
+      "s": 36.71,
+      "e": 38.49,
+      "sp": "M",
+      "en": "Why don't I wash the dishes?",
+      "ko": "제가 설거지할까요?"
+    },
+    {
+      "s": 39.33,
+      "e": 42.13,
+      "sp": "W",
+      "en": "We can use our new dishwasher, remember?",
+      "ko": "우리 새 식기세척기 쓰면 되잖아, 기억나지?"
+    },
+    {
+      "s": 42.93,
+      "e": 45.11,
+      "sp": "W",
+      "en": "It's the best thing I've ever bought.",
+      "ko": "내가 산 것 중에 최고야."
+    },
+    {
+      "s": 45.55,
+      "e": 49.19,
+      "sp": "M",
+      "en": "Right, I almost forgot that we have one now.",
+      "ko": "맞다, 이제 그게 있다는 걸 깜빡할 뻔했어요."
+    },
+    {
+      "s": 49.77,
+      "e": 52.29,
+      "sp": "W",
+      "en": "How about collecting your clothes to wash?",
+      "ko": "빨래할 옷 좀 모아 오는 게 어때?"
+    },
+    {
+      "s": 53.01,
+      "e": 55.65,
+      "sp": "W",
+      "en": "I'll do the laundry first thing in the morning.",
+      "ko": "내일 아침에 제일 먼저 빨래 돌릴게."
+    },
+    {
+      "s": 56.19,
+      "e": 57.15,
+      "sp": "M",
+      "en": "Great idea.",
+      "ko": "좋은 생각이에요."
+    },
+    {
+      "s": 57.77,
+      "e": 59.33,
+      "sp": "M",
+      "en": "I'll bring them right away.",
+      "ko": "금방 가져올게요."
+    },
+    {
+      "s": 59.91,
+      "e": 60.25,
+      "sp": "W",
+      "en": "Good.",
+      "ko": "좋아."
+    }
+  ],
+  "glossary": {
+    "full": "배부른",
+    "finish": "다 먹다",
+    "baked": "구운",
+    "walk": "산책",
+    "dark": "어두운",
+    "dishes": "설거지",
+    "dishwasher": "식기세척기",
+    "forgot": "잊었다",
+    "collect": "모으다",
+    "clothes": "옷",
+    "laundry": "빨래"
+  },
+  "vocab": [
+    {
+      "w": "take a walk",
+      "ko": "산책하다"
+    },
+    {
+      "w": "wash the dishes",
+      "ko": "설거지하다"
+    },
+    {
+      "w": "dishwasher",
+      "ko": "식기세척기"
+    },
+    {
+      "w": "do the laundry",
+      "ko": "빨래를 하다"
+    },
+    {
+      "w": "first thing in the morning",
+      "ko": "아침에 제일 먼저"
+    },
+    {
+      "w": "right away",
+      "ko": "곧바로, 당장"
+    }
+  ],
+  "key": [
+    "chicken",
+    "walk",
+    "dishes",
+    "dishwasher",
+    "clothes",
+    "laundry"
+  ],
+  "notes": [
+    "산책 제안: 날이 어두워져서(getting dark) 보류",
+    "설거지 제안: 새로 산 식기세척기(dishwasher) 사용 예정",
+    "아들이 할 일: 내일 아침 빨래를 위해 세탁할 옷 모아오기"
+  ]
+}

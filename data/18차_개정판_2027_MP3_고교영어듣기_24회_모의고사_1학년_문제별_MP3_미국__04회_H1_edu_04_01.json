@@ -1,0 +1,180 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_01",
+  "category": "04회",
+  "name": "H1_edu_04_01.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_01.mp3",
+  "title": "식당용 앞치마 주문",
+  "lines": [
+    {
+      "s": 7.66,
+      "e": 9.1,
+      "sp": "M",
+      "en": "Good evening,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 9.68,
+      "e": 11.02,
+      "sp": "M",
+      "en": "how may I help you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 11.8,
+      "e": 16.88,
+      "sp": "W",
+      "en": "I'd like to order 50 custom-made aprons for the servers at my restaurant.",
+      "ko": "저희 식당 서빙 직원들을 위해 맞춤 앞치마 50장을 주문하고 싶어요."
+    },
+    {
+      "s": 17.44,
+      "e": 19.4,
+      "sp": "M",
+      "en": "How about this bib apron?",
+      "ko": "이 가슴받이 앞치마는 어떠신가요?"
+    },
+    {
+      "s": 20.1,
+      "e": 23.82,
+      "sp": "M",
+      "en": "It's a popular style and provides full body coverage.",
+      "ko": "인기 있는 스타일이고 몸 전체를 덮어 줍니다."
+    },
+    {
+      "s": 24.66,
+      "e": 27.1,
+      "sp": "W",
+      "en": "I was thinking of getting waist aprons.",
+      "ko": "저는 허리 앞치마를 생각하고 있었어요."
+    },
+    {
+      "s": 27.56,
+      "e": 29.78,
+      "sp": "W",
+      "en": "They look more convenient to wear.",
+      "ko": "입기에 더 편리해 보이거든요."
+    },
+    {
+      "s": 30.57,
+      "e": 30.9,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "알겠습니다,"
+    },
+    {
+      "s": 31.52,
+      "e": 35.06,
+      "sp": "M",
+      "en": "then how about this striped one with a front pocket?",
+      "ko": "그럼 앞주머니가 달린 이 줄무늬 앞치마는 어떠세요?"
+    },
+    {
+      "s": 35.58,
+      "e": 36.84,
+      "sp": "W",
+      "en": "Oh, I like it.",
+      "ko": "아, 마음에 들어요."
+    },
+    {
+      "s": 37.46,
+      "e": 39.68,
+      "sp": "W",
+      "en": "It's more stylish than the plain ones.",
+      "ko": "무지 앞치마보다 훨씬 세련됐네요."
+    },
+    {
+      "s": 40.34,
+      "e": 45.22,
+      "sp": "M",
+      "en": "You can put the logo and name of your restaurant on the pocket if you want.",
+      "ko": "원하시면 주머니에 식당 로고와 이름을 넣으실 수 있습니다."
+    },
+    {
+      "s": 45.84,
+      "e": 48.78,
+      "sp": "W",
+      "en": "I'll just put the name of the restaurant on it.",
+      "ko": "식당 이름만 넣을게요."
+    },
+    {
+      "s": 49.34,
+      "e": 50.34,
+      "sp": "W",
+      "en": "It's Owls.",
+      "ko": "‘아울스(Owls)’예요."
+    },
+    {
+      "s": 50.8,
+      "e": 51.36,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "알겠습니다,"
+    },
+    {
+      "s": 51.84,
+      "e": 53.64,
+      "sp": "M",
+      "en": "that is an excellent choice.",
+      "ko": "정말 탁월한 선택이십니다."
+    }
+  ],
+  "glossary": {
+    "order": "주문하다",
+    "custom": "맞춤의",
+    "aprons": "앞치마",
+    "servers": "서빙 직원",
+    "restaurant": "식당",
+    "bib": "가슴받이",
+    "popular": "인기 있는",
+    "provides": "제공하다",
+    "coverage": "가림, 덮는 범위",
+    "waist": "허리",
+    "convenient": "편리한",
+    "striped": "줄무늬의",
+    "pocket": "주머니",
+    "stylish": "세련된",
+    "plain": "무지의",
+    "logo": "로고",
+    "excellent": "훌륭한"
+  },
+  "vocab": [
+    {
+      "w": "custom-made",
+      "ko": "맞춤 제작된"
+    },
+    {
+      "w": "bib apron",
+      "ko": "가슴받이 앞치마"
+    },
+    {
+      "w": "waist apron",
+      "ko": "허리 앞치마"
+    },
+    {
+      "w": "coverage",
+      "ko": "덮는 범위, 보호"
+    },
+    {
+      "w": "striped",
+      "ko": "줄무늬가 있는"
+    },
+    {
+      "w": "stylish",
+      "ko": "세련된, 멋스러운"
+    }
+  ],
+  "key": [
+    "custom",
+    "aprons",
+    "bib",
+    "waist",
+    "striped",
+    "pocket",
+    "logo"
+  ],
+  "notes": [
+    "주문 품목: 식당 서빙 직원용 맞춤 앞치마 50장",
+    "선택 디자인: 허리 앞치마(waist apron) + 줄무늬(striped) + 앞주머니 있음",
+    "인쇄 옵션: 로고는 제외하고 식당 이름(Owls)만 주머니에 인쇄"
+  ]
+}

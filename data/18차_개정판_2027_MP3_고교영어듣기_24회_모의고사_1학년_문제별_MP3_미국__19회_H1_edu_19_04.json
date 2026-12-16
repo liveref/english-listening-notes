@@ -1,0 +1,179 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_04",
+  "category": "19회",
+  "name": "H1_edu_19_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_04.mp3",
+  "title": "카페에 가는 이유",
+  "lines": [
+    {
+      "s": 9.99,
+      "e": 11.11,
+      "sp": "M",
+      "en": "Hi Evelyn.",
+      "ko": "안녕, 에블린."
+    },
+    {
+      "s": 11.81,
+      "e": 12.51,
+      "sp": "M",
+      "en": "Where are you headed?",
+      "ko": "어디 가는 길이야?"
+    },
+    {
+      "s": 13.37,
+      "e": 16.89,
+      "sp": "W",
+      "en": "I'm on my way to Roly Poly coffee shop.",
+      "ko": "롤리폴리 카페에 가는 길이야."
+    },
+    {
+      "s": 17.45,
+      "e": 21.17,
+      "sp": "M",
+      "en": "Oh, I hear their maple latte is excellent.",
+      "ko": "아, 거기 메이플 라떼가 끝내준다고 들었어."
+    },
+    {
+      "s": 21.83,
+      "e": 22.29,
+      "sp": "W",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 23.09,
+      "e": 26.05,
+      "sp": "W",
+      "en": "Some of my friends told me their croissants are great.",
+      "ko": "친구들은 거기 크루아상이 정말 맛있다고 하더라."
+    },
+    {
+      "s": 26.05,
+      "e": 28.09,
+      "sp": "M",
+      "en": "You can say that again.",
+      "ko": "말도 마, 정말 맛있지."
+    },
+    {
+      "s": 29.07,
+      "e": 34.33,
+      "sp": "M",
+      "en": "The golden crust is crunchy and they're so buttery and soft on the inside.",
+      "ko": "노릇한 겉은 바삭하고 속은 버터 향이 가득하면서 부드럽거든."
+    },
+    {
+      "s": 35.13,
+      "e": 37.13,
+      "sp": "W",
+      "en": "That sounds so delicious.",
+      "ko": "듣기만 해도 너무 맛있다."
+    },
+    {
+      "s": 37.93,
+      "e": 40.25,
+      "sp": "M",
+      "en": "Are you going there to buy some croissants?",
+      "ko": "크루아상 사러 가는 거야?"
+    },
+    {
+      "s": 40.89,
+      "e": 45.25,
+      "sp": "W",
+      "en": "No, actually my big brother works there part-time.",
+      "ko": "아니, 사실 우리 오빠가 거기서 아르바이트를 하거든."
+    },
+    {
+      "s": 45.95,
+      "e": 48.11,
+      "sp": "W",
+      "en": "He asked me to bring him his wallet.",
+      "ko": "지갑 좀 갖다 달라고 부탁했어."
+    },
+    {
+      "s": 48.75,
+      "e": 49.13,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "아,"
+    },
+    {
+      "s": 49.59,
+      "e": 52.05,
+      "sp": "M",
+      "en": "the guy working in the morning is your brother?",
+      "ko": "오전에 일하는 남자분이 네 오빠였구나?"
+    },
+    {
+      "s": 52.57,
+      "e": 53.11,
+      "sp": "W",
+      "en": "Yeah,",
+      "ko": "응,"
+    },
+    {
+      "s": 53.69,
+      "e": 56.49,
+      "sp": "W",
+      "en": "say hi to him next time you see him.",
+      "ko": "다음에 보면 인사 전해 줘."
+    }
+  ],
+  "glossary": {
+    "headed": "향하는",
+    "maple": "메이플",
+    "excellent": "뛰어난",
+    "croissants": "크루아상",
+    "golden": "황금빛의",
+    "crust": "겉껍질",
+    "crunchy": "바삭바삭한",
+    "buttery": "버터 맛이 나는",
+    "soft": "부드러운",
+    "inside": "안쪽",
+    "delicious": "맛있는",
+    "brother": "오빠/형",
+    "wallet": "지갑",
+    "morning": "아침"
+  },
+  "vocab": [
+    {
+      "w": "be headed",
+      "ko": "~로 향하다"
+    },
+    {
+      "w": "on one's way to",
+      "ko": "~로 가는 길에"
+    },
+    {
+      "w": "you can say that again",
+      "ko": "전적으로 동감이다"
+    },
+    {
+      "w": "crust",
+      "ko": "겉껍질, 크러스트"
+    },
+    {
+      "w": "crunchy",
+      "ko": "바삭바삭한"
+    },
+    {
+      "w": "part-time",
+      "ko": "시간제로, 아르바이트로"
+    },
+    {
+      "w": "wallet",
+      "ko": "지갑"
+    }
+  ],
+  "key": [
+    "headed",
+    "croissants",
+    "crunchy",
+    "wallet",
+    "morning"
+  ],
+  "notes": [
+    "목적지: 롤리폴리(Roly Poly) 카페 (음성인식 'lowly poly')",
+    "추천 메뉴: 메이플 라떼, 크루아상",
+    "방문 이유: 아르바이트하는 오빠에게 지갑 전달"
+  ]
+}

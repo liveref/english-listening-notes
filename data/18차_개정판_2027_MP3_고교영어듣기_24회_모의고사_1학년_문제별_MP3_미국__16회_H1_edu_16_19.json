@@ -1,0 +1,162 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_19",
+  "category": "16회",
+  "name": "H1_edu_16_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_19.mp3",
+  "title": "기후 변화 관련 참고 도서",
+  "lines": [
+    {
+      "s": 20.72,
+      "e": 26.46,
+      "sp": "M",
+      "en": "Yes, I'm writing about the impacts of climate change on food.",
+      "ko": "네, 기후 변화가 식량에 미치는 영향에 대해 글을 쓰고 있어요."
+    },
+    {
+      "s": 27.2,
+      "e": 28.44,
+      "sp": "W",
+      "en": "That's a good subject.",
+      "ko": "좋은 주제네요."
+    },
+    {
+      "s": 29.1,
+      "e": 29.72,
+      "sp": "M",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    },
+    {
+      "s": 30.46,
+      "e": 33.08,
+      "sp": "M",
+      "en": "Now I want to find some reference books,",
+      "ko": "이제 참고 도서를 좀 찾고 싶은데,"
+    },
+    {
+      "s": 33.72,
+      "e": 35.7,
+      "sp": "M",
+      "en": "but I'm not sure where to start.",
+      "ko": "어디서부터 시작해야 할지 모르겠어요."
+    },
+    {
+      "s": 36.26,
+      "e": 36.96,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "그렇군요."
+    },
+    {
+      "s": 37.88,
+      "e": 40.88,
+      "sp": "W",
+      "en": "How about books about the history of agriculture?",
+      "ko": "농업의 역사에 관한 책들은 어떨까요?"
+    },
+    {
+      "s": 41.82,
+      "e": 42.06,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "아,"
+    },
+    {
+      "s": 42.58,
+      "e": 43.5,
+      "sp": "M",
+      "en": "that makes sense.",
+      "ko": "그게 말이 되네요."
+    },
+    {
+      "s": 44.42,
+      "e": 47.32,
+      "sp": "M",
+      "en": "As agriculture is highly dependent on the climate.",
+      "ko": "농업은 기후에 크게 의존하니까요."
+    },
+    {
+      "s": 48.1,
+      "e": 50.84,
+      "sp": "M",
+      "en": "That type of book could be a helpful reference.",
+      "ko": "그런 종류의 책이 유용한 참고 자료가 될 수 있겠네요."
+    },
+    {
+      "s": 51.58,
+      "e": 52.18,
+      "sp": "W",
+      "en": "That's right.",
+      "ko": "맞습니다."
+    },
+    {
+      "s": 53.02,
+      "e": 56.8,
+      "sp": "W",
+      "en": "Maybe I can lend you some of my books related to the topic.",
+      "ko": "그 주제와 관련된 제 책 몇 권을 빌려드릴 수도 있어요."
+    },
+    {
+      "s": 56.8,
+      "e": 59.18,
+      "sp": "W",
+      "en": "Come to see me tomorrow morning.",
+      "ko": "내일 아침에 저를 찾아오세요."
+    }
+  ],
+  "glossary": {
+    "impact": "영향",
+    "climate change": "기후 변화",
+    "subject": "주제",
+    "reference book": "참고 도서",
+    "agriculture": "농업",
+    "dependent": "의존하는",
+    "helpful": "도움이 되는",
+    "lend": "빌려주다",
+    "related to": "~와 관련된",
+    "topic": "주제"
+  },
+  "vocab": [
+    {
+      "w": "impact",
+      "ko": "영향, 충격"
+    },
+    {
+      "w": "climate change",
+      "ko": "기후 변화"
+    },
+    {
+      "w": "reference book",
+      "ko": "참고 도서"
+    },
+    {
+      "w": "agriculture",
+      "ko": "농업"
+    },
+    {
+      "w": "be dependent on",
+      "ko": "~에 의존하다"
+    },
+    {
+      "w": "lend",
+      "ko": "빌려주다"
+    },
+    {
+      "w": "related to",
+      "ko": "~와 관련된"
+    }
+  ],
+  "key": [
+    "climate change",
+    "food",
+    "reference",
+    "agriculture",
+    "lend",
+    "tomorrow"
+  ],
+  "notes": [
+    "남자의 글 주제: 기후 변화가 식량에 미치는 영향.",
+    "추천 자료: 기후에 크게 의존하는 농업의 역사 관련 책.",
+    "여자는 관련 개인 도서를 빌려주기 위해 남자를 내일 아침에 오라고 함."
+  ]
+}

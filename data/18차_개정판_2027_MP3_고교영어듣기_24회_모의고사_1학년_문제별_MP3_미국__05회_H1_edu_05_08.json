@@ -1,0 +1,208 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_08",
+  "category": "05회",
+  "name": "H1_edu_05_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_08.mp3",
+  "title": "와이파이 공유기 교체",
+  "lines": [
+    {
+      "s": 1.01,
+      "e": 1.55,
+      "sp": "W",
+      "en": "Hello.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 10.07,
+      "e": 11.43,
+      "sp": "W",
+      "en": "Thank you for coming.",
+      "ko": "와 주셔서 감사합니다."
+    },
+    {
+      "s": 12.01,
+      "e": 12.63,
+      "sp": "M",
+      "en": "You're welcome.",
+      "ko": "별말씀을요."
+    },
+    {
+      "s": 13.43,
+      "e": 15.17,
+      "sp": "M",
+      "en": "What seems to be the problem?",
+      "ko": "어떤 문제가 있는 것 같나요?"
+    },
+    {
+      "s": 15.75,
+      "e": 19.13,
+      "sp": "W",
+      "en": "My internet has been down since last night.",
+      "ko": "어젯밤부터 인터넷이 안 돼요."
+    },
+    {
+      "s": 19.83,
+      "e": 20.31,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 20.91,
+      "e": 21.97,
+      "sp": "M",
+      "en": "Let me take a look.",
+      "ko": "한번 살펴보겠습니다."
+    },
+    {
+      "s": 22.95,
+      "e": 27.35,
+      "sp": "M",
+      "en": "It seems that your Wi-Fi router is not working properly.",
+      "ko": "와이파이 공유기가 제대로 작동하지 않는 것 같네요."
+    },
+    {
+      "s": 28.28,
+      "e": 29.79,
+      "sp": "W",
+      "en": "That doesn't sound good.",
+      "ko": "좋은 소식은 아니네요."
+    },
+    {
+      "s": 30.65,
+      "e": 31.77,
+      "sp": "W",
+      "en": "Can it be repaired?",
+      "ko": "수리가 될까요?"
+    },
+    {
+      "s": 32.45,
+      "e": 32.87,
+      "sp": "M",
+      "en": "No.",
+      "ko": "아니요."
+    },
+    {
+      "s": 33.45,
+      "e": 36.15,
+      "sp": "M",
+      "en": "I'm afraid you'll have to install a new one.",
+      "ko": "유감이지만 새 걸로 설치하셔야 할 것 같습니다."
+    },
+    {
+      "s": 36.63,
+      "e": 38.63,
+      "sp": "M",
+      "en": "This one is unrepairable.",
+      "ko": "이건 수리가 불가능합니다."
+    },
+    {
+      "s": 39.17,
+      "e": 39.89,
+      "sp": "W",
+      "en": "Oh no.",
+      "ko": "이런, 안 돼."
+    },
+    {
+      "s": 40.65,
+      "e": 45.27,
+      "sp": "W",
+      "en": "Does that mean I can't use the internet until I get a new router?",
+      "ko": "그럼 새 공유기를 구할 때까지 인터넷을 못 쓴다는 뜻인가요?"
+    },
+    {
+      "s": 46.09,
+      "e": 46.85,
+      "sp": "M",
+      "en": "Don't worry.",
+      "ko": "걱정 마세요."
+    },
+    {
+      "s": 47.37,
+      "e": 49.57,
+      "sp": "M",
+      "en": "I have a spare one in my car.",
+      "ko": "제 차에 여분이 하나 있습니다."
+    },
+    {
+      "s": 50.03,
+      "e": 52.57,
+      "sp": "M",
+      "en": "I can replace the broken one with it.",
+      "ko": "고장 난 걸 그걸로 교체해 드릴 수 있어요."
+    },
+    {
+      "s": 53.21,
+      "e": 53.91,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    },
+    {
+      "s": 54.47,
+      "e": 56.09,
+      "sp": "W",
+      "en": "That's a huge relief.",
+      "ko": "정말 큰 다행이네요."
+    }
+  ],
+  "glossary": {
+    "down": "작동 중단된",
+    "router": "공유기, 라우터",
+    "properly": "제대로, 적절히",
+    "repair": "수리하다",
+    "afraid": "유감인, 걱정하는",
+    "install": "설치하다",
+    "unrepairable": "수리 불가능한",
+    "until": "~까지",
+    "spare": "여분의",
+    "replace": "교체하다",
+    "broken": "고장 난",
+    "huge": "큰, 거대한",
+    "relief": "안도, 다행"
+  },
+  "vocab": [
+    {
+      "w": "be down",
+      "ko": "(인터넷·시스템 등이) 중단되다"
+    },
+    {
+      "w": "Wi-Fi router",
+      "ko": "와이파이 공유기"
+    },
+    {
+      "w": "properly",
+      "ko": "제대로"
+    },
+    {
+      "w": "unrepairable",
+      "ko": "수리 불가능한"
+    },
+    {
+      "w": "spare",
+      "ko": "여분의"
+    },
+    {
+      "w": "replace A with B",
+      "ko": "A를 B로 교체하다"
+    },
+    {
+      "w": "relief",
+      "ko": "안도감, 다행"
+    }
+  ],
+  "key": [
+    "internet",
+    "router",
+    "properly",
+    "unrepairable",
+    "spare",
+    "replace",
+    "relief"
+  ],
+  "notes": [
+    "여자의 집 인터넷이 어젯밤부터 연결되지 않아 수리기사가 방문함.",
+    "와이파이 공유기가 고장 나 수리가 불가능한(unrepairable) 상태임.",
+    "기사가 차에 있는 여분의 공유기로 즉시 교체해 주기로 함."
+  ]
+}

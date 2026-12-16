@@ -1,0 +1,210 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_02",
+  "category": "10회",
+  "name": "H1_edu_10_02.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_02.mp3",
+  "title": "자율주행차 도입에 대한 의견",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 9.29,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.29,
+      "e": 11.01,
+      "sp": "M",
+      "en": "Mandy,",
+      "ko": "맨디,"
+    },
+    {
+      "s": 11.63,
+      "e": 12.61,
+      "sp": "M",
+      "en": "have you heard?",
+      "ko": "그 소식 들었어?"
+    },
+    {
+      "s": 13.51,
+      "e": 16.09,
+      "sp": "M",
+      "en": "Self-driving cars will soon be allowed.",
+      "ko": "자율주행차가 곧 허용될 거래."
+    },
+    {
+      "s": 16.97,
+      "e": 17.51,
+      "sp": "W",
+      "en": "I've heard.",
+      "ko": "들었어."
+    },
+    {
+      "s": 18.35,
+      "e": 19.91,
+      "sp": "W",
+      "en": "I think it's wonderful news.",
+      "ko": "정말 멋진 소식이라고 생각해."
+    },
+    {
+      "s": 20.75,
+      "e": 22.13,
+      "sp": "W",
+      "en": "A new era is coming.",
+      "ko": "새로운 시대가 오고 있어."
+    },
+    {
+      "s": 22.89,
+      "e": 25.97,
+      "sp": "M",
+      "en": "Imagine the roads packed with self-driving cars.",
+      "ko": "자율주행차로 가득 찬 도로를 상상해 봐."
+    },
+    {
+      "s": 26.61,
+      "e": 29.79,
+      "sp": "W",
+      "en": "It's nice that people don't need to drive themselves.",
+      "ko": "사람들이 직접 운전할 필요가 없다니 좋지."
+    },
+    {
+      "s": 30.49,
+      "e": 33.51,
+      "sp": "W",
+      "en": "There will be far fewer traffic accidents.",
+      "ko": "교통사고도 훨씬 줄어들 거야."
+    },
+    {
+      "s": 34.33,
+      "e": 37.61,
+      "sp": "M",
+      "en": "I agree that machines are more reliable than humans.",
+      "ko": "기계가 인간보다 더 신뢰할 수 있다는 건 동의해."
+    },
+    {
+      "s": 38.29,
+      "e": 43.11,
+      "sp": "M",
+      "en": "But what if an unmanned car gets into an accident or hacked?",
+      "ko": "하지만 무인 자동차가 사고를 내거나 해킹당하면 어쩌지?"
+    },
+    {
+      "s": 43.81,
+      "e": 44.25,
+      "sp": "W",
+      "en": "Well,",
+      "ko": "글쎄,"
+    },
+    {
+      "s": 44.85,
+      "e": 46.71,
+      "sp": "W",
+      "en": "there's still a long way to go.",
+      "ko": "아직 갈 길이 멀긴 해."
+    },
+    {
+      "s": 47.53,
+      "e": 48.29,
+      "sp": "W",
+      "en": "But eventually,",
+      "ko": "하지만 결국엔,"
+    },
+    {
+      "s": 48.81,
+      "e": 50.67,
+      "sp": "W",
+      "en": "people will figure out a way.",
+      "ko": "사람들이 해결책을 찾아낼 거야."
+    },
+    {
+      "s": 51.29,
+      "e": 52.59,
+      "sp": "M",
+      "en": "I hope you are right.",
+      "ko": "네 말이 맞길 바라."
+    },
+    {
+      "s": 53.17,
+      "e": 53.95,
+      "sp": "M",
+      "en": "After all,",
+      "ko": "결국,"
+    },
+    {
+      "s": 54.43,
+      "e": 57.33,
+      "sp": "M",
+      "en": "the tide has turned and we have to go with it.",
+      "ko": "시대의 흐름이 바뀌었으니 우리도 따라가야지."
+    }
+  ],
+  "glossary": {
+    "heard": "들었다",
+    "self-driving": "자율주행의",
+    "cars": "자동차",
+    "soon": "곧",
+    "allowed": "허용되는",
+    "wonderful": "멋진",
+    "news": "소식",
+    "era": "시대",
+    "imagine": "상상하다",
+    "roads": "도로",
+    "packed": "가득 찬",
+    "fewer": "더 적은",
+    "traffic": "교통",
+    "accidents": "사고",
+    "reliable": "신뢰할 수 있는",
+    "humans": "인간",
+    "unmanned": "무인의",
+    "hacked": "해킹당한",
+    "eventually": "결국",
+    "tide": "흐름, 조류"
+  },
+  "vocab": [
+    {
+      "w": "self-driving car",
+      "ko": "자율주행차"
+    },
+    {
+      "w": "era",
+      "ko": "시대"
+    },
+    {
+      "w": "packed with",
+      "ko": "~로 가득 찬"
+    },
+    {
+      "w": "traffic accident",
+      "ko": "교통사고"
+    },
+    {
+      "w": "reliable",
+      "ko": "신뢰할 수 있는"
+    },
+    {
+      "w": "unmanned",
+      "ko": "무인의"
+    },
+    {
+      "w": "figure out",
+      "ko": "알아내다, 해결책을 찾다"
+    },
+    {
+      "w": "the tide has turned",
+      "ko": "흐름(추세)이 바뀌었다"
+    }
+  ],
+  "key": [
+    "self-driving",
+    "accidents",
+    "reliable",
+    "unmanned",
+    "hacked",
+    "eventually"
+  ],
+  "notes": [
+    "맨디는 자율주행차가 교통사고를 줄이고 편리할 것이라며 긍정적으로 봄.",
+    "남자는 사고나 해킹 같은 위험성을 우려하면서도 결국 시대의 흐름임을 인정함."
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_13",
+  "category": "15회",
+  "name": "H1_edu_15_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_13.mp3",
+  "title": "조별 발표 모임 연락",
+  "lines": [
+    {
+      "s": 3.69,
+      "e": 4.31,
+      "sp": "M",
+      "en": "Hey,",
+      "ko": "안녕,"
+    },
+    {
+      "s": 15.37,
+      "e": 15.65,
+      "sp": "M",
+      "en": "Brenda.",
+      "ko": "브렌다."
+    },
+    {
+      "s": 17.39,
+      "e": 18.55,
+      "sp": "M",
+      "en": "Are you still at home?",
+      "ko": "아직 집에 있어?"
+    },
+    {
+      "s": 19.23,
+      "e": 20.59,
+      "sp": "W",
+      "en": "Yes, what's up?",
+      "ko": "응, 무슨 일이야?"
+    },
+    {
+      "s": 21.13,
+      "e": 26.43,
+      "sp": "M",
+      "en": "I just wanted to know if I should bring my laptop to our group presentation meeting.",
+      "ko": "조별 발표 모임에 내 노트북을 가져가야 하는지 물어보려고."
+    },
+    {
+      "s": 26.87,
+      "e": 28.81,
+      "sp": "W",
+      "en": "Yes, that would be great.",
+      "ko": "응, 가져오면 정말 좋겠다."
+    },
+    {
+      "s": 29.27,
+      "e": 31.31,
+      "sp": "W",
+      "en": "I'm bringing my file on a USB.",
+      "ko": "난 내 파일을 USB에 담아 갈게."
+    },
+    {
+      "s": 31.97,
+      "e": 32.59,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "알겠어."
+    },
+    {
+      "s": 33.21,
+      "e": 35.63,
+      "sp": "M",
+      "en": "Oh, did you tell Charlie that I'm here?",
+      "ko": "아, 찰리한테 나 여기 있다고 말했어?"
+    },
+    {
+      "s": 37.17,
+      "e": 37.91,
+      "sp": "W",
+      "en": "Oh,",
+      "ko": "아,"
+    },
+    {
+      "s": 39.81,
+      "e": 39.95,
+      "sp": "W",
+      "en": "no.",
+      "ko": "아니."
+    },
+    {
+      "s": 40.39,
+      "e": 41.35,
+      "sp": "W",
+      "en": "I totally forgot.",
+      "ko": "완전히 깜빡했어."
+    },
+    {
+      "s": 42.25,
+      "e": 43.71,
+      "sp": "W",
+      "en": "He usually arrives early,",
+      "ko": "걔가 보통 일찍 도착하는데,"
+    },
+    {
+      "s": 44.63,
+      "e": 46.57,
+      "sp": "W",
+      "en": "so I hope he hasn't already left.",
+      "ko": "이미 출발하지 않았으면 좋겠다."
+    },
+    {
+      "s": 47.13,
+      "e": 48.77,
+      "sp": "M",
+      "en": "You'd better text him quickly.",
+      "ko": "얼른 문자 보내는 게 좋겠어."
+    },
+    {
+      "s": 49.43,
+      "e": 53.29,
+      "sp": "W",
+      "en": "Yes, I'll do it right now before I forget again.",
+      "ko": "응, 또 잊어버리기 전에 지금 당장 보낼게."
+    }
+  ],
+  "glossary": {
+    "laptop": "노트북",
+    "group": "조, 그룹",
+    "presentation": "발표",
+    "meeting": "모임",
+    "bring": "가져오다",
+    "file": "파일",
+    "totally": "완전히",
+    "forget": "잊다",
+    "usually": "보통",
+    "arrive": "도착하다",
+    "leave": "출발하다, 떠나다",
+    "text": "문자를 보내다",
+    "quickly": "빨리"
+  },
+  "vocab": [
+    {
+      "w": "group presentation",
+      "ko": "조별 발표"
+    },
+    {
+      "w": "laptop",
+      "ko": "노트북 컴퓨터"
+    },
+    {
+      "w": "totally forgot",
+      "ko": "완전히 잊어버렸다"
+    },
+    {
+      "w": "arrive early",
+      "ko": "일찍 도착하다"
+    },
+    {
+      "w": "had better",
+      "ko": "~하는 게 낫다"
+    },
+    {
+      "w": "text someone",
+      "ko": "~에게 문자 메시지를 보내다"
+    }
+  ],
+  "key": [
+    "laptop",
+    "presentation",
+    "usb",
+    "charlie",
+    "forgot",
+    "text"
+  ],
+  "notes": [
+    "남자는 노트북을 챙겨 가기로 하고, 여자는 USB에 발표 파일을 담아 가기로 함.",
+    "여자가 찰리에게 연락하는 것을 깜빡함.",
+    "여자는 또 잊기 전에 지금 바로 찰리에게 문자를 보내기로 함."
+  ]
+}

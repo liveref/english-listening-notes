@@ -1,0 +1,157 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_20",
+  "category": "03회",
+  "name": "H1_edu_03_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_20.mp3",
+  "title": "전학생에게 점심 자리 권유",
+  "lines": [
+    {
+      "s": 2.0,
+      "e": 12.32,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 12.32,
+      "e": 15.66,
+      "sp": "M",
+      "en": "Lindsey is a compassionate, kind, high school student.",
+      "ko": "린지는 동정심 많고 친절한 고등학생입니다."
+    },
+    {
+      "s": 16.56,
+      "e": 17.38,
+      "sp": "M",
+      "en": "Lunchtime comes,",
+      "ko": "점심시간이 되자,"
+    },
+    {
+      "s": 18.26,
+      "e": 20.84,
+      "sp": "M",
+      "en": "and she joins her friends in the dining hall.",
+      "ko": "그녀는 식당에서 친구들과 함께합니다."
+    },
+    {
+      "s": 21.6,
+      "e": 23.62,
+      "sp": "M",
+      "en": "As she puts down her tray,",
+      "ko": "식판을 내려놓을 때,"
+    },
+    {
+      "s": 24.18,
+      "e": 27.0,
+      "sp": "M",
+      "en": "she sees that a new student, Andrew,",
+      "ko": "그녀는 전학생 앤드류가"
+    },
+    {
+      "s": 27.54,
+      "e": 29.02,
+      "sp": "M",
+      "en": "also holding a tray,",
+      "ko": "역시 식판을 든 채로,"
+    },
+    {
+      "s": 29.64,
+      "e": 31.92,
+      "sp": "M",
+      "en": "is looking around to find a seat.",
+      "ko": "자리를 찾기 위해 두리번거리는 것을 봅니다."
+    },
+    {
+      "s": 32.82,
+      "e": 36.64,
+      "sp": "M",
+      "en": "Lindsey notices that Andrew is hesitant to join his classmates.",
+      "ko": "린지는 앤드류가 반 친구들에게 합류하기를 망설이고 있다는 걸 알아차립니다."
+    },
+    {
+      "s": 38.02,
+      "e": 38.3,
+      "sp": "M",
+      "en": "So,",
+      "ko": "그래서"
+    },
+    {
+      "s": 38.78,
+      "e": 42.96,
+      "sp": "M",
+      "en": "Lindsey decides to invite him to join her at her table.",
+      "ko": "린지는 자신의 테이블에 함께 앉자고 그를 초대하기로 합니다."
+    },
+    {
+      "s": 43.92,
+      "e": 44.94,
+      "sp": "M",
+      "en": "In this situation,",
+      "ko": "이 상황에서,"
+    },
+    {
+      "s": 45.58,
+      "e": 48.56,
+      "sp": "M",
+      "en": "what would Lindsey most likely say to Andrew?",
+      "ko": "린지는 앤드류에게 뭐라고 말할 가능성이 가장 높을까요?"
+    }
+  ],
+  "glossary": {
+    "compassionate": "동정심 많은, 따뜻한",
+    "kind": "친절한",
+    "lunchtime": "점심시간",
+    "joins": "합류하다",
+    "dining": "식사",
+    "hall": "홀, 식당",
+    "tray": "식판",
+    "seat": "자리",
+    "notices": "알아차리다",
+    "hesitant": "망설이는",
+    "classmates": "반 친구들",
+    "decides": "결정하다",
+    "invite": "초대하다",
+    "situation": "상황",
+    "likely": "~할 것 같은"
+  },
+  "vocab": [
+    {
+      "w": "compassionate",
+      "ko": "동정심 많은, 배려심 깊은"
+    },
+    {
+      "w": "dining hall",
+      "ko": "구내식당"
+    },
+    {
+      "w": "tray",
+      "ko": "식판, 쟁반"
+    },
+    {
+      "w": "look around",
+      "ko": "주위를 둘러보다"
+    },
+    {
+      "w": "hesitant",
+      "ko": "망설이는, 주저하는"
+    },
+    {
+      "w": "invite ~ to",
+      "ko": "~을 …에 초대하다"
+    }
+  ],
+  "key": [
+    "compassionate",
+    "dining",
+    "tray",
+    "seat",
+    "hesitant",
+    "invite",
+    "situation"
+  ],
+  "notes": [
+    "등장인물: 배려심 깊은 고등학생 Lindsey와 전학생 Andrew",
+    "상황: 식당에서 식판을 들고 앉을 자리를 못 찾아 망설이는 전학생 발견",
+    "행동 결정: Lindsey가 자기 테이블에 함께 앉자고 초대하려는 상황"
+  ]
+}

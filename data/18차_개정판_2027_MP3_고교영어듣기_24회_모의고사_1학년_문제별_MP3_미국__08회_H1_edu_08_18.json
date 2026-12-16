@@ -1,0 +1,144 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_18",
+  "category": "08회",
+  "name": "H1_edu_08_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_18.mp3",
+  "title": "발열로 인한 조퇴 요청",
+  "lines": [
+    {
+      "s": 17.83,
+      "e": 22.15,
+      "sp": "W",
+      "en": "I'm not feeling well today, I think I have a fever.",
+      "ko": "오늘 몸이 안 좋아요. 열이 나는 것 같아요."
+    },
+    {
+      "s": 22.81,
+      "e": 25.33,
+      "sp": "M",
+      "en": "Did you take some medicine for that?",
+      "ko": "열 내리는 약은 좀 먹었니?"
+    },
+    {
+      "s": 25.83,
+      "e": 29.09,
+      "sp": "W",
+      "en": "Yes, I got some from the nurse's office.",
+      "ko": "네, 보건실에서 받아 먹었어요."
+    },
+    {
+      "s": 29.09,
+      "e": 30.07,
+      "sp": "M",
+      "en": "Good.",
+      "ko": "잘했구나."
+    },
+    {
+      "s": 30.77,
+      "e": 33.89,
+      "sp": "M",
+      "en": "Is there anyone who can look after you at home?",
+      "ko": "집에서 너를 돌봐 줄 사람이 있니?"
+    },
+    {
+      "s": 34.43,
+      "e": 36.65,
+      "sp": "W",
+      "en": "Both my parents are at work,",
+      "ko": "부모님 두 분 다 직장에 계시지만,"
+    },
+    {
+      "s": 37.27,
+      "e": 39.19,
+      "sp": "W",
+      "en": "but I can take care of myself.",
+      "ko": "저 혼자 돌볼 수 있어요."
+    },
+    {
+      "s": 39.95,
+      "e": 45.25,
+      "sp": "M",
+      "en": "Then I'll call your mother and let her know that you leave early due to sickness.",
+      "ko": "그럼 어머니께 전화드려서 아파서 조퇴한다고 말씀드릴게."
+    },
+    {
+      "s": 46.05,
+      "e": 48.15,
+      "sp": "W",
+      "en": "I'm afraid of getting her worried.",
+      "ko": "엄마가 걱정하실까 봐 걱정돼요."
+    },
+    {
+      "s": 49.13,
+      "e": 51.11,
+      "sp": "W",
+      "en": "Could you please not make the call?",
+      "ko": "전화 안 하시면 안 될까요?"
+    },
+    {
+      "s": 51.71,
+      "e": 52.77,
+      "sp": "M",
+      "en": "I'm afraid not.",
+      "ko": "안 된단다."
+    },
+    {
+      "s": 53.23,
+      "e": 56.35,
+      "sp": "M",
+      "en": "It's my job to inform your parents of your condition.",
+      "ko": "부모님께 네 상태를 알려 드리는 게 내 일이란다."
+    }
+  ],
+  "glossary": {
+    "fever": "열",
+    "medicine": "약",
+    "nurse": "보건교사/간호사",
+    "office": "실/사무실",
+    "parents": "부모님",
+    "early": "일찍/조퇴로",
+    "sickness": "아픔/질병",
+    "worried": "걱정하는",
+    "inform": "알리다",
+    "condition": "상태"
+  },
+  "vocab": [
+    {
+      "w": "have a fever",
+      "ko": "열이 나다"
+    },
+    {
+      "w": "nurse's office",
+      "ko": "보건실"
+    },
+    {
+      "w": "look after",
+      "ko": "돌보다"
+    },
+    {
+      "w": "leave early",
+      "ko": "조퇴하다"
+    },
+    {
+      "w": "due to",
+      "ko": "~ 때문에"
+    },
+    {
+      "w": "inform A of B",
+      "ko": "A에게 B를 알리다"
+    }
+  ],
+  "key": [
+    "fever",
+    "nurse",
+    "leave",
+    "early",
+    "worried",
+    "inform",
+    "condition"
+  ],
+  "notes": [
+    "학생이 발열로 보건실 약 복용 후 조퇴 예정",
+    "어머니 걱정 우려로 연락 말아 달라 요청했으나 교사가 원칙상 통보 결정"
+  ]
+}

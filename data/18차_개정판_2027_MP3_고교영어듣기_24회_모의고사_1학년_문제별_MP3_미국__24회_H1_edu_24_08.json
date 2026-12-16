@@ -1,0 +1,168 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_08",
+  "category": "24회",
+  "name": "H1_edu_24_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_08.mp3",
+  "title": "병원에서의 두통 진료",
+  "lines": [
+    {
+      "s": 8.37,
+      "e": 9.69,
+      "sp": "W",
+      "en": "Hi there.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 10.05,
+      "e": 11.49,
+      "sp": "M",
+      "en": "What brings you in today?",
+      "ko": "오늘 어디가 불편해서 오셨나요?"
+    },
+    {
+      "s": 12.35,
+      "e": 12.67,
+      "sp": "W",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 13.17,
+      "e": 16.37,
+      "sp": "W",
+      "en": "I'm here because I've been having persistent headaches.",
+      "ko": "지속적인 두통이 있어서 왔습니다."
+    },
+    {
+      "s": 17.13,
+      "e": 18.81,
+      "sp": "M",
+      "en": "Let me take a look at you.",
+      "ko": "어디 한번 진찰해 볼게요."
+    },
+    {
+      "s": 19.73,
+      "e": 22.45,
+      "sp": "M",
+      "en": "Have you experienced any other symptoms?",
+      "ko": "다른 증상을 경험하신 게 있나요?"
+    },
+    {
+      "s": 23.11,
+      "e": 23.77,
+      "sp": "W",
+      "en": "Actually,",
+      "ko": "사실,"
+    },
+    {
+      "s": 24.23,
+      "e": 27.27,
+      "sp": "W",
+      "en": "I've been feeling dizzy and nauseous as well.",
+      "ko": "어지럽고 메스꺼움도 느껴졌어요."
+    },
+    {
+      "s": 27.75,
+      "e": 29.79,
+      "sp": "M",
+      "en": "How long has this been going on?",
+      "ko": "이런 증상이 얼마나 계속되었나요?"
+    },
+    {
+      "s": 29.79,
+      "e": 33.01,
+      "sp": "W",
+      "en": "I'd say for about a week now.",
+      "ko": "대략 일주일 정도 된 것 같아요."
+    },
+    {
+      "s": 33.47,
+      "e": 33.95,
+      "sp": "M",
+      "en": "Alright.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 34.45,
+      "e": 38.41,
+      "sp": "M",
+      "en": "I'll conduct some tests and see what might be causing these symptoms.",
+      "ko": "검사를 몇 가지 진행해서 원인이 무엇인지 확인해 보겠습니다."
+    },
+    {
+      "s": 39.07,
+      "e": 41.99,
+      "sp": "W",
+      "en": "Please do whatever you can to help me.",
+      "ko": "제가 나을 수 있게 최선을 다해 주세요."
+    },
+    {
+      "s": 42.55,
+      "e": 43.29,
+      "sp": "M",
+      "en": "Don't worry.",
+      "ko": "걱정 마세요."
+    },
+    {
+      "s": 43.99,
+      "e": 46.53,
+      "sp": "M",
+      "en": "We'll figure it out and make sure you feel better.",
+      "ko": "원인을 찾아내서 괜찮아지도록 해 드리겠습니다."
+    }
+  ],
+  "glossary": {
+    "persistent": "지속적인",
+    "headache": "두통",
+    "experience": "경험하다",
+    "symptom": "증상",
+    "dizzy": "어지러운",
+    "nauseous": "메스꺼운",
+    "conduct": "진행하다, 실시하다",
+    "test": "검사",
+    "cause": "원인이 되다",
+    "figure out": "알아내다, 해결하다"
+  },
+  "vocab": [
+    {
+      "w": "persistent",
+      "ko": "지속적인, 끈질긴"
+    },
+    {
+      "w": "headache",
+      "ko": "두통"
+    },
+    {
+      "w": "symptom",
+      "ko": "증상"
+    },
+    {
+      "w": "dizzy",
+      "ko": "어지러운"
+    },
+    {
+      "w": "nauseous",
+      "ko": "메스꺼운, 구역질이 나는"
+    },
+    {
+      "w": "conduct tests",
+      "ko": "검사를 실시하다"
+    },
+    {
+      "w": "figure out",
+      "ko": "알아내다"
+    }
+  ],
+  "key": [
+    "persistent headaches",
+    "dizzy",
+    "nauseous",
+    "a week",
+    "tests"
+  ],
+  "notes": [
+    "환자 증상: 지속적 두통, 어지러움, 메스꺼움",
+    "지속 기간: 약 일주일",
+    "의사의 계획: 원인 파악을 위한 검사 진행"
+  ]
+}

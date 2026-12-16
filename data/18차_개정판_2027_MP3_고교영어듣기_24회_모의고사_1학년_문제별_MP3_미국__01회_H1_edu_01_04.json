@@ -1,0 +1,191 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_04",
+  "category": "01회",
+  "name": "H1_edu_01_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_04.mp3",
+  "title": "빵집에 두고 온 책 찾기",
+  "lines": [
+    {
+      "s": 3.4,
+      "e": 4.3,
+      "sp": "M",
+      "en": "Hey Beth,",
+      "ko": "안녕, 베스,"
+    },
+    {
+      "s": 11.78,
+      "e": 12.78,
+      "sp": "M",
+      "en": "where are you heading?",
+      "ko": "어디 가는 길이야?"
+    },
+    {
+      "s": 13.42,
+      "e": 14.1,
+      "sp": "W",
+      "en": "Hi, Ethan.",
+      "ko": "안녕, 이선."
+    },
+    {
+      "s": 15.04,
+      "e": 18.78,
+      "sp": "W",
+      "en": "I'm on my way to the bakery near the subway station.",
+      "ko": "지하철역 근처 빵집에 가는 길이야."
+    },
+    {
+      "s": 19.36,
+      "e": 21.1,
+      "sp": "M",
+      "en": "The one that just opened?",
+      "ko": "방금 문 연 그곳 말이야?"
+    },
+    {
+      "s": 22.04,
+      "e": 22.66,
+      "sp": "M",
+      "en": "So am I.",
+      "ko": "나도 거기 가."
+    },
+    {
+      "s": 23.26,
+      "e": 25.66,
+      "sp": "M",
+      "en": "Are you going there to buy some bread?",
+      "ko": "거기 빵 사러 가는 거야?"
+    },
+    {
+      "s": 26.2,
+      "e": 29.26,
+      "sp": "M",
+      "en": "No, I'm working part-time at the bakery.",
+      "ko": "아니, 난 그 빵집에서 아르바이트하고 있어."
+    },
+    {
+      "s": 29.26,
+      "e": 31.0,
+      "sp": "W",
+      "en": "Oh, really?",
+      "ko": "오, 정말?"
+    },
+    {
+      "s": 32.0,
+      "e": 35.38,
+      "sp": "W",
+      "en": "I stopped in there yesterday and tried some of the bread.",
+      "ko": "어제 거기 들러서 빵을 좀 먹어 봤어."
+    },
+    {
+      "s": 36.12,
+      "e": 37.26,
+      "sp": "W",
+      "en": "It was really good.",
+      "ko": "정말 맛있더라."
+    },
+    {
+      "s": 37.82,
+      "e": 40.22,
+      "sp": "M",
+      "en": "So, you're going there to buy more?",
+      "ko": "그래서 더 사러 가는 거야?"
+    },
+    {
+      "s": 40.88,
+      "e": 41.42,
+      "sp": "W",
+      "en": "No,",
+      "ko": "아니,"
+    },
+    {
+      "s": 41.92,
+      "e": 44.22,
+      "sp": "W",
+      "en": "I left my school books there yesterday,",
+      "ko": "어제 거기에 학교 책들을 두고 와서,"
+    },
+    {
+      "s": 45.08,
+      "e": 47.42,
+      "sp": "W",
+      "en": "so I'm going back to pick them up.",
+      "ko": "다시 찾아오려고 가는 거야."
+    },
+    {
+      "s": 47.9,
+      "e": 48.48,
+      "sp": "M",
+      "en": "I see.",
+      "ko": "그렇구나."
+    },
+    {
+      "s": 49.04,
+      "e": 50.6,
+      "sp": "M",
+      "en": "I'm glad you found them.",
+      "ko": "찾았다니 다행이네."
+    },
+    {
+      "s": 51.08,
+      "e": 52.58,
+      "sp": "W",
+      "en": "I should be more careful.",
+      "ko": "앞으로 더 조심해야겠어."
+    }
+  ],
+  "glossary": {
+    "heading": "향하는",
+    "bakery": "빵집",
+    "subway": "지하철",
+    "station": "역",
+    "opened": "열었다",
+    "bread": "빵",
+    "working": "일하는",
+    "stopped": "들렀다",
+    "yesterday": "어제",
+    "tried": "먹어 보았다",
+    "school": "학교",
+    "books": "책들",
+    "glad": "기쁜, 다행인",
+    "found": "찾았다",
+    "careful": "조심하는"
+  },
+  "vocab": [
+    {
+      "w": "be heading to",
+      "ko": "~로 향하다"
+    },
+    {
+      "w": "on one's way to",
+      "ko": "~로 가는 길에"
+    },
+    {
+      "w": "work part-time",
+      "ko": "아르바이트를 하다"
+    },
+    {
+      "w": "stop in",
+      "ko": "잠깐 들르다"
+    },
+    {
+      "w": "pick up",
+      "ko": "찾아오다, 집다"
+    },
+    {
+      "w": "be glad",
+      "ko": "기쁘다, 다행이다"
+    }
+  ],
+  "key": [
+    "bakery",
+    "subway",
+    "part-time",
+    "books",
+    "yesterday",
+    "pick"
+  ],
+  "notes": [
+    "남자(Ethan)는 새로 문을 연 지하철역 근처 빵집에서 아르바이트를 한다.",
+    "여자(Beth)는 어제 그 빵집에 들러 빵을 먹었다.",
+    "여자는 빵을 더 사러 가는 것이 아니라 두고 온 학교 책을 찾으러 가는 길이다."
+  ]
+}

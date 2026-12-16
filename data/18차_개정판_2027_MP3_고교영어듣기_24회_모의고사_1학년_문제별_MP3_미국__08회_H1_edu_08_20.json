@@ -1,0 +1,139 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_20",
+  "category": "08회",
+  "name": "H1_edu_08_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_20.mp3",
+  "title": "만화책 양도 제안",
+  "lines": [
+    {
+      "s": 12.07,
+      "e": 16.31,
+      "sp": "N",
+      "en": "Helen is moving to another region because of her parents' work.",
+      "ko": "헬렌은 부모님 직장 때문에 다른 지역으로 이사하게 되었다."
+    },
+    {
+      "s": 17.41,
+      "e": 18.27,
+      "sp": "N",
+      "en": "While packing,",
+      "ko": "짐을 싸던 중에,"
+    },
+    {
+      "s": 18.97,
+      "e": 24.37,
+      "sp": "N",
+      "en": "she finds that she has too much stuff to carry all the way across the country.",
+      "ko": "전국을 가로질러 가져가기에는 짐이 너무 많다는 것을 알게 된다."
+    },
+    {
+      "s": 25.05,
+      "e": 32.65,
+      "sp": "N",
+      "en": "She decides to get rid of some things, including her comic books.",
+      "ko": "그녀는 만화책을 포함한 몇몇 물건을 정리하기로 결심한다."
+    },
+    {
+      "s": 33.65,
+      "e": 34.85,
+      "sp": "N",
+      "en": "She thinks of Paul,",
+      "ko": "그녀는 폴을 떠올리는데,"
+    },
+    {
+      "s": 35.43,
+      "e": 35.95,
+      "sp": "N",
+      "en": "her classmate,",
+      "ko": "같은 반 친구인 폴은,"
+    },
+    {
+      "s": 36.71,
+      "e": 39.03,
+      "sp": "N",
+      "en": "who likes vintage comics very much.",
+      "ko": "빈티지 만화를 매우 좋아한다."
+    },
+    {
+      "s": 40.17,
+      "e": 40.53,
+      "sp": "N",
+      "en": "So,",
+      "ko": "그래서,"
+    },
+    {
+      "s": 41.07,
+      "e": 44.73,
+      "sp": "N",
+      "en": "she would like to ask him if he would want her comic books.",
+      "ko": "그녀는 폴에게 자신의 만화책을 원할지 물어보고 싶어 한다."
+    },
+    {
+      "s": 45.73,
+      "e": 46.79,
+      "sp": "N",
+      "en": "In this situation,",
+      "ko": "이런 상황에서,"
+    },
+    {
+      "s": 47.57,
+      "e": 50.37,
+      "sp": "N",
+      "en": "what would Helen most likely say to Paul?",
+      "ko": "헬렌은 폴에게 무엇이라고 말하겠는가?"
+    }
+  ],
+  "glossary": {
+    "moving": "이사하는",
+    "region": "지역",
+    "packing": "짐 싸는 것",
+    "stuff": "물건",
+    "carry": "옮기다",
+    "across": "가로질러",
+    "country": "나라",
+    "decides": "결심하다",
+    "classmate": "반 친구",
+    "vintage": "빈티지의",
+    "comics": "만화책",
+    "situation": "상황"
+  },
+  "vocab": [
+    {
+      "w": "move to",
+      "ko": "~로 이사하다"
+    },
+    {
+      "w": "region",
+      "ko": "지역"
+    },
+    {
+      "w": "get rid of",
+      "ko": "처분하다, 없애다"
+    },
+    {
+      "w": "classmate",
+      "ko": "반 친구"
+    },
+    {
+      "w": "vintage",
+      "ko": "빈티지, 고전적인"
+    },
+    {
+      "w": "most likely",
+      "ko": "가장 ~할 것 같은"
+    }
+  ],
+  "key": [
+    "moving",
+    "packing",
+    "stuff",
+    "comic",
+    "books",
+    "vintage",
+    "paul"
+  ],
+  "notes": [
+    "헬렌이 이사 짐을 줄이기 위해 만화책을 처분하려 함",
+    "빈티지 만화를 좋아하는 반 친구 폴에게 가질 의향을 묻는 상황"
+  ]
+}

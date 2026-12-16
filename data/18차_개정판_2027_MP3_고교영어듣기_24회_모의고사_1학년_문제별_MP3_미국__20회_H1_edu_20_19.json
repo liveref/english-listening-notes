@@ -1,0 +1,169 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_19",
+  "category": "20회",
+  "name": "H1_edu_20_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_19.mp3",
+  "title": "발표 파일 누락 대처",
+  "lines": [
+    {
+      "s": 10.86,
+      "e": 15.16,
+      "sp": "M",
+      "en": "We have a problem with our English literature presentation.",
+      "ko": "우리 영문학 발표에 문제가 생겼어."
+    },
+    {
+      "s": 15.7,
+      "e": 16.28,
+      "sp": "W",
+      "en": "What?",
+      "ko": "뭐?"
+    },
+    {
+      "s": 16.88,
+      "e": 17.66,
+      "sp": "W",
+      "en": "It's this afternoon.",
+      "ko": "오늘 오후에 있잖아."
+    },
+    {
+      "s": 18.66,
+      "e": 19.44,
+      "sp": "W",
+      "en": "What's the problem?",
+      "ko": "무슨 문제인데?"
+    },
+    {
+      "s": 20.14,
+      "e": 23.54,
+      "sp": "M",
+      "en": "I can't find the presentation file on my tablet PC.",
+      "ko": "내 태블릿 PC에서 발표 파일을 못 찾겠어."
+    },
+    {
+      "s": 24.54,
+      "e": 25.14,
+      "sp": "W",
+      "en": "What happened?",
+      "ko": "어떻게 된 거야?"
+    },
+    {
+      "s": 26.04,
+      "e": 28.94,
+      "sp": "M",
+      "en": "I think I forgot to move it to my tablet PC.",
+      "ko": "태블릿 PC로 옮기는 걸 깜빡한 것 같아."
+    },
+    {
+      "s": 28.94,
+      "e": 32.46,
+      "sp": "M",
+      "en": "After working on it on my computer at home.",
+      "ko": "집 컴퓨터에서 작업하고 나서 말이야."
+    },
+    {
+      "s": 33.34,
+      "e": 36.0,
+      "sp": "W",
+      "en": "Then will you have to run home to get it?",
+      "ko": "그럼 집에 달려가서 가져와야 하는 거야?"
+    },
+    {
+      "s": 36.44,
+      "e": 37.3,
+      "sp": "M",
+      "en": "I guess so.",
+      "ko": "그런가 봐."
+    },
+    {
+      "s": 38.28,
+      "e": 39.3,
+      "sp": "M",
+      "en": "But wait a minute.",
+      "ko": "그런데 잠깐만."
+    },
+    {
+      "s": 39.9,
+      "e": 42.64,
+      "sp": "M",
+      "en": "Didn't I email the file to you last week?",
+      "ko": "내가 지난주에 너한테 그 파일 이메일로 보내지 않았나?"
+    },
+    {
+      "s": 43.36,
+      "e": 47.16,
+      "sp": "W",
+      "en": "Yes, but we edited it several times after that.",
+      "ko": "응, 하지만 그 뒤에 우리가 여러 번 수정했잖아."
+    },
+    {
+      "s": 47.78,
+      "e": 50.52,
+      "sp": "M",
+      "en": "I know the final version almost by heart.",
+      "ko": "최종본 내용은 거의 외우고 있어."
+    },
+    {
+      "s": 51.3,
+      "e": 54.0,
+      "sp": "M",
+      "en": "I can edit it again in half an hour.",
+      "ko": "30분이면 다시 수정할 수 있어."
+    }
+  ],
+  "glossary": {
+    "literature": "문학",
+    "presentation": "발표",
+    "afternoon": "오후",
+    "file": "파일",
+    "tablet": "태블릿",
+    "forgot": "잊었다",
+    "move": "옮기다",
+    "email": "이메일로 보내다",
+    "edited": "수정했다",
+    "several": "여러",
+    "final": "최종의",
+    "version": "버전",
+    "heart": "외워서",
+    "half": "절반"
+  },
+  "vocab": [
+    {
+      "w": "literature",
+      "ko": "문학"
+    },
+    {
+      "w": "presentation",
+      "ko": "발표"
+    },
+    {
+      "w": "edit",
+      "ko": "편집하다, 수정하다"
+    },
+    {
+      "w": "final version",
+      "ko": "최종본"
+    },
+    {
+      "w": "by heart",
+      "ko": "암기하여, 외워서"
+    },
+    {
+      "w": "half an hour",
+      "ko": "30분"
+    }
+  ],
+  "key": [
+    "literature",
+    "presentation",
+    "tablet",
+    "edited",
+    "version",
+    "heart"
+  ],
+  "notes": [
+    "문제: 오늘 오후 영문학 발표인데 태블릿 PC에 최종 파일이 없음",
+    "대안: 지난주 이메일로 보낸 이전 버전 파일 활용",
+    "해결: 남자가 최종본을 거의 외우고 있어 30분 만에 재수정 가능"
+  ]
+}

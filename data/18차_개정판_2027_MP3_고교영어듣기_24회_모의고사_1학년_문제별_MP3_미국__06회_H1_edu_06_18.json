@@ -1,0 +1,143 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_18",
+  "category": "06회",
+  "name": "H1_edu_06_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_18.mp3",
+  "title": "새 학기 친구 사귀기 걱정",
+  "lines": [
+    {
+      "s": 15.29,
+      "e": 21.51,
+      "sp": "M",
+      "en": "I'm just thinking about starting the new school year and making new friends, Mom.",
+      "ko": "그냥 새 학년 시작하고 새 친구 사귀는 걸 생각 중이에요, 엄마."
+    },
+    {
+      "s": 22.01,
+      "e": 22.73,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "그렇구나."
+    },
+    {
+      "s": 23.41,
+      "e": 26.19,
+      "sp": "W",
+      "en": "I thought you were looking forward to it.",
+      "ko": "엄마는 네가 그걸 기대하고 있는 줄 알았는데."
+    },
+    {
+      "s": 26.19,
+      "e": 27.17,
+      "sp": "M",
+      "en": "I am,",
+      "ko": "기대하긴 하는데,"
+    },
+    {
+      "s": 27.69,
+      "e": 33.31,
+      "sp": "M",
+      "en": "but I'm also worried that I might not be able to find any friends to hang out with.",
+      "ko": "한편으로는 같이 어울릴 친구를 못 찾을까 봐 걱정도 돼요."
+    },
+    {
+      "s": 33.93,
+      "e": 38.01,
+      "sp": "W",
+      "en": "Your future classmates are probably thinking the same thing.",
+      "ko": "앞으로 만날 반 친구들도 아마 똑같이 생각하고 있을 거야."
+    },
+    {
+      "s": 38.73,
+      "e": 40.39,
+      "sp": "W",
+      "en": "It's difficult for everyone.",
+      "ko": "누구에게나 어려운 일이거든."
+    },
+    {
+      "s": 41.13,
+      "e": 42.25,
+      "sp": "M",
+      "en": "I guess you're right.",
+      "ko": "그런 것 같아요."
+    },
+    {
+      "s": 42.91,
+      "e": 44.47,
+      "sp": "M",
+      "en": "So what can I do?",
+      "ko": "그럼 어떻게 하면 좋을까요?"
+    },
+    {
+      "s": 45.21,
+      "e": 50.01,
+      "sp": "W",
+      "en": "Just be open-minded and start talking to your classmates first.",
+      "ko": "그냥 열린 마음을 갖고 반 친구들에게 먼저 말을 걸어 보렴."
+    },
+    {
+      "s": 50.01,
+      "e": 51.33,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "알았어요,"
+    },
+    {
+      "s": 51.89,
+      "e": 56.43,
+      "sp": "M",
+      "en": "but what if I really can't find any friends I can get along with?",
+      "ko": "근데 만약 정말 잘 어울릴 친구를 못 찾으면 어쩌죠?"
+    }
+  ],
+  "glossary": {
+    "start": "시작하다",
+    "friend": "친구",
+    "worried": "걱정하는",
+    "classmate": "반 친구, 급우",
+    "probably": "아마",
+    "difficult": "어려운",
+    "open-minded": "열린 마음의",
+    "forward": "기대하는",
+    "hang": "어울리다",
+    "along": "함께"
+  },
+  "vocab": [
+    {
+      "w": "look forward to",
+      "ko": "~을 기대하다"
+    },
+    {
+      "w": "hang out with",
+      "ko": "~와 어울려 놀다"
+    },
+    {
+      "w": "classmate",
+      "ko": "급우, 반 친구"
+    },
+    {
+      "w": "open-minded",
+      "ko": "마음이 열린"
+    },
+    {
+      "w": "what if ~",
+      "ko": "만약 ~하면 어쩌지?"
+    },
+    {
+      "w": "get along with",
+      "ko": "~와 잘 지내다"
+    }
+  ],
+  "key": [
+    "school",
+    "friends",
+    "worried",
+    "classmates",
+    "open-minded",
+    "talking"
+  ],
+  "notes": [
+    "아들이 새 학년에 어울릴 친구를 못 사귈까 봐 걱정함.",
+    "엄마는 다른 친구들도 같을 것이라며 열린 마음으로 먼저 말을 걸어 보라고 조언함."
+  ]
+}

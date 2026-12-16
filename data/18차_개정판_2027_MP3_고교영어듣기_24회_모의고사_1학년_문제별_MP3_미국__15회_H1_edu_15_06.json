@@ -1,0 +1,192 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_06",
+  "category": "15회",
+  "name": "H1_edu_15_06.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_06.mp3",
+  "title": "헬스장 휴대전화 금지 규정",
+  "lines": [
+    {
+      "s": 8.44,
+      "e": 14.0,
+      "sp": "M",
+      "en": "Have you tried the new gym that opened up in the shopping center?",
+      "ko": "쇼핑센터에 새로 생긴 헬스장에 가 봤어?"
+    },
+    {
+      "s": 14.36,
+      "e": 17.14,
+      "sp": "W",
+      "en": "Yeah, I've been there a few times.",
+      "ko": "응, 몇 번 가 봤어."
+    },
+    {
+      "s": 17.54,
+      "e": 19.58,
+      "sp": "W",
+      "en": "It's got some great equipment.",
+      "ko": "운동 기구들이 정말 좋더라."
+    },
+    {
+      "s": 20.46,
+      "e": 24.96,
+      "sp": "M",
+      "en": "Did you know they have a no-phone policy in the workout area?",
+      "ko": "운동 구역에서 휴대전화 사용 금지 정책이 있다는 거 알았어?"
+    },
+    {
+      "s": 25.78,
+      "e": 27.46,
+      "sp": "M",
+      "en": "I think it's a bit strict.",
+      "ko": "좀 엄격한 것 같아."
+    },
+    {
+      "s": 27.46,
+      "e": 30.64,
+      "sp": "W",
+      "en": "I actually appreciate that rule.",
+      "ko": "나는 사실 그 규칙이 마음에 들어."
+    },
+    {
+      "s": 31.48,
+      "e": 35.3,
+      "sp": "W",
+      "en": "It helps me focus on my workout without distractions.",
+      "ko": "방해받지 않고 운동에 집중하는 데 도움이 되거든."
+    },
+    {
+      "s": 36.26,
+      "e": 41.76,
+      "sp": "M",
+      "en": "But what if you need to take an important call or respond to a message?",
+      "ko": "하지만 중요한 전화를 받거나 메시지에 답장해야 하면 어떡해?"
+    },
+    {
+      "s": 42.68,
+      "e": 46.58,
+      "sp": "W",
+      "en": "They have designated areas outside the workout zone,",
+      "ko": "운동 구역 밖에 지정된 공간이 있어,"
+    },
+    {
+      "s": 47.08,
+      "e": 49.62,
+      "sp": "W",
+      "en": "where phone use is allowed for emergencies.",
+      "ko": "비상시에 휴대전화 사용이 허용되는 곳이지."
+    },
+    {
+      "s": 50.9,
+      "e": 52.6,
+      "sp": "M",
+      "en": "I suppose that makes sense.",
+      "ko": "그건 말이 되는 것 같네."
+    },
+    {
+      "s": 52.6,
+      "e": 57.48,
+      "sp": "M",
+      "en": "It's just frustrating when you need to quickly check something.",
+      "ko": "뭔가 빨리 확인해야 할 때 답답할 뿐이야."
+    },
+    {
+      "s": 58.04,
+      "e": 58.68,
+      "sp": "W",
+      "en": "I understand.",
+      "ko": "이해해."
+    },
+    {
+      "s": 59.86,
+      "e": 66.56,
+      "sp": "W",
+      "en": "But it's also nice to have a space where you can disconnect and focus on your fitness goals.",
+      "ko": "하지만 휴대전화에서 벗어나 운동 목표에 집중할 수 있는 공간이 있는 것도 좋잖아."
+    },
+    {
+      "s": 67.38,
+      "e": 70.2,
+      "sp": "M",
+      "en": "Yeah, I can see the benefits of that.",
+      "ko": "응, 그 장점도 알겠어."
+    },
+    {
+      "s": 71.08,
+      "e": 73.0,
+      "sp": "M",
+      "en": "Thanks for sharing your perspective.",
+      "ko": "네 관점을 공유해 줘서 고마워."
+    },
+    {
+      "s": 73.88,
+      "e": 74.4,
+      "sp": "W",
+      "en": "No problem.",
+      "ko": "천만에."
+    }
+  ],
+  "glossary": {
+    "equipment": "장비, 기구",
+    "policy": "정책, 규정",
+    "workout": "운동",
+    "strict": "엄격한",
+    "appreciate": "고맙게 여기다, 높이 평가하다",
+    "focus": "집중하다",
+    "distraction": "방해, 주의 산만",
+    "respond": "응답하다, 답장하다",
+    "designated": "지정된",
+    "emergency": "비상 상황",
+    "frustrating": "답답한, 좌절스러운",
+    "disconnect": "연결을 끊다, 벗어나다",
+    "fitness": "건강, 체력",
+    "benefit": "장점, 이점",
+    "perspective": "관점"
+  },
+  "vocab": [
+    {
+      "w": "no-phone policy",
+      "ko": "휴대전화 금지 정책"
+    },
+    {
+      "w": "distraction",
+      "ko": "방해 요소"
+    },
+    {
+      "w": "designated area",
+      "ko": "지정 구역"
+    },
+    {
+      "w": "make sense",
+      "ko": "이치에 맞다, 납득되다"
+    },
+    {
+      "w": "frustrating",
+      "ko": "답답한, 짜증나는"
+    },
+    {
+      "w": "disconnect",
+      "ko": "(기기 등과) 단절되다"
+    },
+    {
+      "w": "fitness goal",
+      "ko": "운동 목표"
+    },
+    {
+      "w": "perspective",
+      "ko": "관점, 시각"
+    }
+  ],
+  "key": [
+    "policy",
+    "strict",
+    "distractions",
+    "designated",
+    "emergencies",
+    "focus"
+  ],
+  "notes": [
+    "새 헬스장은 운동 구역 내 휴대전화 사용 금지 정책을 시행함.",
+    "비상시 휴대전화 사용은 운동 구역 밖 지정 공간에서만 가능.",
+    "여자는 방해 없이 운동에 집중할 수 있어 이 규칙을 긍정적으로 평가함."
+  ]
+}

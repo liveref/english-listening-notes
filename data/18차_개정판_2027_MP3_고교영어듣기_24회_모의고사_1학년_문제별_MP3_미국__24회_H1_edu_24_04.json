@@ -1,0 +1,177 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_04",
+  "category": "24회",
+  "name": "H1_edu_24_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_04.mp3",
+  "title": "수영장에 못 간 이유",
+  "lines": [
+    {
+      "s": 1.04,
+      "e": 9.28,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.28,
+      "e": 11.22,
+      "sp": "W",
+      "en": "Hi, Mike.",
+      "ko": "안녕, 마이크."
+    },
+    {
+      "s": 11.94,
+      "e": 14.5,
+      "sp": "W",
+      "en": "I didn't see you at the swimming pool today.",
+      "ko": "오늘 수영장에서 너 못 봤네."
+    },
+    {
+      "s": 15.12,
+      "e": 16.0,
+      "sp": "W",
+      "en": "Did you go earlier?",
+      "ko": "일찍 다녀왔어?"
+    },
+    {
+      "s": 16.64,
+      "e": 18.82,
+      "sp": "M",
+      "en": "No, I didn't make it today.",
+      "ko": "아니, 오늘 못 갔어."
+    },
+    {
+      "s": 19.46,
+      "e": 21.08,
+      "sp": "W",
+      "en": "Why didn't you make it?",
+      "ko": "왜 못 갔어?"
+    },
+    {
+      "s": 21.84,
+      "e": 23.6,
+      "sp": "W",
+      "en": "Did you have a scheduling conflict?",
+      "ko": "일정이 겹쳤어?"
+    },
+    {
+      "s": 24.12,
+      "e": 25.7,
+      "sp": "M",
+      "en": "No, that's not the reason.",
+      "ko": "아니, 그런 이유는 아니야."
+    },
+    {
+      "s": 26.48,
+      "e": 28.48,
+      "sp": "W",
+      "en": "Then why couldn't you make it?",
+      "ko": "그럼 왜 못 간 건데?"
+    },
+    {
+      "s": 28.48,
+      "e": 31.88,
+      "sp": "M",
+      "en": "I got a sunburn while hiking over the weekend.",
+      "ko": "주말에 등산하다가 햇볕에 탔거든."
+    },
+    {
+      "s": 32.58,
+      "e": 34.18,
+      "sp": "W",
+      "en": "I'm sorry to hear that.",
+      "ko": "안됐네."
+    },
+    {
+      "s": 34.78,
+      "e": 37.1,
+      "sp": "W",
+      "en": "Have you applied any soothing cream?",
+      "ko": "진정 크림은 발랐어?"
+    },
+    {
+      "s": 37.64,
+      "e": 39.82,
+      "sp": "M",
+      "en": "No, it's not that severe,",
+      "ko": "아니, 그렇게 심하진 않은데,"
+    },
+    {
+      "s": 40.32,
+      "e": 41.88,
+      "sp": "M",
+      "en": "but it's still uncomfortable.",
+      "ko": "아직 좀 불편해서."
+    },
+    {
+      "s": 42.82,
+      "e": 45.68,
+      "sp": "W",
+      "en": "Take care, and once your sunburn heals,",
+      "ko": "몸조리 잘하고, 일광 화상이 다 나으면,"
+    },
+    {
+      "s": 46.4,
+      "e": 48.18,
+      "sp": "W",
+      "en": "you can dive back into the pool.",
+      "ko": "다시 수영장에 뛰어들 수 있을 거야."
+    }
+  ],
+  "glossary": {
+    "make it": "시간을 맞추다, 가다",
+    "scheduling": "일정",
+    "conflict": "충돌, 겹침",
+    "reason": "이유",
+    "sunburn": "일광 화상",
+    "hiking": "등산",
+    "apply": "바르다",
+    "soothing": "진정시키는",
+    "severe": "심각한, 심한",
+    "uncomfortable": "불편한",
+    "heal": "낫다, 치유되다",
+    "dive": "뛰어들다"
+  },
+  "vocab": [
+    {
+      "w": "make it",
+      "ko": "참석하다, 제시간에 가다"
+    },
+    {
+      "w": "scheduling conflict",
+      "ko": "일정 충돌"
+    },
+    {
+      "w": "sunburn",
+      "ko": "햇볕에 탐, 일광 화상"
+    },
+    {
+      "w": "apply",
+      "ko": "(크림 등을) 바르다"
+    },
+    {
+      "w": "soothing cream",
+      "ko": "진정 크림"
+    },
+    {
+      "w": "severe",
+      "ko": "심한, 심각한"
+    },
+    {
+      "w": "heal",
+      "ko": "낫다, 회복되다"
+    }
+  ],
+  "key": [
+    "swimming pool",
+    "scheduling conflict",
+    "sunburn",
+    "hiking",
+    "soothing cream"
+  ],
+  "notes": [
+    "수영장에 못 간 이유: 주말 등산 중 입은 일광 화상(sunburn)",
+    "증상 정도: 심하진 않으나 여전히 불편한 상태",
+    "조치: 아직 진정 크림은 바르지 않음"
+  ]
+}

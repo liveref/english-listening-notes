@@ -1,0 +1,131 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_14",
+  "category": "19회",
+  "name": "H1_edu_19_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_14.mp3",
+  "title": "저장 장치 안전한 폐기법",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 14.91,
+      "sp": "W",
+      "en": "Hello listeners, I'm Sarah from IT Security News.",
+      "ko": "청취자 여러분 안녕하세요, IT 보안 뉴스의 사라입니다."
+    },
+    {
+      "s": 15.89,
+      "e": 24.57,
+      "sp": "W",
+      "en": "Many people are unaware of the security risks that can result from not properly disposing of storage devices.",
+      "ko": "많은 사람이 저장 장치를 제대로 폐기하지 않았을 때 발생할 수 있는 보안 위험을 잘 모릅니다."
+    },
+    {
+      "s": 24.57,
+      "e": 33.75,
+      "sp": "W",
+      "en": "Please follow these guidelines when you throw away your storage device in order to protect your private data.",
+      "ko": "개인 데이터를 보호하기 위해 저장 장치를 버릴 때 다음 지침을 따라 주세요."
+    },
+    {
+      "s": 34.77,
+      "e": 39.33,
+      "sp": "W",
+      "en": "First, permanently delete the data using secure software.",
+      "ko": "첫째, 보안 소프트웨어를 사용해 데이터를 영구적으로 삭제하세요."
+    },
+    {
+      "s": 40.35,
+      "e": 45.03,
+      "sp": "W",
+      "en": "Next, physically destroy the drive to prevent data recovery.",
+      "ko": "둘째, 데이터 복구를 막기 위해 드라이브를 물리적으로 파기하세요."
+    },
+    {
+      "s": 46.17,
+      "e": 51.97,
+      "sp": "W",
+      "en": "Lastly, find a local recycling center that processes electronic waste.",
+      "ko": "마지막으로, 전자 폐기물을 처리하는 지역 재활용 센터를 찾으세요."
+    },
+    {
+      "s": 52.97,
+      "e": 56.97,
+      "sp": "W",
+      "en": "Remember to always dispose of your storage devices properly.",
+      "ko": "항상 저장 장치를 올바르게 폐기하는 것을 잊지 마세요."
+    },
+    {
+      "s": 58.27,
+      "e": 59.21,
+      "sp": "W",
+      "en": "Thank you for listening.",
+      "ko": "들어 주셔서 감사합니다."
+    }
+  ],
+  "glossary": {
+    "listeners": "청취자",
+    "security": "보안",
+    "unaware": "모르는",
+    "risks": "위험",
+    "properly": "적절히",
+    "disposing": "폐기하는",
+    "storage": "저장",
+    "devices": "장치",
+    "guidelines": "지침",
+    "protect": "보호하다",
+    "private": "개인적인",
+    "permanently": "영구적으로",
+    "delete": "삭제하다",
+    "secure": "안전한",
+    "physically": "물리적으로",
+    "destroy": "파괴하다",
+    "prevent": "방지하다",
+    "recovery": "복구",
+    "recycling": "재활용",
+    "electronic": "전자의"
+  },
+  "vocab": [
+    {
+      "w": "be unaware of",
+      "ko": "~을 알지 못하다"
+    },
+    {
+      "w": "dispose of",
+      "ko": "~을 폐기하다"
+    },
+    {
+      "w": "storage device",
+      "ko": "저장 장치"
+    },
+    {
+      "w": "permanently",
+      "ko": "영구적으로"
+    },
+    {
+      "w": "destroy",
+      "ko": "파괴하다"
+    },
+    {
+      "w": "recovery",
+      "ko": "복구"
+    },
+    {
+      "w": "electronic waste",
+      "ko": "전자 폐기물"
+    }
+  ],
+  "key": [
+    "security",
+    "storage",
+    "permanently",
+    "physically",
+    "recovery",
+    "recycling"
+  ],
+  "notes": [
+    "주제: 개인 데이터 보호를 위한 저장 장치 폐기 방법",
+    "1단계: 보안 소프트웨어로 데이터 영구 삭제",
+    "2단계: 복구 방지를 위해 드라이브 물리적 파기",
+    "3단계: 전자 폐기물 처리 지역 재활용 센터 이용"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_19",
+  "category": "07회",
+  "name": "H1_edu_07_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_19.mp3",
+  "title": "진로 상담 앞둔 긴장감",
+  "lines": [
+    {
+      "s": 10.38,
+      "e": 17.82,
+      "sp": "W",
+      "en": "I have a career coaching session with Mr.",
+      "ko": "저 오늘 오후에 김 선생님과 진로 상담이 있어요."
+    },
+    {
+      "s": 18.1,
+      "e": 19.04,
+      "sp": "W",
+      "en": "Kim this afternoon.",
+      "ko": "김 선생님과 오늘 오후에요."
+    },
+    {
+      "s": 19.5,
+      "e": 21.72,
+      "sp": "M",
+      "en": "Oh, I had one last week.",
+      "ko": "아, 나 지난주에 받았어."
+    },
+    {
+      "s": 22.28,
+      "e": 22.94,
+      "sp": "M",
+      "en": "It was helpful.",
+      "ko": "도움이 많이 됐어."
+    },
+    {
+      "s": 23.98,
+      "e": 26.9,
+      "sp": "M",
+      "en": "There's nothing to be nervous about.",
+      "ko": "긴장할 것 전혀 없어."
+    },
+    {
+      "s": 26.9,
+      "e": 31.58,
+      "sp": "W",
+      "en": "It's easy for you to say. Your GPA is good enough for any college.",
+      "ko": "넌 말하기 쉽겠지. 내신 성적이 어느 대학이든 갈 만큼 좋잖아."
+    },
+    {
+      "s": 32.24,
+      "e": 33.96,
+      "sp": "M",
+      "en": "Hey, that's not true.",
+      "ko": "야, 그렇지 않아."
+    },
+    {
+      "s": 34.74,
+      "e": 35.02,
+      "sp": "M",
+      "en": "Plus,",
+      "ko": "게다가,"
+    },
+    {
+      "s": 35.52,
+      "e": 37.94,
+      "sp": "M",
+      "en": "choosing a career is difficult for anyone.",
+      "ko": "진로를 정하는 건 누구에게나 어려운 일이야."
+    },
+    {
+      "s": 38.62,
+      "e": 39.16,
+      "sp": "W",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 39.76,
+      "e": 41.54,
+      "sp": "W",
+      "en": "Is it difficult for you too?",
+      "ko": "너한테도 어려워?"
+    },
+    {
+      "s": 42.2,
+      "e": 42.84,
+      "sp": "M",
+      "en": "Of course.",
+      "ko": "당연하지."
+    },
+    {
+      "s": 43.86,
+      "e": 45.92,
+      "sp": "M",
+      "en": "But after talking with Mr.",
+      "ko": "그런데 김 선생님과"
+    },
+    {
+      "s": 46.12,
+      "e": 46.16,
+      "sp": "M",
+      "en": "Kim,",
+      "ko": "얘기하고 나서는,"
+    },
+    {
+      "s": 46.68,
+      "e": 49.72,
+      "sp": "M",
+      "en": "I think I have some ideas about what to do next.",
+      "ko": "다음에 무엇을 해야 할지 좀 감이 잡힌 것 같아."
+    },
+    {
+      "s": 50.42,
+      "e": 50.92,
+      "sp": "W",
+      "en": "You do?",
+      "ko": "그래?"
+    },
+    {
+      "s": 50.92,
+      "e": 53.88,
+      "sp": "W",
+      "en": "I'm still scared to talk to him.",
+      "ko": "난 아직 선생님께 말씀드리는 게 무서워."
+    }
+  ],
+  "glossary": {
+    "career": "진로",
+    "coaching": "상담/코칭",
+    "session": "시간/세션",
+    "afternoon": "오후",
+    "helpful": "도움이 되는",
+    "nervous": "긴장한",
+    "gpa": "내신 성적",
+    "enough": "충분한",
+    "college": "대학",
+    "choosing": "선택하는 것",
+    "difficult": "어려운",
+    "anyone": "누구에게나",
+    "ideas": "생각/아이디어",
+    "scared": "두려운/무서운"
+  },
+  "vocab": [
+    {
+      "w": "career coaching",
+      "ko": "진로 상담"
+    },
+    {
+      "w": "nervous",
+      "ko": "긴장한"
+    },
+    {
+      "w": "GPA",
+      "ko": "학점, 내신 성적"
+    },
+    {
+      "w": "it's easy for you to say",
+      "ko": "넌 말하기 쉽겠지"
+    },
+    {
+      "w": "scared to",
+      "ko": "~하기가 무서운"
+    },
+    {
+      "w": "helpful",
+      "ko": "도움이 되는"
+    }
+  ],
+  "key": [
+    "career",
+    "coaching",
+    "session",
+    "nervous",
+    "gpa",
+    "scared"
+  ],
+  "notes": [
+    "여자가 오늘 오후 김 선생님과의 진로 상담을 앞두고 긴장함",
+    "남자는 지난주 상담으로 방향을 잡았다며 안심시킴"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_17",
+  "category": "05회",
+  "name": "H1_edu_05_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_17.mp3",
+  "title": "야근하는 친구 도와주기",
+  "lines": [
+    {
+      "s": 10.22,
+      "e": 12.4,
+      "sp": "W",
+      "en": "Let's go out and have some dinner.",
+      "ko": "나가서 저녁이나 먹자."
+    },
+    {
+      "s": 12.82,
+      "e": 14.98,
+      "sp": "M",
+      "en": "Sorry, I don't have time for dinner.",
+      "ko": "미안, 저녁 먹을 시간이 없어."
+    },
+    {
+      "s": 15.6,
+      "e": 17.84,
+      "sp": "M",
+      "en": "I have to finish writing this proposal tonight.",
+      "ko": "오늘 밤까지 이 제안서 작성을 끝내야 해."
+    },
+    {
+      "s": 18.44,
+      "e": 19.88,
+      "sp": "W",
+      "en": "But you shouldn't skip dinner.",
+      "ko": "그래도 저녁을 거르면 안 되지."
+    },
+    {
+      "s": 20.5,
+      "e": 22.06,
+      "sp": "W",
+      "en": "Let's have some hamburgers then.",
+      "ko": "그럼 햄버거라도 먹자."
+    },
+    {
+      "s": 22.66,
+      "e": 23.66,
+      "sp": "W",
+      "en": "It wouldn't take long.",
+      "ko": "오래 안 걸릴 거야."
+    },
+    {
+      "s": 24.38,
+      "e": 25.32,
+      "sp": "M",
+      "en": "I'm sorry, Aaron.",
+      "ko": "미안해, 에런."
+    },
+    {
+      "s": 25.78,
+      "e": 27.88,
+      "sp": "M",
+      "en": "I think I'd rather stay in the office.",
+      "ko": "차라리 사무실에 남는 게 낫겠어."
+    },
+    {
+      "s": 28.6,
+      "e": 31.28,
+      "sp": "W",
+      "en": "Oh, is there anything I can help you with?",
+      "ko": "아, 내가 도와줄 일은 없을까?"
+    },
+    {
+      "s": 31.78,
+      "e": 34.66,
+      "sp": "M",
+      "en": "Aren't you busy getting ready for your presentation tomorrow?",
+      "ko": "너 내일 발표 준비하느라 바쁘지 않아?"
+    },
+    {
+      "s": 35.44,
+      "e": 38.4,
+      "sp": "W",
+      "en": "Well, I think I can finish it in just an hour.",
+      "ko": "음, 한 시간이면 끝낼 수 있을 것 같아."
+    },
+    {
+      "s": 38.8,
+      "e": 39.1,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 39.74,
+      "e": 40.6,
+      "sp": "M",
+      "en": "I envy you.",
+      "ko": "부럽네."
+    },
+    {
+      "s": 41.24,
+      "e": 41.72,
+      "sp": "W",
+      "en": "Come on.",
+      "ko": "에이, 왜 그래."
+    },
+    {
+      "s": 42.2,
+      "e": 44.24,
+      "sp": "W",
+      "en": "Tell me if there's anything I can help you with.",
+      "ko": "도와줄 거 있으면 말해 줘."
+    },
+    {
+      "s": 44.7,
+      "e": 46.02,
+      "sp": "M",
+      "en": "Well, if you insist,",
+      "ko": "음, 네가 정 그렇다면,"
+    },
+    {
+      "s": 46.58,
+      "e": 48.7,
+      "sp": "M",
+      "en": "you can photocopy this handout for me.",
+      "ko": "이 유인물 좀 복사해 줄래?"
+    },
+    {
+      "s": 49.18,
+      "e": 50.66,
+      "sp": "M",
+      "en": "I need 50 copies of it.",
+      "ko": "50장 필요해."
+    },
+    {
+      "s": 51.08,
+      "e": 51.34,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 51.9,
+      "e": 52.82,
+      "sp": "W",
+      "en": "What are friends for?",
+      "ko": "친구 좋다는 게 뭐야?"
+    }
+  ],
+  "glossary": {
+    "proposal": "제안서",
+    "skip": "거르다, 건너뛰다",
+    "rather": "차라리",
+    "office": "사무실",
+    "presentation": "발표",
+    "finish": "끝내다",
+    "envy": "부러워하다",
+    "insist": "고집하다, 정 권하다",
+    "photocopy": "복사하다",
+    "handout": "유인물",
+    "copy": "사본, 부"
+  },
+  "vocab": [
+    {
+      "w": "proposal",
+      "ko": "제안서"
+    },
+    {
+      "w": "skip dinner",
+      "ko": "저녁을 거르다"
+    },
+    {
+      "w": "would rather",
+      "ko": "차라리 ~하는 게 낫다"
+    },
+    {
+      "w": "envy",
+      "ko": "부러워하다"
+    },
+    {
+      "w": "if you insist",
+      "ko": "정 그렇다면"
+    },
+    {
+      "w": "photocopy",
+      "ko": "복사하다"
+    },
+    {
+      "w": "handout",
+      "ko": "유인물, 배포 자료"
+    }
+  ],
+  "key": [
+    "proposal",
+    "skip",
+    "dinner",
+    "presentation",
+    "photocopy",
+    "handout",
+    "50"
+  ],
+  "notes": [
+    "남자는 오늘 밤까지 제안서를 마쳐야 해 저녁 식사를 거르고 사무실에 남으려 함.",
+    "자신의 발표 준비를 한 시간 안에 끝낼 수 있는 친구가 도움을 제안함.",
+    "남자는 유인물 50장 복사를 부탁함."
+  ]
+}

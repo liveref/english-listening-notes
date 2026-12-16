@@ -1,0 +1,190 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_08",
+  "category": "01회",
+  "name": "H1_edu_01_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_08.mp3",
+  "title": "앵무새 전시관 먹이 주기",
+  "lines": [
+    {
+      "s": 1.07,
+      "e": 10.99,
+      "sp": "M",
+      "en": "Welcome to the parrot exhibit.",
+      "ko": "앵무새 전시관에 오신 것을 환영합니다."
+    },
+    {
+      "s": 11.89,
+      "e": 13.31,
+      "sp": "M",
+      "en": "What brings you here today?",
+      "ko": "오늘 어떤 일로 오셨나요?"
+    },
+    {
+      "s": 14.09,
+      "e": 14.49,
+      "sp": "W",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 15.09,
+      "e": 19.77,
+      "sp": "W",
+      "en": "I heard you have parrots that can talk, and I really want to see them.",
+      "ko": "말하는 앵무새가 있다고 들어서 꼭 보고 싶었어요."
+    },
+    {
+      "s": 20.61,
+      "e": 21.23,
+      "sp": "M",
+      "en": "You're right.",
+      "ko": "맞습니다."
+    },
+    {
+      "s": 21.97,
+      "e": 24.03,
+      "sp": "M",
+      "en": "Would you like to meet one up close?",
+      "ko": "가까이에서 직접 만나 보시겠어요?"
+    },
+    {
+      "s": 24.57,
+      "e": 25.17,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "네, 좋아요."
+    },
+    {
+      "s": 25.83,
+      "e": 30.27,
+      "sp": "W",
+      "en": "I'd like to feed them some sunflower seeds that I bought too.",
+      "ko": "제가 산 해바라기씨도 먹이로 주고 싶어요."
+    },
+    {
+      "s": 30.27,
+      "e": 31.63,
+      "sp": "M",
+      "en": "No problem.",
+      "ko": "문제없습니다."
+    },
+    {
+      "s": 32.27,
+      "e": 37.27,
+      "sp": "M",
+      "en": "Hold out your hand like this and let the parrot come to you.",
+      "ko": "이렇게 손을 뻗어 앵무새가 다가오게 해 보세요."
+    },
+    {
+      "s": 38.31,
+      "e": 39.07,
+      "sp": "W",
+      "en": "Wow.",
+      "ko": "와."
+    },
+    {
+      "s": 39.77,
+      "e": 42.27,
+      "sp": "W",
+      "en": "It's eating right out of my hand.",
+      "ko": "내 손에서 바로 받아먹고 있어요."
+    },
+    {
+      "s": 42.85,
+      "e": 44.45,
+      "sp": "M",
+      "en": "They love those seeds.",
+      "ko": "앵무새들이 그 씨앗을 정말 좋아합니다."
+    },
+    {
+      "s": 45.31,
+      "e": 49.91,
+      "sp": "M",
+      "en": "Just remember to hold your hand steady and let them come to you.",
+      "ko": "손을 흔들지 말고 가만히 들고 다가오게 두는 것만 기억하세요."
+    },
+    {
+      "s": 50.67,
+      "e": 52.39,
+      "sp": "W",
+      "en": "This is so cool.",
+      "ko": "정말 신기해요."
+    },
+    {
+      "s": 53.07,
+      "e": 55.93,
+      "sp": "W",
+      "en": "Can I come back and visit them again?",
+      "ko": "다시 와서 봐도 될까요?"
+    },
+    {
+      "s": 55.93,
+      "e": 57.11,
+      "sp": "M",
+      "en": "Absolutely.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 58.09,
+      "e": 60.45,
+      "sp": "M",
+      "en": "Feel free to visit them anytime.",
+      "ko": "언제든 편하게 보러 오세요."
+    }
+  ],
+  "glossary": {
+    "parrot": "앵무새",
+    "exhibit": "전시관",
+    "talk": "말하다",
+    "close": "가까이",
+    "feed": "먹이를 주다",
+    "sunflower": "해바라기",
+    "seeds": "씨앗",
+    "bought": "샀다",
+    "hand": "손",
+    "eating": "먹고 있는",
+    "remember": "기억하다",
+    "steady": "움직이지 않게, 안정된",
+    "cool": "멋진, 신기한",
+    "visit": "방문하다",
+    "absolutely": "물론이다",
+    "anytime": "언제든지"
+  },
+  "vocab": [
+    {
+      "w": "what brings you here",
+      "ko": "어떤 일로 오셨나요"
+    },
+    {
+      "w": "up close",
+      "ko": "가까이에서"
+    },
+    {
+      "w": "sunflower seeds",
+      "ko": "해바라기씨"
+    },
+    {
+      "w": "hold out one's hand",
+      "ko": "손을 뻗다"
+    },
+    {
+      "w": "hold steady",
+      "ko": "흔들림 없이 유지하다"
+    },
+    {
+      "w": "feel free to",
+      "ko": "편하게 ~하다"
+    }
+  ],
+  "key": [
+    "parrot",
+    "exhibit",
+    "sunflower",
+    "seeds",
+    "steady"
+  ],
+  "notes": [
+    "여자는 말하는 앵무새를 보기 위해 전시관(parrot exhibit)에 방문했다.",
+    "남자의 안내에 따라 손을 가만히 내밀어 해바라기씨 먹이를 준다."
+  ]
+}

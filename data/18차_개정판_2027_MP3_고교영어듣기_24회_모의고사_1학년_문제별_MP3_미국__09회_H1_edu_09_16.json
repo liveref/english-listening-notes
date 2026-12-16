@@ -1,0 +1,111 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_16",
+  "category": "09회",
+  "name": "H1_edu_09_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_16.mp3",
+  "title": "패밀리 레스토랑 아르바이트",
+  "lines": [
+    {
+      "s": 15.2,
+      "e": 20.52,
+      "sp": "M",
+      "en": "Yes, I wanted to work part-time this summer vacation to save up some money.",
+      "ko": "응, 이번 여름방학에 돈을 좀 모으려고 아르바이트를 하고 싶었거든."
+    },
+    {
+      "s": 21.02,
+      "e": 22.26,
+      "sp": "W",
+      "en": "Where do you work?",
+      "ko": "어디서 일하는데?"
+    },
+    {
+      "s": 23.02,
+      "e": 26.08,
+      "sp": "M",
+      "en": "I'm working at the new family restaurant in my town.",
+      "ko": "우리 동네에 새로 생긴 패밀리 레스토랑에서 일해."
+    },
+    {
+      "s": 26.48,
+      "e": 29.98,
+      "sp": "W",
+      "en": "Oh, that restaurant seems to be very luxurious.",
+      "ko": "아, 그 레스토랑 아주 고급스러워 보이던데."
+    },
+    {
+      "s": 30.7,
+      "e": 32.96,
+      "sp": "M",
+      "en": "Yeah, the food is quite expensive.",
+      "ko": "응, 음식이 꽤 비싸."
+    },
+    {
+      "s": 33.9,
+      "e": 35.8,
+      "sp": "W",
+      "en": "I want to see you working in uniform.",
+      "ko": "네가 유니폼 입고 일하는 모습 보고 싶다."
+    },
+    {
+      "s": 36.84,
+      "e": 38.04,
+      "sp": "M",
+      "en": "Is it hard working there?",
+      "ko": "거기서 일하는 거 힘들어?"
+    }
+  ],
+  "glossary": {
+    "summer": "여름",
+    "vacation": "방학, 휴가",
+    "save": "모으다, 저축하다",
+    "money": "돈",
+    "family": "가족",
+    "restaurant": "레스토랑",
+    "town": "동네, 마을",
+    "luxurious": "호화로운, 고급스러운",
+    "food": "음식",
+    "quite": "꽤",
+    "expensive": "비싼",
+    "uniform": "유니폼, 제복",
+    "hard": "힘든"
+  },
+  "vocab": [
+    {
+      "w": "work part-time",
+      "ko": "아르바이트하다"
+    },
+    {
+      "w": "save up",
+      "ko": "(돈을) 모으다, 저축하다"
+    },
+    {
+      "w": "luxurious",
+      "ko": "고급스러운, 호화로운"
+    },
+    {
+      "w": "quite",
+      "ko": "꽤, 상당히"
+    },
+    {
+      "w": "in uniform",
+      "ko": "유니폼을 입은"
+    },
+    {
+      "w": "family restaurant",
+      "ko": "패밀리 레스토랑"
+    }
+  ],
+  "key": [
+    "vacation",
+    "save",
+    "restaurant",
+    "luxurious",
+    "expensive",
+    "uniform"
+  ],
+  "notes": [
+    "남자는 여름방학 동안 돈을 모으기 위해 동네의 새 패밀리 레스토랑에서 아르바이트 중임.",
+    "그 레스토랑은 고급스럽고 음식 가격이 꽤 비싼 편임."
+  ]
+}

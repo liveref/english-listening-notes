@@ -1,0 +1,203 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_03",
+  "category": "07회",
+  "name": "H1_edu_07_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_03.mp3",
+  "title": "경복궁 야간 관람 약속",
+  "lines": [
+    {
+      "s": 1.04,
+      "e": 7.54,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 8.48,
+      "e": 9.12,
+      "sp": "W",
+      "en": "Keith,",
+      "ko": "키스,"
+    },
+    {
+      "s": 9.72,
+      "e": 12.48,
+      "sp": "W",
+      "en": "what time do you usually get off work these days?",
+      "ko": "요즘 보통 몇 시에 퇴근해?"
+    },
+    {
+      "s": 13.28,
+      "e": 14.56,
+      "sp": "M",
+      "en": "Around six o'clock.",
+      "ko": "6시쯤."
+    },
+    {
+      "s": 15.3,
+      "e": 16.04,
+      "sp": "M",
+      "en": "Why do you ask?",
+      "ko": "왜 물어봐?"
+    },
+    {
+      "s": 16.9,
+      "e": 21.2,
+      "sp": "W",
+      "en": "Because Gyeongbokgung Palace is currently open for nighttime viewing.",
+      "ko": "경복궁이 지금 야간 관람을 운영하고 있거든."
+    },
+    {
+      "s": 21.9,
+      "e": 23.36,
+      "sp": "W",
+      "en": "My friend went there last Thursday.",
+      "ko": "내 친구가 지난 목요일에 다녀왔어."
+    },
+    {
+      "s": 24.06,
+      "e": 24.36,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "아,"
+    },
+    {
+      "s": 24.82,
+      "e": 25.72,
+      "sp": "M",
+      "en": "that sounds interesting.",
+      "ko": "재미있겠다."
+    },
+    {
+      "s": 26.82,
+      "e": 29.24,
+      "sp": "M",
+      "en": "How long will it be open for nighttime viewing?",
+      "ko": "야간 관람은 언제까지 운영해?"
+    },
+    {
+      "s": 29.88,
+      "e": 32.9,
+      "sp": "W",
+      "en": "Until the end of this month, from Monday to Friday.",
+      "ko": "이번 달 말까지 월요일부터 금요일까지 해."
+    },
+    {
+      "s": 33.44,
+      "e": 33.78,
+      "sp": "M",
+      "en": "Great.",
+      "ko": "좋아."
+    },
+    {
+      "s": 34.7,
+      "e": 36.36,
+      "sp": "M",
+      "en": "How about going there on Tuesday?",
+      "ko": "화요일에 가는 건 어때?"
+    },
+    {
+      "s": 37.28,
+      "e": 41.12,
+      "sp": "W",
+      "en": "I have to meet Kathy for dinner on Tuesday, so that won't be possible.",
+      "ko": "화요일에는 캐시랑 저녁 약속이 있어서 안 될 것 같아."
+    },
+    {
+      "s": 41.98,
+      "e": 43.4,
+      "sp": "W",
+      "en": "Does Wednesday work for you?",
+      "ko": "수요일은 괜찮아?"
+    },
+    {
+      "s": 43.78,
+      "e": 44.52,
+      "sp": "M",
+      "en": "Yes, it does.",
+      "ko": "응, 괜찮아."
+    },
+    {
+      "s": 45.44,
+      "e": 47.76,
+      "sp": "M",
+      "en": "I can't wait to visit the palace at night.",
+      "ko": "밤에 궁궐에 가 보고 싶어서 정말 기대돼."
+    },
+    {
+      "s": 48.7,
+      "e": 49.36,
+      "sp": "M",
+      "en": "It should be fun.",
+      "ko": "재미있을 거야."
+    },
+    {
+      "s": 49.92,
+      "e": 50.84,
+      "sp": "W",
+      "en": "I think so too.",
+      "ko": "나도 그렇게 생각해."
+    }
+  ],
+  "glossary": {
+    "usually": "보통",
+    "get": "얻다/나가다",
+    "off": "떨어져",
+    "work": "직장/일",
+    "around": "~쯤",
+    "palace": "궁궐",
+    "currently": "현재",
+    "open": "개방된",
+    "nighttime": "야간",
+    "viewing": "관람",
+    "thursday": "목요일",
+    "interesting": "흥미로운",
+    "until": "~까지",
+    "month": "달",
+    "monday": "월요일",
+    "friday": "금요일",
+    "tuesday": "화요일",
+    "possible": "가능한",
+    "wednesday": "수요일",
+    "visit": "방문하다"
+  },
+  "vocab": [
+    {
+      "w": "get off work",
+      "ko": "퇴근하다"
+    },
+    {
+      "w": "currently",
+      "ko": "현재"
+    },
+    {
+      "w": "nighttime viewing",
+      "ko": "야간 관람"
+    },
+    {
+      "w": "until the end of",
+      "ko": "~의 말까지"
+    },
+    {
+      "w": "work for someone",
+      "ko": "(일정 등이) ~에게 괜찮다"
+    },
+    {
+      "w": "can't wait to",
+      "ko": "몹시 ~하고 싶다"
+    }
+  ],
+  "key": [
+    "palace",
+    "currently",
+    "nighttime",
+    "viewing",
+    "tuesday",
+    "wednesday"
+  ],
+  "notes": [
+    "경복궁 야간 관람: 이번 달 말까지 평일(월~금) 운영",
+    "친구 방문일: 지난 목요일",
+    "화요일은 여자가 캐시와 저녁 약속 있어 불가 → 수요일 방문 확정"
+  ]
+}

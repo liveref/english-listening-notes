@@ -1,0 +1,142 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_16",
+  "category": "10회",
+  "name": "H1_edu_10_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_16.mp3",
+  "title": "식당 비밀 소스에 대한 칭찬",
+  "lines": [
+    {
+      "s": 11.48,
+      "e": 14.06,
+      "sp": "M",
+      "en": "Is everything okay at this table?",
+      "ko": "이 테이블 식사는 괜찮으신가요?"
+    },
+    {
+      "s": 14.54,
+      "e": 16.82,
+      "sp": "W",
+      "en": "Yes, the food is fantastic.",
+      "ko": "네, 음식이 정말 환상적이에요."
+    },
+    {
+      "s": 17.78,
+      "e": 19.44,
+      "sp": "W",
+      "en": "We should come here more often.",
+      "ko": "여기에 더 자주 와야겠어요."
+    },
+    {
+      "s": 20.0,
+      "e": 21.4,
+      "sp": "M",
+      "en": "I'm glad that you like it.",
+      "ko": "마음에 드신다니 기쁘네요."
+    },
+    {
+      "s": 21.76,
+      "e": 23.32,
+      "sp": "W",
+      "en": "What did you put in the sauce?",
+      "ko": "소스에 뭘 넣으셨나요?"
+    },
+    {
+      "s": 24.0,
+      "e": 25.84,
+      "sp": "M",
+      "en": "Oh, I can't tell you that.",
+      "ko": "아, 그건 말씀드릴 수 없습니다."
+    },
+    {
+      "s": 26.16,
+      "e": 27.8,
+      "sp": "M",
+      "en": "It's our secret recipe.",
+      "ko": "저희만의 비밀 레시피거든요."
+    },
+    {
+      "s": 27.8,
+      "e": 28.8,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "그렇군요."
+    },
+    {
+      "s": 29.3,
+      "e": 29.68,
+      "sp": "W",
+      "en": "Anyway,",
+      "ko": "어쨌든,"
+    },
+    {
+      "s": 30.2,
+      "e": 32.14,
+      "sp": "W",
+      "en": "I promise that you'll see me often.",
+      "ko": "자주 들르겠다고 약속할게요."
+    },
+    {
+      "s": 32.84,
+      "e": 34.28,
+      "sp": "M",
+      "en": "It would be my pleasure.",
+      "ko": "그렇게 해주시면 영광이죠."
+    },
+    {
+      "s": 34.9,
+      "e": 37.42,
+      "sp": "M",
+      "en": "Is there anything I can get for you?",
+      "ko": "더 갖다 드릴 것이 있을까요?"
+    }
+  ],
+  "glossary": {
+    "table": "테이블",
+    "food": "음식",
+    "fantastic": "환상적인",
+    "often": "자주",
+    "glad": "기쁜",
+    "sauce": "소스",
+    "secret": "비밀의",
+    "recipe": "조리법, 레시피",
+    "promise": "약속하다",
+    "pleasure": "기쁨, 영광"
+  },
+  "vocab": [
+    {
+      "w": "fantastic",
+      "ko": "환상적인, 아주 훌륭한"
+    },
+    {
+      "w": "secret recipe",
+      "ko": "비밀 레시피"
+    },
+    {
+      "w": "promise",
+      "ko": "약속하다"
+    },
+    {
+      "w": "my pleasure",
+      "ko": "천만에요, 영광입니다"
+    },
+    {
+      "w": "sauce",
+      "ko": "소스"
+    },
+    {
+      "w": "more often",
+      "ko": "더 자주"
+    }
+  ],
+  "key": [
+    "fantastic",
+    "sauce",
+    "secret",
+    "recipe",
+    "promise"
+  ],
+  "notes": [
+    "손님이 음식, 특히 소스 맛을 극찬하며 재료를 물어봄.",
+    "직원은 비밀 레시피라 알려줄 수 없다고 답했고, 손님은 자주 오겠다고 약속함."
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_17",
+  "category": "18회",
+  "name": "H1_edu_18_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_17.mp3",
+  "title": "자신감 잃은 친구 위로하기",
+  "lines": [
+    {
+      "s": 16.39,
+      "e": 21.41,
+      "sp": "M",
+      "en": "Yes, I heard this is actually her third-time failing.",
+      "ko": "응, 이번에 실제로 세 번째 떨어진 거래."
+    },
+    {
+      "s": 22.23,
+      "e": 23.33,
+      "sp": "M",
+      "en": "That's really tough.",
+      "ko": "정말 힘들겠다."
+    },
+    {
+      "s": 23.99,
+      "e": 24.47,
+      "sp": "W",
+      "en": "That's right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 24.47,
+      "e": 29.81,
+      "sp": "W",
+      "en": "She said she lost her confidence and hasn't been herself lately.",
+      "ko": "자신감도 잃고 요즘 제정신이 아닌 것 같다고 하더라."
+    },
+    {
+      "s": 30.71,
+      "e": 33.51,
+      "sp": "M",
+      "en": "Then she probably needs some encouragement.",
+      "ko": "그럼 격려가 필요하겠네."
+    },
+    {
+      "s": 34.65,
+      "e": 37.17,
+      "sp": "M",
+      "en": "Is there anything we can do for her?",
+      "ko": "우리가 해 줄 수 있는 게 있을까?"
+    },
+    {
+      "s": 37.75,
+      "e": 41.35,
+      "sp": "W",
+      "en": "She loves that new dessert cafe near the station,",
+      "ko": "그 애가 역 근처 새로 생긴 디저트 카페를 엄청 좋아하잖아,"
+    },
+    {
+      "s": 42.25,
+      "e": 45.03,
+      "sp": "W",
+      "en": "so I thought we could take her there.",
+      "ko": "그래서 거기에 데려가면 어떨까 생각했어."
+    },
+    {
+      "s": 45.85,
+      "e": 46.19,
+      "sp": "W",
+      "en": "Yeah,",
+      "ko": "응,"
+    },
+    {
+      "s": 46.67,
+      "e": 49.99,
+      "sp": "M",
+      "en": "eating something sweet will help cheer her up.",
+      "ko": "달달한 걸 먹으면 기운 내는 데 도움이 될 거야."
+    },
+    {
+      "s": 49.99,
+      "e": 53.59,
+      "sp": "W",
+      "en": "I'm meeting her there at 7 this evening.",
+      "ko": "오늘 저녁 7시에 거기서 만나기로 했어."
+    },
+    {
+      "s": 54.69,
+      "e": 56.09,
+      "sp": "W",
+      "en": "Do you want to join us?",
+      "ko": "너도 같이 갈래?"
+    }
+  ],
+  "glossary": {
+    "third": "세 번째",
+    "failing": "떨어지는 것",
+    "tough": "힘든",
+    "lost": "잃었다",
+    "confidence": "자신감",
+    "lately": "최근에",
+    "probably": "아마도",
+    "encouragement": "격려",
+    "dessert": "디저트",
+    "station": "역",
+    "sweet": "단",
+    "evening": "저녁",
+    "join": "함께하다"
+  },
+  "vocab": [
+    {
+      "w": "lose confidence",
+      "ko": "자신감을 잃다"
+    },
+    {
+      "w": "not be oneself",
+      "ko": "평소 같지 않다"
+    },
+    {
+      "w": "lately",
+      "ko": "최근에"
+    },
+    {
+      "w": "encouragement",
+      "ko": "격려"
+    },
+    {
+      "w": "cheer up",
+      "ko": "기운을 북돋우다"
+    },
+    {
+      "w": "join",
+      "ko": "함께하다, 합류하다"
+    }
+  ],
+  "key": [
+    "failing",
+    "confidence",
+    "encouragement",
+    "dessert",
+    "cafe",
+    "cheer"
+  ],
+  "notes": [
+    "친구가 세 번째 낙방으로 자신감을 잃어 격려가 필요한 상황이다.",
+    "오늘 저녁 7시에 역 근처 새 디저트 카페에서 만나 달콤한 것을 먹으며 기운을 북돋워 주려 한다."
+  ]
+}

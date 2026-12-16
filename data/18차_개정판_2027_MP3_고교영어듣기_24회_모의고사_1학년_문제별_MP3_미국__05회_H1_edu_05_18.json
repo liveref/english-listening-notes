@@ -1,0 +1,167 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_18",
+  "category": "05회",
+  "name": "H1_edu_05_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_18.mp3",
+  "title": "밴드 아시아 투어 일정",
+  "lines": [
+    {
+      "s": 10.38,
+      "e": 12.1,
+      "sp": "M",
+      "en": "Where are you off to next?",
+      "ko": "다음에는 어디로 떠나세요?"
+    },
+    {
+      "s": 12.82,
+      "e": 15.52,
+      "sp": "W",
+      "en": "Next week we start our Japanese tour.",
+      "ko": "다음 주에 일본 투어를 시작해요."
+    },
+    {
+      "s": 16.22,
+      "e": 19.64,
+      "sp": "M",
+      "en": "So tonight is your band's last performance here in Seoul?",
+      "ko": "그럼 오늘 밤이 서울에서의 마지막 공연인가요?"
+    },
+    {
+      "s": 20.26,
+      "e": 20.64,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "네,"
+    },
+    {
+      "s": 21.16,
+      "e": 24.86,
+      "sp": "W",
+      "en": "we'll take a day off to rest and then it's back to work for us.",
+      "ko": "하루 쉬면서 휴식을 취한 뒤 바로 다시 일하러 가야 해요."
+    },
+    {
+      "s": 25.52,
+      "e": 28.28,
+      "sp": "M",
+      "en": "I heard you've been touring the country for two weeks.",
+      "ko": "2주 동안 전국 투어를 하셨다고 들었어요."
+    },
+    {
+      "s": 28.28,
+      "e": 29.26,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "네,"
+    },
+    {
+      "s": 29.78,
+      "e": 32.78,
+      "sp": "W",
+      "en": "a lot of venues here in Korea invited us to play.",
+      "ko": "한국의 많은 공연장에서 저희를 초대해 주셨어요."
+    },
+    {
+      "s": 33.26,
+      "e": 34.0,
+      "sp": "M",
+      "en": "I'm not surprised.",
+      "ko": "놀랍지 않네요."
+    },
+    {
+      "s": 34.72,
+      "e": 36.04,
+      "sp": "M",
+      "en": "Your songs are very catchy.",
+      "ko": "노래들이 정말 중독성 있거든요."
+    },
+    {
+      "s": 36.84,
+      "e": 37.24,
+      "sp": "W",
+      "en": "In fact,",
+      "ko": "사실,"
+    },
+    {
+      "s": 37.72,
+      "e": 40.38,
+      "sp": "W",
+      "en": "our Asian tour will last another four months.",
+      "ko": "저희 아시아 투어는 앞으로 네 달이나 더 이어질 예정이에요."
+    },
+    {
+      "s": 41.06,
+      "e": 44.02,
+      "sp": "W",
+      "en": "We'll be playing non-stop after our break tomorrow.",
+      "ko": "내일 하루 쉬고 나면 쉴 틈 없이 공연하게 될 거예요."
+    },
+    {
+      "s": 44.64,
+      "e": 44.94,
+      "sp": "M",
+      "en": "Wow,",
+      "ko": "와,"
+    },
+    {
+      "s": 45.4,
+      "e": 48.2,
+      "sp": "M",
+      "en": "I never knew your line of work could be so tiring.",
+      "ko": "그 분야 일이 그렇게 힘들 수 있는 줄 몰랐네요."
+    }
+  ],
+  "glossary": {
+    "tour": "투어, 순회공연",
+    "performance": "공연",
+    "rest": "휴식하다",
+    "venue": "공연장, 장소",
+    "invite": "초대하다",
+    "surprised": "놀란",
+    "catchy": "귀에 쏙 들어오는, 중독성 있는",
+    "last": "지속되다",
+    "non-stop": "쉬지 않고",
+    "break": "휴식",
+    "tiring": "피곤한, 힘든"
+  },
+  "vocab": [
+    {
+      "w": "take a day off",
+      "ko": "하루 쉬다"
+    },
+    {
+      "w": "venue",
+      "ko": "공연장, 행사장"
+    },
+    {
+      "w": "catchy",
+      "ko": "귀에 잘 감기는, 중독성 있는"
+    },
+    {
+      "w": "last",
+      "ko": "지속되다"
+    },
+    {
+      "w": "non-stop",
+      "ko": "끊임없이, 쉴 틈 없이"
+    },
+    {
+      "w": "line of work",
+      "ko": "직업, 일의 분야"
+    }
+  ],
+  "key": [
+    "japanese",
+    "tour",
+    "performance",
+    "venues",
+    "catchy",
+    "four",
+    "months",
+    "tiring"
+  ],
+  "notes": [
+    "여자의 밴드는 지난 2주간 한국 전국 투어를 마치고 오늘 밤 서울에서 마지막 공연을 함.",
+    "내일 하루 휴식 후 다음 주 일본 투어를 시작으로 4개월간 아시아 투어가 이어짐."
+  ]
+}

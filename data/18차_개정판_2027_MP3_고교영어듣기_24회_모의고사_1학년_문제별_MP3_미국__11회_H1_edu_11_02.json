@@ -1,0 +1,188 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_02",
+  "category": "11회",
+  "name": "H1_edu_11_02.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_02.mp3",
+  "title": "학생회 선거 투표 독려",
+  "lines": [
+    {
+      "s": 9.42,
+      "e": 12.22,
+      "sp": "M",
+      "en": "I'm worried about the student council election,",
+      "ko": "학생회 선거가 걱정돼요,"
+    },
+    {
+      "s": 12.86,
+      "e": 16.2,
+      "sp": "M",
+      "en": "so many students didn't show up last year.",
+      "ko": "작년에 너무 많은 학생들이 투표에 나오지 않았거든요."
+    },
+    {
+      "s": 16.94,
+      "e": 18.02,
+      "sp": "W",
+      "en": "I'm worried too,",
+      "ko": "저도 걱정돼요,"
+    },
+    {
+      "s": 18.54,
+      "e": 20.02,
+      "sp": "W",
+      "en": "if we don't get enough votes,",
+      "ko": "표를 충분히 얻지 못하면,"
+    },
+    {
+      "s": 20.72,
+      "e": 22.9,
+      "sp": "W",
+      "en": "we might have to hold another election.",
+      "ko": "재선거를 해야 할지도 몰라요."
+    },
+    {
+      "s": 23.7,
+      "e": 26.04,
+      "sp": "M",
+      "en": "How can we encourage the students to vote?",
+      "ko": "어떻게 하면 학생들의 투표를 독려할 수 있을까요?"
+    },
+    {
+      "s": 26.84,
+      "e": 28.3,
+      "sp": "W",
+      "en": "The candidates made posters,",
+      "ko": "후보자들이 포스터를 만들었지만,"
+    },
+    {
+      "s": 29.18,
+      "e": 31.26,
+      "sp": "W",
+      "en": "but I don't think putting them up is enough.",
+      "ko": "그것을 붙이는 것만으로는 부족한 것 같아요."
+    },
+    {
+      "s": 31.8,
+      "e": 35.24,
+      "sp": "M",
+      "en": "Should we make an announcement on the school broadcasting system?",
+      "ko": "교내 방송으로 안내할까요?"
+    },
+    {
+      "s": 35.7,
+      "e": 38.66,
+      "sp": "W",
+      "en": "We already did, but let's do it again.",
+      "ko": "이미 했지만 다시 한번 해요."
+    },
+    {
+      "s": 39.38,
+      "e": 45.08,
+      "sp": "M",
+      "en": "Posting on social media and the school website would be a good way to get their attention too.",
+      "ko": "SNS와 학교 웹사이트에 올리는 것도 학생들의 관심을 끄는 좋은 방법일 것 같아요."
+    },
+    {
+      "s": 45.74,
+      "e": 46.16,
+      "sp": "W",
+      "en": "You're right.",
+      "ko": "맞아요."
+    },
+    {
+      "s": 47.06,
+      "e": 48.52,
+      "sp": "W",
+      "en": "We can upload the posters,",
+      "ko": "포스터와,"
+    },
+    {
+      "s": 49.16,
+      "e": 49.88,
+      "sp": "W",
+      "en": "candidate speeches,",
+      "ko": "후보자 연설,"
+    },
+    {
+      "s": 50.68,
+      "e": 51.62,
+      "sp": "W",
+      "en": "and the voting information.",
+      "ko": "그리고 투표 정보를 올릴 수 있겠네요."
+    },
+    {
+      "s": 52.68,
+      "e": 53.64,
+      "sp": "W",
+      "en": "I think it'll work.",
+      "ko": "효과가 있을 것 같아요."
+    }
+  ],
+  "glossary": {
+    "worried": "걱정하는",
+    "student": "학생",
+    "council": "학생회/협의회",
+    "election": "선거",
+    "enough": "충분한",
+    "vote": "투표/투표하다",
+    "encourage": "독려하다",
+    "candidate": "후보자",
+    "poster": "포스터",
+    "announcement": "공지/발표",
+    "broadcasting": "방송",
+    "system": "시스템",
+    "social": "사회적인",
+    "website": "웹사이트",
+    "attention": "관심",
+    "upload": "올리다",
+    "speech": "연설",
+    "information": "정보"
+  },
+  "vocab": [
+    {
+      "w": "student council election",
+      "ko": "학생회 선거"
+    },
+    {
+      "w": "show up",
+      "ko": "나타나다/참석하다"
+    },
+    {
+      "w": "encourage A to B",
+      "ko": "A가 B하도록 독려하다"
+    },
+    {
+      "w": "candidate",
+      "ko": "후보자"
+    },
+    {
+      "w": "put up",
+      "ko": "게시하다/붙이다"
+    },
+    {
+      "w": "make an announcement",
+      "ko": "공지/발표하다"
+    },
+    {
+      "w": "school broadcasting system",
+      "ko": "교내 방송 시스템"
+    },
+    {
+      "w": "get one's attention",
+      "ko": "~의 관심을 끌다"
+    }
+  ],
+  "key": [
+    "election",
+    "votes",
+    "encourage",
+    "candidates",
+    "announcement",
+    "website"
+  ],
+  "notes": [
+    "문제: 작년 낮은 투표율로 인해 충분한 표를 못 얻으면 재선거 우려",
+    "기존 방법: 후보자 포스터 부착, 교내 방송 안내(재방송 예정)",
+    "추가 방안: SNS와 학교 웹사이트에 포스터, 후보자 연설, 투표 정보 업로드"
+  ]
+}

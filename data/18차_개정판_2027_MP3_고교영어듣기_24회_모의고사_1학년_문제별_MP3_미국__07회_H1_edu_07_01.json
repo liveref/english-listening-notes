@@ -1,0 +1,211 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_01",
+  "category": "07회",
+  "name": "H1_edu_07_01.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_01.mp3",
+  "title": "캠핑 의자 고르기",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 6.01,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 7.21,
+      "e": 7.21,
+      "sp": "W",
+      "en": "Hello.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 9.21,
+      "e": 10.49,
+      "sp": "W",
+      "en": "How can I help you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 11.13,
+      "e": 13.15,
+      "sp": "M",
+      "en": "I'm looking for a camping chair.",
+      "ko": "캠핑 의자를 찾고 있어요."
+    },
+    {
+      "s": 13.75,
+      "e": 14.09,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "네, 알겠습니다."
+    },
+    {
+      "s": 14.81,
+      "e": 17.85,
+      "sp": "W",
+      "en": "Let me show you our most popular products.",
+      "ko": "저희 가장 인기 있는 제품들을 보여 드릴게요."
+    },
+    {
+      "s": 18.41,
+      "e": 21.71,
+      "sp": "W",
+      "en": "How about the checkered ones or polka dot ones?",
+      "ko": "체크무늬 제품이나 물방울무늬 제품은 어떠신가요?"
+    },
+    {
+      "s": 22.41,
+      "e": 22.75,
+      "sp": "M",
+      "en": "Hmm.",
+      "ko": "음."
+    },
+    {
+      "s": 23.61,
+      "e": 26.21,
+      "sp": "M",
+      "en": "I prefer the one with a checkered pattern.",
+      "ko": "저는 체크무늬가 있는 게 더 좋아요."
+    },
+    {
+      "s": 26.21,
+      "e": 28.67,
+      "sp": "W",
+      "en": "It comes in two types.",
+      "ko": "두 가지 종류가 있습니다."
+    },
+    {
+      "s": 29.55,
+      "e": 32.67,
+      "sp": "W",
+      "en": "One has arm rests and the other doesn't.",
+      "ko": "하나는 팔걸이가 있고 다른 하나는 없습니다."
+    },
+    {
+      "s": 33.13,
+      "e": 35.71,
+      "sp": "M",
+      "en": "I'll go for the one with arm rests.",
+      "ko": "팔걸이가 있는 것으로 할게요."
+    },
+    {
+      "s": 36.53,
+      "e": 37.95,
+      "sp": "M",
+      "en": "It seems more comfortable.",
+      "ko": "더 편해 보이네요."
+    },
+    {
+      "s": 38.63,
+      "e": 39.39,
+      "sp": "W",
+      "en": "Good choice.",
+      "ko": "좋은 선택이세요."
+    },
+    {
+      "s": 40.47,
+      "e": 43.97,
+      "sp": "W",
+      "en": "Do you think you will need a cup holder on one of the arm rests?",
+      "ko": "한쪽 팔걸이에 컵 홀더가 필요하실까요?"
+    },
+    {
+      "s": 44.67,
+      "e": 46.21,
+      "sp": "M",
+      "en": "That won't be necessary.",
+      "ko": "그건 필요 없을 것 같아요."
+    },
+    {
+      "s": 47.11,
+      "e": 49.75,
+      "sp": "M",
+      "en": "I can put my cup on my camping table.",
+      "ko": "컵은 캠핑 테이블 위에 올려두면 되거든요."
+    },
+    {
+      "s": 49.75,
+      "e": 50.83,
+      "sp": "W",
+      "en": "Alright.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 51.71,
+      "e": 54.87,
+      "sp": "W",
+      "en": "Then this must be the one you were looking for.",
+      "ko": "그럼 이 제품이 찾으시던 것이 분명하네요."
+    }
+  ],
+  "glossary": {
+    "camping": "캠핑",
+    "chair": "의자",
+    "popular": "인기 있는",
+    "products": "제품들",
+    "checkered": "체크무늬의",
+    "polka": "물방울무늬의",
+    "dot": "점",
+    "prefer": "선호하다",
+    "pattern": "무늬",
+    "types": "종류",
+    "arm": "팔",
+    "rests": "받침대",
+    "comfortable": "편안한",
+    "choice": "선택",
+    "cup": "컵",
+    "holder": "받침대/거치대",
+    "necessary": "필요한",
+    "table": "테이블"
+  },
+  "vocab": [
+    {
+      "w": "look for",
+      "ko": "~을 찾다"
+    },
+    {
+      "w": "checkered pattern",
+      "ko": "체크무늬"
+    },
+    {
+      "w": "polka dot",
+      "ko": "물방울무늬"
+    },
+    {
+      "w": "come in",
+      "ko": "(종류·색상 등으로) 나오다"
+    },
+    {
+      "w": "arm rest",
+      "ko": "팔걸이"
+    },
+    {
+      "w": "go for",
+      "ko": "~을 선택하다"
+    },
+    {
+      "w": "cup holder",
+      "ko": "컵 홀더"
+    },
+    {
+      "w": "necessary",
+      "ko": "필요한"
+    }
+  ],
+  "key": [
+    "camping",
+    "checkered",
+    "pattern",
+    "arm",
+    "rests",
+    "comfortable",
+    "cup",
+    "holder"
+  ],
+  "notes": [
+    "남자가 캠핑 의자를 고르는 상황",
+    "무늬: 체크무늬 선택 (물방울무늬 제외)",
+    "옵션: 팔걸이 있음, 컵 홀더 없음"
+  ]
+}

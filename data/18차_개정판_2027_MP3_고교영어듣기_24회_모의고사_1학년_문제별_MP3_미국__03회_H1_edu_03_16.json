@@ -1,0 +1,184 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_16",
+  "category": "03회",
+  "name": "H1_edu_03_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_16.mp3",
+  "title": "액체 질소 아이스크림 만들기",
+  "lines": [
+    {
+      "s": 17.33,
+      "e": 18.11,
+      "sp": "M",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 19.09,
+      "e": 19.35,
+      "sp": "M",
+      "en": "Jennifer,",
+      "ko": "제니퍼,"
+    },
+    {
+      "s": 20.17,
+      "e": 23.33,
+      "sp": "M",
+      "en": "how about making ice cream with liquid nitrogen?",
+      "ko": "액체 질소로 아이스크림 만들어 보는 건 어때?"
+    },
+    {
+      "s": 24.81,
+      "e": 25.91,
+      "sp": "M",
+      "en": "Children will love it.",
+      "ko": "아이들이 정말 좋아할 거야."
+    },
+    {
+      "s": 26.21,
+      "e": 27.29,
+      "sp": "W",
+      "en": "What do you mean?",
+      "ko": "그게 무슨 말이야?"
+    },
+    {
+      "s": 27.29,
+      "e": 29.37,
+      "sp": "M",
+      "en": "Nitrogen is a gas,",
+      "ko": "질소는 기체인데,"
+    },
+    {
+      "s": 29.99,
+      "e": 33.47,
+      "sp": "M",
+      "en": "but it becomes liquid at a very low temperature.",
+      "ko": "아주 낮은 온도에서는 액체가 돼."
+    },
+    {
+      "s": 34.33,
+      "e": 34.77,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "알겠어,"
+    },
+    {
+      "s": 35.47,
+      "e": 37.57,
+      "sp": "W",
+      "en": "how does it make ice cream then?",
+      "ko": "그럼 그게 어떻게 아이스크림을 만드는 건데?"
+    },
+    {
+      "s": 38.07,
+      "e": 45.87,
+      "sp": "M",
+      "en": "You make an ice cream mix with milk and sugar and so on, put in the liquid nitrogen and then the mix freezes.",
+      "ko": "우유와 설탕 등으로 아이스크림 반죽을 만든 다음 액체 질소를 넣으면 반죽이 얼어."
+    },
+    {
+      "s": 46.85,
+      "e": 48.61,
+      "sp": "W",
+      "en": "What happens to the nitrogen?",
+      "ko": "질소는 어떻게 되는 거야?"
+    },
+    {
+      "s": 49.37,
+      "e": 53.15,
+      "sp": "M",
+      "en": "It becomes gas again at room temperature and then disappears,",
+      "ko": "상온에서 다시 기체가 되어 사라지는데,"
+    },
+    {
+      "s": 53.81,
+      "e": 55.95,
+      "sp": "M",
+      "en": "making a lot of white smoke.",
+      "ko": "하얀 연기를 많이 만들어 내."
+    },
+    {
+      "s": 55.95,
+      "e": 57.55,
+      "sp": "W",
+      "en": "It sounds fun,",
+      "ko": "재미있을 것 같긴 한데,"
+    },
+    {
+      "s": 58.11,
+      "e": 59.19,
+      "sp": "W",
+      "en": "but is it safe?",
+      "ko": "안전할까?"
+    },
+    {
+      "s": 59.93,
+      "e": 63.85,
+      "sp": "M",
+      "en": "Liquid nitrogen can be dangerous because it is very cold.",
+      "ko": "액체 질소는 아주 차갑기 때문에 위험할 수 있어."
+    },
+    {
+      "s": 64.69,
+      "e": 68.11,
+      "sp": "W",
+      "en": "Then why don't we ask our science teacher for advice?",
+      "ko": "그럼 과학 선생님께 조언을 구해 보는 건 어때?"
+    }
+  ],
+  "glossary": {
+    "liquid": "액체",
+    "nitrogen": "질소",
+    "children": "아이들",
+    "gas": "기체",
+    "temperature": "온도",
+    "sugar": "설탕",
+    "freezes": "얼다",
+    "happens": "일어나다",
+    "disappears": "사라지다",
+    "smoke": "연기",
+    "safe": "안전한",
+    "dangerous": "위험한",
+    "science": "과학",
+    "advice": "조언"
+  },
+  "vocab": [
+    {
+      "w": "liquid nitrogen",
+      "ko": "액체 질소"
+    },
+    {
+      "w": "room temperature",
+      "ko": "상온, 실온"
+    },
+    {
+      "w": "freeze",
+      "ko": "얼다, 얼리다"
+    },
+    {
+      "w": "disappear",
+      "ko": "사라지다"
+    },
+    {
+      "w": "ask for advice",
+      "ko": "조언을 구하다"
+    },
+    {
+      "w": "dangerous",
+      "ko": "위험한"
+    }
+  ],
+  "key": [
+    "liquid",
+    "nitrogen",
+    "temperature",
+    "freezes",
+    "disappears",
+    "dangerous",
+    "advice"
+  ],
+  "notes": [
+    "제안: 남자가 아이들을 위해 액체 질소로 아이스크림 만들기를 제안",
+    "원리: 우유·설탕 혼합물에 액체 질소를 넣으면 얼고, 질소는 상온에서 기화해 흰 연기 발생",
+    "안전 우려: 매우 차가워 위험할 수 있어 과학 선생님께 조언을 구하기로 함"
+  ]
+}

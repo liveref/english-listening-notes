@@ -1,0 +1,154 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_18",
+  "category": "13회",
+  "name": "H1_edu_13_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_18.mp3",
+  "title": "아침 홈트레이닝 채널 공유",
+  "lines": [
+    {
+      "s": 14.26,
+      "e": 18.36,
+      "sp": "M",
+      "en": "I'm watching a video about simple home workouts.",
+      "ko": "간단한 홈트레이닝 영상을 보고 있어."
+    },
+    {
+      "s": 18.94,
+      "e": 21.84,
+      "sp": "W",
+      "en": "Oh, do you exercise at home?",
+      "ko": "오, 집에서 운동해?"
+    },
+    {
+      "s": 22.26,
+      "e": 26.2,
+      "sp": "M",
+      "en": "Yes, I try to work out every morning before school.",
+      "ko": "응, 매일 아침 등교 전에 운동하려고 해."
+    },
+    {
+      "s": 26.8,
+      "e": 27.84,
+      "sp": "W",
+      "en": "That's great.",
+      "ko": "대단하다."
+    },
+    {
+      "s": 27.84,
+      "e": 31.28,
+      "sp": "W",
+      "en": "What kind of exercises do you do?",
+      "ko": "어떤 종류의 운동을 해?"
+    },
+    {
+      "s": 31.98,
+      "e": 34.24,
+      "sp": "M",
+      "en": "Mostly stretching and light cardio.",
+      "ko": "주로 스트레칭이랑 가벼운 유산소 운동이야."
+    },
+    {
+      "s": 35.34,
+      "e": 36.9,
+      "sp": "M",
+      "en": "Do you have any good routines?",
+      "ko": "좋은 루틴 있어?"
+    },
+    {
+      "s": 37.86,
+      "e": 38.38,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 38.9,
+      "e": 44.24,
+      "sp": "W",
+      "en": "I follow an online fitness channel which has a variety of workout videos.",
+      "ko": "다양한 운동 영상이 올라오는 온라인 피트니스 채널을 구독하고 있어."
+    },
+    {
+      "s": 44.78,
+      "e": 45.24,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 46.08,
+      "e": 47.4,
+      "sp": "M",
+      "en": "Could you share it with me?",
+      "ko": "나한테도 공유해 줄 수 있어?"
+    },
+    {
+      "s": 47.84,
+      "e": 48.28,
+      "sp": "W",
+      "en": "Sure,",
+      "ko": "물론이지,"
+    },
+    {
+      "s": 48.92,
+      "e": 52.18,
+      "sp": "W",
+      "en": "I'll send you the link to my favorite workout videos.",
+      "ko": "내가 가장 좋아하는 운동 영상 링크를 보내 줄게."
+    }
+  ],
+  "glossary": {
+    "workout": "운동",
+    "exercise": "운동하다",
+    "mostly": "주로",
+    "stretching": "스트레칭",
+    "light": "가벼운",
+    "cardio": "유산소 운동",
+    "routine": "루틴, 일과",
+    "online": "온라인",
+    "fitness": "피트니스, 체력",
+    "channel": "채널",
+    "variety": "다양성",
+    "share": "공유하다"
+  },
+  "vocab": [
+    {
+      "w": "work out",
+      "ko": "운동하다"
+    },
+    {
+      "w": "stretching",
+      "ko": "스트레칭"
+    },
+    {
+      "w": "cardio",
+      "ko": "유산소 운동"
+    },
+    {
+      "w": "routine",
+      "ko": "루틴, 정해진 순서"
+    },
+    {
+      "w": "a variety of",
+      "ko": "다양한"
+    },
+    {
+      "w": "share",
+      "ko": "공유하다"
+    }
+  ],
+  "key": [
+    "workouts",
+    "stretching",
+    "cardio",
+    "routines",
+    "fitness",
+    "channel",
+    "link"
+  ],
+  "notes": [
+    "남자 운동 습관: 매일 아침 등교 전 홈트레이닝(스트레칭·가벼운 유산소)",
+    "여자 채널: 다양한 운동 영상이 있는 온라인 피트니스 채널 팔로우",
+    "결론: 여자가 좋아하는 운동 영상 링크를 공유해 주기로 함"
+  ]
+}

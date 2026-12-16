@@ -1,0 +1,190 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_06",
+  "category": "12회",
+  "name": "H1_edu_12_06.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_06.mp3",
+  "title": "실내 환기의 중요성",
+  "lines": [
+    {
+      "s": 8.35,
+      "e": 9.09,
+      "sp": "W",
+      "en": "I'm home,",
+      "ko": "나 왔어,"
+    },
+    {
+      "s": 9.61,
+      "e": 9.63,
+      "sp": "W",
+      "en": "honey.",
+      "ko": "여보."
+    },
+    {
+      "s": 10.23,
+      "e": 10.83,
+      "sp": "W",
+      "en": "Um,",
+      "ko": "음,"
+    },
+    {
+      "s": 11.31,
+      "e": 12.41,
+      "sp": "W",
+      "en": "what's that smell?",
+      "ko": "이게 무슨 냄새야?"
+    },
+    {
+      "s": 13.27,
+      "e": 13.95,
+      "sp": "M",
+      "en": "What smell?",
+      "ko": "무슨 냄새?"
+    },
+    {
+      "s": 14.89,
+      "e": 15.83,
+      "sp": "M",
+      "en": "I don't smell anything.",
+      "ko": "난 아무 냄새도 안 나는데."
+    },
+    {
+      "s": 16.35,
+      "e": 17.97,
+      "sp": "W",
+      "en": "It smells weird in here.",
+      "ko": "여기 이상한 냄새가 나."
+    },
+    {
+      "s": 18.51,
+      "e": 19.99,
+      "sp": "W",
+      "en": "Why don't we open the windows?",
+      "ko": "창문 좀 열어두는 게 어때?"
+    },
+    {
+      "s": 20.53,
+      "e": 21.55,
+      "sp": "M",
+      "en": "But it's too cold.",
+      "ko": "하지만 너무 춥잖아."
+    },
+    {
+      "s": 22.27,
+      "e": 23.89,
+      "sp": "M",
+      "en": "You know how much I hate the cold.",
+      "ko": "내가 추위 얼마나 싫어하는지 알잖아."
+    },
+    {
+      "s": 24.57,
+      "e": 30.39,
+      "sp": "W",
+      "en": "We should increase the amount of outdoor air coming into our house as often as possible.",
+      "ko": "집 안으로 들어오는 바깥 공기량을 가능한 한 자주 늘려야 해."
+    },
+    {
+      "s": 30.39,
+      "e": 33.69,
+      "sp": "W",
+      "en": "Poorly ventilated rooms can cause health problems.",
+      "ko": "환기가 잘 안 되는 방은 건강 문제를 일으킬 수 있거든."
+    },
+    {
+      "s": 34.23,
+      "e": 36.27,
+      "sp": "M",
+      "en": "Isn't the air outside more polluted?",
+      "ko": "바깥 공기가 더 오염된 거 아니야?"
+    },
+    {
+      "s": 36.91,
+      "e": 39.29,
+      "sp": "W",
+      "en": "You may think that, but in many cases,",
+      "ko": "그렇게 생각할 수 있지만 많은 경우에,"
+    },
+    {
+      "s": 40.03,
+      "e": 43.15,
+      "sp": "W",
+      "en": "the quality of the air inside can be worse than outside,",
+      "ko": "실내 공기질이 바깥보다 더 나쁠 수 있어서,"
+    },
+    {
+      "s": 43.93,
+      "e": 47.31,
+      "sp": "W",
+      "en": "so we need to ventilate the house as often as possible.",
+      "ko": "가능한 한 자주 집을 환기해야 해."
+    },
+    {
+      "s": 47.97,
+      "e": 48.61,
+      "sp": "M",
+      "en": "Oh, I see.",
+      "ko": "아, 그렇구나."
+    },
+    {
+      "s": 49.39,
+      "e": 51.29,
+      "sp": "M",
+      "en": "Then we'd better open the windows now.",
+      "ko": "그럼 지금 창문을 여는 게 낫겠네."
+    }
+  ],
+  "glossary": {
+    "smell": "냄새",
+    "weird": "이상한",
+    "window": "창문",
+    "cold": "추운/추위",
+    "increase": "늘리다",
+    "amount": "양",
+    "outdoor": "실외의",
+    "poorly": "부족하게/나쁘게",
+    "ventilated": "환기되는",
+    "health": "건강",
+    "polluted": "오염된",
+    "quality": "질",
+    "worse": "더 나쁜",
+    "ventilate": "환기하다"
+  },
+  "vocab": [
+    {
+      "w": "smell weird",
+      "ko": "이상한 냄새가 나다"
+    },
+    {
+      "w": "as often as possible",
+      "ko": "가능한 한 자주"
+    },
+    {
+      "w": "poorly ventilated",
+      "ko": "환기가 잘 안 되는"
+    },
+    {
+      "w": "polluted",
+      "ko": "오염된"
+    },
+    {
+      "w": "air quality",
+      "ko": "공기질"
+    },
+    {
+      "w": "ventilate",
+      "ko": "환기하다"
+    }
+  ],
+  "key": [
+    "smell",
+    "windows",
+    "ventilated",
+    "polluted",
+    "quality",
+    "inside"
+  ],
+  "notes": [
+    "남편 우려: 추위와 바깥 공기 오염",
+    "아내 주장: 많은 경우 실내 공기질이 실외보다 더 나빠 건강 문제를 유발",
+    "결론: 자주 환기해야 함을 이해하고 지금 창문을 열기로 함"
+  ]
+}

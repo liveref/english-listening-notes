@@ -1,0 +1,142 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_12",
+  "category": "02회",
+  "name": "H1_edu_02_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_12.mp3",
+  "title": "그린 로열 궁전 관람 안내",
+  "lines": [
+    {
+      "s": 9.38,
+      "e": 12.08,
+      "sp": "W",
+      "en": "Welcome to Green Royal Palace.",
+      "ko": "그린 로열 궁전에 오신 것을 환영합니다."
+    },
+    {
+      "s": 12.86,
+      "e": 15.4,
+      "sp": "W",
+      "en": "I'm Hannah Yoon, your guide today.",
+      "ko": "저는 오늘 여러분의 가이드 해나 윤입니다."
+    },
+    {
+      "s": 16.28,
+      "e": 22.6,
+      "sp": "W",
+      "en": "Green Royal was built in the 17th century as a summer palace for the royal family.",
+      "ko": "그린 로열은 17세기에 왕실의 여름 별궁으로 지어졌습니다."
+    },
+    {
+      "s": 23.34,
+      "e": 28.08,
+      "sp": "W",
+      "en": "It went through a major reconstruction in the early 19th century,",
+      "ko": "19세기 초에 대규모 재건을 거쳤지만,"
+    },
+    {
+      "s": 28.58,
+      "e": 30.96,
+      "sp": "W",
+      "en": "but its original structure remains.",
+      "ko": "원래의 구조는 그대로 남아 있습니다."
+    },
+    {
+      "s": 32.1,
+      "e": 37.96,
+      "sp": "W",
+      "en": "What you see today is the main building which houses dozens of beautiful rooms.",
+      "ko": "오늘 보시는 것은 수십 개의 아름다운 방이 있는 본관입니다."
+    },
+    {
+      "s": 38.76,
+      "e": 41.34,
+      "sp": "W",
+      "en": "As a well-preserved construction marvel,",
+      "ko": "잘 보존된 건축 걸작으로서,"
+    },
+    {
+      "s": 41.98,
+      "e": 46.36,
+      "sp": "W",
+      "en": "it became a UNESCO World Heritage Site in 1999.",
+      "ko": "1999년에 유네스코 세계문화유산으로 지정되었습니다."
+    },
+    {
+      "s": 47.52,
+      "e": 51.52,
+      "sp": "W",
+      "en": "It is loved and visited by millions of people a year.",
+      "ko": "매년 수백만 명의 사랑을 받으며 방문객이 찾아옵니다."
+    },
+    {
+      "s": 52.24,
+      "e": 56.7,
+      "sp": "W",
+      "en": "We'll look inside the palace and then move on to the gardens.",
+      "ko": "궁전 내부를 둘러본 뒤 정원으로 이동하겠습니다."
+    },
+    {
+      "s": 57.72,
+      "e": 58.28,
+      "sp": "W",
+      "en": "Follow me.",
+      "ko": "따라오세요."
+    }
+  ],
+  "glossary": {
+    "palace": "궁전",
+    "guide": "가이드, 안내원",
+    "century": "세기",
+    "royal": "왕실의",
+    "major": "주요한, 대규모의",
+    "reconstruction": "재건",
+    "original": "원래의",
+    "structure": "구조",
+    "remains": "남아 있다",
+    "dozens": "수십 개의",
+    "preserved": "보존된",
+    "construction": "건축",
+    "marvel": "경이, 걸작",
+    "heritage": "유산",
+    "millions": "수백만의",
+    "gardens": "정원들"
+  },
+  "vocab": [
+    {
+      "w": "royal family",
+      "ko": "왕실"
+    },
+    {
+      "w": "go through",
+      "ko": "겪다, 거치다"
+    },
+    {
+      "w": "reconstruction",
+      "ko": "재건, 복원"
+    },
+    {
+      "w": "well-preserved",
+      "ko": "잘 보존된"
+    },
+    {
+      "w": "marvel",
+      "ko": "경이로운 것, 걸작"
+    },
+    {
+      "w": "World Heritage Site",
+      "ko": "세계문화유산"
+    }
+  ],
+  "key": [
+    "palace",
+    "17th",
+    "19th",
+    "reconstruction",
+    "unesco",
+    "1999"
+  ],
+  "notes": [
+    "17세기에 왕실 여름 별궁으로 건립, 19세기 초 대규모 재건을 거쳤다.",
+    "1999년 유네스코 세계문화유산에 등재되었으며, 내부 관람 후 정원으로 이동한다."
+  ]
+}

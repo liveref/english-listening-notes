@@ -1,0 +1,175 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_09",
+  "category": "24회",
+  "name": "H1_edu_24_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_09.mp3",
+  "title": "이사 당일 준비와 계약서",
+  "lines": [
+    {
+      "s": 2.07,
+      "e": 2.75,
+      "sp": "M",
+      "en": "Honey,",
+      "ko": "여보,"
+    },
+    {
+      "s": 10.69,
+      "e": 14.63,
+      "sp": "M",
+      "en": "I can't believe we're finally moving into our new house today.",
+      "ko": "오늘 드디어 새집으로 이사한다는 게 믿기지 않아."
+    },
+    {
+      "s": 15.19,
+      "e": 17.59,
+      "sp": "W",
+      "en": "Yes, it is very exciting,",
+      "ko": "네, 정말 신나긴 한데,"
+    },
+    {
+      "s": 18.33,
+      "e": 20.41,
+      "sp": "W",
+      "en": "but we have so many things to do.",
+      "ko": "할 일이 정말 많네요."
+    },
+    {
+      "s": 20.85,
+      "e": 22.43,
+      "sp": "M",
+      "en": "Okay, well,",
+      "ko": "음, 그러게,"
+    },
+    {
+      "s": 22.99,
+      "e": 26.07,
+      "sp": "M",
+      "en": "our stuff is all packed up and waiting to be moved.",
+      "ko": "우리 짐은 다 싸 뒀고 옮기기만 기다리고 있어."
+    },
+    {
+      "s": 26.79,
+      "e": 29.29,
+      "sp": "W",
+      "en": "When is the truck coming to pick up our things?",
+      "ko": "짐 실어 갈 트럭은 언제 와요?"
+    },
+    {
+      "s": 29.91,
+      "e": 31.19,
+      "sp": "M",
+      "en": "At 9 a.m.",
+      "ko": "오전 9시에."
+    },
+    {
+      "s": 32.03,
+      "e": 35.23,
+      "sp": "M",
+      "en": "Then we have to return the keys to the landlady.",
+      "ko": "그리고 나서 집주인 아주머니께 열쇠를 돌려드려야 해."
+    },
+    {
+      "s": 35.95,
+      "e": 37.23,
+      "sp": "W",
+      "en": "I'm going to do that.",
+      "ko": "그건 제가 할게요."
+    },
+    {
+      "s": 37.97,
+      "e": 39.93,
+      "sp": "W",
+      "en": "Do you have the contract for the new house?",
+      "ko": "새집 계약서 가지고 있어요?"
+    },
+    {
+      "s": 40.45,
+      "e": 40.83,
+      "sp": "M",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 41.41,
+      "e": 42.31,
+      "sp": "M",
+      "en": "it's in my car.",
+      "ko": "내 차 안에 있어."
+    },
+    {
+      "s": 42.91,
+      "e": 45.27,
+      "sp": "W",
+      "en": "Can you go and get the contract for me?",
+      "ko": "가서 계약서 좀 가져다줄래요?"
+    },
+    {
+      "s": 45.67,
+      "e": 46.87,
+      "sp": "W",
+      "en": "I want to keep it with me.",
+      "ko": "제가 챙겨 두고 싶어서요."
+    },
+    {
+      "s": 47.25,
+      "e": 47.55,
+      "sp": "M",
+      "en": "Sure,",
+      "ko": "그래,"
+    },
+    {
+      "s": 48.09,
+      "e": 49.43,
+      "sp": "M",
+      "en": "I'll do it right now.",
+      "ko": "지금 바로 가져올게."
+    }
+  ],
+  "glossary": {
+    "move into": "이사 들어가다",
+    "pack up": "짐을 싸다",
+    "return": "돌려주다",
+    "landlady": "여집주인",
+    "contract": "계약서",
+    "keep": "보관하다, 지니다"
+  },
+  "vocab": [
+    {
+      "w": "move into",
+      "ko": "~로 이사 들어가다"
+    },
+    {
+      "w": "pack up",
+      "ko": "짐을 꾸리다, 싸다"
+    },
+    {
+      "w": "pick up",
+      "ko": "가져가다, 수거하다"
+    },
+    {
+      "w": "landlady",
+      "ko": "여집주인"
+    },
+    {
+      "w": "contract",
+      "ko": "계약서"
+    },
+    {
+      "w": "right now",
+      "ko": "지금 당장"
+    }
+  ],
+  "key": [
+    "moving",
+    "9 a.m.",
+    "keys",
+    "landlady",
+    "contract",
+    "car"
+  ],
+  "notes": [
+    "이사 트럭 도착 시간: 오전 9시",
+    "여자가 할 일: 집주인에게 열쇠 반납 및 계약서 보관",
+    "남자가 바로 할 일: 차에 있는 새집 계약서 가져오기"
+  ]
+}

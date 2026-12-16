@@ -1,0 +1,205 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_10",
+  "category": "13회",
+  "name": "H1_edu_13_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_10.mp3",
+  "title": "3칸짜리 분리수거함 온라인 구매",
+  "lines": [
+    {
+      "s": 13.08,
+      "e": 16.22,
+      "sp": "W",
+      "en": "I'm buying a recycling bin on the internet.",
+      "ko": "인터넷에서 분리수거함을 사고 있어."
+    },
+    {
+      "s": 17.12,
+      "e": 19.3,
+      "sp": "W",
+      "en": "Can you help me find a good one?",
+      "ko": "좋은 것 찾는 것 좀 도와줄래?"
+    },
+    {
+      "s": 19.76,
+      "e": 19.96,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "그래."
+    },
+    {
+      "s": 20.8,
+      "e": 22.74,
+      "sp": "M",
+      "en": "What material do you want it to be?",
+      "ko": "어떤 재질을 원해?"
+    },
+    {
+      "s": 23.52,
+      "e": 27.6,
+      "sp": "W",
+      "en": "I'm fine with anything as long as it's not plastic.",
+      "ko": "플라스틱만 아니면 어떤 재질이든 괜찮아."
+    },
+    {
+      "s": 27.6,
+      "e": 29.08,
+      "sp": "M",
+      "en": "Good idea.",
+      "ko": "좋은 생각이야."
+    },
+    {
+      "s": 29.84,
+      "e": 33.18,
+      "sp": "M",
+      "en": "So, it's basically a three-section bin,",
+      "ko": "그러니까 기본적으로 3칸짜리 통이고,"
+    },
+    {
+      "s": 33.7,
+      "e": 37.42,
+      "sp": "M",
+      "en": "and you can choose which label goes on each section.",
+      "ko": "각 칸에 어떤 라벨을 붙일지 고를 수 있네."
+    },
+    {
+      "s": 38.08,
+      "e": 41.02,
+      "sp": "W",
+      "en": "I'll definitely need paper and plastic.",
+      "ko": "종이와 플라스틱은 꼭 필요해."
+    },
+    {
+      "s": 41.94,
+      "e": 43.2,
+      "sp": "W",
+      "en": "For the third section,",
+      "ko": "세 번째 칸에는,"
+    },
+    {
+      "s": 43.7,
+      "e": 45.3,
+      "sp": "W",
+      "en": "which one would be better?",
+      "ko": "어느 게 더 나을까?"
+    },
+    {
+      "s": 45.94,
+      "e": 47.18,
+      "sp": "W",
+      "en": "Glass or cans?",
+      "ko": "유리 아니면 캔?"
+    },
+    {
+      "s": 47.96,
+      "e": 50.4,
+      "sp": "M",
+      "en": "Which do you use more in your house?",
+      "ko": "집에서 어느 걸 더 많이 써?"
+    },
+    {
+      "s": 50.88,
+      "e": 53.24,
+      "sp": "W",
+      "en": "I think I use more cans.",
+      "ko": "캔을 더 많이 쓰는 것 같아."
+    },
+    {
+      "s": 53.96,
+      "e": 56.66,
+      "sp": "W",
+      "en": "I should go for that section label then.",
+      "ko": "그럼 그 칸 라벨로 골라야겠네."
+    },
+    {
+      "s": 56.66,
+      "e": 57.64,
+      "sp": "M",
+      "en": "Alright.",
+      "ko": "좋아."
+    },
+    {
+      "s": 58.5,
+      "e": 60.34,
+      "sp": "M",
+      "en": "Now you have two options left.",
+      "ko": "이제 선택지가 두 개 남았어."
+    },
+    {
+      "s": 61.3,
+      "e": 63.34,
+      "sp": "M",
+      "en": "How about going for the cheaper one?",
+      "ko": "더 저렴한 걸로 하는 게 어때?"
+    },
+    {
+      "s": 64.0,
+      "e": 64.7,
+      "sp": "W",
+      "en": "You're right.",
+      "ko": "네 말이 맞아."
+    },
+    {
+      "s": 65.34,
+      "e": 66.64,
+      "sp": "W",
+      "en": "I'll order this model.",
+      "ko": "이 모델로 주문할게."
+    }
+  ],
+  "glossary": {
+    "recycling": "재활용",
+    "bin": "통",
+    "material": "재질",
+    "plastic": "플라스틱",
+    "basically": "기본적으로",
+    "section": "칸, 구역",
+    "label": "라벨",
+    "definitely": "반드시",
+    "paper": "종이",
+    "glass": "유리",
+    "can": "캔",
+    "option": "선택지",
+    "cheaper": "더 저렴한",
+    "order": "주문하다"
+  },
+  "vocab": [
+    {
+      "w": "recycling bin",
+      "ko": "분리수거함"
+    },
+    {
+      "w": "material",
+      "ko": "재료, 재질"
+    },
+    {
+      "w": "as long as",
+      "ko": "~하기만 하면"
+    },
+    {
+      "w": "three-section",
+      "ko": "3칸짜리"
+    },
+    {
+      "w": "definitely",
+      "ko": "분명히, 꼭"
+    },
+    {
+      "w": "go for",
+      "ko": "~을 선택하다"
+    }
+  ],
+  "key": [
+    "recycling",
+    "material",
+    "plastic",
+    "section",
+    "label",
+    "cans",
+    "cheaper"
+  ],
+  "notes": [
+    "재질 조건: 플라스틱 제외(not plastic)",
+    "3칸 라벨: 종이(paper), 플라스틱(plastic), 캔(cans)",
+    "가격 조건: 남은 두 옵션 중 더 저렴한(cheaper) 모델 선택"
+  ]
+}

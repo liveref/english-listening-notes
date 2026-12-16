@@ -1,0 +1,160 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_20",
+  "category": "16회",
+  "name": "H1_edu_16_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_20.mp3",
+  "title": "재활용 쓰레기 다시 분리하기",
+  "lines": [
+    {
+      "s": 0.88,
+      "e": 10.74,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.64,
+      "e": 13.38,
+      "sp": "M",
+      "en": "Albert and his classmate,",
+      "ko": "앨버트와 그의 반 친구"
+    },
+    {
+      "s": 14.12,
+      "e": 18.68,
+      "sp": "M",
+      "en": "Khloé, are cleaning the kitchen after their home economics class.",
+      "ko": "클로이는 가정 수업이 끝난 뒤 주방을 청소하고 있습니다."
+    },
+    {
+      "s": 19.72,
+      "e": 24.42,
+      "sp": "M",
+      "en": "They finish gathering the trash and tidying up before going home.",
+      "ko": "집에 가기 전에 쓰레기를 모으고 정돈하는 것을 마칩니다."
+    },
+    {
+      "s": 24.42,
+      "e": 32.12,
+      "sp": "M",
+      "en": "They separate the recyclable and unrecyclable trash and put each in a plastic bag.",
+      "ko": "그들은 재활용 가능한 쓰레기와 불가능한 쓰레기를 분리하여 각각의 비닐봉투에 넣습니다."
+    },
+    {
+      "s": 32.86,
+      "e": 33.58,
+      "sp": "M",
+      "en": "However,",
+      "ko": "하지만,"
+    },
+    {
+      "s": 34.12,
+      "e": 37.22,
+      "sp": "M",
+      "en": "as they get ready to take out the trash bags,",
+      "ko": "쓰레기봉투를 밖으로 내놓으려 준비할 때,"
+    },
+    {
+      "s": 37.98,
+      "e": 43.96,
+      "sp": "M",
+      "en": "Albert notices that some of the recyclable trash is mixed with the unrecyclable trash.",
+      "ko": "앨버트는 일부 재활용 쓰레기가 일반 쓰레기와 섞여 있는 것을 발견합니다."
+    },
+    {
+      "s": 44.82,
+      "e": 47.1,
+      "sp": "M",
+      "en": "Khloé doesn't seem to notice this.",
+      "ko": "클로이는 이것을 알아채지 못한 것 같습니다."
+    },
+    {
+      "s": 48.1,
+      "e": 48.5,
+      "sp": "M",
+      "en": "So,",
+      "ko": "그래서,"
+    },
+    {
+      "s": 49.04,
+      "e": 54.54,
+      "sp": "M",
+      "en": "he would like to tell her that they should sort the content in the bags again.",
+      "ko": "그는 봉투 안의 내용물을 다시 분류해야 한다고 그녀에게 말하고 싶습니다."
+    },
+    {
+      "s": 55.54,
+      "e": 56.5,
+      "sp": "M",
+      "en": "In this situation,",
+      "ko": "이 상황에서,"
+    },
+    {
+      "s": 57.24,
+      "e": 60.34,
+      "sp": "M",
+      "en": "what would Albert most likely say to Khloé?",
+      "ko": "앨버트가 클로이에게 할 말로 가장 적절한 것은 무엇일까요?"
+    },
+    {
+      "s": 60.84,
+      "e": 61.54,
+      "sp": "M",
+      "en": "Khloé?",
+      "ko": "클로이?"
+    }
+  ],
+  "glossary": {
+    "classmate": "반 친구",
+    "home economics": "가정(교과)",
+    "tidy up": "정돈하다",
+    "separate": "분리하다",
+    "recyclable": "재활용 가능한",
+    "unrecyclable": "재활용 불가능한",
+    "plastic bag": "비닐봉투",
+    "take out": "내놓다, 꺼내다",
+    "notice": "알아채다",
+    "mixed": "섞인",
+    "sort": "분류하다",
+    "content": "내용물"
+  },
+  "vocab": [
+    {
+      "w": "home economics",
+      "ko": "가정 수업"
+    },
+    {
+      "w": "tidy up",
+      "ko": "정리 정돈하다"
+    },
+    {
+      "w": "separate",
+      "ko": "분리하다"
+    },
+    {
+      "w": "recyclable",
+      "ko": "재활용 가능한"
+    },
+    {
+      "w": "take out",
+      "ko": "(쓰레기 등을) 내놓다"
+    },
+    {
+      "w": "sort",
+      "ko": "분류하다"
+    }
+  ],
+  "key": [
+    "recyclable",
+    "unrecyclable",
+    "trash",
+    "mixed",
+    "sort",
+    "again"
+  ],
+  "notes": [
+    "장소/상황: 가정 수업 후 주방 청소 및 쓰레기 분리수거 완료 직전.",
+    "문제: 재활용 쓰레기 일부가 비재활용 쓰레기 봉투에 섞여 있음.",
+    "전달할 말: 클로이에게 봉투 안의 내용물을 다시 분류하자고 말하려는 상황."
+  ]
+}

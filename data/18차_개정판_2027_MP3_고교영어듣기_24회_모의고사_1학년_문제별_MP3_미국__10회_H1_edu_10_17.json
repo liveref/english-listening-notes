@@ -1,0 +1,196 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_17",
+  "category": "10회",
+  "name": "H1_edu_10_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_17.mp3",
+  "title": "폭우 예보에도 축구를 가려는 테드",
+  "lines": [
+    {
+      "s": 1.3,
+      "e": 10.84,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.82,
+      "e": 12.46,
+      "sp": "M",
+      "en": "Mom,",
+      "ko": "엄마,"
+    },
+    {
+      "s": 12.92,
+      "e": 13.64,
+      "sp": "M",
+      "en": "I'm going out.",
+      "ko": "저 나가요."
+    },
+    {
+      "s": 14.12,
+      "e": 16.1,
+      "sp": "W",
+      "en": "Ted, where are you off to?",
+      "ko": "테드, 어디 가니?"
+    },
+    {
+      "s": 16.72,
+      "e": 19.46,
+      "sp": "M",
+      "en": "I'm going to play football in the park with my friends.",
+      "ko": "친구들이랑 공원에서 축구하려고요."
+    },
+    {
+      "s": 20.06,
+      "e": 21.82,
+      "sp": "W",
+      "en": "Didn't you hear the weather forecast?",
+      "ko": "일기예보 못 들었니?"
+    },
+    {
+      "s": 22.82,
+      "e": 25.18,
+      "sp": "W",
+      "en": "There's going to be heavy rain in the afternoon.",
+      "ko": "오후에 폭우가 쏟아질 거래."
+    },
+    {
+      "s": 26.18,
+      "e": 28.36,
+      "sp": "M",
+      "en": "The weather report isn't always right, Mom.",
+      "ko": "일기예보가 항상 맞는 건 아니잖아요, 엄마."
+    },
+    {
+      "s": 28.9,
+      "e": 29.6,
+      "sp": "M",
+      "en": "Look at the sky.",
+      "ko": "하늘 좀 보세요."
+    },
+    {
+      "s": 29.6,
+      "e": 30.72,
+      "sp": "M",
+      "en": "It's cloudy,",
+      "ko": "흐리긴 하지만,"
+    },
+    {
+      "s": 31.24,
+      "e": 32.08,
+      "sp": "M",
+      "en": "but it's not raining.",
+      "ko": "비는 안 오잖아요."
+    },
+    {
+      "s": 32.8,
+      "e": 33.82,
+      "sp": "W",
+      "en": "Look over there.",
+      "ko": "저기 좀 보렴."
+    },
+    {
+      "s": 34.46,
+      "e": 37.66,
+      "sp": "W",
+      "en": "Dark clouds are moving in, and the wind is getting stronger.",
+      "ko": "먹구름이 몰려오고 바람도 점점 강해지고 있어."
+    },
+    {
+      "s": 38.6,
+      "e": 40.92,
+      "sp": "M",
+      "en": "But my friends are waiting for me in the park.",
+      "ko": "하지만 친구들이 공원에서 기다리고 있어요."
+    },
+    {
+      "s": 41.44,
+      "e": 42.24,
+      "sp": "M",
+      "en": "I have to go.",
+      "ko": "가야 해요."
+    },
+    {
+      "s": 42.78,
+      "e": 45.5,
+      "sp": "W",
+      "en": "Why don't you cancel and stay home instead?",
+      "ko": "대신 취소하고 집에 있는 게 어떻겠니?"
+    },
+    {
+      "s": 46.1,
+      "e": 46.82,
+      "sp": "M",
+      "en": "I can't.",
+      "ko": "안 돼요."
+    },
+    {
+      "s": 47.12,
+      "e": 48.22,
+      "sp": "M",
+      "en": "It's too late to cancel.",
+      "ko": "취소하기엔 너무 늦었어요."
+    },
+    {
+      "s": 49.02,
+      "e": 49.94,
+      "sp": "M",
+      "en": "Please let me go.",
+      "ko": "제발 가게 해 주세요."
+    }
+  ],
+  "glossary": {
+    "football": "축구",
+    "park": "공원",
+    "weather": "날씨",
+    "forecast": "예보",
+    "heavy": "많은, 심한",
+    "rain": "비",
+    "afternoon": "오후",
+    "report": "보도, 예보",
+    "cloudy": "흐린",
+    "dark": "어두운",
+    "clouds": "구름",
+    "wind": "바람",
+    "waiting": "기다리는",
+    "cancel": "취소하다",
+    "instead": "대신에"
+  },
+  "vocab": [
+    {
+      "w": "be off to",
+      "ko": "~로 떠나다, 가다"
+    },
+    {
+      "w": "weather forecast",
+      "ko": "일기예보"
+    },
+    {
+      "w": "heavy rain",
+      "ko": "폭우, 많은 비"
+    },
+    {
+      "w": "move in",
+      "ko": "(구름 등이) 몰려오다"
+    },
+    {
+      "w": "cancel",
+      "ko": "취소하다"
+    },
+    {
+      "w": "instead",
+      "ko": "대신에"
+    }
+  ],
+  "key": [
+    "football",
+    "forecast",
+    "heavy",
+    "clouds",
+    "cancel"
+  ],
+  "notes": [
+    "엄마는 오후 폭우 예보와 몰려오는 먹구름 때문에 테드의 외출을 만류함.",
+    "테드는 친구들이 기다리고 있고 취소하기 늦었다며 축구를 하러 가겠다고 함."
+  ]
+}

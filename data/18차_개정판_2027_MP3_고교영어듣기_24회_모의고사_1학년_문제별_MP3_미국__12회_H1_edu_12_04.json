@@ -1,0 +1,186 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_04",
+  "category": "12회",
+  "name": "H1_edu_12_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_04.mp3",
+  "title": "봉사활동 불참 사유와 병문안",
+  "lines": [
+    {
+      "s": 1.1,
+      "e": 9.02,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.7,
+      "e": 10.5,
+      "sp": "W",
+      "en": "Paul,",
+      "ko": "폴,"
+    },
+    {
+      "s": 10.98,
+      "e": 14.56,
+      "sp": "W",
+      "en": "can you come to the volunteer program this Friday?",
+      "ko": "이번 주 금요일 봉사활동 프로그램에 올 수 있어?"
+    },
+    {
+      "s": 15.22,
+      "e": 17.08,
+      "sp": "M",
+      "en": "Sorry, but I can't.",
+      "ko": "미안하지만 못 가."
+    },
+    {
+      "s": 17.56,
+      "e": 20.06,
+      "sp": "M",
+      "en": "I have to go to the hospital that day.",
+      "ko": "그날 병원에 가야 하거든."
+    },
+    {
+      "s": 20.56,
+      "e": 21.0,
+      "sp": "W",
+      "en": "Why?",
+      "ko": "왜?"
+    },
+    {
+      "s": 21.68,
+      "e": 23.32,
+      "sp": "W",
+      "en": "Are you getting a checkup?",
+      "ko": "건강검진 받아?"
+    },
+    {
+      "s": 23.6,
+      "e": 24.08,
+      "sp": "M",
+      "en": "No.",
+      "ko": "아니."
+    },
+    {
+      "s": 24.82,
+      "e": 25.08,
+      "sp": "M",
+      "en": "Actually,",
+      "ko": "사실,"
+    },
+    {
+      "s": 25.64,
+      "e": 28.26,
+      "sp": "M",
+      "en": "I need to visit my aunt in the hospital.",
+      "ko": "병원에 계신 이모(고모) 병문안을 가야 해."
+    },
+    {
+      "s": 28.87,
+      "e": 29.64,
+      "sp": "W",
+      "en": "Oh, really?",
+      "ko": "오, 정말?"
+    },
+    {
+      "s": 30.52,
+      "e": 31.16,
+      "sp": "W",
+      "en": "How is she?",
+      "ko": "어떠셔?"
+    },
+    {
+      "s": 31.74,
+      "e": 34.82,
+      "sp": "M",
+      "en": "She was in a car accident a few days ago.",
+      "ko": "며칠 전에 교통사고를 당하셨어."
+    },
+    {
+      "s": 35.42,
+      "e": 37.5,
+      "sp": "M",
+      "en": "But she's much better now.",
+      "ko": "하지만 지금은 훨씬 좋아지셨어."
+    },
+    {
+      "s": 38.1,
+      "e": 38.7,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "그렇구나."
+    },
+    {
+      "s": 39.46,
+      "e": 42.12,
+      "sp": "W",
+      "en": "Tell her I wish her a quick recovery.",
+      "ko": "쾌유를 빈다고 전해줘."
+    },
+    {
+      "s": 42.98,
+      "e": 43.54,
+      "sp": "M",
+      "en": "I will.",
+      "ko": "그럴게."
+    },
+    {
+      "s": 44.24,
+      "e": 44.6,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "고마워."
+    }
+  ],
+  "glossary": {
+    "volunteer": "자원봉사",
+    "program": "프로그램",
+    "friday": "금요일",
+    "hospital": "병원",
+    "checkup": "건강검진",
+    "visit": "방문하다",
+    "aunt": "이모/고모",
+    "accident": "사고",
+    "quick": "빠른",
+    "recovery": "회복"
+  },
+  "vocab": [
+    {
+      "w": "volunteer program",
+      "ko": "봉사활동 프로그램"
+    },
+    {
+      "w": "get a checkup",
+      "ko": "건강검진을 받다"
+    },
+    {
+      "w": "be in a car accident",
+      "ko": "교통사고를 당하다"
+    },
+    {
+      "w": "quick recovery",
+      "ko": "빠른 회복/쾌유"
+    },
+    {
+      "w": "wish someone ~",
+      "ko": "~의 ~을 기원하다"
+    },
+    {
+      "w": "visit someone in the hospital",
+      "ko": "병문안 가다"
+    }
+  ],
+  "key": [
+    "volunteer",
+    "hospital",
+    "checkup",
+    "aunt",
+    "accident",
+    "recovery"
+  ],
+  "notes": [
+    "일정: 이번 주 금요일 봉사활동 불참",
+    "이유: 본인 검진이 아닌 며칠 전 교통사고를 당하신 이모(고모) 병문안",
+    "상태: 현재는 많이 호전되심"
+  ]
+}

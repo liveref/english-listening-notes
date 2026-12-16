@@ -1,0 +1,187 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_08",
+  "category": "10회",
+  "name": "H1_edu_10_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_08.mp3",
+  "title": "요리 수업 관련 질문",
+  "lines": [
+    {
+      "s": 0.88,
+      "e": 17.5,
+      "sp": "W",
+      "en": "How long will it take to make the dish?",
+      "ko": "이 요리를 만드는 데 얼마나 걸리나요?"
+    },
+    {
+      "s": 18.6,
+      "e": 20.3,
+      "sp": "M",
+      "en": "About an hour and a half.",
+      "ko": "약 1시간 반 정도 걸립니다."
+    },
+    {
+      "s": 20.92,
+      "e": 21.3,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "네."
+    },
+    {
+      "s": 22.14,
+      "e": 25.22,
+      "sp": "W",
+      "en": "Will we use all the ingredients on the table?",
+      "ko": "식탁 위의 재료를 다 쓰게 되나요?"
+    },
+    {
+      "s": 25.62,
+      "e": 26.3,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 26.98,
+      "e": 30.86,
+      "sp": "M",
+      "en": "I'll explain how to use each one during the last class.",
+      "ko": "마지막 수업 때 각각의 사용법을 설명해 드릴 겁니다."
+    },
+    {
+      "s": 30.86,
+      "e": 32.06,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 32.9,
+      "e": 35.66,
+      "sp": "W",
+      "en": "Can I bring my own knives next time?",
+      "ko": "다음번에 제 칼을 가져와도 될까요?"
+    },
+    {
+      "s": 36.32,
+      "e": 36.68,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 37.5,
+      "e": 39.9,
+      "sp": "M",
+      "en": "We provide knives for the participants,",
+      "ko": "참가자분들께 칼을 제공해 드리지만,"
+    },
+    {
+      "s": 40.74,
+      "e": 43.06,
+      "sp": "M",
+      "en": "but you can always use your own.",
+      "ko": "언제든 본인 것을 쓰셔도 됩니다."
+    },
+    {
+      "s": 43.68,
+      "e": 44.24,
+      "sp": "W",
+      "en": "That's good.",
+      "ko": "좋네요."
+    },
+    {
+      "s": 45.22,
+      "e": 46.16,
+      "sp": "W",
+      "en": "One more question.",
+      "ko": "질문 하나 더 드릴게요."
+    },
+    {
+      "s": 47.22,
+      "e": 49.58,
+      "sp": "W",
+      "en": "Can I take the food home after class?",
+      "ko": "수업 후에 음식을 집으로 가져가도 되나요?"
+    },
+    {
+      "s": 50.52,
+      "e": 50.9,
+      "sp": "M",
+      "en": "Of course.",
+      "ko": "물론입니다."
+    },
+    {
+      "s": 51.8,
+      "e": 53.92,
+      "sp": "M",
+      "en": "We'll give you a container for it.",
+      "ko": "담아 가실 용기를 드릴 겁니다."
+    },
+    {
+      "s": 54.28,
+      "e": 54.72,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "좋네요."
+    },
+    {
+      "s": 55.36,
+      "e": 55.74,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "dish": "요리",
+    "hour": "시간",
+    "half": "절반",
+    "ingredients": "재료",
+    "table": "식탁, 테이블",
+    "explain": "설명하다",
+    "each": "각각의",
+    "knives": "칼(knife의 복수형)",
+    "provide": "제공하다",
+    "participants": "참가자들",
+    "question": "질문",
+    "food": "음식",
+    "container": "용기, 통"
+  },
+  "vocab": [
+    {
+      "w": "dish",
+      "ko": "요리, 접시"
+    },
+    {
+      "w": "an hour and a half",
+      "ko": "1시간 반"
+    },
+    {
+      "w": "ingredient",
+      "ko": "식재료, 성분"
+    },
+    {
+      "w": "provide",
+      "ko": "제공하다"
+    },
+    {
+      "w": "participant",
+      "ko": "참가자"
+    },
+    {
+      "w": "container",
+      "ko": "용기, 그릇"
+    }
+  ],
+  "key": [
+    "dish",
+    "ingredients",
+    "knives",
+    "participants",
+    "container"
+  ],
+  "notes": [
+    "요리 소요 시간은 약 1시간 30분이며, 테이블 위 모든 재료를 사용함.",
+    "개인 칼 지참이 가능하고, 수업 후 음식을 담아갈 용기가 제공됨."
+  ]
+}

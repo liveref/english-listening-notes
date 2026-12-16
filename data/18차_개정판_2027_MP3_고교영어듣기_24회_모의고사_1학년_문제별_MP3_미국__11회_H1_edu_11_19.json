@@ -1,0 +1,159 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_19",
+  "category": "11회",
+  "name": "H1_edu_11_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_19.mp3",
+  "title": "SNS가 청소년에게 미치는 영향 발표",
+  "lines": [
+    {
+      "s": 11.33,
+      "e": 12.37,
+      "sp": "W",
+      "en": "Hi, Jacob.",
+      "ko": "안녕, 제이콥."
+    },
+    {
+      "s": 13.13,
+      "e": 13.85,
+      "sp": "W",
+      "en": "What are you doing?",
+      "ko": "뭐 하고 있어?"
+    },
+    {
+      "s": 14.25,
+      "e": 14.61,
+      "sp": "M",
+      "en": "Hi.",
+      "ko": "안녕."
+    },
+    {
+      "s": 15.11,
+      "e": 18.89,
+      "sp": "M",
+      "en": "I'm preparing a presentation for my social studies class.",
+      "ko": "사회 수업 발표 준비 중이야."
+    },
+    {
+      "s": 19.75,
+      "e": 20.27,
+      "sp": "W",
+      "en": "Oh, really?",
+      "ko": "오, 정말?"
+    },
+    {
+      "s": 21.03,
+      "e": 21.59,
+      "sp": "W",
+      "en": "What's it about?",
+      "ko": "무슨 내용인데?"
+    },
+    {
+      "s": 22.31,
+      "e": 26.71,
+      "sp": "M",
+      "en": "It's about the effect of SNS on teenagers.",
+      "ko": "SNS가 청소년들에게 미치는 영향에 관한 거야."
+    },
+    {
+      "s": 27.47,
+      "e": 29.61,
+      "sp": "W",
+      "en": "That's an interesting topic.",
+      "ko": "흥미로운 주제네."
+    },
+    {
+      "s": 30.43,
+      "e": 32.13,
+      "sp": "W",
+      "en": "Did you find anything special?",
+      "ko": "특별한 점이라도 찾았어?"
+    },
+    {
+      "s": 32.67,
+      "e": 33.07,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 34.07,
+      "e": 39.99,
+      "sp": "M",
+      "en": "Many teenagers say they spend too much time on SNS and feel stressed.",
+      "ko": "많은 청소년들이 SNS에 너무 많은 시간을 보내며 스트레스를 받는다고 하더라고."
+    },
+    {
+      "s": 41.07,
+      "e": 43.35,
+      "sp": "W",
+      "en": "I sometimes feel that way, too.",
+      "ko": "나도 가끔 그렇게 느껴."
+    },
+    {
+      "s": 44.05,
+      "e": 48.27,
+      "sp": "M",
+      "en": "Do you have any ideas on how to make my presentation more helpful?",
+      "ko": "내 발표를 더 유익하게 만들 아이디어 있어?"
+    },
+    {
+      "s": 48.91,
+      "e": 54.35,
+      "sp": "W",
+      "en": "Maybe you can share some tips for spending less time on SNS.",
+      "ko": "SNS에 쓰는 시간을 줄이는 팁을 좀 공유해 보면 어떨까?"
+    }
+  ],
+  "glossary": {
+    "prepare": "준비하다",
+    "presentation": "발표",
+    "effect": "영향",
+    "teenager": "청소년",
+    "interesting": "흥미로운",
+    "topic": "주제",
+    "special": "특별한",
+    "stressed": "스트레스를 받는",
+    "helpful": "도움이 되는",
+    "share": "공유하다",
+    "tips": "조언/팁",
+    "less": "더 적은"
+  },
+  "vocab": [
+    {
+      "w": "prepare a presentation",
+      "ko": "발표를 준비하다"
+    },
+    {
+      "w": "social studies",
+      "ko": "사회 과목"
+    },
+    {
+      "w": "the effect of A on B",
+      "ko": "A가 B에 미치는 영향"
+    },
+    {
+      "w": "spend time on",
+      "ko": "~에 시간을 쓰다"
+    },
+    {
+      "w": "share tips",
+      "ko": "팁을 공유하다"
+    },
+    {
+      "w": "feel stressed",
+      "ko": "스트레스를 받다"
+    }
+  ],
+  "key": [
+    "presentation",
+    "sns",
+    "teenagers",
+    "stressed",
+    "tips"
+  ],
+  "notes": [
+    "발표 주제: SNS가 청소년에게 미치는 영향 (사회 수업)",
+    "조사 결과: 많은 청소년이 SNS 과다 사용으로 스트레스를 느낌",
+    "조언: SNS 사용 시간을 줄이는 팁을 발표에 추가"
+  ]
+}

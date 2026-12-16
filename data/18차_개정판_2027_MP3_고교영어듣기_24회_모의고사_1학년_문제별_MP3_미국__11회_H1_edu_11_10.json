@@ -1,0 +1,210 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_10",
+  "category": "11회",
+  "name": "H1_edu_11_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_10.mp3",
+  "title": "새 전기밥솥 온라인 선택",
+  "lines": [
+    {
+      "s": 10.69,
+      "e": 11.37,
+      "sp": "M",
+      "en": "Honey,",
+      "ko": "여보,"
+    },
+    {
+      "s": 11.87,
+      "e": 14.51,
+      "sp": "M",
+      "en": "didn't you say our rice cooker is broken?",
+      "ko": "우리 밥솥 고장 났다고 하지 않았어요?"
+    },
+    {
+      "s": 15.29,
+      "e": 18.95,
+      "sp": "W",
+      "en": "Yeah, it's not making anything properly anymore.",
+      "ko": "응, 이제 밥이 제대로 안 돼."
+    },
+    {
+      "s": 19.67,
+      "e": 20.85,
+      "sp": "W",
+      "en": "We need a new one.",
+      "ko": "새로 하나 사야 해요."
+    },
+    {
+      "s": 21.37,
+      "e": 24.67,
+      "sp": "M",
+      "en": "Actually, I found some good ones on the internet.",
+      "ko": "사실 인터넷에서 괜찮은 걸 몇 개 찾아봤어요."
+    },
+    {
+      "s": 25.63,
+      "e": 27.17,
+      "sp": "M",
+      "en": "Do you want to take a look?",
+      "ko": "한번 볼래요?"
+    },
+    {
+      "s": 27.85,
+      "e": 28.19,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "좋아요."
+    },
+    {
+      "s": 28.81,
+      "e": 30.25,
+      "sp": "W",
+      "en": "Let's choose one together.",
+      "ko": "같이 하나 골라봐요."
+    },
+    {
+      "s": 30.25,
+      "e": 31.27,
+      "sp": "M",
+      "en": "Great.",
+      "ko": "좋아요."
+    },
+    {
+      "s": 31.91,
+      "e": 34.01,
+      "sp": "M",
+      "en": "How many bowls should it make?",
+      "ko": "몇 인용이어야 할까요?"
+    },
+    {
+      "s": 34.73,
+      "e": 37.93,
+      "sp": "W",
+      "en": "I think six or more would be good for us.",
+      "ko": "우리는 6인용 이상이 좋을 것 같아요."
+    },
+    {
+      "s": 38.43,
+      "e": 39.09,
+      "sp": "M",
+      "en": "Right.",
+      "ko": "맞아요."
+    },
+    {
+      "s": 39.85,
+      "e": 41.03,
+      "sp": "M",
+      "en": "How about the color?",
+      "ko": "색상은 어때요?"
+    },
+    {
+      "s": 41.87,
+      "e": 44.43,
+      "sp": "M",
+      "en": "Black seems to be in fashion these days.",
+      "ko": "요즘은 검정색이 유행인 것 같던데."
+    },
+    {
+      "s": 45.29,
+      "e": 45.83,
+      "sp": "W",
+      "en": "You're right.",
+      "ko": "맞아요."
+    },
+    {
+      "s": 46.53,
+      "e": 48.79,
+      "sp": "W",
+      "en": "I'm kind of bored with white anyway.",
+      "ko": "어차피 흰색은 좀 질렸어요."
+    },
+    {
+      "s": 49.43,
+      "e": 49.81,
+      "sp": "M",
+      "en": "Good.",
+      "ko": "좋아요."
+    },
+    {
+      "s": 50.69,
+      "e": 56.15,
+      "sp": "M",
+      "en": "But anything more than $400 is too much to spend on a rice cooker.",
+      "ko": "하지만 밥솥에 400달러 넘게 쓰는 건 너무 과한 것 같아요."
+    },
+    {
+      "s": 56.77,
+      "e": 57.39,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "알겠어요."
+    },
+    {
+      "s": 58.23,
+      "e": 60.41,
+      "sp": "W",
+      "en": "Now we have only one choice left.",
+      "ko": "이제 선택지가 하나만 남았네요."
+    },
+    {
+      "s": 61.29,
+      "e": 62.01,
+      "sp": "W",
+      "en": "Let's order it.",
+      "ko": "이걸로 주문해요."
+    }
+  ],
+  "glossary": {
+    "cooker": "밥솥/조리기",
+    "broken": "고장 난",
+    "properly": "제대로",
+    "internet": "인터넷",
+    "together": "함께",
+    "bowl": "그릇/인분",
+    "color": "색상",
+    "black": "검정색",
+    "fashion": "유행",
+    "bored": "지루한/질린",
+    "white": "흰색",
+    "spend": "쓰다/지출하다",
+    "choice": "선택지",
+    "order": "주문하다"
+  },
+  "vocab": [
+    {
+      "w": "rice cooker",
+      "ko": "전기밥솥"
+    },
+    {
+      "w": "properly",
+      "ko": "제대로/적절하게"
+    },
+    {
+      "w": "take a look",
+      "ko": "한번 보다"
+    },
+    {
+      "w": "be in fashion",
+      "ko": "유행하다"
+    },
+    {
+      "w": "be bored with",
+      "ko": "~에 질리다"
+    },
+    {
+      "w": "spend A on B",
+      "ko": "B에 A를 쓰다"
+    }
+  ],
+  "key": [
+    "rice",
+    "cooker",
+    "six",
+    "black",
+    "400"
+  ],
+  "notes": [
+    "용량 조건: 6인용(six bowls) 이상",
+    "색상 조건: 검정색(black) — 흰색은 질림",
+    "가격 조건: $400 이하"
+  ]
+}

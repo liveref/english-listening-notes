@@ -1,0 +1,161 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_17",
+  "category": "04회",
+  "name": "H1_edu_04_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_17.mp3",
+  "title": "불면증 해결을 위한 조언",
+  "lines": [
+    {
+      "s": 15.85,
+      "e": 18.73,
+      "sp": "M",
+      "en": "I'm having difficulty sleeping at night.",
+      "ko": "밤에 잠들기가 너무 힘들어."
+    },
+    {
+      "s": 19.37,
+      "e": 23.89,
+      "sp": "M",
+      "en": "I just can't fall asleep until two or three in the morning.",
+      "ko": "새벽 두세 시까지는 도무지 잠이 안 와."
+    },
+    {
+      "s": 24.61,
+      "e": 26.31,
+      "sp": "W",
+      "en": "I know how you feel.",
+      "ko": "네 기분 알아."
+    },
+    {
+      "s": 26.87,
+      "e": 28.01,
+      "sp": "M",
+      "en": "It feels terrible,",
+      "ko": "기분이 정말 끔찍하지,"
+    },
+    {
+      "s": 28.51,
+      "e": 28.61,
+      "sp": "M",
+      "en": "right?",
+      "ko": "그렇지?"
+    },
+    {
+      "s": 29.31,
+      "e": 30.37,
+      "sp": "M",
+      "en": "How do you know?",
+      "ko": "어떻게 알아?"
+    },
+    {
+      "s": 30.37,
+      "e": 33.19,
+      "sp": "W",
+      "en": "I had the same sleeping problem.",
+      "ko": "나도 똑같은 수면 문제가 있었거든."
+    },
+    {
+      "s": 33.55,
+      "e": 33.85,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 34.69,
+      "e": 35.75,
+      "sp": "M",
+      "en": "How did you handle it?",
+      "ko": "어떻게 해결했어?"
+    },
+    {
+      "s": 36.23,
+      "e": 39.63,
+      "sp": "W",
+      "en": "First, I stopped looking at my phone in bed.",
+      "ko": "먼저 침대에서 휴대전화 보는 걸 끊었어."
+    },
+    {
+      "s": 40.35,
+      "e": 43.97,
+      "sp": "W",
+      "en": "Cell phones stimulate our brains and keep us awake.",
+      "ko": "휴대전화가 뇌를 자극해서 잠이 오지 않게 만들거든."
+    },
+    {
+      "s": 44.49,
+      "e": 45.61,
+      "sp": "M",
+      "en": "Oh, I see.",
+      "ko": "아, 그렇구나."
+    },
+    {
+      "s": 46.51,
+      "e": 49.01,
+      "sp": "W",
+      "en": "And you should set a regular bedtime.",
+      "ko": "그리고 규칙적인 취침 시간을 정해야 해."
+    },
+    {
+      "s": 49.59,
+      "e": 53.75,
+      "sp": "W",
+      "en": "Try to go to bed and wake up at the same time every day.",
+      "ko": "매일 같은 시간에 자고 일어나도록 노력해 봐."
+    }
+  ],
+  "glossary": {
+    "difficulty": "어려움",
+    "sleeping": "잠자기",
+    "asleep": "잠든",
+    "terrible": "끔찍한",
+    "problem": "문제",
+    "handle": "해결하다, 다루다",
+    "stopped": "멈췄다",
+    "stimulate": "자극하다",
+    "brains": "뇌",
+    "awake": "깨어 있는",
+    "regular": "규칙적인",
+    "bedtime": "취침 시간"
+  },
+  "vocab": [
+    {
+      "w": "have difficulty -ing",
+      "ko": "~하는 데 어려움을 겪다"
+    },
+    {
+      "w": "fall asleep",
+      "ko": "잠들다"
+    },
+    {
+      "w": "handle",
+      "ko": "다루다, 해결하다"
+    },
+    {
+      "w": "stimulate",
+      "ko": "자극하다"
+    },
+    {
+      "w": "keep ~ awake",
+      "ko": "~을 깨어 있게 하다"
+    },
+    {
+      "w": "regular bedtime",
+      "ko": "규칙적인 취침 시간"
+    }
+  ],
+  "key": [
+    "difficulty",
+    "asleep",
+    "handle",
+    "stimulate",
+    "awake",
+    "regular",
+    "bedtime"
+  ],
+  "notes": [
+    "남자의 증상: 새벽 2~3시까지 잠들지 못하는 수면 문제",
+    "여자의 조언 1: 침대에서 휴대전화 보지 않기 (뇌 자극으로 각성 유발)",
+    "여자의 조언 2: 매일 같은 시간에 자고 일어나는 규칙적 취침 시간 설정"
+  ]
+}

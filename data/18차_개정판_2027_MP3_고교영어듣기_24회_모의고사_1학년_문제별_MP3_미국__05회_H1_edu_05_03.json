@@ -1,0 +1,176 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_03",
+  "category": "05회",
+  "name": "H1_edu_05_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_03.mp3",
+  "title": "향수 만들기 원데이 클래스",
+  "lines": [
+    {
+      "s": 1.01,
+      "e": 9.83,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 15.2,
+      "e": 16.0,
+      "sp": "M",
+      "en": "Hey, Lisa.",
+      "ko": "안녕, 리사."
+    },
+    {
+      "s": 16.78,
+      "e": 17.06,
+      "sp": "W",
+      "en": "Owen,",
+      "ko": "오웬,"
+    },
+    {
+      "s": 17.66,
+      "e": 22.26,
+      "sp": "W",
+      "en": "I called to ask if you are still interested in making your own perfume.",
+      "ko": "너 여전히 직접 향수 만드는 데 관심 있는지 물어보려고 전화했어."
+    },
+    {
+      "s": 23.28,
+      "e": 26.94,
+      "sp": "M",
+      "en": "Ah, that perfume workshop we talked about last time?",
+      "ko": "아, 지난번에 얘기했던 그 향수 워크숍 말이야?"
+    },
+    {
+      "s": 27.36,
+      "e": 30.34,
+      "sp": "W",
+      "en": "Yes, I was going to make a reservation,",
+      "ko": "응, 예약하려고 했는데,"
+    },
+    {
+      "s": 31.42,
+      "e": 34.34,
+      "sp": "W",
+      "en": "and I remembered you wanted to go as well.",
+      "ko": "너도 가고 싶어 했던 게 생각났거든."
+    },
+    {
+      "s": 34.34,
+      "e": 36.88,
+      "sp": "W",
+      "en": "There are six sessions per day.",
+      "ko": "하루에 여섯 타임이 있어."
+    },
+    {
+      "s": 37.68,
+      "e": 41.78,
+      "sp": "W",
+      "en": "I am thinking of going to the 1PM session this Saturday.",
+      "ko": "이번 주 토요일 오후 1시 타임에 갈까 생각 중이야."
+    },
+    {
+      "s": 42.6,
+      "e": 45.72,
+      "sp": "M",
+      "en": "I usually go to the gym at that time.",
+      "ko": "그 시간엔 보통 헬스장에 가거든."
+    },
+    {
+      "s": 46.44,
+      "e": 48.88,
+      "sp": "M",
+      "en": "Are there any sessions after 3PM?",
+      "ko": "오후 3시 이후에 하는 타임도 있어?"
+    },
+    {
+      "s": 49.42,
+      "e": 50.56,
+      "sp": "W",
+      "en": "Yes, there are.",
+      "ko": "응, 있어."
+    },
+    {
+      "s": 51.22,
+      "e": 54.82,
+      "sp": "W",
+      "en": "There are sessions at 6PM and 8PM.",
+      "ko": "오후 6시랑 오후 8시 타임이 있어."
+    },
+    {
+      "s": 55.4,
+      "e": 59.96,
+      "sp": "M",
+      "en": "Let's go to the 8PM session so we can grab dinner before then.",
+      "ko": "그 전에 저녁 먹을 수 있게 오후 8시 타임으로 가자."
+    },
+    {
+      "s": 60.46,
+      "e": 62.12,
+      "sp": "W",
+      "en": "Okay, sounds good.",
+      "ko": "그래, 좋다."
+    },
+    {
+      "s": 62.12,
+      "e": 64.74,
+      "sp": "W",
+      "en": "I will make the reservation now.",
+      "ko": "지금 예약할게."
+    }
+  ],
+  "glossary": {
+    "interested": "관심 있는",
+    "perfume": "향수",
+    "workshop": "워크숍, 체험 수업",
+    "reservation": "예약",
+    "remember": "기억하다",
+    "session": "수업 시간, 회차",
+    "saturday": "토요일",
+    "usually": "보통",
+    "gym": "헬스장",
+    "after": "~이후에",
+    "grab": "간단히 먹다",
+    "dinner": "저녁 식사",
+    "before": "~전에",
+    "sound": "들리다"
+  },
+  "vocab": [
+    {
+      "w": "be interested in",
+      "ko": "~에 관심이 있다"
+    },
+    {
+      "w": "make a reservation",
+      "ko": "예약하다"
+    },
+    {
+      "w": "as well",
+      "ko": "또한, 역시"
+    },
+    {
+      "w": "per day",
+      "ko": "하루에"
+    },
+    {
+      "w": "grab dinner",
+      "ko": "저녁을 먹다"
+    },
+    {
+      "w": "sounds good",
+      "ko": "좋아 들리다, 좋다"
+    }
+  ],
+  "key": [
+    "perfume",
+    "workshop",
+    "reservation",
+    "saturday",
+    "8pm",
+    "dinner"
+  ],
+  "notes": [
+    "두 사람은 이번 주 토요일 향수 만들기 원데이 클래스에 함께 가기로 함.",
+    "하루 6회 운영되며, 오후 1시는 남자의 헬스장 일정과 겹침.",
+    "오후 6시·8시 중 저녁 식사를 먼저 하기 위해 오후 8시 회차를 예약하기로 결정함."
+  ]
+}

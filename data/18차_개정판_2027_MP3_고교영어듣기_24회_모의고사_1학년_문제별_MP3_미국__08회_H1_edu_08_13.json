@@ -1,0 +1,177 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_13",
+  "category": "08회",
+  "name": "H1_edu_08_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_13.mp3",
+  "title": "캠핑 짐 챙기기",
+  "lines": [
+    {
+      "s": 1.17,
+      "e": 9.61,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.39,
+      "e": 11.11,
+      "sp": "W",
+      "en": "James,",
+      "ko": "제임스,"
+    },
+    {
+      "s": 11.87,
+      "e": 14.69,
+      "sp": "W",
+      "en": "have you finished packing for your camping trip?",
+      "ko": "캠핑 갈 짐은 다 쌌니?"
+    },
+    {
+      "s": 15.19,
+      "e": 16.63,
+      "sp": "M",
+      "en": "I'm almost done, Mom.",
+      "ko": "거의 다 쌌어요, 엄마."
+    },
+    {
+      "s": 17.27,
+      "e": 19.79,
+      "sp": "M",
+      "en": "I just need to pack a few more things,",
+      "ko": "몇 가지만 더 챙기면 되는데,"
+    },
+    {
+      "s": 20.59,
+      "e": 21.27,
+      "sp": "M",
+      "en": "like a flashlight.",
+      "ko": "손전등 같은 거요."
+    },
+    {
+      "s": 22.13,
+      "e": 24.65,
+      "sp": "W",
+      "en": "Don't you have that function on your cellphone?",
+      "ko": "휴대전화에 그 기능 있지 않니?"
+    },
+    {
+      "s": 25.49,
+      "e": 26.09,
+      "sp": "M",
+      "en": "You're right.",
+      "ko": "맞네요."
+    },
+    {
+      "s": 26.59,
+      "e": 29.03,
+      "sp": "M",
+      "en": "I don't need a flashlight then.",
+      "ko": "그럼 손전등은 필요 없겠어요."
+    },
+    {
+      "s": 29.57,
+      "e": 30.81,
+      "sp": "W",
+      "en": "No, you don't.",
+      "ko": "응, 필요 없지."
+    },
+    {
+      "s": 31.23,
+      "e": 33.21,
+      "sp": "W",
+      "en": "Have you packed some warm clothes?",
+      "ko": "따뜻한 옷은 챙겼니?"
+    },
+    {
+      "s": 34.17,
+      "e": 35.53,
+      "sp": "W",
+      "en": "It'll be cold at night.",
+      "ko": "밤에 추울 거야."
+    },
+    {
+      "s": 36.07,
+      "e": 41.59,
+      "sp": "M",
+      "en": "Oh, I washed my sweater and forgot to take it out of the washing machine.",
+      "ko": "아, 스웨터를 빨았는데 세탁기에서 꺼내는 걸 깜빡했어요."
+    },
+    {
+      "s": 42.23,
+      "e": 48.37,
+      "sp": "W",
+      "en": "Well, you'd better take it out soon if you want it to be dry by tomorrow morning.",
+      "ko": "음, 내일 아침까지 말리려면 빨리 꺼내는 게 좋겠구나."
+    },
+    {
+      "s": 49.01,
+      "e": 49.55,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "네,"
+    },
+    {
+      "s": 50.21,
+      "e": 51.97,
+      "sp": "M",
+      "en": "I'll hang it up right now.",
+      "ko": "지금 바로 널어 둘게요."
+    }
+  ],
+  "glossary": {
+    "finished": "끝냈다",
+    "packing": "짐 싸는 것",
+    "camping": "캠핑",
+    "almost": "거의",
+    "flashlight": "손전등",
+    "function": "기능",
+    "cellphone": "휴대전화",
+    "warm": "따뜻한",
+    "clothes": "옷",
+    "cold": "추운",
+    "washed": "빨았다",
+    "sweater": "스웨터",
+    "machine": "기계/세탁기",
+    "dry": "마른",
+    "hang": "널다/걸다"
+  },
+  "vocab": [
+    {
+      "w": "almost done",
+      "ko": "거의 끝난"
+    },
+    {
+      "w": "function",
+      "ko": "기능"
+    },
+    {
+      "w": "washing machine",
+      "ko": "세탁기"
+    },
+    {
+      "w": "take out of",
+      "ko": "~에서 꺼내다"
+    },
+    {
+      "w": "hang up",
+      "ko": "(빨래를) 널다, 걸다"
+    },
+    {
+      "w": "warm clothes",
+      "ko": "따뜻한 옷"
+    }
+  ],
+  "key": [
+    "camping",
+    "flashlight",
+    "cellphone",
+    "sweater",
+    "washing",
+    "machine",
+    "hang"
+  ],
+  "notes": [
+    "손전등은 휴대전화 기능으로 대체해 챙기지 않기로 함",
+    "남자가 직후에 할 일: 세탁기에서 스웨터 꺼내 널기"
+  ]
+}

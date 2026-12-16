@@ -1,0 +1,144 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_11",
+  "category": "10회",
+  "name": "H1_edu_10_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_11.mp3",
+  "title": "오후 화재 대피 훈련 안내",
+  "lines": [
+    {
+      "s": 8.5,
+      "e": 10.02,
+      "sp": "W",
+      "en": "Hello, students!",
+      "ko": "학생 여러분, 안녕하세요!"
+    },
+    {
+      "s": 11.0,
+      "e": 15.42,
+      "sp": "W",
+      "en": "As you all know, a fire drill is scheduled for this afternoon.",
+      "ko": "모두 아시다시피, 오늘 오후에 화재 대피 훈련이 예정되어 있습니다."
+    },
+    {
+      "s": 16.46,
+      "e": 18.88,
+      "sp": "W",
+      "en": "It'll be over by 3 p.m.",
+      "ko": "오후 3시까지는 끝날 예정이며,"
+    },
+    {
+      "s": 19.18,
+      "e": 19.6,
+      "sp": "W",
+      "en": "as usual,",
+      "ko": "평소와 같지만,"
+    },
+    {
+      "s": 20.3,
+      "e": 26.08,
+      "sp": "W",
+      "en": "but this time an expert from the fire department will come and give you guidance.",
+      "ko": "이번에는 소방서 전문가가 직접 와서 지도를 해 주실 것입니다."
+    },
+    {
+      "s": 27.4,
+      "e": 30.66,
+      "sp": "W",
+      "en": "First, an instructional video will be shown.",
+      "ko": "먼저 교육용 영상이 상영됩니다."
+    },
+    {
+      "s": 31.78,
+      "e": 32.14,
+      "sp": "W",
+      "en": "Next,",
+      "ko": "다음으로,"
+    },
+    {
+      "s": 32.64,
+      "e": 35.78,
+      "sp": "W",
+      "en": "you'll get to ask any questions you might have.",
+      "ko": "궁금한 점을 자유롭게 질문하는 시간을 갖게 됩니다."
+    },
+    {
+      "s": 36.7,
+      "e": 38.8,
+      "sp": "W",
+      "en": "Finally, and most importantly,",
+      "ko": "마지막으로, 그리고 가장 중요하게도,"
+    },
+    {
+      "s": 39.6,
+      "e": 42.88,
+      "sp": "W",
+      "en": "the actual evacuation practice will follow.",
+      "ko": "실제 대피 훈련이 이어집니다."
+    },
+    {
+      "s": 43.92,
+      "e": 46.42,
+      "sp": "W",
+      "en": "The drill will be held in the school building.",
+      "ko": "훈련은 교내 건물에서 진행됩니다."
+    }
+  ],
+  "glossary": {
+    "fire": "화재",
+    "drill": "훈련",
+    "scheduled": "예정된",
+    "afternoon": "오후",
+    "over": "끝난",
+    "usual": "보통, 평소",
+    "expert": "전문가",
+    "department": "부서, 관청",
+    "guidance": "안내, 지도",
+    "instructional": "교육용의",
+    "video": "영상",
+    "shown": "상영되는",
+    "importantly": "중요하게",
+    "actual": "실제의",
+    "evacuation": "대피",
+    "practice": "실습, 연습",
+    "building": "건물"
+  },
+  "vocab": [
+    {
+      "w": "fire drill",
+      "ko": "화재 대피 훈련"
+    },
+    {
+      "w": "be scheduled for",
+      "ko": "~에 예정되어 있다"
+    },
+    {
+      "w": "fire department",
+      "ko": "소방서"
+    },
+    {
+      "w": "guidance",
+      "ko": "지도, 안내"
+    },
+    {
+      "w": "instructional",
+      "ko": "교육적인, 안내의"
+    },
+    {
+      "w": "evacuation",
+      "ko": "대피, 피난"
+    }
+  ],
+  "key": [
+    "fire",
+    "drill",
+    "expert",
+    "video",
+    "questions",
+    "evacuation"
+  ],
+  "notes": [
+    "오늘 오후 교내 건물에서 화재 대피 훈련이 열리며 오후 3시에 종료됨.",
+    "소방서 전문가가 방문해 지도할 예정임.",
+    "순서: 교육용 영상 시청 → 질의응답 → 실제 대피 훈련."
+  ]
+}

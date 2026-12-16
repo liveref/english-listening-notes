@@ -1,0 +1,190 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_03",
+  "category": "12회",
+  "name": "H1_edu_12_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_03.mp3",
+  "title": "야외 아이스링크 방문 약속",
+  "lines": [
+    {
+      "s": 1.07,
+      "e": 1.75,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 2.39,
+      "e": 13.49,
+      "sp": "W",
+      "en": "How did you know that there is an outdoor ice rink by the park?",
+      "ko": "공원 옆에 야외 아이스링크가 있다는 걸 어떻게 알았어?"
+    },
+    {
+      "s": 14.01,
+      "e": 14.37,
+      "sp": "M",
+      "en": "Yeah,",
+      "ko": "응,"
+    },
+    {
+      "s": 14.87,
+      "e": 17.75,
+      "sp": "M",
+      "en": "I saw it when I was on the bus on my way to school.",
+      "ko": "학교 가는 버스 안에서 봤어."
+    },
+    {
+      "s": 18.61,
+      "e": 20.69,
+      "sp": "M",
+      "en": "It was built very recently, right?",
+      "ko": "아주 최근에 지어진 거 맞지?"
+    },
+    {
+      "s": 21.33,
+      "e": 22.09,
+      "sp": "W",
+      "en": "I think so.",
+      "ko": "그런 것 같아."
+    },
+    {
+      "s": 22.71,
+      "e": 24.37,
+      "sp": "W",
+      "en": "I just noticed it last Monday.",
+      "ko": "지난주 월요일에 막 발견했거든."
+    },
+    {
+      "s": 25.13,
+      "e": 27.01,
+      "sp": "W",
+      "en": "Hey, why don't we try it out?",
+      "ko": "얘, 우리 거기 한번 가볼까?"
+    },
+    {
+      "s": 27.01,
+      "e": 27.85,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "좋아."
+    },
+    {
+      "s": 28.65,
+      "e": 30.41,
+      "sp": "M",
+      "en": "I'm free on Wednesday after school.",
+      "ko": "수요일 방과 후에 시간 돼."
+    },
+    {
+      "s": 31.07,
+      "e": 32.89,
+      "sp": "W",
+      "en": "Wednesday doesn't work for me.",
+      "ko": "수요일은 안 돼."
+    },
+    {
+      "s": 33.39,
+      "e": 36.83,
+      "sp": "W",
+      "en": "I have to finish my history report that's due on Thursday.",
+      "ko": "목요일까지 제출해야 하는 역사 보고서를 끝내야 하거든."
+    },
+    {
+      "s": 37.65,
+      "e": 39.71,
+      "sp": "W",
+      "en": "How about Thursday or Friday?",
+      "ko": "목요일이나 금요일은 어때?"
+    },
+    {
+      "s": 40.37,
+      "e": 41.57,
+      "sp": "M",
+      "en": "I can't on Friday.",
+      "ko": "금요일은 안 돼."
+    },
+    {
+      "s": 42.27,
+      "e": 43.57,
+      "sp": "M",
+      "en": "I'm having dinner with Kyle.",
+      "ko": "카일이랑 저녁 약속이 있거든."
+    },
+    {
+      "s": 44.33,
+      "e": 47.75,
+      "sp": "W",
+      "en": "Then I guess we're going to the ice rink on Thursday.",
+      "ko": "그럼 목요일에 아이스링크에 가야겠네."
+    },
+    {
+      "s": 48.47,
+      "e": 48.75,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "알겠어."
+    },
+    {
+      "s": 49.39,
+      "e": 53.31,
+      "sp": "M",
+      "en": "I'll meet you at the front gate of the school after classes end on Thursday.",
+      "ko": "목요일 수업 끝나고 학교 정문에서 만나자."
+    }
+  ],
+  "glossary": {
+    "outdoor": "야외의",
+    "park": "공원",
+    "recently": "최근에",
+    "notice": "발견하다/알아차리다",
+    "monday": "월요일",
+    "wednesday": "수요일",
+    "history": "역사",
+    "report": "보고서",
+    "due": "마감인",
+    "thursday": "목요일",
+    "friday": "금요일",
+    "dinner": "저녁",
+    "front": "앞/정문",
+    "gate": "문"
+  },
+  "vocab": [
+    {
+      "w": "outdoor ice rink",
+      "ko": "야외 아이스링크"
+    },
+    {
+      "w": "on one's way to",
+      "ko": "~로 가는 길에"
+    },
+    {
+      "w": "try out",
+      "ko": "한번 시도/경험해 보다"
+    },
+    {
+      "w": "be due on",
+      "ko": "~에 마감/제출이다"
+    },
+    {
+      "w": "front gate",
+      "ko": "정문"
+    },
+    {
+      "w": "after classes end",
+      "ko": "수업이 끝난 후"
+    }
+  ],
+  "key": [
+    "ice",
+    "rink",
+    "wednesday",
+    "report",
+    "friday",
+    "thursday"
+  ],
+  "notes": [
+    "수요일 불가: 여자 역사 보고서(목요일 마감) 작성",
+    "금요일 불가: 남자 카일(Kyle)과 저녁 약속",
+    "최종 약속: 목요일 수업 후 학교 정문에서 만남"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_07",
+  "category": "07회",
+  "name": "H1_edu_07_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_07.mp3",
+  "title": "기차표 예매 및 할인",
+  "lines": [
+    {
+      "s": 11.12,
+      "e": 14.04,
+      "sp": "M",
+      "en": "I'm trying to buy them on the computer now.",
+      "ko": "지금 컴퓨터로 표를 사려고 해."
+    },
+    {
+      "s": 14.7,
+      "e": 19.04,
+      "sp": "M",
+      "en": "The fares seem to be different for peak time and off-peak time.",
+      "ko": "성수기 시간대와 비성수기 시간대 요금이 다른 것 같아."
+    },
+    {
+      "s": 19.52,
+      "e": 20.86,
+      "sp": "W",
+      "en": "How much are they?",
+      "ko": "얼마야?"
+    },
+    {
+      "s": 21.44,
+      "e": 28.54,
+      "sp": "M",
+      "en": "The peak time tickets are $30 per person and the off-peak ones are $25 each.",
+      "ko": "피크 시간대 표는 1인당 30달러이고 비피크 시간대는 각 25달러야."
+    },
+    {
+      "s": 29.26,
+      "e": 31.52,
+      "sp": "W",
+      "en": "Let's purchase the off-peak ones.",
+      "ko": "비피크 시간대 표로 사자."
+    },
+    {
+      "s": 32.2,
+      "e": 34.74,
+      "sp": "W",
+      "en": "We're just sightseeing, so we're in no hurry.",
+      "ko": "우린 그냥 관광하러 가는 거니까 서두를 필요 없잖아."
+    },
+    {
+      "s": 35.18,
+      "e": 35.8,
+      "sp": "M",
+      "en": "That's true.",
+      "ko": "맞아."
+    },
+    {
+      "s": 36.6,
+      "e": 39.3,
+      "sp": "M",
+      "en": "I'll buy two off-peak train tickets then.",
+      "ko": "그럼 비피크 시간대 기차표 두 장 살게."
+    },
+    {
+      "s": 39.7,
+      "e": 39.96,
+      "sp": "W",
+      "en": "Good.",
+      "ko": "좋아."
+    },
+    {
+      "s": 40.72,
+      "e": 41.9,
+      "sp": "W",
+      "en": "Can we get any discount?",
+      "ko": "할인받을 수 있는 게 있어?"
+    },
+    {
+      "s": 42.5,
+      "e": 43.06,
+      "sp": "W",
+      "en": "Let's see.",
+      "ko": "어디 보자."
+    },
+    {
+      "s": 43.54,
+      "e": 46.94,
+      "sp": "M",
+      "en": "We can get 10% off with our student ID.",
+      "ko": "학생증 있으면 10% 할인받을 수 있네."
+    },
+    {
+      "s": 47.94,
+      "e": 48.58,
+      "sp": "W",
+      "en": "That's great.",
+      "ko": "잘됐네."
+    },
+    {
+      "s": 49.42,
+      "e": 55.14,
+      "sp": "M",
+      "en": "Alright, I put our ID numbers in and I'll pay for tickets right away.",
+      "ko": "좋아, 학생증 번호 입력했고 바로 결제할게."
+    }
+  ],
+  "glossary": {
+    "fares": "요금",
+    "different": "다른",
+    "peak": "피크/성수기",
+    "offpeak": "비피크/비성수기",
+    "tickets": "표",
+    "person": "사람",
+    "each": "각각",
+    "purchase": "구매하다",
+    "sightseeing": "관광",
+    "hurry": "서두름",
+    "train": "기차",
+    "discount": "할인",
+    "student": "학생",
+    "numbers": "번호",
+    "pay": "결제하다"
+  },
+  "vocab": [
+    {
+      "w": "fare",
+      "ko": "요금, 운임"
+    },
+    {
+      "w": "peak time",
+      "ko": "혼잡/성수기 시간대"
+    },
+    {
+      "w": "off-peak",
+      "ko": "비혼잡/비성수기 시간대"
+    },
+    {
+      "w": "purchase",
+      "ko": "구매하다"
+    },
+    {
+      "w": "sightseeing",
+      "ko": "관광"
+    },
+    {
+      "w": "in no hurry",
+      "ko": "서두르지 않는"
+    },
+    {
+      "w": "10% off",
+      "ko": "10% 할인"
+    }
+  ],
+  "key": [
+    "fares",
+    "peak",
+    "offpeak",
+    "purchase",
+    "discount",
+    "student"
+  ],
+  "notes": [
+    "피크 시간대: $30/인, 비피크 시간대: $25/인",
+    "선택: 비피크 시간대 기차표 2장 ($25 × 2 = $50)",
+    "학생증 10% 할인 적용: $50 − $5 = $45"
+  ]
+}

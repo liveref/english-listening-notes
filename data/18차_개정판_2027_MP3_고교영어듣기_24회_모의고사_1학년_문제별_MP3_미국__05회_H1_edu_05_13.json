@@ -1,0 +1,177 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_13",
+  "category": "05회",
+  "name": "H1_edu_05_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_13.mp3",
+  "title": "속초 여행 준비",
+  "lines": [
+    {
+      "s": 10.98,
+      "e": 14.92,
+      "sp": "W",
+      "en": "I'm so excited about our trip to Sokcho tomorrow.",
+      "ko": "내일 속초 여행 너무 기대된다."
+    },
+    {
+      "s": 15.5,
+      "e": 16.72,
+      "sp": "M",
+      "en": "So am I.",
+      "ko": "나도 그래."
+    },
+    {
+      "s": 17.08,
+      "e": 19.74,
+      "sp": "M",
+      "en": "I've already checked our car for the ride.",
+      "ko": "드라이브를 위해 벌써 차 점검도 마쳤어."
+    },
+    {
+      "s": 20.44,
+      "e": 20.78,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "잘했네."
+    },
+    {
+      "s": 21.74,
+      "e": 22.98,
+      "sp": "W",
+      "en": "Did you fill up the tank?",
+      "ko": "기름은 가득 채웠어?"
+    },
+    {
+      "s": 23.72,
+      "e": 26.12,
+      "sp": "M",
+      "en": "I'll drop by the gas station on the way.",
+      "ko": "가는 길에 주유소에 들를게."
+    },
+    {
+      "s": 26.62,
+      "e": 27.12,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "알았어."
+    },
+    {
+      "s": 27.8,
+      "e": 29.64,
+      "sp": "W",
+      "en": "What's the weather going to be like?",
+      "ko": "날씨는 어떨 거래?"
+    },
+    {
+      "s": 29.64,
+      "e": 31.4,
+      "sp": "M",
+      "en": "It's going to be sunny.",
+      "ko": "맑을 거래."
+    },
+    {
+      "s": 32.12,
+      "e": 35.34,
+      "sp": "W",
+      "en": "Let's hope it'll be so throughout the weekend.",
+      "ko": "주말 내내 맑았으면 좋겠다."
+    },
+    {
+      "s": 35.88,
+      "e": 36.24,
+      "sp": "M",
+      "en": "Yeah.",
+      "ko": "응."
+    },
+    {
+      "s": 36.96,
+      "e": 38.04,
+      "sp": "M",
+      "en": "Speaking of which,",
+      "ko": "말이 나온 김에,"
+    },
+    {
+      "s": 38.5,
+      "e": 39.68,
+      "sp": "M",
+      "en": "did you pack sunglasses?",
+      "ko": "선글라스 챙겼어?"
+    },
+    {
+      "s": 40.92,
+      "e": 42.08,
+      "sp": "W",
+      "en": "Oh, I forgot.",
+      "ko": "아, 깜빡했다."
+    },
+    {
+      "s": 42.92,
+      "e": 44.6,
+      "sp": "W",
+      "en": "I'll pack them right now.",
+      "ko": "지금 바로 챙길게."
+    },
+    {
+      "s": 45.16,
+      "e": 45.84,
+      "sp": "M",
+      "en": "Thank you.",
+      "ko": "고마워."
+    }
+  ],
+  "glossary": {
+    "excited": "들뜬, 신난",
+    "trip": "여행",
+    "already": "벌써, 이미",
+    "check": "점검하다",
+    "ride": "타고 가는 길, 드라이브",
+    "fill": "채우다",
+    "tank": "연료 탱크",
+    "gas": "휘발유",
+    "station": "주유소",
+    "weather": "날씨",
+    "sunny": "맑은",
+    "throughout": "~내내",
+    "weekend": "주말",
+    "sunglasses": "선글라스"
+  },
+  "vocab": [
+    {
+      "w": "be excited about",
+      "ko": "~에 기대가 되다"
+    },
+    {
+      "w": "fill up the tank",
+      "ko": "기름을 가득 채우다"
+    },
+    {
+      "w": "gas station",
+      "ko": "주유소"
+    },
+    {
+      "w": "on the way",
+      "ko": "가는 길에"
+    },
+    {
+      "w": "throughout",
+      "ko": "~내내"
+    },
+    {
+      "w": "speaking of which",
+      "ko": "그 얘기가 나온 김에"
+    }
+  ],
+  "key": [
+    "sokcho",
+    "car",
+    "tank",
+    "gas",
+    "station",
+    "sunny",
+    "sunglasses"
+  ],
+  "notes": [
+    "두 사람은 내일 속초로 주말여행을 떠날 예정임.",
+    "차 점검은 완료했고, 주유는 출발 후 가는 길에 할 계획임.",
+    "날씨가 맑을 예정이라 여자가 깜빡한 선글라스를 지금 챙기기로 함."
+  ]
+}

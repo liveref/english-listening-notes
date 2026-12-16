@@ -1,0 +1,144 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_05",
+  "category": "10회",
+  "name": "H1_edu_10_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_05.mp3",
+  "title": "공유 자전거 중복 결제 환불",
+  "lines": [
+    {
+      "s": 8.71,
+      "e": 9.47,
+      "sp": "M",
+      "en": "Hi,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 20.51,
+      "e": 25.93,
+      "sp": "M",
+      "en": "I used my credit card to buy a monthly pass for your shared bikes yesterday.",
+      "ko": "어제 신용카드로 공유 자전거 월정액권을 구매했습니다."
+    },
+    {
+      "s": 27.03,
+      "e": 30.09,
+      "sp": "W",
+      "en": "Ah, thank you for using our service.",
+      "ko": "아, 저희 서비스를 이용해 주셔서 감사합니다."
+    },
+    {
+      "s": 30.97,
+      "e": 34.53,
+      "sp": "M",
+      "en": "But I just found out that the payment was made twice.",
+      "ko": "그런데 결제가 두 번 되었다는 것을 방금 알게 됐어요."
+    },
+    {
+      "s": 35.21,
+      "e": 37.45,
+      "sp": "W",
+      "en": "Oh, I'm sorry to hear that.",
+      "ko": "어머, 정말 죄송합니다."
+    },
+    {
+      "s": 38.01,
+      "e": 43.35,
+      "sp": "M",
+      "en": "So I'd like to know how I can get a refund for the extra payment.",
+      "ko": "그래서 추가 결제된 금액을 어떻게 환불받을 수 있는지 알고 싶습니다."
+    },
+    {
+      "s": 43.87,
+      "e": 44.27,
+      "sp": "W",
+      "en": "Sure,",
+      "ko": "네, 물론이죠,"
+    },
+    {
+      "s": 44.91,
+      "e": 49.47,
+      "sp": "W",
+      "en": "let me just confirm a few details and I'll cancel the payment.",
+      "ko": "몇 가지 사항만 확인한 뒤 결제 취소해 드리겠습니다."
+    },
+    {
+      "s": 50.35,
+      "e": 50.77,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "네,"
+    },
+    {
+      "s": 51.31,
+      "e": 52.33,
+      "sp": "M",
+      "en": "thank you so much.",
+      "ko": "정말 감사합니다."
+    },
+    {
+      "s": 52.33,
+      "e": 53.43,
+      "sp": "W",
+      "en": "No problem.",
+      "ko": "별말씀을요."
+    }
+  ],
+  "glossary": {
+    "credit": "신용",
+    "card": "카드",
+    "monthly": "월간의",
+    "pass": "이용권, 패스",
+    "shared": "공유의",
+    "bikes": "자전거",
+    "service": "서비스",
+    "payment": "결제",
+    "twice": "두 번",
+    "refund": "환불",
+    "extra": "추가의",
+    "confirm": "확인하다",
+    "details": "세부 사항",
+    "cancel": "취소하다"
+  },
+  "vocab": [
+    {
+      "w": "monthly pass",
+      "ko": "월정액권"
+    },
+    {
+      "w": "shared bike",
+      "ko": "공유 자전거"
+    },
+    {
+      "w": "find out",
+      "ko": "알아내다, 발견하다"
+    },
+    {
+      "w": "get a refund",
+      "ko": "환불받다"
+    },
+    {
+      "w": "extra payment",
+      "ko": "추가 결제"
+    },
+    {
+      "w": "confirm",
+      "ko": "확인하다"
+    },
+    {
+      "w": "cancel",
+      "ko": "취소하다"
+    }
+  ],
+  "key": [
+    "monthly",
+    "pass",
+    "payment",
+    "twice",
+    "refund",
+    "cancel"
+  ],
+  "notes": [
+    "남자는 어제 신용카드로 공유 자전거 월정액권을 구매했으나 이중 결제됨.",
+    "고객센터 직원이 세부 정보를 확인한 후 중복 결제를 취소해 주기로 함."
+  ]
+}

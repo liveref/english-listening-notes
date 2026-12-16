@@ -1,0 +1,138 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_20",
+  "category": "01회",
+  "name": "H1_edu_01_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_20.mp3",
+  "title": "미대 입시 준비 조언",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 9.8,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.94,
+      "e": 13.18,
+      "sp": "N",
+      "en": "Lizzi is an art school student.",
+      "ko": "리지는 미술학교 학생입니다."
+    },
+    {
+      "s": 13.94,
+      "e": 16.9,
+      "sp": "N",
+      "en": "One day she hears from one of her friends, Paul,",
+      "ko": "어느 날 그녀는 친구 폴에게서"
+    },
+    {
+      "s": 17.9,
+      "e": 21.62,
+      "sp": "N",
+      "en": "that his brother is applying to the same art school next year.",
+      "ko": "그의 남동생이 내년에 같은 미술학교에 지원한다는 말을 듣습니다."
+    },
+    {
+      "s": 22.64,
+      "e": 25.72,
+      "sp": "N",
+      "en": "She remembers how hard the entrance exam was.",
+      "ko": "그녀는 입학시험이 얼마나 어려웠는지 기억합니다."
+    },
+    {
+      "s": 26.62,
+      "e": 29.1,
+      "sp": "N",
+      "en": "She prepared for it the whole year.",
+      "ko": "그녀는 꼬박 일 년 동안 시험을 준비했습니다."
+    },
+    {
+      "s": 29.1,
+      "e": 33.0,
+      "sp": "N",
+      "en": "Yet she still felt the time was short.",
+      "ko": "하지만 여전히 시간이 부족하다고 느꼈습니다."
+    },
+    {
+      "s": 34.22,
+      "e": 34.36,
+      "sp": "N",
+      "en": "So,",
+      "ko": "그래서,"
+    },
+    {
+      "s": 34.88,
+      "e": 42.44,
+      "sp": "N",
+      "en": "she would like to tell Paul to have his brother start preparing for the exam as soon as he can.",
+      "ko": "그녀는 폴에게 동생이 가능한 한 빨리 시험 준비를 시작하게 하라고 말하고 싶어 합니다."
+    },
+    {
+      "s": 43.5,
+      "e": 44.48,
+      "sp": "N",
+      "en": "In this situation,",
+      "ko": "이러한 상황에서,"
+    },
+    {
+      "s": 45.44,
+      "e": 48.16,
+      "sp": "N",
+      "en": "what would Lizzi most likely say to Paul?",
+      "ko": "리지는 폴에게 뭐라고 말할 가능성이 가장 높을까요?"
+    }
+  ],
+  "glossary": {
+    "art": "미술",
+    "student": "학생",
+    "applying": "지원하는",
+    "brother": "남동생",
+    "remembers": "기억한다",
+    "entrance": "입학",
+    "exam": "시험",
+    "prepared": "준비했다",
+    "whole": "전체의, 꼬박",
+    "short": "짧은, 부족한",
+    "situation": "상황",
+    "likely": "~할 것 같은"
+  },
+  "vocab": [
+    {
+      "w": "apply to",
+      "ko": "~에 지원하다"
+    },
+    {
+      "w": "entrance exam",
+      "ko": "입학시험"
+    },
+    {
+      "w": "prepare for",
+      "ko": "~을 준비하다"
+    },
+    {
+      "w": "the whole year",
+      "ko": "일 년 내내"
+    },
+    {
+      "w": "as soon as one can",
+      "ko": "가능한 한 빨리"
+    },
+    {
+      "w": "most likely",
+      "ko": "가장 ~할 것 같은"
+    }
+  ],
+  "key": [
+    "art",
+    "applying",
+    "entrance",
+    "exam",
+    "whole",
+    "year"
+  ],
+  "notes": [
+    "리지는 미술학교 입학을 위해 1년 내내 준비했지만 시간이 부족하다고 느꼈다.",
+    "친구 폴의 남동생도 같은 학교에 지원할 예정이라 가능한 한 빨리 준비를 시작하라고 조언하려 한다."
+  ]
+}

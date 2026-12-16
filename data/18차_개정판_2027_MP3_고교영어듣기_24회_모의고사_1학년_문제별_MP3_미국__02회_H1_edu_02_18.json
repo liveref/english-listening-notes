@@ -1,0 +1,164 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_18",
+  "category": "02회",
+  "name": "H1_edu_02_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_18.mp3",
+  "title": "새 아파트 이사 안부 인사",
+  "lines": [
+    {
+      "s": 3.86,
+      "e": 4.66,
+      "sp": "M",
+      "en": "Hi, Clara.",
+      "ko": "안녕, 클라라."
+    },
+    {
+      "s": 11.96,
+      "e": 12.6,
+      "sp": "M",
+      "en": "How are you doing?",
+      "ko": "잘 지내?"
+    },
+    {
+      "s": 13.22,
+      "e": 14.18,
+      "sp": "W",
+      "en": "Couldn't be better.",
+      "ko": "이보다 더 좋을 수 없어."
+    },
+    {
+      "s": 14.94,
+      "e": 15.6,
+      "sp": "W",
+      "en": "How about you?",
+      "ko": "너는 어때?"
+    },
+    {
+      "s": 16.14,
+      "e": 16.66,
+      "sp": "M",
+      "en": "Not bad.",
+      "ko": "나쁘지 않아."
+    },
+    {
+      "s": 17.44,
+      "e": 20.18,
+      "sp": "M",
+      "en": "So, have you moved into your new apartment yet?",
+      "ko": "그런데 새 아파트로 이사했어?"
+    },
+    {
+      "s": 20.88,
+      "e": 22.94,
+      "sp": "M",
+      "en": "You said you were moving to a nice place.",
+      "ko": "좋은 곳으로 이사 간다고 했었잖아."
+    },
+    {
+      "s": 23.42,
+      "e": 23.84,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 24.48,
+      "e": 27.14,
+      "sp": "W",
+      "en": "I moved into my new apartment last Sunday.",
+      "ko": "지난 일요일에 새 아파트로 이사했어."
+    },
+    {
+      "s": 27.78,
+      "e": 28.4,
+      "sp": "M",
+      "en": "Do you like it?",
+      "ko": "마음에 들어?"
+    },
+    {
+      "s": 28.64,
+      "e": 29.14,
+      "sp": "W",
+      "en": "Yeah.",
+      "ko": "응."
+    },
+    {
+      "s": 29.8,
+      "e": 31.12,
+      "sp": "W",
+      "en": "It's the place that I've moved into.",
+      "ko": "내가 이사 들어온 바로 그곳이야."
+    },
+    {
+      "s": 31.12,
+      "e": 32.34,
+      "sp": "W",
+      "en": "You've always dreamed of.",
+      "ko": "항상 꿈꿔 왔던 곳이지."
+    },
+    {
+      "s": 32.64,
+      "e": 33.0,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 33.78,
+      "e": 35.1,
+      "sp": "M",
+      "en": "I wonder how nice it is.",
+      "ko": "얼마나 좋을지 궁금하네."
+    }
+  ],
+  "glossary": {
+    "better": "더 좋은",
+    "moved": "이사했다",
+    "apartment": "아파트",
+    "sunday": "일요일",
+    "dreamed": "꿈꿨다",
+    "wonder": "궁금하다",
+    "nice": "좋은",
+    "place": "장소, 곳",
+    "moving": "이사하는",
+    "really": "정말",
+    "always": "항상"
+  },
+  "vocab": [
+    {
+      "w": "couldn't be better",
+      "ko": "이보다 더 좋을 수 없다, 최고다"
+    },
+    {
+      "w": "not bad",
+      "ko": "나쁘지 않다"
+    },
+    {
+      "w": "move into",
+      "ko": "~로 이사 들어가다"
+    },
+    {
+      "w": "dream of",
+      "ko": "~을 꿈꾸다"
+    },
+    {
+      "w": "wonder",
+      "ko": "궁금해하다"
+    },
+    {
+      "w": "apartment",
+      "ko": "아파트"
+    }
+  ],
+  "key": [
+    "moved",
+    "apartment",
+    "sunday",
+    "dreamed",
+    "wonder"
+  ],
+  "notes": [
+    "여자(Clara)는 지난 일요일에 꿈꿔 오던 새 아파트로 이사했다.",
+    "남자는 새 집이 얼마나 좋을지 궁금해한다."
+  ]
+}

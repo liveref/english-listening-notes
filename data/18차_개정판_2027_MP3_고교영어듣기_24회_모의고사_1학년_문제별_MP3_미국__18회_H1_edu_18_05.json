@@ -1,0 +1,210 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_05",
+  "category": "18회",
+  "name": "H1_edu_18_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_05.mp3",
+  "title": "맞춤 액자 수령 안내 전화",
+  "lines": [
+    {
+      "s": 14.32,
+      "e": 15.02,
+      "sp": "W",
+      "en": "Hi,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 16.56,
+      "e": 16.68,
+      "sp": "W",
+      "en": "Mr.",
+      "ko": "스미스"
+    },
+    {
+      "s": 17.04,
+      "e": 17.04,
+      "sp": "W",
+      "en": "Smith.",
+      "ko": "선생님."
+    },
+    {
+      "s": 17.76,
+      "e": 20.44,
+      "sp": "W",
+      "en": "This is Jennifer calling from Perfect Prints.",
+      "ko": "퍼펙트 프린츠의 제니퍼입니다."
+    },
+    {
+      "s": 20.76,
+      "e": 21.96,
+      "sp": "M",
+      "en": "Oh, hi, Jennifer.",
+      "ko": "아, 안녕하세요, 제니퍼 씨."
+    },
+    {
+      "s": 22.72,
+      "e": 24.38,
+      "sp": "M",
+      "en": "I've been waiting for your call.",
+      "ko": "전화 기다리고 있었습니다."
+    },
+    {
+      "s": 24.8,
+      "e": 31.36,
+      "sp": "W",
+      "en": "Yes, I'm calling to inform you that your customized photo frame order is ready for pickup.",
+      "ko": "네, 주문하신 맞춤 사진 액자가 준비되어 수령하실 수 있다고 알려 드리려고 전화했습니다."
+    },
+    {
+      "s": 31.76,
+      "e": 33.08,
+      "sp": "M",
+      "en": "That's wonderful news.",
+      "ko": "정말 반가운 소식이네요."
+    },
+    {
+      "s": 33.76,
+      "e": 35.3,
+      "sp": "M",
+      "en": "Thank you for letting me know.",
+      "ko": "알려 주셔서 감사합니다."
+    },
+    {
+      "s": 35.3,
+      "e": 36.38,
+      "sp": "W",
+      "en": "You're welcome.",
+      "ko": "천만에요."
+    },
+    {
+      "s": 37.18,
+      "e": 39.82,
+      "sp": "W",
+      "en": "Our store is open from 9 a.m.",
+      "ko": "저희 매장은 오전 9시부터"
+    },
+    {
+      "s": 40.0,
+      "e": 40.9,
+      "sp": "W",
+      "en": "to 6 p.m.",
+      "ko": "오후 6시까지 엽니다."
+    },
+    {
+      "s": 41.44,
+      "e": 44.1,
+      "sp": "W",
+      "en": "Feel free to come by during those hours.",
+      "ko": "그 시간 동안 편하게 들러 주세요."
+    },
+    {
+      "s": 44.86,
+      "e": 46.32,
+      "sp": "M",
+      "en": "I appreciate that.",
+      "ko": "감사합니다."
+    },
+    {
+      "s": 47.36,
+      "e": 48.0,
+      "sp": "M",
+      "en": "Unfortunately,",
+      "ko": "아쉽게도,"
+    },
+    {
+      "s": 49.02,
+      "e": 52.68,
+      "sp": "M",
+      "en": "I have a busy schedule from Monday to Friday this week.",
+      "ko": "이번 주 월요일부터 금요일까지는 일정이 바쁩니다."
+    },
+    {
+      "s": 53.48,
+      "e": 56.66,
+      "sp": "M",
+      "en": "Would it be possible to pick it up this Saturday?",
+      "ko": "이번 주 토요일에 찾으러 가도 될까요?"
+    },
+    {
+      "s": 56.66,
+      "e": 59.8,
+      "sp": "W",
+      "en": "Saturday is perfectly fine.",
+      "ko": "토요일도 전혀 문제없습니다."
+    },
+    {
+      "s": 60.64,
+      "e": 65.74,
+      "sp": "W",
+      "en": "Just mention your name when you arrive and we'll have your order ready for you.",
+      "ko": "도착하셔서 성함만 말씀해 주시면 바로 준비해 드리겠습니다."
+    },
+    {
+      "s": 66.12,
+      "e": 66.5,
+      "sp": "M",
+      "en": "Perfect.",
+      "ko": "완벽하네요."
+    },
+    {
+      "s": 67.24,
+      "e": 69.2,
+      "sp": "M",
+      "en": "Thank you so much for your help.",
+      "ko": "도와주셔서 정말 감사합니다."
+    }
+  ],
+  "glossary": {
+    "calling": "전화하는",
+    "waiting": "기다리는",
+    "inform": "알리다",
+    "customized": "맞춤 제작된",
+    "frame": "액자",
+    "order": "주문",
+    "pickup": "수령",
+    "hours": "영업시간",
+    "appreciate": "감사하다",
+    "unfortunately": "아쉽게도",
+    "schedule": "일정",
+    "possible": "가능한",
+    "saturday": "토요일",
+    "mention": "말하다, 언급하다"
+  },
+  "vocab": [
+    {
+      "w": "inform",
+      "ko": "알리다, 통보하다"
+    },
+    {
+      "w": "customized",
+      "ko": "맞춤 제작된"
+    },
+    {
+      "w": "ready for pickup",
+      "ko": "수령 준비가 된"
+    },
+    {
+      "w": "feel free to",
+      "ko": "마음 편히 ~하다"
+    },
+    {
+      "w": "come by",
+      "ko": "들르다"
+    },
+    {
+      "w": "mention",
+      "ko": "언급하다, 말하다"
+    }
+  ],
+  "key": [
+    "customized",
+    "frame",
+    "pickup",
+    "saturday",
+    "schedule",
+    "mention"
+  ],
+  "notes": [
+    "매장 영업시간은 오전 9시~오후 6시이며, 맞춤 사진 액자 수령 준비가 완료되었다.",
+    "남자는 평일(월~금)에 바빠 이번 주 토요일에 방문해 이름을 말하고 수령하기로 했다."
+  ]
+}

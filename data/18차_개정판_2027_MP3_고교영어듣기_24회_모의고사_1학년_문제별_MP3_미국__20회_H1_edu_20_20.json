@@ -1,0 +1,163 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_20",
+  "category": "20회",
+  "name": "H1_edu_20_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_20.mp3",
+  "title": "교실 화분에 물 주기",
+  "lines": [
+    {
+      "s": 0.72,
+      "e": 10.14,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.27,
+      "e": 12.94,
+      "sp": "M",
+      "en": "Nathan and his classmate,",
+      "ko": "네이선과 그의 급우인"
+    },
+    {
+      "s": 13.68,
+      "e": 13.76,
+      "sp": "M",
+      "en": "Gina,",
+      "ko": "지나는"
+    },
+    {
+      "s": 14.24,
+      "e": 17.16,
+      "sp": "M",
+      "en": "are tidying up the classroom after school.",
+      "ko": "방과 후에 교실을 청소하고 있습니다."
+    },
+    {
+      "s": 18.32,
+      "e": 21.24,
+      "sp": "M",
+      "en": "They sweep the floor and line up the desks.",
+      "ko": "그들은 바닥을 쓸고 책상을 줄 맞춰 정리합니다."
+    },
+    {
+      "s": 22.23,
+      "e": 26.54,
+      "sp": "M",
+      "en": "They turn off the lights and are ready to leave the classroom.",
+      "ko": "불을 끄고 교실을 나갈 준비를 합니다."
+    },
+    {
+      "s": 27.46,
+      "e": 27.88,
+      "sp": "M",
+      "en": "However,",
+      "ko": "하지만,"
+    },
+    {
+      "s": 28.82,
+      "e": 33.64,
+      "sp": "M",
+      "en": "Nathan remembers that they have forgotten to water the classroom plants.",
+      "ko": "네이선은 교실 화분에 물 주는 것을 깜빡했다는 걸 떠올립니다."
+    },
+    {
+      "s": 34.68,
+      "e": 39.88,
+      "sp": "M",
+      "en": "The students who clean the classroom are supposed to water the pots.",
+      "ko": "교실 청소를 하는 학생들은 화분에 물을 주기로 되어 있습니다."
+    },
+    {
+      "s": 41.14,
+      "e": 41.34,
+      "sp": "M",
+      "en": "So,",
+      "ko": "그래서,"
+    },
+    {
+      "s": 42.0,
+      "e": 46.24,
+      "sp": "M",
+      "en": "he would like to tell her that the classroom plants need watering.",
+      "ko": "그는 그녀에게 교실 화분에 물을 줘야 한다고 말하고 싶어 합니다."
+    },
+    {
+      "s": 47.32,
+      "e": 48.24,
+      "sp": "M",
+      "en": "In this situation,",
+      "ko": "이런 상황에서,"
+    },
+    {
+      "s": 49.02,
+      "e": 52.04,
+      "sp": "M",
+      "en": "what would Nathan most likely say to Gina?",
+      "ko": "네이선은 지나에게 뭐라고 말할 가능성이 가장 높을까요?"
+    },
+    {
+      "s": 52.04,
+      "e": 52.3,
+      "sp": "M",
+      "en": "Gina.",
+      "ko": "지나."
+    }
+  ],
+  "glossary": {
+    "classmate": "급우",
+    "tidying": "정리하는",
+    "classroom": "교실",
+    "sweep": "쓸다",
+    "floor": "바닥",
+    "line": "줄을 맞추다",
+    "desks": "책상",
+    "leave": "떠나다",
+    "remembers": "기억하다",
+    "forgotten": "잊었다",
+    "water": "물을 주다",
+    "plants": "식물",
+    "supposed": "~하기로 된",
+    "pots": "화분",
+    "situation": "상황"
+  },
+  "vocab": [
+    {
+      "w": "tidy up",
+      "ko": "깔끔하게 정리하다"
+    },
+    {
+      "w": "sweep",
+      "ko": "쓸다"
+    },
+    {
+      "w": "line up",
+      "ko": "줄을 맞추다"
+    },
+    {
+      "w": "be supposed to",
+      "ko": "~하기로 되어 있다"
+    },
+    {
+      "w": "pot",
+      "ko": "화분"
+    },
+    {
+      "w": "likely",
+      "ko": "~할 가능성이 높은"
+    }
+  ],
+  "key": [
+    "tidying",
+    "sweep",
+    "remembers",
+    "forgotten",
+    "watering",
+    "pots"
+  ],
+  "notes": [
+    "상황: 방과 후 교실 청소를 마치고 불을 끈 뒤 나가려는 순간",
+    "깜빡한 일: 청소 담당 학생이 해야 할 교실 화분 물 주기",
+    "의도: 지나에게 화분에 물을 줘야 한다고 알리기"
+  ]
+}

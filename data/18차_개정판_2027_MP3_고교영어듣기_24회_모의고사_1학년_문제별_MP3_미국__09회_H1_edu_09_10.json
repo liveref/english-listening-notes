@@ -1,0 +1,205 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_10",
+  "category": "09회",
+  "name": "H1_edu_09_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_10.mp3",
+  "title": "집들이 선물 전기주전자 고르기",
+  "lines": [
+    {
+      "s": 11.18,
+      "e": 18.72,
+      "sp": "M",
+      "en": "I'm looking for an electric kettle for a friend's housewarming gift.",
+      "ko": "친구 집들이 선물로 줄 전기주전자를 찾고 있어."
+    },
+    {
+      "s": 19.68,
+      "e": 21.38,
+      "sp": "M",
+      "en": "Can you give me a hand?",
+      "ko": "좀 도와줄 수 있어?"
+    },
+    {
+      "s": 22.1,
+      "e": 25.42,
+      "sp": "W",
+      "en": "Sure, you need to choose the size first.",
+      "ko": "물론이지, 먼저 크기를 정해야 해."
+    },
+    {
+      "s": 26.16,
+      "e": 29.84,
+      "sp": "M",
+      "en": "I think it should be at least 1.5 liters.",
+      "ko": "최소한 1.5리터는 되어야 할 것 같아."
+    },
+    {
+      "s": 29.84,
+      "e": 32.96,
+      "sp": "M",
+      "en": "One liter kettles are too small.",
+      "ko": "1리터 주전자는 너무 작아."
+    },
+    {
+      "s": 33.46,
+      "e": 34.12,
+      "sp": "W",
+      "en": "I agree.",
+      "ko": "동의해."
+    },
+    {
+      "s": 34.94,
+      "e": 36.16,
+      "sp": "W",
+      "en": "How about the material?",
+      "ko": "재질은 어때?"
+    },
+    {
+      "s": 37.1,
+      "e": 39.5,
+      "sp": "W",
+      "en": "I think you should go with a glass kettle.",
+      "ko": "내 생각엔 유리 주전자로 하는 게 좋겠어."
+    },
+    {
+      "s": 40.26,
+      "e": 45.5,
+      "sp": "W",
+      "en": "They not only look nice, but you can also see how much water is left in them.",
+      "ko": "보기에 예쁠 뿐만 아니라 물이 얼마나 남았는지도 볼 수 있거든."
+    },
+    {
+      "s": 46.14,
+      "e": 46.8,
+      "sp": "M",
+      "en": "You're right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 47.6,
+      "e": 47.94,
+      "sp": "M",
+      "en": "Look,",
+      "ko": "여기 봐,"
+    },
+    {
+      "s": 48.62,
+      "e": 50.98,
+      "sp": "M",
+      "en": "this kettle has a keep warm function.",
+      "ko": "이 주전자는 보온 기능이 있어."
+    },
+    {
+      "s": 51.66,
+      "e": 52.4,
+      "sp": "W",
+      "en": "That's great.",
+      "ko": "좋네."
+    },
+    {
+      "s": 53.22,
+      "e": 55.18,
+      "sp": "M",
+      "en": "Should I get one with that function?",
+      "ko": "그 기능이 있는 걸로 살까?"
+    },
+    {
+      "s": 55.18,
+      "e": 56.38,
+      "sp": "W",
+      "en": "Definitely.",
+      "ko": "당연하지."
+    },
+    {
+      "s": 57.26,
+      "e": 58.88,
+      "sp": "W",
+      "en": "With the keep warm function,",
+      "ko": "보온 기능이 있으면,"
+    },
+    {
+      "s": 59.5,
+      "e": 64.86,
+      "sp": "W",
+      "en": "your friend won't have to worry about the water for his second cup of tea getting cold.",
+      "ko": "친구가 두 번째 차를 마실 때 물이 식을까 봐 걱정할 필요가 없을 거야."
+    },
+    {
+      "s": 65.28,
+      "e": 65.84,
+      "sp": "M",
+      "en": "Perfect.",
+      "ko": "완벽하네."
+    },
+    {
+      "s": 66.7,
+      "e": 68.12,
+      "sp": "M",
+      "en": "I will order this one.",
+      "ko": "이걸로 주문해야겠어."
+    }
+  ],
+  "glossary": {
+    "electric": "전기의",
+    "kettle": "주전자",
+    "housewarming": "집들이",
+    "gift": "선물",
+    "choose": "고르다",
+    "size": "크기",
+    "least": "최소한",
+    "liters": "리터",
+    "material": "재질",
+    "glass": "유리",
+    "left": "남은",
+    "keep": "유지하다",
+    "warm": "따뜻한",
+    "function": "기능",
+    "definitely": "분명히, 당연하게",
+    "worry": "걱정하다",
+    "cold": "차가운",
+    "order": "주문하다"
+  },
+  "vocab": [
+    {
+      "w": "electric kettle",
+      "ko": "전기주전자"
+    },
+    {
+      "w": "housewarming gift",
+      "ko": "집들이 선물"
+    },
+    {
+      "w": "give someone a hand",
+      "ko": "~을 도와주다"
+    },
+    {
+      "w": "at least",
+      "ko": "최소한"
+    },
+    {
+      "w": "material",
+      "ko": "재질, 재료"
+    },
+    {
+      "w": "keep warm function",
+      "ko": "보온 기능"
+    },
+    {
+      "w": "definitely",
+      "ko": "분명히, 물론"
+    }
+  ],
+  "key": [
+    "kettle",
+    "liters",
+    "glass",
+    "warm",
+    "function",
+    "order"
+  ],
+  "notes": [
+    "친구 집들이 선물로 전기주전자를 고르는 상황임.",
+    "용량은 최소 1.5L 이상, 재질은 잔여 수량을 확인할 수 있는 유리로 선택함.",
+    "보온 기능이 포함된 모델로 최종 주문하기로 결정함."
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_07",
+  "category": "16회",
+  "name": "H1_edu_16_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_07.mp3",
+  "title": "부모님 스마트워치 구매",
+  "lines": [
+    {
+      "s": 1.17,
+      "e": 1.87,
+      "sp": "M",
+      "en": "Hello,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 9.23,
+      "e": 10.99,
+      "sp": "M",
+      "en": "how can I assist you today?",
+      "ko": "오늘 어떻게 도와드릴까요?"
+    },
+    {
+      "s": 11.71,
+      "e": 15.43,
+      "sp": "W",
+      "en": "Hi, I'm looking for smartwatches for my parents.",
+      "ko": "안녕하세요, 부모님께 드릴 스마트워치를 찾고 있어요."
+    },
+    {
+      "s": 16.17,
+      "e": 18.43,
+      "sp": "W",
+      "en": "Can you recommend a suitable model?",
+      "ko": "적합한 모델을 추천해 주실 수 있나요?"
+    },
+    {
+      "s": 19.05,
+      "e": 19.53,
+      "sp": "M",
+      "en": "Absolutely.",
+      "ko": "물론입니다."
+    },
+    {
+      "s": 21.29,
+      "e": 24.03,
+      "sp": "M",
+      "en": "This model is specifically designed for seniors.",
+      "ko": "이 모델은 어르신들을 위해 특별히 설계되었습니다."
+    },
+    {
+      "s": 25.05,
+      "e": 28.55,
+      "sp": "M",
+      "en": "It has larger icons and health monitoring features.",
+      "ko": "아이콘이 더 크고 건강 모니터링 기능이 있습니다."
+    },
+    {
+      "s": 29.29,
+      "e": 30.61,
+      "sp": "W",
+      "en": "That sounds perfect.",
+      "ko": "완벽해 보이네요."
+    },
+    {
+      "s": 31.61,
+      "e": 32.85,
+      "sp": "W",
+      "en": "How much does it cost?",
+      "ko": "가격이 얼마인가요?"
+    },
+    {
+      "s": 33.57,
+      "e": 35.27,
+      "sp": "M",
+      "en": "The regular price is $200,",
+      "ko": "정가는 200달러인데,"
+    },
+    {
+      "s": 36.21,
+      "e": 40.03,
+      "sp": "M",
+      "en": "but there's a 20 % discount on this model right now.",
+      "ko": "지금 이 모델에 20% 할인이 적용되고 있습니다."
+    },
+    {
+      "s": 40.59,
+      "e": 41.05,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "좋네요."
+    },
+    {
+      "s": 41.79,
+      "e": 43.33,
+      "sp": "W",
+      "en": "I'll take two of those.",
+      "ko": "그걸로 두 개 살게요."
+    },
+    {
+      "s": 44.41,
+      "e": 45.07,
+      "sp": "W",
+      "en": "By the way,",
+      "ko": "그런데,"
+    },
+    {
+      "s": 45.57,
+      "e": 49.25,
+      "sp": "W",
+      "en": "can I use this $30 discount coupon as well?",
+      "ko": "이 30달러 할인 쿠폰도 함께 사용할 수 있나요?"
+    },
+    {
+      "s": 50.01,
+      "e": 55.19,
+      "sp": "M",
+      "en": "I'm sorry, but the 20 % discount cannot be combined with other offers.",
+      "ko": "죄송하지만 20% 할인은 다른 할인 혜택과 중복 적용되지 않습니다."
+    },
+    {
+      "s": 55.95,
+      "e": 58.19,
+      "sp": "M",
+      "en": "Is there anything else I can help you with?",
+      "ko": "다른 도와드릴 일이 있으신가요?"
+    },
+    {
+      "s": 58.71,
+      "e": 59.89,
+      "sp": "W",
+      "en": "No, thank you.",
+      "ko": "아니요, 감사합니다."
+    },
+    {
+      "s": 60.47,
+      "e": 61.63,
+      "sp": "W",
+      "en": "Here's my credit card.",
+      "ko": "여기 신용카드입니다."
+    }
+  ],
+  "glossary": {
+    "assist": "돕다",
+    "smartwatch": "스마트워치",
+    "recommend": "추천하다",
+    "suitable": "적합한",
+    "specifically": "특별히, 구체적으로",
+    "senior": "어르신, 고령자",
+    "feature": "기능, 특징",
+    "regular price": "정가",
+    "discount": "할인",
+    "coupon": "쿠폰",
+    "combine": "결합하다, 중복 적용하다",
+    "offer": "할인 혜택, 제안"
+  },
+  "vocab": [
+    {
+      "w": "suitable",
+      "ko": "적합한, 알맞은"
+    },
+    {
+      "w": "specifically",
+      "ko": "특별히, 구체적으로"
+    },
+    {
+      "w": "senior",
+      "ko": "어르신, 노년층"
+    },
+    {
+      "w": "health monitoring",
+      "ko": "건강 모니터링"
+    },
+    {
+      "w": "regular price",
+      "ko": "정가"
+    },
+    {
+      "w": "be combined with",
+      "ko": "~와 중복/결합되다"
+    }
+  ],
+  "key": [
+    "smartwatches",
+    "seniors",
+    "$200",
+    "20 %",
+    "two",
+    "coupon"
+  ],
+  "notes": [
+    "정가: 1개 $200, 현재 20% 할인 중 → 1개당 $160.",
+    "수량: 부모님용 2개 → 총 $320.",
+    "$30 할인 쿠폰은 20% 할인과 중복 사용 불가."
+  ]
+}

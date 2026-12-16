@@ -1,0 +1,173 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_05",
+  "category": "15회",
+  "name": "H1_edu_15_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_05.mp3",
+  "title": "쇼핑 목록 확인 부탁",
+  "lines": [
+    {
+      "s": 1.17,
+      "e": 8.71,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 13.86,
+      "e": 14.54,
+      "sp": "W",
+      "en": "Hello?",
+      "ko": "여보세요?"
+    },
+    {
+      "s": 15.14,
+      "e": 16.28,
+      "sp": "M",
+      "en": "Honey, it's me.",
+      "ko": "여보, 나예요."
+    },
+    {
+      "s": 16.8,
+      "e": 19.24,
+      "sp": "M",
+      "en": "I've left my shopping list at home.",
+      "ko": "쇼핑 목록을 집에 두고 왔어요."
+    },
+    {
+      "s": 19.88,
+      "e": 23.0,
+      "sp": "M",
+      "en": "I can't remember all the items on the list.",
+      "ko": "목록에 있는 물건들이 다 기억나지 않네요."
+    },
+    {
+      "s": 23.54,
+      "e": 24.92,
+      "sp": "W",
+      "en": "Where did you leave it?",
+      "ko": "어디에 두고 갔어요?"
+    },
+    {
+      "s": 25.3,
+      "e": 27.46,
+      "sp": "M",
+      "en": "It's on the table, in the kitchen.",
+      "ko": "부엌 식탁 위에 있어요."
+    },
+    {
+      "s": 28.22,
+      "e": 31.32,
+      "sp": "M",
+      "en": "Can you go and check the list for me, please?",
+      "ko": "가서 목록 좀 확인해 줄 수 있어요?"
+    },
+    {
+      "s": 31.56,
+      "e": 32.1,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "알겠어요."
+    },
+    {
+      "s": 32.84,
+      "e": 34.4,
+      "sp": "W",
+      "en": "Honey, are you still there?",
+      "ko": "여보, 아직 듣고 있어요?"
+    },
+    {
+      "s": 34.4,
+      "e": 35.98,
+      "sp": "M",
+      "en": "Yes, go ahead.",
+      "ko": "네, 말씀하세요."
+    },
+    {
+      "s": 36.6,
+      "e": 38.46,
+      "sp": "W",
+      "en": "Well, you have drinks,",
+      "ko": "음, 음료수랑,"
+    },
+    {
+      "s": 39.2,
+      "e": 41.06,
+      "sp": "W",
+      "en": "two kinds of snacks for the kids,",
+      "ko": "아이들 간식 두 종류,"
+    },
+    {
+      "s": 41.52,
+      "e": 43.66,
+      "sp": "W",
+      "en": "and me three pairs of socks.",
+      "ko": "그리고 나한테 필요한 양말 세 켤레요."
+    },
+    {
+      "s": 44.28,
+      "e": 44.78,
+      "sp": "M",
+      "en": "Socks,",
+      "ko": "양말,"
+    },
+    {
+      "s": 45.28,
+      "e": 46.4,
+      "sp": "M",
+      "en": "that's what I'm missing.",
+      "ko": "그걸 깜빡하고 있었네요."
+    }
+  ],
+  "glossary": {
+    "shopping list": "쇼핑 목록",
+    "leave": "두고 오다, 남기다",
+    "remember": "기억하다",
+    "item": "품목",
+    "kitchen": "부엌",
+    "check": "확인하다",
+    "drink": "음료수",
+    "snack": "간식",
+    "pair": "켤레, 쌍",
+    "sock": "양말",
+    "missing": "빠뜨린, 놓친"
+  },
+  "vocab": [
+    {
+      "w": "leave behind",
+      "ko": "~을 두고 오다"
+    },
+    {
+      "w": "shopping list",
+      "ko": "쇼핑 목록"
+    },
+    {
+      "w": "go ahead",
+      "ko": "계속 말하다, 진행하다"
+    },
+    {
+      "w": "pairs of socks",
+      "ko": "양말 ~켤레"
+    },
+    {
+      "w": "miss",
+      "ko": "빠뜨리다, 놓치다"
+    },
+    {
+      "w": "still there",
+      "ko": "아직 전화 연결되어 있다"
+    }
+  ],
+  "key": [
+    "shopping list",
+    "kitchen",
+    "drinks",
+    "snacks",
+    "socks",
+    "missing"
+  ],
+  "notes": [
+    "남편이 쇼핑 목록을 부엌 식탁 위에 두고 외출함.",
+    "목록 내용: 음료수, 아이들 간식 2종류, 아내의 양말 3켤레.",
+    "남편이 빠뜨렸던 품목은 양말 3켤레."
+  ]
+}

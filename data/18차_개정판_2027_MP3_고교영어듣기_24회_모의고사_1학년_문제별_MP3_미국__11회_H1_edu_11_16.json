@@ -1,0 +1,154 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_16",
+  "category": "11회",
+  "name": "H1_edu_11_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_16.mp3",
+  "title": "봄방학 여행 계획 대화",
+  "lines": [
+    {
+      "s": 11.0,
+      "e": 14.64,
+      "sp": "M",
+      "en": "I am really looking forward to spring break this year.",
+      "ko": "올해 봄방학이 정말 기대돼."
+    },
+    {
+      "s": 15.34,
+      "e": 16.36,
+      "sp": "W",
+      "en": "Where are you going?",
+      "ko": "어디 가는데?"
+    },
+    {
+      "s": 17.26,
+      "e": 20.58,
+      "sp": "M",
+      "en": "A couple of my buddies and I are going down to Cancun, Mexico.",
+      "ko": "친구 몇 명이랑 멕시코 칸쿤에 내려갈 거야."
+    },
+    {
+      "s": 21.48,
+      "e": 22.64,
+      "sp": "W",
+      "en": "I went there last year.",
+      "ko": "나 작년에 거기 갔었어."
+    },
+    {
+      "s": 23.26,
+      "e": 26.58,
+      "sp": "W",
+      "en": "It was pretty fun, but a little too wild for me.",
+      "ko": "꽤 재밌긴 했는데 나한테는 좀 너무 요란하더라."
+    },
+    {
+      "s": 27.2,
+      "e": 28.78,
+      "sp": "W",
+      "en": "I like relaxing vacations.",
+      "ko": "난 편안하게 쉬는 휴가가 좋거든."
+    },
+    {
+      "s": 28.78,
+      "e": 29.74,
+      "sp": "M",
+      "en": "Oh, really?",
+      "ko": "오, 정말?"
+    },
+    {
+      "s": 30.38,
+      "e": 33.0,
+      "sp": "M",
+      "en": "So where are you planning to go for spring break?",
+      "ko": "그럼 넌 봄방학에 어디 갈 계획이야?"
+    },
+    {
+      "s": 33.72,
+      "e": 36.84,
+      "sp": "W",
+      "en": "This year I am just going to stay home with my parents.",
+      "ko": "올해는 그냥 부모님이랑 집에 있으려고."
+    },
+    {
+      "s": 37.54,
+      "e": 38.98,
+      "sp": "M",
+      "en": "That sounds pretty boring.",
+      "ko": "꽤 지루하게 들리는데."
+    },
+    {
+      "s": 39.6,
+      "e": 43.12,
+      "sp": "W",
+      "en": "My parents and I have grown pretty close over the past year.",
+      "ko": "지난 1년 동안 부모님이랑 꽤 가까워졌거든."
+    },
+    {
+      "s": 43.76,
+      "e": 45.58,
+      "sp": "W",
+      "en": "So I know we will have a good time.",
+      "ko": "그래서 즐거운 시간을 보낼 거라고 확신해."
+    },
+    {
+      "s": 46.16,
+      "e": 48.0,
+      "sp": "M",
+      "en": "What do you guys like to do together?",
+      "ko": "너희 같이 뭐 하는 걸 좋아하는데?"
+    }
+  ],
+  "glossary": {
+    "spring": "봄",
+    "break": "방학/휴식",
+    "buddy": "친구",
+    "mexico": "멕시코",
+    "wild": "과격한/요란한",
+    "relaxing": "편안한/휴식의",
+    "vacation": "휴가",
+    "plan": "계획하다",
+    "stay": "머무르다",
+    "boring": "지루한",
+    "close": "가까운",
+    "past": "지난",
+    "together": "함께"
+  },
+  "vocab": [
+    {
+      "w": "look forward to",
+      "ko": "~을 기대하다"
+    },
+    {
+      "w": "spring break",
+      "ko": "봄방학"
+    },
+    {
+      "w": "a couple of buddies",
+      "ko": "친구 몇 명"
+    },
+    {
+      "w": "relaxing vacation",
+      "ko": "편안한 휴가"
+    },
+    {
+      "w": "grow close",
+      "ko": "가까워지다"
+    },
+    {
+      "w": "have a good time",
+      "ko": "즐거운 시간을 보내다"
+    }
+  ],
+  "key": [
+    "spring",
+    "break",
+    "cancun",
+    "relaxing",
+    "parents",
+    "close"
+  ],
+  "notes": [
+    "남자 계획: 친구들과 멕시코 칸쿤(Cancun) 여행",
+    "여자 경험: 작년에 가봤지만 본인에게는 너무 요란했음(편안한 휴가 선호)",
+    "여자 계획: 지난 1년간 가까워진 부모님과 집에서 시간 보내기"
+  ]
+}

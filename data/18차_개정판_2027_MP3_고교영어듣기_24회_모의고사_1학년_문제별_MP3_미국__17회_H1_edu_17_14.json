@@ -1,0 +1,161 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_14",
+  "category": "17회",
+  "name": "H1_edu_17_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_14.mp3",
+  "title": "등산 시 수분 섭취 중요성",
+  "lines": [
+    {
+      "s": 1.23,
+      "e": 9.59,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.93,
+      "e": 11.83,
+      "sp": "M",
+      "en": "Hello listeners,",
+      "ko": "청취자 여러분 안녕하세요,"
+    },
+    {
+      "s": 12.87,
+      "e": 14.91,
+      "sp": "M",
+      "en": "I'm Paul from Mountaineers Today.",
+      "ko": "Mountaineers Today의 폴입니다."
+    },
+    {
+      "s": 15.97,
+      "e": 21.03,
+      "sp": "M",
+      "en": "As the weather gets warmer, the mountains are attracting more and more hikers.",
+      "ko": "날씨가 따뜻해지면서 산에 점점 더 많은 등산객이 몰리고 있습니다."
+    },
+    {
+      "s": 22.29,
+      "e": 24.53,
+      "sp": "M",
+      "en": "For new or relatively new hikers,",
+      "ko": "초보이거나 비교적 경험이 적은 등산객분들께,"
+    },
+    {
+      "s": 25.41,
+      "e": 28.59,
+      "sp": "M",
+      "en": "here's one thing to remember before hitting the trail.",
+      "ko": "등산로에 오르기 전에 기억해야 할 한 가지가 있습니다."
+    },
+    {
+      "s": 28.59,
+      "e": 31.13,
+      "sp": "M",
+      "en": "Keep yourself hydrated,",
+      "ko": "수분을 충분히 유지하세요,"
+    },
+    {
+      "s": 31.89,
+      "e": 37.81,
+      "sp": "M",
+      "en": "whether you're worried about finding a restroom or you just forget to take a drink.",
+      "ko": "화장실을 찾는 게 걱정되든, 그냥 물 마시는 걸 깜빡하든 말이죠."
+    },
+    {
+      "s": 38.67,
+      "e": 42.05,
+      "sp": "M",
+      "en": "It is easy to keep on hiking until you get thirsty.",
+      "ko": "목이 마를 때까지 계속 등산하기 쉽습니다."
+    },
+    {
+      "s": 43.13,
+      "e": 43.51,
+      "sp": "M",
+      "en": "However,",
+      "ko": "하지만,"
+    },
+    {
+      "s": 44.09,
+      "e": 52.25,
+      "sp": "M",
+      "en": "it is necessary to drink water before you even get thirsty because dehydration is a serious threat.",
+      "ko": "탈수는 심각한 위협이기 때문에 목이 마르기 전에 미리 물을 마시는 것이 필요합니다."
+    },
+    {
+      "s": 52.25,
+      "e": 53.69,
+      "sp": "M",
+      "en": "In fact,",
+      "ko": "사실,"
+    },
+    {
+      "s": 54.45,
+      "e": 58.47,
+      "sp": "M",
+      "en": "it is a threat bigger than anything that nature throws at you.",
+      "ko": "자연이 안겨 주는 그 어떤 것보다도 더 큰 위협입니다."
+    },
+    {
+      "s": 59.21,
+      "e": 63.17,
+      "sp": "M",
+      "en": "I'll be back with more tips after this commercial break.",
+      "ko": "광고 후 더 많은 요령과 함께 돌아오겠습니다."
+    }
+  ],
+  "glossary": {
+    "listeners": "청취자들",
+    "attracting": "끌어들이는",
+    "hikers": "등산객들",
+    "relatively": "비교적",
+    "trail": "등산로",
+    "hydrated": "수분이 공급된",
+    "restroom": "화장실",
+    "thirsty": "목마른",
+    "necessary": "필요한",
+    "dehydration": "탈수",
+    "serious": "심각한",
+    "threat": "위협",
+    "nature": "자연",
+    "commercial": "광고"
+  },
+  "vocab": [
+    {
+      "w": "attract",
+      "ko": "끌어들이다"
+    },
+    {
+      "w": "hit the trail",
+      "ko": "등산로에 오르다"
+    },
+    {
+      "w": "hydrated",
+      "ko": "수분이 유지된"
+    },
+    {
+      "w": "dehydration",
+      "ko": "탈수"
+    },
+    {
+      "w": "threat",
+      "ko": "위협"
+    },
+    {
+      "w": "commercial break",
+      "ko": "광고 시간"
+    }
+  ],
+  "key": [
+    "hikers",
+    "trail",
+    "hydrated",
+    "thirsty",
+    "dehydration",
+    "threat"
+  ],
+  "notes": [
+    "날씨가 따뜻해지며 초보 등산객이 늘어나는 상황에서 수분 섭취의 중요성을 강조한다.",
+    "탈수는 심각한 위협이므로 목이 마르기 전에 미리 물을 마셔야 한다."
+  ]
+}

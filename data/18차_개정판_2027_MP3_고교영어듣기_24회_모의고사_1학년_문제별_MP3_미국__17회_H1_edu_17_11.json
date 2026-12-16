@@ -1,0 +1,137 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_11",
+  "category": "17회",
+  "name": "H1_edu_17_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_11.mp3",
+  "title": "캐슬 워터파크 안내 방송",
+  "lines": [
+    {
+      "s": 8.78,
+      "e": 10.22,
+      "sp": "M",
+      "en": "Welcome everyone!",
+      "ko": "여러분 환영합니다!"
+    },
+    {
+      "s": 10.76,
+      "e": 14.6,
+      "sp": "M",
+      "en": "Castle Water Park is the largest indoor water park in the country.",
+      "ko": "캐슬 워터파크는 전국에서 가장 큰 실내 워터파크입니다."
+    },
+    {
+      "s": 15.44,
+      "e": 18.4,
+      "sp": "M",
+      "en": "We have 18 water slides, fun pools,",
+      "ko": "18개의 워터 슬라이드와 재미있는 풀장,"
+    },
+    {
+      "s": 18.92,
+      "e": 21.2,
+      "sp": "M",
+      "en": "a wave machine and much much more.",
+      "ko": "파도풀 등 다양한 시설을 갖추고 있습니다."
+    },
+    {
+      "s": 21.88,
+      "e": 25.16,
+      "sp": "M",
+      "en": "Restaurants and snack bars are located on the ground floor.",
+      "ko": "식당과 스낵바는 1층에 위치해 있습니다."
+    },
+    {
+      "s": 25.16,
+      "e": 31.32,
+      "sp": "M",
+      "en": "Don't miss visiting our shops which carry a wide range of swimming suits and souvenirs.",
+      "ko": "다양한 수영복과 기념품을 판매하는 상점들도 놓치지 말고 들러 보세요."
+    },
+    {
+      "s": 32.02,
+      "e": 32.86,
+      "sp": "M",
+      "en": "We cater to families,",
+      "ko": "저희는 가족,"
+    },
+    {
+      "s": 33.4,
+      "e": 34.62,
+      "sp": "M",
+      "en": "friends and couples,",
+      "ko": "친구, 연인 모두에게 맞춰 운영하며,"
+    },
+    {
+      "s": 35.14,
+      "e": 37.5,
+      "sp": "M",
+      "en": "plus we are open all year long.",
+      "ko": "게다가 연중무휴로 운영합니다."
+    },
+    {
+      "s": 38.38,
+      "e": 41.46,
+      "sp": "M",
+      "en": "So make the best of the water park and have a great day!",
+      "ko": "그러니 워터파크를 마음껏 즐기시고 행복한 하루 보내세요!"
+    }
+  ],
+  "glossary": {
+    "welcome": "환영하다",
+    "largest": "가장 큰",
+    "indoor": "실내의",
+    "slides": "미끄럼틀",
+    "wave": "파도",
+    "machine": "기계, 장치",
+    "restaurants": "식당들",
+    "located": "위치한",
+    "ground": "1층(지상)",
+    "range": "범위, 종류",
+    "souvenirs": "기념품들",
+    "cater": "수요를 충족하다",
+    "couples": "연인들",
+    "year": "해, 년"
+  },
+  "vocab": [
+    {
+      "w": "indoor",
+      "ko": "실내의"
+    },
+    {
+      "w": "be located on",
+      "ko": "~에 위치하다"
+    },
+    {
+      "w": "a wide range of",
+      "ko": "다양한"
+    },
+    {
+      "w": "souvenir",
+      "ko": "기념품"
+    },
+    {
+      "w": "cater to",
+      "ko": "~의 요구를 맞추다"
+    },
+    {
+      "w": "all year long",
+      "ko": "연중 내내"
+    },
+    {
+      "w": "make the best of",
+      "ko": "~을 최대한 활용하다"
+    }
+  ],
+  "key": [
+    "indoor",
+    "slides",
+    "wave",
+    "ground",
+    "souvenirs",
+    "cater"
+  ],
+  "notes": [
+    "전국 최대 규모의 실내 워터파크로 18개의 워터 슬라이드와 파도풀 등을 보유하고 있다.",
+    "식당과 스낵바는 1층(ground floor)에 있으며, 수영복·기념품 상점이 있고 연중 운영된다."
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_15",
+  "category": "02회",
+  "name": "H1_edu_02_15.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_15.mp3",
+  "title": "짧은 대화 5문항 응답",
+  "lines": [
+    {
+      "s": 1.17,
+      "e": 6.19,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 8.71,
+      "e": 12.79,
+      "sp": "M",
+      "en": "1. I'm here to pick up the flowers I ordered yesterday.",
+      "ko": "1번. 어제 주문한 꽃을 찾으러 왔습니다."
+    },
+    {
+      "s": 13.79,
+      "e": 15.19,
+      "sp": "W",
+      "en": "Please wait a moment.",
+      "ko": "잠시만 기다려 주세요."
+    },
+    {
+      "s": 15.85,
+      "e": 17.71,
+      "sp": "W",
+      "en": "They're just being wrapped up.",
+      "ko": "막 포장하고 있습니다."
+    },
+    {
+      "s": 18.49,
+      "e": 19.09,
+      "sp": "N",
+      "en": "2.",
+      "ko": "2번."
+    },
+    {
+      "s": 19.97,
+      "e": 22.27,
+      "sp": "M",
+      "en": "I'm so happy to see you graduate.",
+      "ko": "네가 졸업하는 걸 보니 정말 기쁘다."
+    },
+    {
+      "s": 23.09,
+      "e": 24.63,
+      "sp": "M",
+      "en": "I'm very proud of you.",
+      "ko": "네가 정말 자랑스럽구나."
+    },
+    {
+      "s": 25.21,
+      "e": 27.31,
+      "sp": "W",
+      "en": "Thank you so much for coming.",
+      "ko": "와 주셔서 정말 감사해요."
+    },
+    {
+      "s": 27.97,
+      "e": 29.61,
+      "sp": "W",
+      "en": "It means a lot to me.",
+      "ko": "저에게 정말 큰 의미가 있어요."
+    },
+    {
+      "s": 30.45,
+      "e": 31.17,
+      "sp": "N",
+      "en": "3.",
+      "ko": "3번."
+    },
+    {
+      "s": 31.93,
+      "e": 35.19,
+      "sp": "M",
+      "en": "Shall we put this flower vase in the living room?",
+      "ko": "이 꽃병을 거실에 둘까요?"
+    },
+    {
+      "s": 35.79,
+      "e": 38.35,
+      "sp": "W",
+      "en": "I think it looks better in the bedroom.",
+      "ko": "침실에 두는 게 더 잘 어울릴 것 같아요."
+    },
+    {
+      "s": 39.25,
+      "e": 40.39,
+      "sp": "W",
+      "en": "Let's leave it here.",
+      "ko": "그냥 여기 둡시다."
+    },
+    {
+      "s": 41.23,
+      "e": 41.95,
+      "sp": "N",
+      "en": "4.",
+      "ko": "4번."
+    },
+    {
+      "s": 42.67,
+      "e": 45.49,
+      "sp": "M",
+      "en": "Do you have any photos from our graduation?",
+      "ko": "우리 졸업식 사진 있어?"
+    },
+    {
+      "s": 46.41,
+      "e": 47.01,
+      "sp": "W",
+      "en": "Of course.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 47.95,
+      "e": 50.11,
+      "sp": "W",
+      "en": "Let me get the album from upstairs.",
+      "ko": "위층에서 앨범 가져올게."
+    },
+    {
+      "s": 51.59,
+      "e": 52.31,
+      "sp": "N",
+      "en": "5.",
+      "ko": "5번."
+    },
+    {
+      "s": 52.53,
+      "e": 54.15,
+      "sp": "W",
+      "en": "Look at this message.",
+      "ko": "이 메시지 좀 봐."
+    },
+    {
+      "s": 54.91,
+      "e": 57.81,
+      "sp": "W",
+      "en": "It says I've been accepted at a university.",
+      "ko": "대학교에 합격했다고 왔어."
+    },
+    {
+      "s": 58.75,
+      "e": 59.49,
+      "sp": "M",
+      "en": "Congratulations.",
+      "ko": "축하해."
+    },
+    {
+      "s": 60.61,
+      "e": 62.27,
+      "sp": "M",
+      "en": "I'm so happy for you.",
+      "ko": "정말 잘됐다."
+    }
+  ],
+  "glossary": {
+    "flowers": "꽃들",
+    "wrapped": "포장된",
+    "graduate": "졸업하다",
+    "proud": "자랑스러운",
+    "vase": "꽃병",
+    "living": "거실의",
+    "bedroom": "침실",
+    "graduation": "졸업",
+    "album": "앨범",
+    "upstairs": "위층",
+    "accepted": "합격한, 수락된",
+    "university": "대학교",
+    "congratulations": "축하해"
+  },
+  "vocab": [
+    {
+      "w": "wrap up",
+      "ko": "포장하다"
+    },
+    {
+      "w": "be proud of",
+      "ko": "~을 자랑스러워하다"
+    },
+    {
+      "w": "mean a lot to",
+      "ko": "~에게 큰 의미가 있다"
+    },
+    {
+      "w": "flower vase",
+      "ko": "꽃병"
+    },
+    {
+      "w": "upstairs",
+      "ko": "위층에서, 위층으로"
+    },
+    {
+      "w": "be accepted at",
+      "ko": "~에 합격하다"
+    }
+  ],
+  "key": [
+    "flowers",
+    "graduate",
+    "vase",
+    "album",
+    "accepted",
+    "university"
+  ],
+  "notes": [
+    "1~5번까지 다섯 개의 짧은 상황 대화로 구성된 문항이다.",
+    "꽃 픽업, 졸업 축하, 꽃병 위치, 졸업 사진 앨범, 대학 합격 축하 상황을 다룬다."
+  ]
+}

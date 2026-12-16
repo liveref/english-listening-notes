@@ -1,0 +1,154 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_14",
+  "category": "05회",
+  "name": "H1_edu_05_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_14.mp3",
+  "title": "눈 건강 관리 요령",
+  "lines": [
+    {
+      "s": 2.49,
+      "e": 12.11,
+      "sp": "W",
+      "en": "Hello listeners, I'm Paula Rae,",
+      "ko": "청취자 여러분, 안녕하세요, 저는 폴라 레이고요,"
+    },
+    {
+      "s": 12.65,
+      "e": 15.01,
+      "sp": "W",
+      "en": "and you're listening to Healthy Life with Paula.",
+      "ko": "여러분은 '폴라와 함께하는 건강한 삶'을 듣고 계십니다."
+    },
+    {
+      "s": 16.07,
+      "e": 18.67,
+      "sp": "W",
+      "en": "Many people have eye problems these days.",
+      "ko": "요즘 많은 사람이 눈 문제를 겪고 있습니다."
+    },
+    {
+      "s": 19.41,
+      "e": 22.25,
+      "sp": "W",
+      "en": "Here are some eye care tips that might help you.",
+      "ko": "도움이 될 만한 몇 가지 눈 관리 요령을 알려드릴게요."
+    },
+    {
+      "s": 22.73,
+      "e": 29.61,
+      "sp": "W",
+      "en": "First, don't forget to look away from your phone or computer screen every 20 minutes or so.",
+      "ko": "첫째, 약 20분마다 휴대폰이나 컴퓨터 화면에서 시선을 떼는 것을 잊지 마세요."
+    },
+    {
+      "s": 30.43,
+      "e": 33.97,
+      "sp": "W",
+      "en": "When you use a smartphone or computer, you blink less,",
+      "ko": "스마트폰이나 컴퓨터를 사용할 때는 눈을 덜 깜빡이게 되는데,"
+    },
+    {
+      "s": 34.67,
+      "e": 37.77,
+      "sp": "W",
+      "en": "and this can make your eyes dry and your vision blurry.",
+      "ko": "이는 눈을 건조하게 만들고 시야를 흐리게 할 수 있습니다."
+    },
+    {
+      "s": 39.13,
+      "e": 41.87,
+      "sp": "W",
+      "en": "Second, wear sunglasses when you are in the sun.",
+      "ko": "둘째, 햇볕에 있을 때는 선글라스를 착용하세요."
+    },
+    {
+      "s": 42.59,
+      "e": 44.17,
+      "sp": "W",
+      "en": "Sunlight can damage your eyes.",
+      "ko": "햇빛이 눈을 손상시킬 수 있습니다."
+    },
+    {
+      "s": 45.23,
+      "e": 45.45,
+      "sp": "W",
+      "en": "Finally,",
+      "ko": "마지막으로,"
+    },
+    {
+      "s": 45.95,
+      "e": 46.53,
+      "sp": "W",
+      "en": "eat well.",
+      "ko": "잘 드세요."
+    },
+    {
+      "s": 47.33,
+      "e": 49.45,
+      "sp": "W",
+      "en": "Good eye health starts with good food.",
+      "ko": "좋은 눈 건강은 좋은 음식에서 시작됩니다."
+    }
+  ],
+  "glossary": {
+    "listener": "청취자",
+    "healthy": "건강한",
+    "care": "관리",
+    "tip": "조언, 요령",
+    "away": "멀리, 다른 곳으로",
+    "screen": "화면",
+    "blink": "눈을 깜빡이다",
+    "dry": "건조한",
+    "vision": "시력, 시야",
+    "blurry": "흐릿한",
+    "sunglasses": "선글라스",
+    "sunlight": "햇빛",
+    "damage": "손상시키다",
+    "health": "건강"
+  },
+  "vocab": [
+    {
+      "w": "eye care tip",
+      "ko": "눈 관리 요령"
+    },
+    {
+      "w": "look away from",
+      "ko": "~에서 시선을 떼다"
+    },
+    {
+      "w": "every 20 minutes or so",
+      "ko": "약 20분마다"
+    },
+    {
+      "w": "blink",
+      "ko": "눈을 깜빡이다"
+    },
+    {
+      "w": "vision",
+      "ko": "시야, 시력"
+    },
+    {
+      "w": "blurry",
+      "ko": "흐릿한"
+    },
+    {
+      "w": "damage",
+      "ko": "손상시키다"
+    }
+  ],
+  "key": [
+    "eye",
+    "screen",
+    "20",
+    "minutes",
+    "blink",
+    "blurry",
+    "sunglasses",
+    "food"
+  ],
+  "notes": [
+    "① 약 20분마다 화면에서 눈을 떼어 눈 건조·시야 흐림 예방.",
+    "② 햇빛에 의한 눈 손상을 막기 위해 야외에서 선글라스 착용.",
+    "③ 좋은 음식 섭취로 눈 건강 유지."
+  ]
+}

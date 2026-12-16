@@ -1,0 +1,174 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_04",
+  "category": "02회",
+  "name": "H1_edu_02_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_04.mp3",
+  "title": "수영 강습 취소 신청",
+  "lines": [
+    {
+      "s": 6.66,
+      "e": 7.42,
+      "sp": "W",
+      "en": "Hi,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 14.64,
+      "e": 17.42,
+      "sp": "W",
+      "en": "I'm here to cancel my swimming class.",
+      "ko": "수영 강습을 취소하러 왔어요."
+    },
+    {
+      "s": 17.92,
+      "e": 18.7,
+      "sp": "M",
+      "en": "No problem.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 19.26,
+      "e": 22.06,
+      "sp": "M",
+      "en": "Can I have your membership card and your name please?",
+      "ko": "회원증과 성함을 알려 주시겠어요?"
+    },
+    {
+      "s": 22.66,
+      "e": 23.52,
+      "sp": "W",
+      "en": "Here you are.",
+      "ko": "여기 있습니다."
+    },
+    {
+      "s": 24.32,
+      "e": 25.88,
+      "sp": "W",
+      "en": "My name is Gina Kim.",
+      "ko": "제 이름은 지나 김이에요."
+    },
+    {
+      "s": 26.58,
+      "e": 29.54,
+      "sp": "W",
+      "en": "I enrolled in the Wednesday evening class.",
+      "ko": "수요일 저녁 반에 등록했었습니다."
+    },
+    {
+      "s": 29.54,
+      "e": 31.16,
+      "sp": "M",
+      "en": "Let me see.",
+      "ko": "어디 봅시다."
+    },
+    {
+      "s": 31.92,
+      "e": 32.64,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "네,"
+    },
+    {
+      "s": 33.1,
+      "e": 35.82,
+      "sp": "M",
+      "en": "may I ask why you are canceling the class?",
+      "ko": "강습을 취소하시는 이유를 여쭤봐도 될까요?"
+    },
+    {
+      "s": 36.56,
+      "e": 41.96,
+      "sp": "W",
+      "en": "I recently moved to another town and it is too far from this pool.",
+      "ko": "최근에 다른 동네로 이사를 해서 이 수영장이 너무 멀어졌어요."
+    },
+    {
+      "s": 42.56,
+      "e": 43.28,
+      "sp": "M",
+      "en": "I understand.",
+      "ko": "이해합니다."
+    },
+    {
+      "s": 44.36,
+      "e": 44.74,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "네,"
+    },
+    {
+      "s": 45.32,
+      "e": 46.42,
+      "sp": "M",
+      "en": "everything is done.",
+      "ko": "모든 처리가 끝났습니다."
+    },
+    {
+      "s": 47.02,
+      "e": 47.9,
+      "sp": "M",
+      "en": "Have a great day.",
+      "ko": "좋은 하루 보내세요."
+    },
+    {
+      "s": 48.48,
+      "e": 49.82,
+      "sp": "W",
+      "en": "Thanks, you too.",
+      "ko": "감사합니다, 좋은 하루 보내세요."
+    }
+  ],
+  "glossary": {
+    "cancel": "취소하다",
+    "swimming": "수영",
+    "membership": "회원 자격",
+    "card": "카드",
+    "enrolled": "등록했다",
+    "wednesday": "수요일",
+    "evening": "저녁",
+    "recently": "최근에",
+    "moved": "이사했다",
+    "town": "동네, 마을",
+    "far": "먼",
+    "pool": "수영장",
+    "understand": "이해하다"
+  },
+  "vocab": [
+    {
+      "w": "cancel",
+      "ko": "취소하다"
+    },
+    {
+      "w": "membership card",
+      "ko": "회원증"
+    },
+    {
+      "w": "enroll in",
+      "ko": "~에 등록하다"
+    },
+    {
+      "w": "recently",
+      "ko": "최근에"
+    },
+    {
+      "w": "move to",
+      "ko": "~로 이사하다"
+    },
+    {
+      "w": "understand",
+      "ko": "이해하다"
+    }
+  ],
+  "key": [
+    "cancel",
+    "swimming",
+    "membership",
+    "wednesday",
+    "moved",
+    "far"
+  ],
+  "notes": [
+    "여자(Gina Kim)는 수요일 저녁 수영 강습을 취소하러 수영장에 방문했다.",
+    "취소 이유는 최근 다른 동네로 이사를 해서 수영장이 너무 멀어졌기 때문이다."
+  ]
+}

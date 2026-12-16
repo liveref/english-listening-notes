@@ -1,0 +1,173 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_16",
+  "category": "05회",
+  "name": "H1_edu_05_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_16.mp3",
+  "title": "자전거 출퇴근 제안",
+  "lines": [
+    {
+      "s": 10.62,
+      "e": 11.82,
+      "sp": "W",
+      "en": "I agree,",
+      "ko": "나도 동의해,"
+    },
+    {
+      "s": 15.06,
+      "e": 18.74,
+      "sp": "W",
+      "en": "and public transportation fares are getting more expensive.",
+      "ko": "게다가 대중교통 요금도 점점 비싸지고 있잖아."
+    },
+    {
+      "s": 19.44,
+      "e": 21.3,
+      "sp": "W",
+      "en": "You know what we should do, right?",
+      "ko": "우리 뭘 해야 하는지 알지?"
+    },
+    {
+      "s": 21.82,
+      "e": 22.62,
+      "sp": "M",
+      "en": "Walk to work?",
+      "ko": "걸어서 출근하자고?"
+    },
+    {
+      "s": 23.06,
+      "e": 23.32,
+      "sp": "W",
+      "en": "No.",
+      "ko": "아니."
+    },
+    {
+      "s": 23.96,
+      "e": 28.44,
+      "sp": "W",
+      "en": "What I'm saying is that it's time we bring our bicycles out of the garage.",
+      "ko": "내 말은 차고에서 자전거를 꺼낼 때가 됐다는 거야."
+    },
+    {
+      "s": 28.44,
+      "e": 32.14,
+      "sp": "M",
+      "en": "Are you saying we ride to work on bikes?",
+      "ko": "자전거 타고 출근하자는 거야?"
+    },
+    {
+      "s": 32.8,
+      "e": 33.3,
+      "sp": "W",
+      "en": "Exactly.",
+      "ko": "바로 그거야."
+    },
+    {
+      "s": 34.2,
+      "e": 35.94,
+      "sp": "W",
+      "en": "It'll save us a lot of money.",
+      "ko": "돈도 많이 아낄 수 있을 거야."
+    },
+    {
+      "s": 36.34,
+      "e": 37.54,
+      "sp": "W",
+      "en": "We can avoid traffic,",
+      "ko": "교통 체증도 피할 수 있고,"
+    },
+    {
+      "s": 38.02,
+      "e": 39.24,
+      "sp": "W",
+      "en": "and it's good exercise.",
+      "ko": "운동도 잘 되잖아."
+    },
+    {
+      "s": 40.04,
+      "e": 43.58,
+      "sp": "M",
+      "en": "But we'll be exhausted by the time we get to work.",
+      "ko": "하지만 회사에 도착할 때쯤이면 지쳐 버릴 텐데."
+    },
+    {
+      "s": 44.16,
+      "e": 45.94,
+      "sp": "W",
+      "en": "Just until our bodies adjust.",
+      "ko": "몸이 적응할 때까지만 그래."
+    },
+    {
+      "s": 46.94,
+      "e": 48.34,
+      "sp": "W",
+      "en": "Come on, it'll be fun.",
+      "ko": "자, 재밌을 거야."
+    },
+    {
+      "s": 49.06,
+      "e": 49.82,
+      "sp": "W",
+      "en": "What do you say?",
+      "ko": "어때?"
+    }
+  ],
+  "glossary": {
+    "agree": "동의하다",
+    "public": "공공의",
+    "transportation": "교통, 운송",
+    "fare": "요금",
+    "expensive": "비싼",
+    "bicycle": "자전거",
+    "garage": "차고",
+    "avoid": "피하다",
+    "traffic": "교통 체증",
+    "exercise": "운동",
+    "exhausted": "기진맥진한, 지친",
+    "adjust": "적응하다",
+    "fun": "재미있는"
+  },
+  "vocab": [
+    {
+      "w": "public transportation",
+      "ko": "대중교통"
+    },
+    {
+      "w": "fare",
+      "ko": "요금, 운임"
+    },
+    {
+      "w": "garage",
+      "ko": "차고"
+    },
+    {
+      "w": "avoid traffic",
+      "ko": "교통 체증을 피하다"
+    },
+    {
+      "w": "exhausted",
+      "ko": "지친, 기진맥진한"
+    },
+    {
+      "w": "adjust",
+      "ko": "적응하다"
+    },
+    {
+      "w": "what do you say?",
+      "ko": "어때?, 어떻게 생각해?"
+    }
+  ],
+  "key": [
+    "transportation",
+    "fares",
+    "bicycles",
+    "garage",
+    "traffic",
+    "exhausted",
+    "adjust"
+  ],
+  "notes": [
+    "대중교통 요금이 비싸지자 여자가 자전거 출퇴근을 제안함.",
+    "장점: 비용 절감, 교통 체증 회피, 운동 효과.",
+    "남자가 체력을 걱정하자 여자는 몸이 적응할 때까지만 힘들다고 설득함."
+  ]
+}

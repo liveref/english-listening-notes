@@ -1,0 +1,170 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_08",
+  "category": "23회",
+  "name": "H1_edu_23_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_08.mp3",
+  "title": "약국에서 약 구매",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 1.38,
+      "sp": "M",
+      "en": "Hi,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 10.58,
+      "e": 13.4,
+      "sp": "M",
+      "en": "I'd like to buy some medicine for my son.",
+      "ko": "아들 약을 좀 사려고 합니다."
+    },
+    {
+      "s": 14.02,
+      "e": 14.58,
+      "sp": "W",
+      "en": "Sure,",
+      "ko": "네,"
+    },
+    {
+      "s": 15.06,
+      "e": 16.82,
+      "sp": "W",
+      "en": "can you tell me his symptoms?",
+      "ko": "아드님 증상을 말씀해 주시겠어요?"
+    },
+    {
+      "s": 17.74,
+      "e": 19.0,
+      "sp": "M",
+      "en": "He has a sore throat,",
+      "ko": "목이 아픈데,"
+    },
+    {
+      "s": 19.48,
+      "e": 20.32,
+      "sp": "M",
+      "en": "but no fever.",
+      "ko": "열은 없어요."
+    },
+    {
+      "s": 21.2,
+      "e": 23.32,
+      "sp": "W",
+      "en": "How long has he been feeling sick?",
+      "ko": "아픈 지 얼마나 되었나요?"
+    },
+    {
+      "s": 24.02,
+      "e": 26.46,
+      "sp": "M",
+      "en": "He first started showing symptoms yesterday.",
+      "ko": "어제부터 증상이 시작됐습니다."
+    },
+    {
+      "s": 27.32,
+      "e": 32.68,
+      "sp": "W",
+      "en": "Then tell him to take these pills three times a day after each meal.",
+      "ko": "그럼 이 알약을 하루에 세 번 매 식사 후에 먹으라고 하세요."
+    },
+    {
+      "s": 33.26,
+      "e": 33.66,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "알겠습니다,"
+    },
+    {
+      "s": 34.36,
+      "e": 36.32,
+      "sp": "M",
+      "en": "can I buy some sleeping pills too?",
+      "ko": "수면제도 좀 살 수 있을까요?"
+    },
+    {
+      "s": 37.12,
+      "e": 40.24,
+      "sp": "M",
+      "en": "This is the name of the sleeping pill I used to take.",
+      "ko": "제가 예전에 먹던 수면제 이름이에요."
+    },
+    {
+      "s": 40.8,
+      "e": 45.72,
+      "sp": "W",
+      "en": "Sorry, but this sleeping pill can't be purchased without a doctor's prescription.",
+      "ko": "죄송하지만 이 수면제는 의사 처방전 없이는 구매할 수 없습니다."
+    },
+    {
+      "s": 46.46,
+      "e": 47.36,
+      "sp": "M",
+      "en": "Oh, I see.",
+      "ko": "아, 그렇군요."
+    },
+    {
+      "s": 48.14,
+      "e": 50.38,
+      "sp": "M",
+      "en": "Then I'll have to go see a doctor first.",
+      "ko": "그럼 먼저 병원에 가서 진료를 받아야겠네요."
+    }
+  ],
+  "glossary": {
+    "medicine": "약",
+    "symptom": "증상",
+    "sore throat": "인후통, 목 아픔",
+    "fever": "열",
+    "sick": "아픈",
+    "pill": "알약",
+    "meal": "식사",
+    "sleeping pill": "수면제",
+    "purchase": "구매하다",
+    "without": "~없이",
+    "prescription": "처방전"
+  },
+  "vocab": [
+    {
+      "w": "symptom",
+      "ko": "증상"
+    },
+    {
+      "w": "sore throat",
+      "ko": "목이 아픔, 인후통"
+    },
+    {
+      "w": "fever",
+      "ko": "열"
+    },
+    {
+      "w": "take pills",
+      "ko": "알약을 복용하다"
+    },
+    {
+      "w": "sleeping pill",
+      "ko": "수면제"
+    },
+    {
+      "w": "purchase",
+      "ko": "구매하다"
+    },
+    {
+      "w": "prescription",
+      "ko": "처방전"
+    }
+  ],
+  "key": [
+    "medicine",
+    "symptoms",
+    "sore throat",
+    "pills",
+    "sleeping pill",
+    "prescription"
+  ],
+  "notes": [
+    "아들 증상: 어제부터 시작된 인후통(열 없음)",
+    "복용법: 하루 세 번, 매 식사 후 알약 복용",
+    "수면제: 의사 처방전 없이는 구매 불가"
+  ]
+}

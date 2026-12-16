@@ -1,0 +1,186 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_04",
+  "category": "22회",
+  "name": "H1_edu_22_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_04.mp3",
+  "title": "친구에게 운동 기구 알려주기",
+  "lines": [
+    {
+      "s": 0.82,
+      "e": 9.7,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.66,
+      "e": 11.88,
+      "sp": "M",
+      "en": "Hey, Susie.",
+      "ko": "안녕, 수지."
+    },
+    {
+      "s": 12.26,
+      "e": 13.3,
+      "sp": "M",
+      "en": "Where are you going?",
+      "ko": "어디 가?"
+    },
+    {
+      "s": 13.92,
+      "e": 14.52,
+      "sp": "W",
+      "en": "Hi, Ben.",
+      "ko": "안녕, 벤."
+    },
+    {
+      "s": 15.22,
+      "e": 17.1,
+      "sp": "W",
+      "en": "I'm on my way to the gym.",
+      "ko": "헬스장에 가는 길이야."
+    },
+    {
+      "s": 17.78,
+      "e": 18.14,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "어,"
+    },
+    {
+      "s": 18.66,
+      "e": 20.86,
+      "sp": "M",
+      "en": "don't you usually work out in the morning?",
+      "ko": "보통 아침에 운동하지 않아?"
+    },
+    {
+      "s": 21.42,
+      "e": 21.92,
+      "sp": "W",
+      "en": "I do.",
+      "ko": "응, 맞아."
+    },
+    {
+      "s": 22.62,
+      "e": 25.74,
+      "sp": "W",
+      "en": "I did my exercise this morning at the gym.",
+      "ko": "오늘 아침에도 헬스장에서 운동했어."
+    },
+    {
+      "s": 26.36,
+      "e": 28.92,
+      "sp": "M",
+      "en": "Then why are you going there again now?",
+      "ko": "그럼 지금 또 왜 가는 거야?"
+    },
+    {
+      "s": 29.38,
+      "e": 35.72,
+      "sp": "W",
+      "en": "A friend of mine asked me to come and show him how to use some of the sports equipment there.",
+      "ko": "내 친구가 거기 와서 운동 기구 몇 가지 쓰는 법 좀 알려 달라고 해서."
+    },
+    {
+      "s": 36.36,
+      "e": 38.04,
+      "sp": "M",
+      "en": "Is it someone I know?",
+      "ko": "내가 아는 사람이야?"
+    },
+    {
+      "s": 38.58,
+      "e": 39.64,
+      "sp": "W",
+      "en": "Actually, yes.",
+      "ko": "사실, 응."
+    },
+    {
+      "s": 40.22,
+      "e": 42.4,
+      "sp": "W",
+      "en": "You know Tim, my old friend.",
+      "ko": "내 옛날 친구 팀 알지?"
+    },
+    {
+      "s": 43.02,
+      "e": 44.86,
+      "sp": "W",
+      "en": "You met him at my birthday party.",
+      "ko": "내 생일 파티에서 만났잖아."
+    },
+    {
+      "s": 45.48,
+      "e": 46.66,
+      "sp": "M",
+      "en": "Oh, I remember.",
+      "ko": "아, 기억난다."
+    },
+    {
+      "s": 47.68,
+      "e": 48.08,
+      "sp": "M",
+      "en": "So,",
+      "ko": "그럼,"
+    },
+    {
+      "s": 48.62,
+      "e": 52.18,
+      "sp": "M",
+      "en": "he needs your help with the exercise machines at the gym.",
+      "ko": "헬스장 운동 기구 다루는 데 네 도움이 필요한 거구나."
+    },
+    {
+      "s": 52.84,
+      "e": 53.36,
+      "sp": "W",
+      "en": "That's right.",
+      "ko": "맞아."
+    }
+  ],
+  "glossary": {
+    "gym": "헬스장, 체육관",
+    "usually": "보통",
+    "exercise": "운동하다",
+    "equipment": "장비, 기구",
+    "actually": "사실은",
+    "birthday": "생일",
+    "party": "파티",
+    "remember": "기억하다",
+    "machines": "기계, 기구"
+  },
+  "vocab": [
+    {
+      "w": "on one's way to",
+      "ko": "~로 가는 길에"
+    },
+    {
+      "w": "work out",
+      "ko": "운동하다"
+    },
+    {
+      "w": "sports equipment",
+      "ko": "운동 기구"
+    },
+    {
+      "w": "exercise machine",
+      "ko": "운동 기구"
+    },
+    {
+      "w": "a friend of mine",
+      "ko": "내 친구 중 한 명"
+    }
+  ],
+  "key": [
+    "gym",
+    "morning",
+    "equipment",
+    "Tim",
+    "machines"
+  ],
+  "notes": [
+    "수지는 보통 아침에 운동하며 오늘 아침에도 헬스장에 다녀왔다.",
+    "친구 팀(Tim)에게 운동 기구 사용법을 알려주기 위해 다시 헬스장에 가는 중이다."
+  ]
+}

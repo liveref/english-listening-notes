@@ -1,0 +1,198 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_04",
+  "category": "05회",
+  "name": "H1_edu_05_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_04.mp3",
+  "title": "전자책 리더기 색상 교환",
+  "lines": [
+    {
+      "s": 0.88,
+      "e": 10.52,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.5,
+      "e": 12.22,
+      "sp": "M",
+      "en": "Sophia,",
+      "ko": "소피아,"
+    },
+    {
+      "s": 12.76,
+      "e": 13.78,
+      "sp": "M",
+      "en": "what are you wrapping?",
+      "ko": "뭘 포장하고 있니?"
+    },
+    {
+      "s": 14.66,
+      "e": 14.94,
+      "sp": "W",
+      "en": "Dad,",
+      "ko": "아빠,"
+    },
+    {
+      "s": 15.42,
+      "e": 18.36,
+      "sp": "W",
+      "en": "I'm going to exchange my new e-reader.",
+      "ko": "제 새 전자책 리더기를 교환하려고요."
+    },
+    {
+      "s": 19.3,
+      "e": 19.7,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 20.22,
+      "e": 22.6,
+      "sp": "M",
+      "en": "I thought you were excited about it.",
+      "ko": "너 그거 받고 엄청 신나 했던 것 같은데."
+    },
+    {
+      "s": 23.16,
+      "e": 23.74,
+      "sp": "W",
+      "en": "I was,",
+      "ko": "맞아요,"
+    },
+    {
+      "s": 24.28,
+      "e": 26.06,
+      "sp": "W",
+      "en": "and I still like its features.",
+      "ko": "그리고 지금도 기능은 마음에 들어요."
+    },
+    {
+      "s": 27.04,
+      "e": 29.42,
+      "sp": "M",
+      "en": "Then, is there a problem with it?",
+      "ko": "그럼 무슨 문제라도 있니?"
+    },
+    {
+      "s": 29.42,
+      "e": 32.88,
+      "sp": "M",
+      "en": "Maybe the battery or a faulty screen?",
+      "ko": "배터리 문제나 화면 불량이야?"
+    },
+    {
+      "s": 33.4,
+      "e": 35.84,
+      "sp": "W",
+      "en": "No, it works perfectly fine.",
+      "ko": "아뇨, 작동은 아주 잘 돼요."
+    },
+    {
+      "s": 36.56,
+      "e": 37.84,
+      "sp": "M",
+      "en": "What's the issue then?",
+      "ko": "그럼 뭐가 문제인데?"
+    },
+    {
+      "s": 38.24,
+      "e": 40.44,
+      "sp": "W",
+      "en": "They sent me the wrong color.",
+      "ko": "판매처에서 색상을 잘못 보냈어요."
+    },
+    {
+      "s": 41.1,
+      "e": 45.24,
+      "sp": "W",
+      "en": "I'm fine with it, but they've already shipped the right one.",
+      "ko": "저는 상관없는데, 업체에서 이미 맞는 색상으로 새로 발송했더라고요."
+    },
+    {
+      "s": 45.92,
+      "e": 47.04,
+      "sp": "M",
+      "en": "Oh, that's nice.",
+      "ko": "오, 잘됐네."
+    },
+    {
+      "s": 47.84,
+      "e": 53.32,
+      "sp": "M",
+      "en": "It's usually difficult to exchange electronic products once you open them.",
+      "ko": "전자제품은 보통 개봉하면 교환하기가 어렵거든."
+    },
+    {
+      "s": 53.9,
+      "e": 54.26,
+      "sp": "W",
+      "en": "Agreed.",
+      "ko": "맞아요."
+    }
+  ],
+  "glossary": {
+    "wrap": "포장하다",
+    "exchange": "교환하다",
+    "e-reader": "전자책 리더기",
+    "excited": "신난, 들뜬",
+    "feature": "기능, 특징",
+    "problem": "문제",
+    "battery": "배터리",
+    "faulty": "결함이 있는",
+    "screen": "화면",
+    "issue": "문제, 쟁점",
+    "wrong": "잘못된",
+    "color": "색상",
+    "ship": "발송하다",
+    "difficult": "어려운",
+    "electronic": "전자적인",
+    "product": "제품",
+    "agreed": "동의해요"
+  },
+  "vocab": [
+    {
+      "w": "wrap",
+      "ko": "포장하다"
+    },
+    {
+      "w": "exchange",
+      "ko": "교환하다"
+    },
+    {
+      "w": "feature",
+      "ko": "기능, 특징"
+    },
+    {
+      "w": "faulty",
+      "ko": "결함이 있는, 고장 난"
+    },
+    {
+      "w": "ship",
+      "ko": "배송하다, 발송하다"
+    },
+    {
+      "w": "electronic product",
+      "ko": "전자제품"
+    },
+    {
+      "w": "once",
+      "ko": "일단 ~하면"
+    }
+  ],
+  "key": [
+    "exchange",
+    "e-reader",
+    "features",
+    "wrong",
+    "color",
+    "shipped",
+    "electronic"
+  ],
+  "notes": [
+    "딸(Sophia)이 새로 산 전자책 리더기를 교환하기 위해 포장 중임.",
+    "배터리나 화면 결함이 아니라 색상이 잘못 배송되었음.",
+    "업체에서 이미 맞는 색상의 제품을 새로 발송해 주었음."
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_09",
+  "category": "20회",
+  "name": "H1_edu_20_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_09.mp3",
+  "title": "종례 대신 진행 부탁",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 9.56,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.38,
+      "e": 11.26,
+      "sp": "M",
+      "en": "Hi, Mrs.",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 11.38,
+      "e": 11.6,
+      "sp": "M",
+      "en": "Jung.",
+      "ko": "정 선생님."
+    },
+    {
+      "s": 12.32,
+      "e": 14.06,
+      "sp": "M",
+      "en": "Can I borrow you for a second?",
+      "ko": "잠깐 시간 괜찮으신가요?"
+    },
+    {
+      "s": 14.58,
+      "e": 15.26,
+      "sp": "W",
+      "en": "Hi, Mr.",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 15.48,
+      "e": 15.7,
+      "sp": "W",
+      "en": "Yoon.",
+      "ko": "윤 선생님."
+    },
+    {
+      "s": 16.3,
+      "e": 17.44,
+      "sp": "W",
+      "en": "What is this about?",
+      "ko": "무슨 일이신가요?"
+    },
+    {
+      "s": 18.1,
+      "e": 18.7,
+      "sp": "M",
+      "en": "Well,",
+      "ko": "음,"
+    },
+    {
+      "s": 19.18,
+      "e": 23.18,
+      "sp": "M",
+      "en": "I won't be available this afternoon for personal reasons.",
+      "ko": "개인 사정으로 오늘 오후에 자리에 없을 것 같아서요."
+    },
+    {
+      "s": 24.1,
+      "e": 26.24,
+      "sp": "W",
+      "en": "Don't you have a class in the afternoon?",
+      "ko": "오후에 수업 있으시지 않나요?"
+    },
+    {
+      "s": 26.98,
+      "e": 29.44,
+      "sp": "M",
+      "en": "It has been switched to the morning.",
+      "ko": "수업은 오전으로 옮겼습니다."
+    },
+    {
+      "s": 29.44,
+      "e": 30.32,
+      "sp": "M",
+      "en": "So,",
+      "ko": "그래서,"
+    },
+    {
+      "s": 30.86,
+      "e": 35.96,
+      "sp": "M",
+      "en": "I was wondering if you could do the end-of-day meeting with my class for me.",
+      "ko": "제 대신 저희 반 종례를 좀 해 주실 수 있을까 해서요."
+    },
+    {
+      "s": 36.48,
+      "e": 37.4,
+      "sp": "W",
+      "en": "No problem.",
+      "ko": "문제없습니다."
+    },
+    {
+      "s": 38.46,
+      "e": 41.8,
+      "sp": "W",
+      "en": "Do you have any messages that you want me to deliver?",
+      "ko": "전달해 드릴 말씀이 있으신가요?"
+    },
+    {
+      "s": 42.46,
+      "e": 42.82,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 43.54,
+      "e": 47.56,
+      "sp": "M",
+      "en": "Please tell the students to prepare for the midterm tomorrow,",
+      "ko": "학생들에게 내일 중간고사 준비 잘하라고 전해 주시고,"
+    },
+    {
+      "s": 48.3,
+      "e": 51.98,
+      "sp": "M",
+      "en": "and remind them to be at school by 9 a.m.",
+      "ko": "오전 9시까지 등교해야 한다고 알려 주세요."
+    },
+    {
+      "s": 52.32,
+      "e": 53.56,
+      "sp": "W",
+      "en": "Okay, I will.",
+      "ko": "네, 알겠습니다."
+    },
+    {
+      "s": 54.36,
+      "e": 54.76,
+      "sp": "M",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "borrow": "잠깐 시간을 빌리다",
+    "available": "가능한",
+    "personal": "개인적인",
+    "reasons": "사유",
+    "switched": "바뀌었다",
+    "morning": "오전",
+    "meeting": "모임/종례",
+    "deliver": "전달하다",
+    "prepare": "준비하다",
+    "midterm": "중간고사",
+    "remind": "상기시키다"
+  },
+  "vocab": [
+    {
+      "w": "available",
+      "ko": "시간이 있는, 가능한"
+    },
+    {
+      "w": "personal reason",
+      "ko": "개인적 사유"
+    },
+    {
+      "w": "switch",
+      "ko": "바꾸다, 전환하다"
+    },
+    {
+      "w": "end-of-day meeting",
+      "ko": "종례"
+    },
+    {
+      "w": "deliver",
+      "ko": "전달하다"
+    },
+    {
+      "w": "midterm",
+      "ko": "중간고사"
+    },
+    {
+      "w": "remind",
+      "ko": "상기시키다"
+    }
+  ],
+  "key": [
+    "available",
+    "switched",
+    "meeting",
+    "deliver",
+    "midterm",
+    "remind"
+  ],
+  "notes": [
+    "부탁: 윤 선생님이 오후 개인 사정으로 정 선생님께 종례 대행 요청",
+    "수업 처리: 오후 수업은 오전으로 변경 완료",
+    "전달 사항: 내일 중간고사 준비 및 오전 9시까지 등교 안내"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_15",
+  "category": "05회",
+  "name": "H1_edu_05_15.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_15.mp3",
+  "title": "공원에서 반려견 산책시키기",
+  "lines": [
+    {
+      "s": 14.91,
+      "e": 15.67,
+      "sp": "W",
+      "en": "Yes, he is a hunting dog.",
+      "ko": "네, 사냥개예요."
+    },
+    {
+      "s": 15.67,
+      "e": 17.55,
+      "sp": "M",
+      "en": "Do you need a waste bag?",
+      "ko": "배변 봉투 필요하신가요?"
+    },
+    {
+      "s": 18.21,
+      "e": 20.51,
+      "sp": "W",
+      "en": "Yes, I need one to clean up here.",
+      "ko": "네, 여기 치우려면 하나 필요해요."
+    },
+    {
+      "s": 22.21,
+      "e": 24.51,
+      "sp": "M",
+      "en": "You cannot walk on the grass.",
+      "ko": "잔디밭에 들어가시면 안 됩니다."
+    },
+    {
+      "s": 25.15,
+      "e": 27.23,
+      "sp": "W",
+      "en": "I didn't know that it wasn't allowed.",
+      "ko": "들어가면 안 되는 줄 몰랐어요."
+    },
+    {
+      "s": 28.81,
+      "e": 42.79,
+      "sp": "M",
+      "en": "4. Ma'am, all dogs must be on a leash in public places. / I'm sorry, I'll put one on him. / 5. Have you seen the dog in this picture? / No, I hope you find him soon.",
+      "ko": "4. 손님, 공공장소에서는 모든 개에 목줄을 해야 합니다. / 죄송해요, 바로 채울게요. / 5. 이 사진 속 강아지를 보셨나요? / 아뇨, 곧 찾으시길 바랍니다."
+    }
+  ],
+  "glossary": {
+    "hunting": "사냥",
+    "waste": "배변, 폐기물",
+    "bag": "봉투",
+    "clean": "치우다",
+    "grass": "잔디",
+    "allowed": "허용된",
+    "leash": "목줄",
+    "public": "공공의",
+    "place": "장소",
+    "picture": "사진",
+    "find": "찾다",
+    "soon": "곧"
+  },
+  "vocab": [
+    {
+      "w": "hunting dog",
+      "ko": "사냥개"
+    },
+    {
+      "w": "waste bag",
+      "ko": "배변 봉투"
+    },
+    {
+      "w": "clean up",
+      "ko": "치우다, 정리하다"
+    },
+    {
+      "w": "be allowed",
+      "ko": "허용되다"
+    },
+    {
+      "w": "on a leash",
+      "ko": "목줄을 맨"
+    },
+    {
+      "w": "public place",
+      "ko": "공공장소"
+    }
+  ],
+  "key": [
+    "hunting",
+    "waste",
+    "bag",
+    "grass",
+    "allowed",
+    "leash",
+    "public"
+  ],
+  "notes": [
+    "원본 녹음의 선택지 1~3과 4~5(병합된 청크)를 포함한 반려견 상황별 응답 문항임.",
+    "잔디밭 출입 금지, 배변 봉투 사용, 공공장소 목줄 착용 등의 표현이 나옴."
+  ]
+}

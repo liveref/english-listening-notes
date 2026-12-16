@@ -1,0 +1,145 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_20",
+  "category": "11회",
+  "name": "H1_edu_11_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_20.mp3",
+  "title": "옷가게에 두고 온 지갑 문의",
+  "lines": [
+    {
+      "s": 0.69,
+      "e": 8.93,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.17,
+      "e": 13.45,
+      "sp": "W",
+      "en": "Alice goes to the shopping mall to buy some clothes.",
+      "ko": "앨리스는 옷을 사러 쇼핑몰에 갑니다."
+    },
+    {
+      "s": 14.41,
+      "e": 18.81,
+      "sp": "W",
+      "en": "She looks around many shops and buys some clothes for herself.",
+      "ko": "그녀는 여러 가게를 둘러보고 자신을 위해 옷을 몇 벌 삽니다."
+    },
+    {
+      "s": 19.81,
+      "e": 22.41,
+      "sp": "W",
+      "en": "But when she is about to pay for a sweater,",
+      "ko": "그런데 스웨터 값을 계산하려는 순간,"
+    },
+    {
+      "s": 23.07,
+      "e": 26.81,
+      "sp": "W",
+      "en": "she is surprised to find that her purse isn't with her.",
+      "ko": "지갑이 없다는 사실을 알고 깜짝 놀랍니다."
+    },
+    {
+      "s": 26.81,
+      "e": 30.89,
+      "sp": "W",
+      "en": "All her credit cards and money are in her purse.",
+      "ko": "그녀의 모든 신용카드와 돈이 지갑 안에 들어 있습니다."
+    },
+    {
+      "s": 32.07,
+      "e": 34.75,
+      "sp": "W",
+      "en": "She rushes to the shop where she bought a coat.",
+      "ko": "그녀는 코트를 샀던 가게로 급히 달려갑니다."
+    },
+    {
+      "s": 35.71,
+      "e": 38.73,
+      "sp": "W",
+      "en": "She thinks she left her purse in this shop.",
+      "ko": "이 가게에 지갑을 두고 온 것 같다고 생각합니다."
+    },
+    {
+      "s": 39.53,
+      "e": 40.13,
+      "sp": "W",
+      "en": "So,",
+      "ko": "그래서,"
+    },
+    {
+      "s": 40.73,
+      "e": 45.27,
+      "sp": "W",
+      "en": "she would like to ask the clerk if he has seen her purse in the shop.",
+      "ko": "점원에게 가게에서 자신의 지갑을 봤는지 물어보고 싶어 합니다."
+    },
+    {
+      "s": 45.27,
+      "e": 47.07,
+      "sp": "W",
+      "en": "In this situation,",
+      "ko": "이런 상황에서,"
+    },
+    {
+      "s": 47.83,
+      "e": 50.89,
+      "sp": "W",
+      "en": "what would Alice most likely say to the clerk?",
+      "ko": "앨리스는 점원에게 뭐라고 말할 가능성이 가장 높을까요?"
+    }
+  ],
+  "glossary": {
+    "shopping": "쇼핑",
+    "mall": "쇼핑몰",
+    "clothes": "옷",
+    "sweater": "스웨터",
+    "surprised": "놀란",
+    "purse": "지갑",
+    "credit": "신용",
+    "rush": "급히 달려가다",
+    "coat": "코트",
+    "clerk": "점원",
+    "situation": "상황",
+    "likely": "~할 것 같은"
+  },
+  "vocab": [
+    {
+      "w": "look around",
+      "ko": "둘러보다"
+    },
+    {
+      "w": "be about to",
+      "ko": "막 ~하려 하다"
+    },
+    {
+      "w": "pay for",
+      "ko": "~의 값을 지불하다"
+    },
+    {
+      "w": "rush to",
+      "ko": "~로 급히 가다"
+    },
+    {
+      "w": "purse",
+      "ko": "지갑"
+    },
+    {
+      "w": "clerk",
+      "ko": "점원"
+    }
+  ],
+  "key": [
+    "sweater",
+    "purse",
+    "cards",
+    "coat",
+    "clerk"
+  ],
+  "notes": [
+    "상황: 스웨터를 결제하려다 신용카드와 돈이 든 지갑 분실 발견",
+    "추정 장소: 직전에 코트를 구매했던 가게",
+    "할 말: 점원에게 가게에서 지갑을 보았는지 문의"
+  ]
+}

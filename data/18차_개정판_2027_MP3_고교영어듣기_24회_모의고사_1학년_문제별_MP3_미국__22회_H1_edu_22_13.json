@@ -1,0 +1,184 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_13",
+  "category": "22회",
+  "name": "H1_edu_22_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_13.mp3",
+  "title": "신발 사이즈 교환과 영수증",
+  "lines": [
+    {
+      "s": 6.41,
+      "e": 7.09,
+      "sp": "M",
+      "en": "Yes,",
+      "ko": "네,"
+    },
+    {
+      "s": 13.01,
+      "e": 13.51,
+      "sp": "M",
+      "en": "please.",
+      "ko": "도와주세요."
+    },
+    {
+      "s": 14.23,
+      "e": 18.43,
+      "sp": "M",
+      "en": "I bought these shoes yesterday, but they're a bit too tight.",
+      "ko": "어제 이 신발을 샀는데 조금 꽉 끼네요."
+    },
+    {
+      "s": 19.07,
+      "e": 21.49,
+      "sp": "M",
+      "en": "Can I exchange them for a bigger size?",
+      "ko": "더 큰 사이즈로 교환할 수 있을까요?"
+    },
+    {
+      "s": 22.23,
+      "e": 22.61,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 23.13,
+      "e": 24.95,
+      "sp": "W",
+      "en": "Do you have the receipt with you?",
+      "ko": "영수증을 가지고 계신가요?"
+    },
+    {
+      "s": 24.95,
+      "e": 28.19,
+      "sp": "M",
+      "en": "Oh, I think I left it in my car.",
+      "ko": "아, 차에 두고 온 것 같네요."
+    },
+    {
+      "s": 28.89,
+      "e": 29.51,
+      "sp": "W",
+      "en": "That's okay.",
+      "ko": "괜찮습니다."
+    },
+    {
+      "s": 30.11,
+      "e": 31.27,
+      "sp": "W",
+      "en": "If you have a membership,",
+      "ko": "멤버십이 있으시면,"
+    },
+    {
+      "s": 31.93,
+      "e": 34.89,
+      "sp": "W",
+      "en": "you can access the receipt through our app.",
+      "ko": "저희 앱에서 영수증을 확인하실 수 있어요."
+    },
+    {
+      "s": 35.47,
+      "e": 39.01,
+      "sp": "M",
+      "en": "I don't have a membership, but that sounds convenient.",
+      "ko": "멤버십은 없는데 그거 편리하겠네요."
+    },
+    {
+      "s": 39.83,
+      "e": 40.37,
+      "sp": "W",
+      "en": "Absolutely.",
+      "ko": "그렇고말고요."
+    },
+    {
+      "s": 41.27,
+      "e": 46.79,
+      "sp": "W",
+      "en": "All you have to do is download the app and create a mobile membership card.",
+      "ko": "앱을 다운받아 모바일 멤버십 카드를 만드시기만 하면 됩니다."
+    },
+    {
+      "s": 47.35,
+      "e": 48.29,
+      "sp": "M",
+      "en": "Maybe later.",
+      "ko": "다음에 할게요."
+    },
+    {
+      "s": 49.01,
+      "e": 49.45,
+      "sp": "M",
+      "en": "For now,",
+      "ko": "일단은,"
+    },
+    {
+      "s": 49.95,
+      "e": 52.27,
+      "sp": "M",
+      "en": "I'll go get the receipt right away.",
+      "ko": "지금 바로 가서 영수증을 가져올게요."
+    },
+    {
+      "s": 52.99,
+      "e": 53.39,
+      "sp": "W",
+      "en": "Of course.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 54.09,
+      "e": 54.79,
+      "sp": "W",
+      "en": "Take your time.",
+      "ko": "천천히 다녀오세요."
+    }
+  ],
+  "glossary": {
+    "tight": "꽉 끼는",
+    "exchange": "교환하다",
+    "bigger": "더 큰",
+    "receipt": "영수증",
+    "membership": "멤버십, 회원",
+    "access": "접근/확인하다",
+    "convenient": "편리한",
+    "download": "다운로드하다",
+    "mobile": "모바일"
+  },
+  "vocab": [
+    {
+      "w": "tight",
+      "ko": "꽉 끼는"
+    },
+    {
+      "w": "exchange A for B",
+      "ko": "A를 B로 교환하다"
+    },
+    {
+      "w": "receipt",
+      "ko": "영수증"
+    },
+    {
+      "w": "for now",
+      "ko": "당장은, 일단"
+    },
+    {
+      "w": "right away",
+      "ko": "당장, 바로"
+    },
+    {
+      "w": "take your time",
+      "ko": "천천히 하세요"
+    }
+  ],
+  "key": [
+    "tight",
+    "exchange",
+    "receipt",
+    "car",
+    "membership",
+    "app"
+  ],
+  "notes": [
+    "남자는 어제 산 신발이 작아 더 큰 사이즈로 교환하려 한다.",
+    "영수증이 차에 있고 멤버십도 없어, 남자는 차에서 영수증을 가져오기로 했다."
+  ]
+}

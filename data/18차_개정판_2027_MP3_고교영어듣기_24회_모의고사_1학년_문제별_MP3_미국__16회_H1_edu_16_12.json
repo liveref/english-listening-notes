@@ -1,0 +1,160 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_12",
+  "category": "16회",
+  "name": "H1_edu_16_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_12.mp3",
+  "title": "졸업앨범 사진 촬영 안내",
+  "lines": [
+    {
+      "s": 9.27,
+      "e": 9.91,
+      "sp": "W",
+      "en": "Hello,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 11.05,
+      "e": 11.35,
+      "sp": "W",
+      "en": "students.",
+      "ko": "학생 여러분."
+    },
+    {
+      "s": 12.07,
+      "e": 13.97,
+      "sp": "W",
+      "en": "I'm Sylvia from the Student Council.",
+      "ko": "학생회의 실비아입니다."
+    },
+    {
+      "s": 14.81,
+      "e": 18.07,
+      "sp": "W",
+      "en": "Your book photo day is going to be held this Friday.",
+      "ko": "졸업앨범(이어북) 사진 촬영 날이 이번 주 금요일에 열립니다."
+    },
+    {
+      "s": 18.99,
+      "e": 22.29,
+      "sp": "W",
+      "en": "A temporary studio will be set up in the art room,",
+      "ko": "미술실에 임시 스튜디오가 설치될 예정이며,"
+    },
+    {
+      "s": 22.99,
+      "e": 25.77,
+      "sp": "W",
+      "en": "and a professional photographer will be there.",
+      "ko": "전문 사진작가가 함께할 것입니다."
+    },
+    {
+      "s": 26.39,
+      "e": 30.89,
+      "sp": "W",
+      "en": "Remember that you are all required to wear your school uniform.",
+      "ko": "모두 교복을 입어야 한다는 점을 기억해 주세요."
+    },
+    {
+      "s": 30.89,
+      "e": 31.77,
+      "sp": "W",
+      "en": "Also,",
+      "ko": "또한,"
+    },
+    {
+      "s": 32.79,
+      "e": 35.95,
+      "sp": "W",
+      "en": "this day is for individual photo shoots only.",
+      "ko": "이날은 개인 사진 촬영만 진행됩니다."
+    },
+    {
+      "s": 36.73,
+      "e": 42.65,
+      "sp": "W",
+      "en": "Group photos have already been taken during daily activities and at various school events.",
+      "ko": "단체 사진은 일상 활동과 다양한 학교 행사 중에 이미 촬영되었습니다."
+    },
+    {
+      "s": 43.73,
+      "e": 45.25,
+      "sp": "W",
+      "en": "There won't be any reshoots,",
+      "ko": "재촬영은 없을 예정이니,"
+    },
+    {
+      "s": 45.71,
+      "e": 47.15,
+      "sp": "W",
+      "en": "so bring your best self.",
+      "ko": "최고의 모습으로 와 주세요."
+    },
+    {
+      "s": 48.07,
+      "e": 51.37,
+      "sp": "W",
+      "en": "More details will be posted on the school board soon.",
+      "ko": "자세한 내용은 곧 학교 게시판에 공지될 예정입니다."
+    },
+    {
+      "s": 52.13,
+      "e": 52.95,
+      "sp": "W",
+      "en": "Thank you for listening.",
+      "ko": "들어 주셔서 감사합니다."
+    }
+  ],
+  "glossary": {
+    "student council": "학생회",
+    "temporary": "임시의",
+    "studio": "스튜디오",
+    "professional": "전문적인",
+    "photographer": "사진작가",
+    "require": "요구하다",
+    "school uniform": "교복",
+    "individual": "개인의",
+    "photo shoot": "사진 촬영",
+    "reshoot": "재촬영",
+    "detail": "세부 사항",
+    "post": "게시하다"
+  },
+  "vocab": [
+    {
+      "w": "student council",
+      "ko": "학생회"
+    },
+    {
+      "w": "temporary",
+      "ko": "임시의, 일시적인"
+    },
+    {
+      "w": "set up",
+      "ko": "설치하다, 마련하다"
+    },
+    {
+      "w": "be required to",
+      "ko": "~하도록 요구되다"
+    },
+    {
+      "w": "individual",
+      "ko": "개인의, 개별의"
+    },
+    {
+      "w": "reshoot",
+      "ko": "재촬영"
+    }
+  ],
+  "key": [
+    "friday",
+    "art room",
+    "uniform",
+    "individual",
+    "reshoots",
+    "board"
+  ],
+  "notes": [
+    "일시 및 장소: 이번 주 금요일, 미술실 임시 스튜디오.",
+    "복장 및 대상: 교복 착용 필수, 개인 사진만 촬영(단체 사진은 이미 촬영 완료).",
+    "유의 사항: 재촬영 불가, 세부 내용은 학교 게시판에 추후 공지."
+  ]
+}

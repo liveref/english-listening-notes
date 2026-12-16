@@ -1,0 +1,222 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_10",
+  "category": "22회",
+  "name": "H1_edu_22_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_10.mp3",
+  "title": "침실용 에어컨 조건 고르기",
+  "lines": [
+    {
+      "s": 1.01,
+      "e": 9.01,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.01,
+      "e": 10.57,
+      "sp": "W",
+      "en": "Honey,",
+      "ko": "여보,"
+    },
+    {
+      "s": 11.11,
+      "e": 14.59,
+      "sp": "M",
+      "en": "we really need an air-conditioner unit in our bedroom.",
+      "ko": "우리 침실에 에어컨이 진짜 필요해."
+    },
+    {
+      "s": 15.37,
+      "e": 15.95,
+      "sp": "W",
+      "en": "You're right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 16.73,
+      "e": 18.33,
+      "sp": "W",
+      "en": "Summer is getting hotter and hotter.",
+      "ko": "여름이 점점 더 더워지네."
+    },
+    {
+      "s": 19.35,
+      "e": 19.67,
+      "sp": "M",
+      "en": "Actually,",
+      "ko": "사실은,"
+    },
+    {
+      "s": 20.15,
+      "e": 21.97,
+      "sp": "M",
+      "en": "I found some good ones on the internet.",
+      "ko": "인터넷에서 괜찮은 거 몇 개 찾아봤어."
+    },
+    {
+      "s": 22.83,
+      "e": 23.87,
+      "sp": "M",
+      "en": "Do you want to take a look?",
+      "ko": "한번 볼래?"
+    },
+    {
+      "s": 24.37,
+      "e": 24.75,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "응."
+    },
+    {
+      "s": 25.45,
+      "e": 26.67,
+      "sp": "W",
+      "en": "Let's choose one together.",
+      "ko": "같이 하나 골라 보자."
+    },
+    {
+      "s": 27.57,
+      "e": 30.03,
+      "sp": "W",
+      "en": "We don't need a floor-mounted type, do we?",
+      "ko": "스탠드형은 필요 없지, 그렇지?"
+    },
+    {
+      "s": 30.03,
+      "e": 30.87,
+      "sp": "M",
+      "en": "No,",
+      "ko": "응,"
+    },
+    {
+      "s": 31.35,
+      "e": 33.19,
+      "sp": "M",
+      "en": "it'll be too big for our room.",
+      "ko": "우리 방엔 너무 클 거야."
+    },
+    {
+      "s": 33.99,
+      "e": 35.09,
+      "sp": "W",
+      "en": "How about the capacity?",
+      "ko": "용량은 어때?"
+    },
+    {
+      "s": 35.87,
+      "e": 39.03,
+      "sp": "W",
+      "en": "I think it should cover more than 20 square meters.",
+      "ko": "20제곱미터 이상을 커버해야 할 것 같아."
+    },
+    {
+      "s": 39.69,
+      "e": 40.29,
+      "sp": "M",
+      "en": "I agree.",
+      "ko": "동의해."
+    },
+    {
+      "s": 40.93,
+      "e": 42.97,
+      "sp": "M",
+      "en": "Otherwise, it won't be cool enough.",
+      "ko": "안 그러면 충분히 안 시원할 거야."
+    },
+    {
+      "s": 43.51,
+      "e": 45.39,
+      "sp": "W",
+      "en": "Now, what's our budget?",
+      "ko": "그럼 예산은 얼마지?"
+    },
+    {
+      "s": 46.01,
+      "e": 48.25,
+      "sp": "M",
+      "en": "We can't spend more than $500.",
+      "ko": "500달러 넘게는 못 써."
+    },
+    {
+      "s": 49.19,
+      "e": 51.43,
+      "sp": "W",
+      "en": "That leaves us with two options.",
+      "ko": "그럼 두 개가 남네."
+    },
+    {
+      "s": 52.33,
+      "e": 53.87,
+      "sp": "W",
+      "en": "Let's go for the cheaper one.",
+      "ko": "더 싼 걸로 하자."
+    },
+    {
+      "s": 54.57,
+      "e": 55.05,
+      "sp": "M",
+      "en": "Good choice.",
+      "ko": "좋은 선택이야."
+    },
+    {
+      "s": 55.91,
+      "e": 56.71,
+      "sp": "M",
+      "en": "Let's order it.",
+      "ko": "주문하자."
+    }
+  ],
+  "glossary": {
+    "air-conditioner": "에어컨",
+    "bedroom": "침실",
+    "capacity": "용량, 냉방면적",
+    "cover": "포괄하다, 커버하다",
+    "square": "제곱",
+    "meters": "미터",
+    "otherwise": "그렇지 않으면",
+    "budget": "예산",
+    "options": "선택지",
+    "cheaper": "더 저렴한"
+  },
+  "vocab": [
+    {
+      "w": "floor-mounted",
+      "ko": "바닥 거치형(스탠드형)"
+    },
+    {
+      "w": "capacity",
+      "ko": "용량, 수용력"
+    },
+    {
+      "w": "square meter",
+      "ko": "제곱미터"
+    },
+    {
+      "w": "otherwise",
+      "ko": "그렇지 않으면"
+    },
+    {
+      "w": "budget",
+      "ko": "예산"
+    },
+    {
+      "w": "go for",
+      "ko": "~을 선택하다"
+    }
+  ],
+  "key": [
+    "floor-mounted",
+    "20 square meters",
+    "capacity",
+    "$500",
+    "budget",
+    "cheaper"
+  ],
+  "notes": [
+    "부부가 침실용 에어컨을 고른다.",
+    "조건 1: 스탠드형(floor-mounted) 제외",
+    "조건 2: 냉방 면적 20m² 초과",
+    "조건 3: 예산 $500 이하 → 남은 2개 중 더 저렴한 제품 선택"
+  ]
+}

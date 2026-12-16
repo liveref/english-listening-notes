@@ -1,0 +1,163 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_16",
+  "category": "19회",
+  "name": "H1_edu_19_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_16.mp3",
+  "title": "야외 영상 촬영 도움 요청",
+  "lines": [
+    {
+      "s": 0.78,
+      "e": 16.76,
+      "sp": "W",
+      "en": "You know that I'm making a short video for media class, right?",
+      "ko": "나 미디어 수업을 위해 짧은 영상 만들고 있는 거 알지?"
+    },
+    {
+      "s": 17.42,
+      "e": 18.54,
+      "sp": "W",
+      "en": "Sure, I do.",
+      "ko": "응, 물론 알지."
+    },
+    {
+      "s": 19.42,
+      "e": 20.04,
+      "sp": "M",
+      "en": "How's it going?",
+      "ko": "어떻게 돼 가고 있어?"
+    },
+    {
+      "s": 20.64,
+      "e": 21.32,
+      "sp": "W",
+      "en": "Pretty well.",
+      "ko": "꽤 잘돼 가."
+    },
+    {
+      "s": 21.9,
+      "e": 25.1,
+      "sp": "W",
+      "en": "But I still need to add some outdoor scenes.",
+      "ko": "하지만 야외 장면을 좀 더 넣어야 해."
+    },
+    {
+      "s": 26.14,
+      "e": 26.52,
+      "sp": "M",
+      "en": "I see.",
+      "ko": "그렇구나."
+    },
+    {
+      "s": 27.38,
+      "e": 29.62,
+      "sp": "M",
+      "en": "Have you found a place to film them?",
+      "ko": "촬영할 장소는 찾았어?"
+    },
+    {
+      "s": 29.62,
+      "e": 30.34,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 30.98,
+      "e": 33.4,
+      "sp": "W",
+      "en": "I found a great spot near the park.",
+      "ko": "공원 근처에 아주 좋은 장소를 찾았어."
+    },
+    {
+      "s": 34.3,
+      "e": 36.74,
+      "sp": "W",
+      "en": "I'm planning to go there this Saturday.",
+      "ko": "이번 토요일에 거기 갈 계획이야."
+    },
+    {
+      "s": 37.52,
+      "e": 40.66,
+      "sp": "M",
+      "en": "That sounds perfect for a video project.",
+      "ko": "영상 프로젝트에 딱 좋을 것 같네."
+    },
+    {
+      "s": 41.32,
+      "e": 42.44,
+      "sp": "W",
+      "en": "Since it's outdoors,",
+      "ko": "야외 촬영이다 보니까,"
+    },
+    {
+      "s": 43.4,
+      "e": 46.24,
+      "sp": "W",
+      "en": "I need an extra hand to hold the camera.",
+      "ko": "카메라를 들어 줄 일손이 하나 더 필요해."
+    },
+    {
+      "s": 47.26,
+      "e": 48.7,
+      "sp": "W",
+      "en": "Would you like to help me?",
+      "ko": "나 좀 도와줄래?"
+    }
+  ],
+  "glossary": {
+    "short": "짧은",
+    "video": "영상",
+    "media": "미디어",
+    "pretty": "꽤",
+    "outdoor": "야외의",
+    "scenes": "장면",
+    "film": "촬영하다",
+    "spot": "장소",
+    "park": "공원",
+    "planning": "계획하는",
+    "saturday": "토요일",
+    "perfect": "완벽한",
+    "extra": "추가의",
+    "hold": "들다",
+    "camera": "카메라"
+  },
+  "vocab": [
+    {
+      "w": "outdoor",
+      "ko": "야외의"
+    },
+    {
+      "w": "scene",
+      "ko": "장면"
+    },
+    {
+      "w": "film",
+      "ko": "촬영하다"
+    },
+    {
+      "w": "spot",
+      "ko": "장소, 지점"
+    },
+    {
+      "w": "an extra hand",
+      "ko": "추가 일손, 도움"
+    },
+    {
+      "w": "hold",
+      "ko": "붙잡다, 들다"
+    }
+  ],
+  "key": [
+    "media",
+    "outdoor",
+    "scenes",
+    "film",
+    "spot",
+    "camera"
+  ],
+  "notes": [
+    "프로젝트: 미디어 수업용 짧은 영상 제작",
+    "촬영 장소 및 일정: 공원 근처, 이번 토요일",
+    "요청 사항: 야외에서 카메라를 들어 줄 도움"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_11",
+  "category": "14회",
+  "name": "H1_edu_14_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_11.mp3",
+  "title": "학교 수영장 개장 및 이용 안내",
+  "lines": [
+    {
+      "s": 9.17,
+      "e": 10.85,
+      "sp": "M",
+      "en": "Hello everyone.",
+      "ko": "여러분, 안녕하세요."
+    },
+    {
+      "s": 11.71,
+      "e": 13.17,
+      "sp": "M",
+      "en": "As your student president,",
+      "ko": "학생회장으로서,"
+    },
+    {
+      "s": 13.77,
+      "e": 18.59,
+      "sp": "M",
+      "en": "I am happy to tell you about the opening of our school swimming pool.",
+      "ko": "우리 학교 수영장 개장 소식을 알려 드리게 되어 기쁩니다."
+    },
+    {
+      "s": 19.43,
+      "e": 24.11,
+      "sp": "M",
+      "en": "It's open to all students from 10 a.m. to 6 p.m.,",
+      "ko": "오전 10시부터 오후 6시까지 전교생에게 개방됩니다,"
+    },
+    {
+      "s": 25.03,
+      "e": 26.29,
+      "sp": "M",
+      "en": "Monday to Friday.",
+      "ko": "월요일부터 금요일까지요."
+    },
+    {
+      "s": 30.15,
+      "e": 33.35,
+      "sp": "M",
+      "en": "Pets and food are not allowed.",
+      "ko": "반려동물과 음식물은 반입이 금지됩니다."
+    },
+    {
+      "s": 34.55,
+      "e": 37.35,
+      "sp": "M",
+      "en": "Other rules are posted outside the pool entrance,",
+      "ko": "다른 규칙들은 수영장 입구 밖에 게시되어 있으니,"
+    },
+    {
+      "s": 38.33,
+      "e": 40.11,
+      "sp": "M",
+      "en": "so make sure to check them out.",
+      "ko": "꼭 확인해 보시기 바랍니다."
+    },
+    {
+      "s": 41.01,
+      "e": 46.27,
+      "sp": "M",
+      "en": "There will be swimming lessons and life-saving training sessions will be provided too.",
+      "ko": "수영 강습도 열리고 인명 구조 훈련 세션도 제공될 예정입니다."
+    },
+    {
+      "s": 47.21,
+      "e": 49.83,
+      "sp": "M",
+      "en": "I recommend that everyone sign up.",
+      "ko": "모두 신청하시기를 추천합니다."
+    }
+  ],
+  "glossary": {
+    "president": "회장",
+    "opening": "개장",
+    "swimming": "수영",
+    "pool": "수영장",
+    "allow": "허용하다",
+    "post": "게시하다",
+    "entrance": "입구",
+    "lesson": "강습",
+    "training": "훈련",
+    "session": "세션",
+    "provide": "제공하다",
+    "recommend": "추천하다"
+  },
+  "vocab": [
+    {
+      "w": "student president",
+      "ko": "학생회장"
+    },
+    {
+      "w": "be allowed",
+      "ko": "허용되다"
+    },
+    {
+      "w": "entrance",
+      "ko": "입구"
+    },
+    {
+      "w": "life-saving",
+      "ko": "인명 구조의"
+    },
+    {
+      "w": "sign up",
+      "ko": "신청하다, 등록하다"
+    },
+    {
+      "w": "check out",
+      "ko": "확인하다"
+    }
+  ],
+  "key": [
+    "swimming",
+    "monday",
+    "friday",
+    "pets",
+    "food",
+    "entrance",
+    "training"
+  ],
+  "notes": [
+    "운영 시간: 월~금 오전 10시~오후 6시 (전교생 개방)",
+    "금지 사항: 반려동물(pets) 및 음식물(food) 반입 불가",
+    "프로그램: 수영 강습 및 인명 구조 훈련 세션 제공"
+  ]
+}

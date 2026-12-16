@@ -1,0 +1,209 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_09",
+  "category": "05회",
+  "name": "H1_edu_05_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_09.mp3",
+  "title": "역사 발표 리허설과 레포트",
+  "lines": [
+    {
+      "s": 1.07,
+      "e": 8.13,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.19,
+      "e": 11.25,
+      "sp": "M",
+      "en": "Hey, could I ask you a favor?",
+      "ko": "저기, 부탁 하나 해도 될까?"
+    },
+    {
+      "s": 12.23,
+      "e": 14.03,
+      "sp": "M",
+      "en": "I might take some of your time.",
+      "ko": "네 시간을 좀 뺏을 수도 있는데."
+    },
+    {
+      "s": 14.57,
+      "e": 16.77,
+      "sp": "W",
+      "en": "Sure, I'd be happy to help.",
+      "ko": "물론이지, 기꺼이 도와줄게."
+    },
+    {
+      "s": 17.43,
+      "e": 18.01,
+      "sp": "W",
+      "en": "What is it?",
+      "ko": "무슨 일인데?"
+    },
+    {
+      "s": 18.63,
+      "e": 18.89,
+      "sp": "M",
+      "en": "Well,",
+      "ko": "음,"
+    },
+    {
+      "s": 19.81,
+      "e": 23.15,
+      "sp": "M",
+      "en": "do you know that I have to give a history presentation next week?",
+      "ko": "나 다음 주에 역사 발표해야 하는 거 알고 있지?"
+    },
+    {
+      "s": 23.63,
+      "e": 24.15,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 24.71,
+      "e": 27.51,
+      "sp": "W",
+      "en": "do you want me to help prepare the PowerPoint presentation?",
+      "ko": "파워포인트 발표 자료 준비하는 거 도와줄까?"
+    },
+    {
+      "s": 28.23,
+      "e": 28.47,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "아,"
+    },
+    {
+      "s": 28.93,
+      "e": 31.63,
+      "sp": "M",
+      "en": "actually, I wanted to rehearse in front of you.",
+      "ko": "실은 너 앞에서 리허설을 해 보고 싶었어."
+    },
+    {
+      "s": 32.23,
+      "e": 33.23,
+      "sp": "W",
+      "en": "That's a good idea.",
+      "ko": "좋은 생각이네."
+    },
+    {
+      "s": 33.89,
+      "e": 35.01,
+      "sp": "W",
+      "en": "It could help you a lot.",
+      "ko": "큰 도움이 될 거야."
+    },
+    {
+      "s": 35.75,
+      "e": 36.13,
+      "sp": "W",
+      "en": "But actually,",
+      "ko": "근데 사실,"
+    },
+    {
+      "s": 36.61,
+      "e": 39.43,
+      "sp": "W",
+      "en": "I have this 10-page literature report I am writing.",
+      "ko": "나 지금 쓰고 있는 10페이지짜리 문학 레포트가 있거든."
+    },
+    {
+      "s": 40.19,
+      "e": 40.85,
+      "sp": "M",
+      "en": "Are you too busy?",
+      "ko": "너무 바빠?"
+    },
+    {
+      "s": 41.59,
+      "e": 42.09,
+      "sp": "M",
+      "en": "I'm sorry.",
+      "ko": "미안해."
+    },
+    {
+      "s": 42.65,
+      "e": 43.13,
+      "sp": "W",
+      "en": "No,",
+      "ko": "아니야,"
+    },
+    {
+      "s": 43.65,
+      "e": 46.31,
+      "sp": "W",
+      "en": "but could you read it for me and give some comments?",
+      "ko": "대신 그것 좀 읽어 보고 코멘트 좀 해 줄 수 있어?"
+    },
+    {
+      "s": 46.75,
+      "e": 47.07,
+      "sp": "M",
+      "en": "Sure,",
+      "ko": "물론이지,"
+    },
+    {
+      "s": 47.57,
+      "e": 48.41,
+      "sp": "M",
+      "en": "let's get to work.",
+      "ko": "시작해 보자."
+    }
+  ],
+  "glossary": {
+    "favor": "부탁, 호의",
+    "history": "역사",
+    "presentation": "발표",
+    "prepare": "준비하다",
+    "actually": "사실은",
+    "rehearse": "리허설하다, 예행연습하다",
+    "front": "앞",
+    "literature": "문학",
+    "report": "보고서, 레포트",
+    "busy": "바쁜",
+    "comment": "의견, 코멘트"
+  },
+  "vocab": [
+    {
+      "w": "ask a favor",
+      "ko": "부탁을 하다"
+    },
+    {
+      "w": "give a presentation",
+      "ko": "발표를 하다"
+    },
+    {
+      "w": "rehearse",
+      "ko": "리허설하다, 예행연습하다"
+    },
+    {
+      "w": "literature report",
+      "ko": "문학 레포트"
+    },
+    {
+      "w": "give comments",
+      "ko": "의견을 주다"
+    },
+    {
+      "w": "get to work",
+      "ko": "시작하다, 일에 착수하다"
+    }
+  ],
+  "key": [
+    "favor",
+    "history",
+    "presentation",
+    "rehearse",
+    "literature",
+    "report",
+    "comments"
+  ],
+  "notes": [
+    "남자는 다음 주 역사 발표를 앞두고 여자 앞에서 리허설을 부탁함.",
+    "여자는 10페이지짜리 문학 레포트를 작성 중이라고 말함.",
+    "서로 돕기로 하여 남자는 여자의 레포트를 읽고 코멘트를 해 주기로 함."
+  ]
+}

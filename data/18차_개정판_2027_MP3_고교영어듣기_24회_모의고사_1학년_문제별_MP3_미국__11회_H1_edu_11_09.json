@@ -1,0 +1,186 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_09",
+  "category": "11회",
+  "name": "H1_edu_11_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_09.mp3",
+  "title": "아빠의 집 청소와 계란 심부름",
+  "lines": [
+    {
+      "s": 10.14,
+      "e": 11.34,
+      "sp": "M",
+      "en": "Hi, sweetie.",
+      "ko": "안녕, 얘야."
+    },
+    {
+      "s": 11.76,
+      "e": 12.64,
+      "sp": "M",
+      "en": "What are you doing?",
+      "ko": "뭐 하고 있니?"
+    },
+    {
+      "s": 13.14,
+      "e": 13.7,
+      "sp": "W",
+      "en": "Hi, Dad.",
+      "ko": "안녕, 아빠."
+    },
+    {
+      "s": 14.36,
+      "e": 15.86,
+      "sp": "W",
+      "en": "I'm doing my math homework.",
+      "ko": "수학 숙제하고 있어요."
+    },
+    {
+      "s": 16.8,
+      "e": 18.62,
+      "sp": "W",
+      "en": "How come you're home this early?",
+      "ko": "어떻게 이렇게 일찍 오셨어요?"
+    },
+    {
+      "s": 19.28,
+      "e": 23.86,
+      "sp": "M",
+      "en": "I left work early to clean the house before your mom gets back from her trip.",
+      "ko": "엄마가 여행에서 돌아오시기 전에 집을 청소하려고 일찍 퇴근했단다."
+    },
+    {
+      "s": 24.52,
+      "e": 24.98,
+      "sp": "W",
+      "en": "Right.",
+      "ko": "아, 맞다."
+    },
+    {
+      "s": 25.74,
+      "e": 27.62,
+      "sp": "W",
+      "en": "I should clean up my room too.",
+      "ko": "저도 제 방 청소해야겠어요."
+    },
+    {
+      "s": 27.62,
+      "e": 28.86,
+      "sp": "M",
+      "en": "Good thinking.",
+      "ko": "좋은 생각이다."
+    },
+    {
+      "s": 29.68,
+      "e": 31.44,
+      "sp": "M",
+      "en": "I'm going to make dinner afterwards.",
+      "ko": "그다음에 저녁을 만들 거야."
+    },
+    {
+      "s": 32.32,
+      "e": 33.84,
+      "sp": "W",
+      "en": "What are you going to make?",
+      "ko": "뭐 만드실 거예요?"
+    },
+    {
+      "s": 34.54,
+      "e": 36.12,
+      "sp": "M",
+      "en": "I'm thinking of meatloaf.",
+      "ko": "미트로프를 만들까 해."
+    },
+    {
+      "s": 36.92,
+      "e": 37.86,
+      "sp": "M",
+      "en": "Oh, hey.",
+      "ko": "오, 잠깐만."
+    },
+    {
+      "s": 38.64,
+      "e": 39.5,
+      "sp": "M",
+      "en": "We're out of eggs.",
+      "ko": "계란이 다 떨어졌네."
+    },
+    {
+      "s": 40.42,
+      "e": 41.94,
+      "sp": "M",
+      "en": "Can you go and buy some?",
+      "ko": "가서 좀 사다 줄 수 있니?"
+    },
+    {
+      "s": 42.54,
+      "e": 43.0,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 43.78,
+      "e": 46.56,
+      "sp": "W",
+      "en": "I'll do it as soon as I finish this homework.",
+      "ko": "이 숙제 끝나는 대로 바로 다녀올게요."
+    },
+    {
+      "s": 47.34,
+      "e": 48.3,
+      "sp": "M",
+      "en": "Thank you, sweetie.",
+      "ko": "고맙다, 얘야."
+    }
+  ],
+  "glossary": {
+    "sweetie": "얘야/자기야",
+    "homework": "숙제",
+    "early": "일찍",
+    "clean": "청소하다",
+    "trip": "여행",
+    "afterwards": "그 후에",
+    "dinner": "저녁 식사",
+    "meatloaf": "미트로프",
+    "eggs": "계란",
+    "buy": "사다",
+    "finish": "끝내다"
+  },
+  "vocab": [
+    {
+      "w": "how come ~?",
+      "ko": "어떻게/왜 ~인가요?"
+    },
+    {
+      "w": "leave work",
+      "ko": "퇴근하다"
+    },
+    {
+      "w": "get back from",
+      "ko": "~에서 돌아오다"
+    },
+    {
+      "w": "afterwards",
+      "ko": "그 이후에"
+    },
+    {
+      "w": "be out of ~",
+      "ko": "~이 다 떨어지다"
+    },
+    {
+      "w": "as soon as",
+      "ko": "~하자마자"
+    }
+  ],
+  "key": [
+    "homework",
+    "clean",
+    "trip",
+    "meatloaf",
+    "eggs"
+  ],
+  "notes": [
+    "아빠가 엄마 여행 귀가 전 집 청소를 위해 일찍 퇴근",
+    "저녁 메뉴: 미트로프(meatloaf)",
+    "딸이 할 일: 수학 숙제 끝낸 후 계란 사오기"
+  ]
+}

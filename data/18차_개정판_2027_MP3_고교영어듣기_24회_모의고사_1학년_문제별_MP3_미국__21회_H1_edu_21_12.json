@@ -1,0 +1,141 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_12",
+  "category": "21회",
+  "name": "H1_edu_21_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_12.mp3",
+  "title": "친환경 제품 축제 안내",
+  "lines": [
+    {
+      "s": 10.47,
+      "e": 12.79,
+      "sp": "W",
+      "en": "Good morning, Seoul listeners.",
+      "ko": "안녕하세요, 서울 청취자 여러분."
+    },
+    {
+      "s": 13.85,
+      "e": 17.13,
+      "sp": "W",
+      "en": "Today I'd like to tell you about a new event in our city,",
+      "ko": "오늘은 우리 시의 새로운 행사를 소개해 드리겠습니다,"
+    },
+    {
+      "s": 17.75,
+      "e": 18.97,
+      "sp": "W",
+      "en": "Green Products Festival.",
+      "ko": "바로 '친환경 제품 축제'입니다."
+    },
+    {
+      "s": 19.71,
+      "e": 26.27,
+      "sp": "W",
+      "en": "It will be held for two days on the second weekend of October at City Hall Square Garden.",
+      "ko": "10월 둘째 주 주말 이틀간 시청 광장 정원에서 열립니다."
+    },
+    {
+      "s": 26.27,
+      "e": 34.91,
+      "sp": "W",
+      "en": "The festival aims to introduce fast-growing zero-waste industries and their products to a wider audience.",
+      "ko": "이 축제는 빠르게 성장하는 제로 웨이스트 산업과 그 제품들을 더 많은 대중에게 소개하는 것이 목표입니다."
+    },
+    {
+      "s": 35.99,
+      "e": 39.99,
+      "sp": "W",
+      "en": "The products you'll find there will be entirely eco-friendly,",
+      "ko": "그곳에서 보실 수 있는 제품들은 전적으로 친환경적이거나,"
+    },
+    {
+      "s": 40.71,
+      "e": 42.11,
+      "sp": "W",
+      "en": "recyclable or recycled.",
+      "ko": "재활용 가능하거나 재활용된 것들입니다."
+    },
+    {
+      "s": 43.21,
+      "e": 46.61,
+      "sp": "W",
+      "en": "The first 200 visitors will get a special gift,",
+      "ko": "선착순 200명의 방문객에게는 특별 선물을 드리니,"
+    },
+    {
+      "s": 47.41,
+      "e": 49.09,
+      "sp": "W",
+      "en": "so hurry and book your tickets.",
+      "ko": "서둘러 티켓을 예매하세요."
+    },
+    {
+      "s": 49.93,
+      "e": 55.89,
+      "sp": "W",
+      "en": "Parking won't be available near the event, but public transportation will be easy to access.",
+      "ko": "행사장 근처 주차는 불가능하지만 대중교통 접근성은 좋습니다."
+    },
+    {
+      "s": 56.93,
+      "e": 58.99,
+      "sp": "W",
+      "en": "I hope you'll enjoy this new event.",
+      "ko": "이 새로운 행사를 즐기시길 바랍니다."
+    }
+  ],
+  "glossary": {
+    "festival": "축제",
+    "weekend": "주말",
+    "october": "10월",
+    "aims": "목표로 하다",
+    "introduce": "소개하다",
+    "industries": "산업들",
+    "products": "제품들",
+    "entirely": "전적으로",
+    "recyclable": "재활용 가능한",
+    "visitors": "방문객들",
+    "available": "이용 가능한",
+    "transportation": "교통",
+    "access": "접근하다"
+  },
+  "vocab": [
+    {
+      "w": "aim to",
+      "ko": "~하는 것을 목표로 하다"
+    },
+    {
+      "w": "zero-waste",
+      "ko": "쓰레기 배출이 없는"
+    },
+    {
+      "w": "eco-friendly",
+      "ko": "친환경적인"
+    },
+    {
+      "w": "recyclable",
+      "ko": "재활용 가능한"
+    },
+    {
+      "w": "public transportation",
+      "ko": "대중교통"
+    },
+    {
+      "w": "access",
+      "ko": "접근하다"
+    }
+  ],
+  "key": [
+    "October",
+    "City Hall Square Garden",
+    "zero-waste",
+    "eco-friendly",
+    "200 visitors",
+    "parking"
+  ],
+  "notes": [
+    "행사: Green Products Festival (친환경 제품 축제)",
+    "일시·장소: 10월 둘째 주 주말 이틀간, 시청 광장 정원",
+    "선착순 200명에게 특별 선물 증정",
+    "주차 불가(대중교통 이용 권장)"
+  ]
+}

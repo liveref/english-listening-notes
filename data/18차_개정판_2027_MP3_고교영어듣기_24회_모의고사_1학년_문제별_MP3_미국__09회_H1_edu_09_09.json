@@ -1,0 +1,178 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_09",
+  "category": "09회",
+  "name": "H1_edu_09_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_09.mp3",
+  "title": "봉사활동 준비 역할 분담",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 8.48,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.1,
+      "e": 9.9,
+      "sp": "M",
+      "en": "Becky,",
+      "ko": "베키,"
+    },
+    {
+      "s": 10.62,
+      "e": 15.1,
+      "sp": "M",
+      "en": "can we talk about the volunteer work we're doing next week?",
+      "ko": "다음 주에 할 봉사활동에 대해 얘기할 수 있어?"
+    },
+    {
+      "s": 15.54,
+      "e": 15.92,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "응, 물론이지."
+    },
+    {
+      "s": 16.82,
+      "e": 19.2,
+      "sp": "W",
+      "en": "We have to book bus tickets, don't we?",
+      "ko": "버스 표 예매해야 하지 않아?"
+    },
+    {
+      "s": 19.7,
+      "e": 22.12,
+      "sp": "M",
+      "en": "I've already booked the bus tickets.",
+      "ko": "버스 표는 내가 이미 예매했어."
+    },
+    {
+      "s": 22.78,
+      "e": 23.48,
+      "sp": "W",
+      "en": "That's great.",
+      "ko": "잘됐네."
+    },
+    {
+      "s": 24.38,
+      "e": 27.64,
+      "sp": "W",
+      "en": "How about the snacks and balloons for the children?",
+      "ko": "아이들에게 줄 간식과 풍선은 어떻게 해?"
+    },
+    {
+      "s": 27.64,
+      "e": 30.6,
+      "sp": "M",
+      "en": "Jack is taking care of the snacks,",
+      "ko": "간식은 잭이 맡기로 했고,"
+    },
+    {
+      "s": 31.46,
+      "e": 33.76,
+      "sp": "M",
+      "en": "and if you have the time,",
+      "ko": "혹시 시간이 된다면,"
+    },
+    {
+      "s": 34.38,
+      "e": 35.76,
+      "sp": "M",
+      "en": "can you buy some balloons?",
+      "ko": "풍선을 좀 사다 줄 수 있어?"
+    },
+    {
+      "s": 36.66,
+      "e": 37.3,
+      "sp": "W",
+      "en": "Of course.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 38.3,
+      "e": 41.26,
+      "sp": "W",
+      "en": "You must be busy wrapping up all the gifts.",
+      "ko": "너는 선물 포장하느라 바쁘겠다."
+    },
+    {
+      "s": 41.98,
+      "e": 42.34,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 43.2,
+      "e": 44.52,
+      "sp": "M",
+      "en": "Thanks a lot, Becky.",
+      "ko": "정말 고마워, 베키."
+    },
+    {
+      "s": 45.22,
+      "e": 45.96,
+      "sp": "W",
+      "en": "No problem.",
+      "ko": "천만에."
+    }
+  ],
+  "glossary": {
+    "talk": "말하다",
+    "volunteer": "자원봉사",
+    "work": "일",
+    "book": "예약하다",
+    "bus": "버스",
+    "tickets": "표",
+    "already": "이미",
+    "snacks": "간식",
+    "balloons": "풍선",
+    "children": "아이들",
+    "care": "관리, 처리",
+    "time": "시간",
+    "buy": "사다",
+    "busy": "바쁜",
+    "wrapping": "포장하는",
+    "gifts": "선물"
+  },
+  "vocab": [
+    {
+      "w": "volunteer work",
+      "ko": "자원봉사 활동"
+    },
+    {
+      "w": "book a ticket",
+      "ko": "표를 예매하다"
+    },
+    {
+      "w": "take care of",
+      "ko": "~을 맡다, 처리하다"
+    },
+    {
+      "w": "balloon",
+      "ko": "풍선"
+    },
+    {
+      "w": "wrap up",
+      "ko": "포장하다"
+    },
+    {
+      "w": "no problem",
+      "ko": "별말씀을요, 괜찮아요"
+    }
+  ],
+  "key": [
+    "volunteer",
+    "tickets",
+    "snacks",
+    "balloons",
+    "wrapping",
+    "gifts"
+  ],
+  "notes": [
+    "남자는 버스 표 예매를 마쳤고, 현재 선물 포장을 담당하고 있음.",
+    "간식은 잭이 준비하기로 함.",
+    "남자는 베키에게 아이들용 풍선을 구매해 달라고 부탁함."
+  ]
+}

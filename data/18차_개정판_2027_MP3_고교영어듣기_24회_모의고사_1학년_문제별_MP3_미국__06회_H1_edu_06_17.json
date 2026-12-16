@@ -1,0 +1,171 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_17",
+  "category": "06회",
+  "name": "H1_edu_06_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_17.mp3",
+  "title": "나시고렝 식사와 지갑 분실",
+  "lines": [
+    {
+      "s": 13.02,
+      "e": 17.78,
+      "sp": "W",
+      "en": "What was it that we ate again?",
+      "ko": "우리가 방금 먹은 게 뭐였지?"
+    },
+    {
+      "s": 18.48,
+      "e": 19.9,
+      "sp": "M",
+      "en": "It's called nasi goreng.",
+      "ko": "나시고렝이라고 해."
+    },
+    {
+      "s": 20.66,
+      "e": 22.3,
+      "sp": "M",
+      "en": "It's Indonesian fried rice.",
+      "ko": "인도네시아식 볶음밥이야."
+    },
+    {
+      "s": 23.06,
+      "e": 26.86,
+      "sp": "W",
+      "en": "Well, this is my first time trying Indonesian cuisine.",
+      "ko": "음, 인도네시아 요리는 처음 먹어 보는데."
+    },
+    {
+      "s": 27.62,
+      "e": 29.14,
+      "sp": "W",
+      "en": "But it's my kind of food.",
+      "ko": "내 입맛에 딱 맞네."
+    },
+    {
+      "s": 29.14,
+      "e": 31.66,
+      "sp": "W",
+      "en": "Let's have it again some other time.",
+      "ko": "다음에 또 먹자."
+    },
+    {
+      "s": 31.98,
+      "e": 32.3,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "좋아."
+    },
+    {
+      "s": 32.86,
+      "e": 34.28,
+      "sp": "M",
+      "en": "This dinner is on me.",
+      "ko": "오늘 저녁은 내가 살게."
+    },
+    {
+      "s": 34.84,
+      "e": 35.58,
+      "sp": "W",
+      "en": "Oh, good.",
+      "ko": "아, 좋아."
+    },
+    {
+      "s": 36.24,
+      "e": 36.94,
+      "sp": "W",
+      "en": "Thanks a lot.",
+      "ko": "정말 고마워."
+    },
+    {
+      "s": 37.38,
+      "e": 38.34,
+      "sp": "M",
+      "en": "Wait a second.",
+      "ko": "잠깐만."
+    },
+    {
+      "s": 39.06,
+      "e": 39.9,
+      "sp": "M",
+      "en": "Oh, dear.",
+      "ko": "어이쿠, 이런."
+    },
+    {
+      "s": 40.4,
+      "e": 42.42,
+      "sp": "M",
+      "en": "I didn't bring my wallet with me.",
+      "ko": "지갑을 안 챙겨 왔네."
+    },
+    {
+      "s": 42.94,
+      "e": 43.84,
+      "sp": "W",
+      "en": "You didn't?",
+      "ko": "안 가져왔어?"
+    },
+    {
+      "s": 44.24,
+      "e": 45.46,
+      "sp": "W",
+      "en": "Don't worry about that.",
+      "ko": "걱정하지 마."
+    },
+    {
+      "s": 46.02,
+      "e": 46.88,
+      "sp": "W",
+      "en": "I'll pay the bill.",
+      "ko": "내가 계산할게."
+    }
+  ],
+  "glossary": {
+    "indonesian": "인도네시아의",
+    "fried": "볶은, 튀긴",
+    "rice": "쌀, 밥",
+    "cuisine": "요리",
+    "dinner": "저녁 식사",
+    "bring": "가져오다",
+    "worry": "걱정하다",
+    "wallet": "지갑",
+    "bill": "계산서",
+    "pay": "지불하다"
+  },
+  "vocab": [
+    {
+      "w": "fried rice",
+      "ko": "볶음밥"
+    },
+    {
+      "w": "cuisine",
+      "ko": "요리, 식사법"
+    },
+    {
+      "w": "my kind of food",
+      "ko": "내 취향의 음식"
+    },
+    {
+      "w": "some other time",
+      "ko": "다음에, 다른 기회에"
+    },
+    {
+      "w": "on me",
+      "ko": "내가 사는, 내 부담인"
+    },
+    {
+      "w": "pay the bill",
+      "ko": "계산서를 지불하다"
+    }
+  ],
+  "key": [
+    "nasi",
+    "goreng",
+    "indonesian",
+    "cuisine",
+    "wallet",
+    "bill"
+  ],
+  "notes": [
+    "두 사람이 인도네시아식 볶음밥인 나시고렝을 맛있게 먹음.",
+    "남자가 저녁을 사려고 했으나 지갑을 두고 와서 여자가 대신 계산하기로 함."
+  ]
+}

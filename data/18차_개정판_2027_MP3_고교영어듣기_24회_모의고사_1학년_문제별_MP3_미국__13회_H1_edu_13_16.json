@@ -1,0 +1,176 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_16",
+  "category": "13회",
+  "name": "H1_edu_13_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_16.mp3",
+  "title": "아침 과일·채소 주스 레시피",
+  "lines": [
+    {
+      "s": 4.08,
+      "e": 4.8,
+      "sp": "W",
+      "en": "Hey,",
+      "ko": "야,"
+    },
+    {
+      "s": 13.06,
+      "e": 14.2,
+      "sp": "W",
+      "en": "you're looking great.",
+      "ko": "너 정말 좋아 보인다."
+    },
+    {
+      "s": 14.94,
+      "e": 16.82,
+      "sp": "W",
+      "en": "Your face looks so radiant.",
+      "ko": "얼굴이 아주 환해 보여."
+    },
+    {
+      "s": 17.46,
+      "e": 17.84,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 18.24,
+      "e": 21.24,
+      "sp": "M",
+      "en": "Maybe it's because of the fruit and vegetable juice.",
+      "ko": "아마 과일·채소 주스 덕분인가 봐."
+    },
+    {
+      "s": 21.88,
+      "e": 25.0,
+      "sp": "M",
+      "en": "I started drinking a cup every morning for breakfast.",
+      "ko": "매일 아침 식사로 한 컵씩 마시기 시작했거든."
+    },
+    {
+      "s": 25.88,
+      "e": 27.58,
+      "sp": "W",
+      "en": "What juice is it?",
+      "ko": "무슨 주스야?"
+    },
+    {
+      "s": 28.16,
+      "e": 29.64,
+      "sp": "W",
+      "en": "I want to try it too.",
+      "ko": "나도 마셔 보고 싶다."
+    },
+    {
+      "s": 29.64,
+      "e": 31.56,
+      "sp": "M",
+      "en": "The recipe is simple.",
+      "ko": "레시피는 간단해."
+    },
+    {
+      "s": 32.34,
+      "e": 35.9,
+      "sp": "M",
+      "en": "You just mix fruits and vegetables like apple,",
+      "ko": "사과 같은 과일이랑,"
+    },
+    {
+      "s": 36.68,
+      "e": 38.92,
+      "sp": "M",
+      "en": "carrot and cabbage together.",
+      "ko": "당근, 양배추 같은 채소를 함께 갈기만 하면 돼."
+    },
+    {
+      "s": 39.72,
+      "e": 41.2,
+      "sp": "W",
+      "en": "That is really simple.",
+      "ko": "정말 간단하네."
+    },
+    {
+      "s": 42.06,
+      "e": 43.86,
+      "sp": "W",
+      "en": "Why did you start making this juice?",
+      "ko": "왜 이 주스를 만들기 시작했어?"
+    },
+    {
+      "s": 44.66,
+      "e": 49.78,
+      "sp": "M",
+      "en": "I watched a video on healthy eating and bought a book written by the lecturer.",
+      "ko": "건강한 식습관 영상을 보고 그 강사가 쓴 책을 샀거든."
+    },
+    {
+      "s": 50.68,
+      "e": 51.32,
+      "sp": "W",
+      "en": "That's interesting.",
+      "ko": "흥미롭다."
+    },
+    {
+      "s": 51.32,
+      "e": 54.14,
+      "sp": "M",
+      "en": "Do you want the link to the video clip?",
+      "ko": "그 영상 클립 링크 줄까?"
+    }
+  ],
+  "glossary": {
+    "radiant": "빛나는, 환한",
+    "fruit": "과일",
+    "vegetable": "채소",
+    "juice": "주스",
+    "breakfast": "아침 식사",
+    "recipe": "조리법",
+    "simple": "간단한",
+    "mix": "섞다",
+    "carrot": "당근",
+    "cabbage": "양배추",
+    "healthy": "건강한",
+    "lecturer": "강사",
+    "link": "링크"
+  },
+  "vocab": [
+    {
+      "w": "radiant",
+      "ko": "빛나는, 생기가 넘치는"
+    },
+    {
+      "w": "recipe",
+      "ko": "조리법, 레시피"
+    },
+    {
+      "w": "cabbage",
+      "ko": "양배추"
+    },
+    {
+      "w": "healthy eating",
+      "ko": "건강한 식습관"
+    },
+    {
+      "w": "lecturer",
+      "ko": "강사, 연사"
+    },
+    {
+      "w": "video clip",
+      "ko": "동영상 클립"
+    }
+  ],
+  "key": [
+    "radiant",
+    "juice",
+    "recipe",
+    "apple",
+    "carrot",
+    "cabbage",
+    "lecturer"
+  ],
+  "notes": [
+    "습관: 매일 아침 식사로 과일·채소 주스 한 컵 음용",
+    "재료: 사과(apple), 당근(carrot), 양배추(cabbage)",
+    "계기: 건강한 식습관 영상 시청 후 강사의 책 구매"
+  ]
+}

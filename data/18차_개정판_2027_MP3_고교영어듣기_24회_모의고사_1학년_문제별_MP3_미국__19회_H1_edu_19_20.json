@@ -1,0 +1,154 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_20",
+  "category": "19회",
+  "name": "H1_edu_19_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_20.mp3",
+  "title": "세레나의 룸메이트 제안",
+  "lines": [
+    {
+      "s": 1.04,
+      "e": 11.08,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 12.26,
+      "e": 15.44,
+      "sp": "W",
+      "en": "Serena got her first job last month.",
+      "ko": "세레나는 지난달에 첫 직장을 구했습니다."
+    },
+    {
+      "s": 16.24,
+      "e": 19.62,
+      "sp": "W",
+      "en": "She rented a small flat close to her workplace,",
+      "ko": "그녀는 직장 가까운 곳에 작은 아파트를 임대했는데,"
+    },
+    {
+      "s": 20.5,
+      "e": 23.2,
+      "sp": "W",
+      "en": "but the rent is rather high for her wage.",
+      "ko": "월세가 급여에 비해 꽤 비쌉니다."
+    },
+    {
+      "s": 24.14,
+      "e": 27.84,
+      "sp": "W",
+      "en": "She decides to find a flatmate to share the rent.",
+      "ko": "그녀는 월세를 나눠 낼 룸메이트를 구하기로 결심합니다."
+    },
+    {
+      "s": 27.84,
+      "e": 31.4,
+      "sp": "W",
+      "en": "One day, she hears that her co-worker,",
+      "ko": "어느 날, 그녀는 직장 동료인"
+    },
+    {
+      "s": 31.9,
+      "e": 31.98,
+      "sp": "W",
+      "en": "Vanessa,",
+      "ko": "바네사가"
+    },
+    {
+      "s": 32.74,
+      "e": 35.14,
+      "sp": "W",
+      "en": "is looking for a place to live.",
+      "ko": "살 곳을 찾고 있다는 얘기를 듣습니다."
+    },
+    {
+      "s": 35.74,
+      "e": 38.06,
+      "sp": "W",
+      "en": "Since they have many things in common,",
+      "ko": "서로 공통점이 많기 때문에,"
+    },
+    {
+      "s": 38.7,
+      "e": 44.94,
+      "sp": "W",
+      "en": "Serena likes Vanessa very much and wants to ask Vanessa to be her flatmate.",
+      "ko": "세레나는 바네사를 매우 좋아하며 함께 살자고 제안하고 싶어 합니다."
+    },
+    {
+      "s": 45.82,
+      "e": 46.64,
+      "sp": "W",
+      "en": "In this situation,",
+      "ko": "이런 상황에서,"
+    },
+    {
+      "s": 47.54,
+      "e": 50.5,
+      "sp": "W",
+      "en": "what would Serena most likely say to Vanessa?",
+      "ko": "세레나는 바네사에게 뭐라고 말할 가능성이 가장 높을까요?"
+    },
+    {
+      "s": 51.7,
+      "e": 51.86,
+      "sp": "W",
+      "en": "Vanessa.",
+      "ko": "바네사."
+    }
+  ],
+  "glossary": {
+    "rented": "임대했다",
+    "flat": "아파트/플랫",
+    "workplace": "직장",
+    "rent": "월세",
+    "rather": "꽤",
+    "wage": "급여",
+    "decides": "결심하다",
+    "flatmate": "룸메이트",
+    "share": "나누다",
+    "worker": "동료",
+    "common": "공통된",
+    "situation": "상황",
+    "likely": "~할 것 같은"
+  },
+  "vocab": [
+    {
+      "w": "flat",
+      "ko": "아파트 (영국식)"
+    },
+    {
+      "w": "wage",
+      "ko": "급여, 임금"
+    },
+    {
+      "w": "flatmate",
+      "ko": "룸메이트"
+    },
+    {
+      "w": "co-worker",
+      "ko": "직장 동료"
+    },
+    {
+      "w": "have in common",
+      "ko": "공통점이 있다"
+    },
+    {
+      "w": "likely",
+      "ko": "~할 가능성이 높은"
+    }
+  ],
+  "key": [
+    "rented",
+    "workplace",
+    "wage",
+    "flatmate",
+    "common",
+    "situation"
+  ],
+  "notes": [
+    "상황: 세레나가 직장 근처 작은 아파트를 얻었으나 월세가 부담됨",
+    "대상: 집을 구하고 있으며 공통점이 많은 동료 바네사",
+    "의도: 바네사에게 월세를 나누는 룸메이트가 되자고 제안"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_12",
+  "category": "19회",
+  "name": "H1_edu_19_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_12.mp3",
+  "title": "마리안 오페라 하우스 안내",
+  "lines": [
+    {
+      "s": 10.08,
+      "e": 13.18,
+      "sp": "M",
+      "en": "Welcome to Marianne Opera House.",
+      "ko": "마리안 오페라 하우스에 오신 것을 환영합니다."
+    },
+    {
+      "s": 14.08,
+      "e": 15.26,
+      "sp": "M",
+      "en": "I'm Richard Kent,",
+      "ko": "저는 리처드 켄트이며,"
+    },
+    {
+      "s": 15.76,
+      "e": 18.02,
+      "sp": "M",
+      "en": "the tour guide for the Opera House.",
+      "ko": "오페라 하우스의 투어 가이드입니다."
+    },
+    {
+      "s": 19.06,
+      "e": 23.14,
+      "sp": "M",
+      "en": "Marianne is one of the biggest opera houses in the country.",
+      "ko": "마리안은 국내에서 가장 큰 오페라 하우스 중 하나입니다."
+    },
+    {
+      "s": 23.84,
+      "e": 25.74,
+      "sp": "M",
+      "en": "It houses three concert halls",
+      "ko": "이곳에는 세 개의 콘서트홀과"
+    },
+    {
+      "s": 26.3,
+      "e": 28.16,
+      "sp": "M",
+      "en": "and one exhibition area.",
+      "ko": "한 개의 전시 공간이 있습니다."
+    },
+    {
+      "s": 29.12,
+      "e": 35.48,
+      "sp": "M",
+      "en": "You can enjoy not just operas, but also musicals, classical concerts,",
+      "ko": "연중 내내 오페라뿐만 아니라 뮤지컬, 클래식 콘서트,"
+    },
+    {
+      "s": 36.34,
+      "e": 38.88,
+      "sp": "M",
+      "en": "and dances here throughout the year.",
+      "ko": "그리고 무용 공연도 즐기실 수 있습니다."
+    },
+    {
+      "s": 39.74,
+      "e": 40.62,
+      "sp": "M",
+      "en": "For art lovers,",
+      "ko": "예술 애호가들을 위해,"
+    },
+    {
+      "s": 41.4,
+      "e": 43.68,
+      "sp": "M",
+      "en": "we run various membership programs,",
+      "ko": "다양한 멤버십 프로그램을 운영하고 있으며,"
+    },
+    {
+      "s": 44.38,
+      "e": 47.34,
+      "sp": "M",
+      "en": "starting at $100 a year.",
+      "ko": "연 100달러부터 시작합니다."
+    },
+    {
+      "s": 48.16,
+      "e": 56.04,
+      "sp": "M",
+      "en": "On your way out, don't miss the opportunity to buy a variety of souvenirs at the gift shop.",
+      "ko": "나가시는 길에 기념품 가게에서 다양한 기념품을 구매할 기회도 놓치지 마세요."
+    },
+    {
+      "s": 57.18,
+      "e": 58.48,
+      "sp": "M",
+      "en": "Please enjoy your visit.",
+      "ko": "즐거운 관람 되시기 바랍니다."
+    },
+    {
+      "s": 59.16,
+      "e": 59.58,
+      "sp": "M",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "opera": "오페라",
+    "guide": "가이드",
+    "biggest": "가장 큰",
+    "houses": "수용하다",
+    "concert": "콘서트",
+    "exhibition": "전시",
+    "area": "공간",
+    "musicals": "뮤지컬",
+    "classical": "클래식의",
+    "throughout": "내내",
+    "various": "다양한",
+    "membership": "멤버십",
+    "opportunity": "기회",
+    "souvenirs": "기념품",
+    "visit": "방문"
+  },
+  "vocab": [
+    {
+      "w": "house",
+      "ko": "수용하다, 갖추다"
+    },
+    {
+      "w": "exhibition",
+      "ko": "전시회"
+    },
+    {
+      "w": "throughout the year",
+      "ko": "연중 내내"
+    },
+    {
+      "w": "membership",
+      "ko": "회원 자격, 멤버십"
+    },
+    {
+      "w": "opportunity",
+      "ko": "기회"
+    },
+    {
+      "w": "a variety of",
+      "ko": "다양한"
+    },
+    {
+      "w": "souvenir",
+      "ko": "기념품"
+    }
+  ],
+  "key": [
+    "concert",
+    "exhibition",
+    "throughout",
+    "membership",
+    "souvenirs"
+  ],
+  "notes": [
+    "시설: 콘서트홀 3개, 전시 공간 1개",
+    "공연: 오페라, 뮤지컬, 클래식 콘서트, 무용(연중)",
+    "멤버십: 연 $100부터 시작",
+    "기념품 가게: 출구 쪽에서 다양한 기념품 구매 가능"
+  ]
+}

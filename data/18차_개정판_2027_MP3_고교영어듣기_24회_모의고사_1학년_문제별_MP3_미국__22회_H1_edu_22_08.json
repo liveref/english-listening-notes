@@ -1,0 +1,209 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_08",
+  "category": "22회",
+  "name": "H1_edu_22_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_08.mp3",
+  "title": "주택 리모델링 세부 요청",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 1.31,
+      "sp": "W",
+      "en": "Hello,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 2.33,
+      "e": 3.17,
+      "sp": "W",
+      "en": "Mr.",
+      "ko": "테일러"
+    },
+    {
+      "s": 3.19,
+      "e": 3.29,
+      "sp": "W",
+      "en": "Taylor.",
+      "ko": "씨."
+    },
+    {
+      "s": 10.87,
+      "e": 13.67,
+      "sp": "W",
+      "en": "How do you feel about the renovation so far?",
+      "ko": "지금까지 리모델링이 어떠신가요?"
+    },
+    {
+      "s": 14.21,
+      "e": 14.77,
+      "sp": "M",
+      "en": "Hi, Ms.",
+      "ko": "안녕하세요, 그린"
+    },
+    {
+      "s": 14.93,
+      "e": 14.95,
+      "sp": "M",
+      "en": "Green.",
+      "ko": "씨."
+    },
+    {
+      "s": 15.73,
+      "e": 17.21,
+      "sp": "M",
+      "en": "I'm really happy with it.",
+      "ko": "정말 마음에 들어요."
+    },
+    {
+      "s": 17.73,
+      "e": 19.55,
+      "sp": "M",
+      "en": "The new kitchen looks amazing.",
+      "ko": "새 부엌이 정말 멋져 보이네요."
+    },
+    {
+      "s": 20.43,
+      "e": 21.89,
+      "sp": "W",
+      "en": "I'm glad to hear that.",
+      "ko": "그렇게 말씀하시니 기쁘네요."
+    },
+    {
+      "s": 22.59,
+      "e": 24.63,
+      "sp": "W",
+      "en": "Is there anything you'd like to adjust?",
+      "ko": "조정하고 싶은 부분이 있으신가요?"
+    },
+    {
+      "s": 25.31,
+      "e": 30.21,
+      "sp": "M",
+      "en": "Well, I was wondering if we could add more storage space in the living room.",
+      "ko": "음, 거실에 수납공간을 더 추가할 수 있을까 해서요."
+    },
+    {
+      "s": 30.85,
+      "e": 31.49,
+      "sp": "W",
+      "en": "Absolutely.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 32.43,
+      "e": 35.91,
+      "sp": "W",
+      "en": "I can design some built-in cabinets for that area.",
+      "ko": "그 구역에 붙박이장을 디자인해 드릴 수 있어요."
+    },
+    {
+      "s": 36.53,
+      "e": 37.81,
+      "sp": "M",
+      "en": "That would be perfect.",
+      "ko": "완벽하겠네요."
+    },
+    {
+      "s": 38.47,
+      "e": 42.19,
+      "sp": "M",
+      "en": "Also, can we use lighter colors for the bedroom walls?",
+      "ko": "그리고 침실 벽은 더 밝은 색으로 쓸 수 있을까요?"
+    },
+    {
+      "s": 42.99,
+      "e": 43.49,
+      "sp": "W",
+      "en": "Of course.",
+      "ko": "당연하죠."
+    },
+    {
+      "s": 44.39,
+      "e": 48.03,
+      "sp": "W",
+      "en": "I'll prepare a few color samples for you to choose from.",
+      "ko": "고르실 수 있게 색상 샘플 몇 가지를 준비해 드릴게요."
+    },
+    {
+      "s": 48.47,
+      "e": 48.85,
+      "sp": "M",
+      "en": "Great.",
+      "ko": "좋습니다."
+    },
+    {
+      "s": 49.51,
+      "e": 52.37,
+      "sp": "M",
+      "en": "Thank you for taking care of all these details.",
+      "ko": "이런 세부 사항들을 다 신경 써 주셔서 감사합니다."
+    },
+    {
+      "s": 52.37,
+      "e": 53.81,
+      "sp": "W",
+      "en": "My pleasure.",
+      "ko": "천만에요."
+    },
+    {
+      "s": 54.65,
+      "e": 58.21,
+      "sp": "W",
+      "en": "I want you to feel completely comfortable in your new home.",
+      "ko": "새 집에서 완전히 편안함을 느끼셨으면 좋겠어요."
+    }
+  ],
+  "glossary": {
+    "renovation": "리모델링, 개조",
+    "kitchen": "부엌",
+    "adjust": "조정하다",
+    "storage": "수납, 저장",
+    "space": "공간",
+    "built-in": "붙박이의",
+    "cabinets": "수납장, 캐비닛",
+    "bedroom": "침실",
+    "walls": "벽",
+    "samples": "샘플, 견본",
+    "details": "세부 사항들",
+    "comfortable": "편안한"
+  },
+  "vocab": [
+    {
+      "w": "renovation",
+      "ko": "개조, 리모델링"
+    },
+    {
+      "w": "adjust",
+      "ko": "조정하다"
+    },
+    {
+      "w": "storage space",
+      "ko": "수납공간"
+    },
+    {
+      "w": "built-in cabinet",
+      "ko": "붙박이 수납장"
+    },
+    {
+      "w": "take care of",
+      "ko": "~을 처리하다, 신경 쓰다"
+    },
+    {
+      "w": "completely",
+      "ko": "완전히"
+    }
+  ],
+  "key": [
+    "renovation",
+    "kitchen",
+    "storage space",
+    "built-in",
+    "bedroom walls",
+    "samples"
+  ],
+  "notes": [
+    "남자는 집주인(Mr. Taylor), 여자는 인테리어 담당자(Ms. Green)다.",
+    "요청 1: 거실 수납공간 추가 → 붙박이 수납장 디자인 예정",
+    "요청 2: 침실 벽을 밝은 색으로 변경 → 색상 샘플 준비 예정"
+  ]
+}

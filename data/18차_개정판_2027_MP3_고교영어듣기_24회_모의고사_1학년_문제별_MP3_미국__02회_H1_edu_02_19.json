@@ -1,0 +1,166 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_19",
+  "category": "02회",
+  "name": "H1_edu_02_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_19.mp3",
+  "title": "깨진 거울과 미신 이야기",
+  "lines": [
+    {
+      "s": 3.15,
+      "e": 3.83,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "오,"
+    },
+    {
+      "s": 10.73,
+      "e": 11.57,
+      "sp": "M",
+      "en": "my goodness.",
+      "ko": "세상에."
+    },
+    {
+      "s": 12.19,
+      "e": 13.63,
+      "sp": "M",
+      "en": "You just broke your mirror.",
+      "ko": "너 방금 거울 깼어."
+    },
+    {
+      "s": 14.25,
+      "e": 15.47,
+      "sp": "W",
+      "en": "Yeah, I know.",
+      "ko": "응, 알아."
+    },
+    {
+      "s": 16.01,
+      "e": 16.95,
+      "sp": "W",
+      "en": "I'm so stupid.",
+      "ko": "나 정말 바보 같아."
+    },
+    {
+      "s": 17.55,
+      "e": 19.17,
+      "sp": "W",
+      "en": "Can you help me clean it up?",
+      "ko": "치우는 것 좀 도와줄래?"
+    },
+    {
+      "s": 19.65,
+      "e": 21.61,
+      "sp": "M",
+      "en": "Sure, but aren't you worried?",
+      "ko": "그래, 근데 걱정 안 돼?"
+    },
+    {
+      "s": 22.11,
+      "e": 23.21,
+      "sp": "W",
+      "en": "Worried about what?",
+      "ko": "뭐가 걱정돼?"
+    },
+    {
+      "s": 23.85,
+      "e": 28.75,
+      "sp": "M",
+      "en": "If you break a mirror, it means you will have bad luck for seven years.",
+      "ko": "거울을 깨면 7년 동안 불운이 온다는 뜻이잖아."
+    },
+    {
+      "s": 28.75,
+      "e": 31.69,
+      "sp": "W",
+      "en": "Oh, that's just a superstition.",
+      "ko": "아, 그건 그냥 미신이야."
+    },
+    {
+      "s": 32.27,
+      "e": 33.11,
+      "sp": "M",
+      "en": "I don't know.",
+      "ko": "글쎄, 모르겠는데."
+    },
+    {
+      "s": 34.19,
+      "e": 42.91,
+      "sp": "M",
+      "en": "Valerie Warner broke a mirror at school last year, and after that, her boyfriend broke up with her, and she failed her math class.",
+      "ko": "작년에 밸러리 워너가 학교에서 거울을 깼는데, 그 뒤에 남자친구랑 헤어지고 수학 수업도 낙제했잖아."
+    },
+    {
+      "s": 43.31,
+      "e": 43.63,
+      "sp": "W",
+      "en": "Yeah,",
+      "ko": "맞아,"
+    },
+    {
+      "s": 44.17,
+      "e": 46.79,
+      "sp": "W",
+      "en": "and she has gained a lot of weight, too.",
+      "ko": "게다가 살도 많이 쪘지."
+    },
+    {
+      "s": 47.23,
+      "e": 48.29,
+      "sp": "W",
+      "en": "Maybe it's true.",
+      "ko": "어쩌면 진짜일지도 모르겠네."
+    }
+  ],
+  "glossary": {
+    "goodness": "세상에(감탄)",
+    "broke": "깼다",
+    "mirror": "거울",
+    "stupid": "어리석은, 바보 같은",
+    "clean": "청소하다, 치우다",
+    "worried": "걱정하는",
+    "luck": "운",
+    "superstition": "미신",
+    "boyfriend": "남자친구",
+    "failed": "낙제했다",
+    "gained": "늘었다, 쪘다",
+    "weight": "체중"
+  },
+  "vocab": [
+    {
+      "w": "clean up",
+      "ko": "치우다, 정리하다"
+    },
+    {
+      "w": "bad luck",
+      "ko": "불운"
+    },
+    {
+      "w": "superstition",
+      "ko": "미신"
+    },
+    {
+      "w": "break up with",
+      "ko": "~와 헤어지다"
+    },
+    {
+      "w": "fail a class",
+      "ko": "수업에서 낙제하다"
+    },
+    {
+      "w": "gain weight",
+      "ko": "살이 찌다"
+    }
+  ],
+  "key": [
+    "mirror",
+    "bad",
+    "luck",
+    "seven",
+    "superstition",
+    "valerie"
+  ],
+  "notes": [
+    "여자가 거울을 깨자 남자는 7년간 불운이 온다는 미신을 언급한다.",
+    "밸러리 워너의 사례를 들자 여자도 그 미신이 사실일지 모르겠다고 생각한다."
+  ]
+}

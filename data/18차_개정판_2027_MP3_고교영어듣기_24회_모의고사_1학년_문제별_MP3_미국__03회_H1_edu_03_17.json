@@ -1,0 +1,147 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_17",
+  "category": "03회",
+  "name": "H1_edu_03_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_17.mp3",
+  "title": "지구온난화와 북극곰 문제",
+  "lines": [
+    {
+      "s": 10.91,
+      "e": 14.59,
+      "sp": "W",
+      "en": "Look at this picture on the computer screen.",
+      "ko": "컴퓨터 화면에 있는 이 사진 좀 봐."
+    },
+    {
+      "s": 15.31,
+      "e": 16.05,
+      "sp": "M",
+      "en": "What is it of?",
+      "ko": "무슨 사진이야?"
+    },
+    {
+      "s": 16.85,
+      "e": 19.65,
+      "sp": "W",
+      "en": "It's of polar bears stranded on the ice.",
+      "ko": "얼음 위에 고립된 북극곰 사진이야."
+    },
+    {
+      "s": 20.61,
+      "e": 26.47,
+      "sp": "W",
+      "en": "I think this picture really captures the difficulties that polar bears are going through right now.",
+      "ko": "이 사진이 지금 북극곰들이 겪고 있는 어려움을 정말 잘 담아낸 것 같아."
+    },
+    {
+      "s": 26.85,
+      "e": 27.23,
+      "sp": "M",
+      "en": "Wow.",
+      "ko": "와."
+    },
+    {
+      "s": 27.23,
+      "e": 33.47,
+      "sp": "M",
+      "en": "I see that you are quite interested in the growing problems in the Arctic due to global warming.",
+      "ko": "너는 지구온난화 때문에 커지고 있는 북극 문제에 관심이 꽤 많구나."
+    },
+    {
+      "s": 33.93,
+      "e": 35.65,
+      "sp": "W",
+      "en": "Well, I'm no expert,",
+      "ko": "글쎄, 전문가는 아니지만,"
+    },
+    {
+      "s": 36.19,
+      "e": 37.41,
+      "sp": "W",
+      "en": "but I've read about it.",
+      "ko": "그에 대해 읽어 봤거든."
+    },
+    {
+      "s": 37.91,
+      "e": 42.87,
+      "sp": "M",
+      "en": "Yes, but the sad thing is, many people don't do anything about it.",
+      "ko": "그래, 그런데 슬픈 건 많은 사람들이 아무것도 하지 않는다는 거야."
+    },
+    {
+      "s": 43.43,
+      "e": 45.51,
+      "sp": "W",
+      "en": "Maybe they just don't know how.",
+      "ko": "아마 방법을 몰라서 그럴지도 몰라."
+    },
+    {
+      "s": 46.23,
+      "e": 49.37,
+      "sp": "W",
+      "en": "Do you have any suggestions on how we could help?",
+      "ko": "우리가 도울 수 있는 방법에 대해 제안할 거 있어?"
+    }
+  ],
+  "glossary": {
+    "picture": "사진",
+    "screen": "화면",
+    "polar": "극지의",
+    "bears": "곰",
+    "stranded": "고립된",
+    "ice": "얼음",
+    "captures": "포착하다, 담아내다",
+    "difficulties": "어려움",
+    "growing": "커지는",
+    "problems": "문제",
+    "arctic": "북극",
+    "global": "지구의",
+    "warming": "온난화",
+    "expert": "전문가",
+    "suggestions": "제안"
+  },
+  "vocab": [
+    {
+      "w": "polar bear",
+      "ko": "북극곰"
+    },
+    {
+      "w": "stranded",
+      "ko": "고립된, 오도 가도 못하는"
+    },
+    {
+      "w": "capture",
+      "ko": "포착하다, 담아내다"
+    },
+    {
+      "w": "go through",
+      "ko": "(어려움 등을) 겪다"
+    },
+    {
+      "w": "Arctic",
+      "ko": "북극"
+    },
+    {
+      "w": "global warming",
+      "ko": "지구온난화"
+    },
+    {
+      "w": "suggestion",
+      "ko": "제안"
+    }
+  ],
+  "key": [
+    "polar",
+    "stranded",
+    "captures",
+    "difficulties",
+    "arctic",
+    "global",
+    "warming"
+  ],
+  "notes": [
+    "소재: 컴퓨터 화면 속 얼음 위에 고립된 북극곰 사진",
+    "원인: 지구온난화로 인한 북극 생태계의 심각한 문제",
+    "마지막 질문: 사람들이 도울 수 있는 방법을 제안해 달라는 여자의 말"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_08",
+  "category": "16회",
+  "name": "H1_edu_16_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_08.mp3",
+  "title": "공원 피크닉 및 이용 규정",
+  "lines": [
+    {
+      "s": 0.82,
+      "e": 8.02,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.24,
+      "e": 11.84,
+      "sp": "W",
+      "en": "Excuse me, can I ask you something?",
+      "ko": "실례지만 뭐 좀 여쭤봐도 될까요?"
+    },
+    {
+      "s": 12.38,
+      "e": 12.78,
+      "sp": "M",
+      "en": "Sure,",
+      "ko": "네,"
+    },
+    {
+      "s": 13.24,
+      "e": 14.38,
+      "sp": "M",
+      "en": "how can I help you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 14.86,
+      "e": 18.34,
+      "sp": "W",
+      "en": "I'm wondering if I can have a picnic in the park.",
+      "ko": "공원에서 피크닉을 해도 되는지 궁금해서요."
+    },
+    {
+      "s": 18.78,
+      "e": 19.74,
+      "sp": "M",
+      "en": "Yes, you can.",
+      "ko": "네, 가능합니다."
+    },
+    {
+      "s": 20.32,
+      "e": 25.04,
+      "sp": "M",
+      "en": "Just make sure you don't cook anything and don't leave any trash behind.",
+      "ko": "다만 음식을 조리하지 말고 쓰레기를 남기지 않도록 주의해 주세요."
+    },
+    {
+      "s": 25.8,
+      "e": 26.24,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "알겠습니다,"
+    },
+    {
+      "s": 26.88,
+      "e": 28.24,
+      "sp": "W",
+      "en": "our pets allowed as well?",
+      "ko": "반려동물도 동반 가능한가요?"
+    },
+    {
+      "s": 28.24,
+      "e": 29.46,
+      "sp": "M",
+      "en": "Yes, they are.",
+      "ko": "네, 가능합니다."
+    },
+    {
+      "s": 30.18,
+      "e": 33.36,
+      "sp": "M",
+      "en": "But you have to clean up their waste and dispose of it.",
+      "ko": "하지만 배설물을 치우고 처리해 주셔야 합니다."
+    },
+    {
+      "s": 33.78,
+      "e": 34.36,
+      "sp": "W",
+      "en": "Got it.",
+      "ko": "알겠어요."
+    },
+    {
+      "s": 35.06,
+      "e": 36.54,
+      "sp": "W",
+      "en": "And when does the park close?",
+      "ko": "그리고 공원은 몇 시에 문을 닫나요?"
+    },
+    {
+      "s": 37.16,
+      "e": 38.3,
+      "sp": "M",
+      "en": "At 8 p .m.",
+      "ko": "오후 8시입니다."
+    },
+    {
+      "s": 38.6,
+      "e": 41.58,
+      "sp": "M",
+      "en": "And we'll make an announcement ten minutes before.",
+      "ko": "그리고 10분 전에 안내 방송을 할 겁니다."
+    },
+    {
+      "s": 42.54,
+      "e": 42.88,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 43.48,
+      "e": 43.92,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "picnic": "피크닉, 소풍",
+    "cook": "요리하다, 조리하다",
+    "trash": "쓰레기",
+    "pet": "반려동물",
+    "allow": "허용하다",
+    "waste": "배설물, 폐기물",
+    "dispose of": "처리하다, 버리다",
+    "close": "문을 닫다",
+    "announcement": "안내 방송, 발표",
+    "wonder": "궁금해하다",
+    "park": "공원"
+  },
+  "vocab": [
+    {
+      "w": "leave behind",
+      "ko": "남겨 두고 가다"
+    },
+    {
+      "w": "be allowed",
+      "ko": "허용되다"
+    },
+    {
+      "w": "clean up",
+      "ko": "치우다, 청소하다"
+    },
+    {
+      "w": "dispose of",
+      "ko": "폐기하다, 처리하다"
+    },
+    {
+      "w": "make an announcement",
+      "ko": "안내 방송을 하다"
+    },
+    {
+      "w": "make sure",
+      "ko": "반드시 ~하다"
+    }
+  ],
+  "key": [
+    "picnic",
+    "cook",
+    "trash",
+    "pets",
+    "8 p .m.",
+    "announcement"
+  ],
+  "notes": [
+    "피크닉 가능: 단, 취사(조리) 및 쓰레기 방치 금지.",
+    "반려동물 동반 가능: 단, 배설물은 직접 수거·처리 필수.",
+    "폐장 시간: 오후 8시 (10분 전인 오후 7시 50분에 안내 방송)."
+  ]
+}

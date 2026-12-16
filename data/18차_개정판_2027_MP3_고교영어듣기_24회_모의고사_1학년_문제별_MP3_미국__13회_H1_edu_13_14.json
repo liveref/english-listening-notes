@@ -1,0 +1,138 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_14",
+  "category": "13회",
+  "name": "H1_edu_13_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_14.mp3",
+  "title": "실내 식물이 주는 긍정적 효과",
+  "lines": [
+    {
+      "s": 0.88,
+      "e": 9.06,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.74,
+      "e": 13.16,
+      "sp": "W",
+      "en": "More people have house plants these days,",
+      "ko": "요즘 실내 식물을 키우는 사람들이 많아지고 있고,"
+    },
+    {
+      "s": 13.64,
+      "e": 16.6,
+      "sp": "W",
+      "en": "and there are good reasons for this trend.",
+      "ko": "이러한 유행에는 충분한 이유가 있습니다."
+    },
+    {
+      "s": 17.48,
+      "e": 22.98,
+      "sp": "W",
+      "en": "Indoor plants can improve air quality by removing pollutants from the air.",
+      "ko": "실내 식물은 공기 중 오염 물질을 제거하여 공기질을 개선할 수 있습니다."
+    },
+    {
+      "s": 23.9,
+      "e": 28.38,
+      "sp": "W",
+      "en": "They also make living spaces feel more comfortable and attractive.",
+      "ko": "또한 생활 공간을 더 편안하고 매력적으로 느끼게 해 줍니다."
+    },
+    {
+      "s": 29.27,
+      "e": 29.96,
+      "sp": "W",
+      "en": "In addition,",
+      "ko": "게다가,"
+    },
+    {
+      "s": 30.56,
+      "e": 36.5,
+      "sp": "W",
+      "en": "taking care of plants can reduce stress and give people a sense of accomplishment.",
+      "ko": "식물을 돌보는 일은 스트레스를 줄여 주고 성취감을 줄 수 있습니다."
+    },
+    {
+      "s": 37.8,
+      "e": 44.98,
+      "sp": "W",
+      "en": "Some studies even suggest that having plants nearby may improve concentration and productivity.",
+      "ko": "일부 연구는 가까이 식물을 두면 집중력과 생산성이 향상될 수도 있다고 시사합니다."
+    },
+    {
+      "s": 46.12,
+      "e": 47.12,
+      "sp": "W",
+      "en": "For these reasons,",
+      "ko": "이러한 이유로,"
+    },
+    {
+      "s": 47.64,
+      "e": 51.74,
+      "sp": "W",
+      "en": "indoor plants can have a positive effect on our daily lives.",
+      "ko": "실내 식물은 우리의 일상생활에 긍정적인 영향을 미칠 수 있습니다."
+    }
+  ],
+  "glossary": {
+    "trend": "유행, 경향",
+    "indoor": "실내의",
+    "improve": "개선하다",
+    "quality": "질",
+    "remove": "제거하다",
+    "pollutant": "오염 물질",
+    "comfortable": "편안한",
+    "attractive": "매력적인",
+    "stress": "스트레스",
+    "accomplishment": "성취감",
+    "concentration": "집중력",
+    "productivity": "생산성",
+    "positive": "긍정적인",
+    "effect": "영향"
+  },
+  "vocab": [
+    {
+      "w": "air quality",
+      "ko": "공기질"
+    },
+    {
+      "w": "pollutant",
+      "ko": "오염 물질"
+    },
+    {
+      "w": "in addition",
+      "ko": "게다가"
+    },
+    {
+      "w": "sense of accomplishment",
+      "ko": "성취감"
+    },
+    {
+      "w": "concentration",
+      "ko": "집중력"
+    },
+    {
+      "w": "productivity",
+      "ko": "생산성"
+    },
+    {
+      "w": "positive effect",
+      "ko": "긍정적인 영향"
+    }
+  ],
+  "key": [
+    "indoor",
+    "pollutants",
+    "comfortable",
+    "accomplishment",
+    "concentration",
+    "productivity"
+  ],
+  "notes": [
+    "환경 효과: 공기 중 오염 물질 제거 및 쾌적·매력적 공간 연출",
+    "심리 효과: 스트레스 감소 및 성취감 제공",
+    "인지 효과: 집중력과 생산성 향상 가능"
+  ]
+}

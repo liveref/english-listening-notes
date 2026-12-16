@@ -1,0 +1,161 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_10",
+  "category": "08회",
+  "name": "H1_edu_08_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_10.mp3",
+  "title": "가족 모임 식당 선택",
+  "lines": [
+    {
+      "s": 1.17,
+      "e": 14.49,
+      "sp": "W",
+      "en": "I see you've narrowed down the list of potential restaurants for our family gathering.",
+      "ko": "가족 모임용 식당 후보 목록을 좁혀 놨네."
+    },
+    {
+      "s": 15.21,
+      "e": 15.57,
+      "sp": "M",
+      "en": "Yeah.",
+      "ko": "응."
+    },
+    {
+      "s": 16.17,
+      "e": 18.65,
+      "sp": "W",
+      "en": "Does your family like French food?",
+      "ko": "가족분들이 프랑스 음식 좋아하셔?"
+    },
+    {
+      "s": 19.43,
+      "e": 20.45,
+      "sp": "M",
+      "en": "Knowing my folks,",
+      "ko": "우리 부모님 성향상,"
+    },
+    {
+      "s": 21.17,
+      "e": 25.09,
+      "sp": "M",
+      "en": "I think we should go to a Korean restaurant instead.",
+      "ko": "프랑스 음식 대신 한식당에 가는 게 좋을 것 같아."
+    },
+    {
+      "s": 25.67,
+      "e": 27.03,
+      "sp": "W",
+      "en": "Korean, it is.",
+      "ko": "한식으로 정하자."
+    },
+    {
+      "s": 27.03,
+      "e": 32.23,
+      "sp": "W",
+      "en": "Do we need to go to a restaurant which has a children's playroom?",
+      "ko": "어린이 놀이방이 있는 식당으로 가야 할까?"
+    },
+    {
+      "s": 32.71,
+      "e": 33.33,
+      "sp": "M",
+      "en": "Absolutely.",
+      "ko": "당연하지."
+    },
+    {
+      "s": 34.33,
+      "e": 35.89,
+      "sp": "M",
+      "en": "I'm going to bring my kids.",
+      "ko": "애들도 데려갈 거거든."
+    },
+    {
+      "s": 36.61,
+      "e": 38.39,
+      "sp": "W",
+      "en": "Okay, I've got it.",
+      "ko": "알겠어."
+    },
+    {
+      "s": 39.03,
+      "e": 44.25,
+      "sp": "M",
+      "en": "And we should try to keep the price per person under $50.",
+      "ko": "그리고 1인당 가격은 50달러 미만으로 맞추자."
+    },
+    {
+      "s": 45.15,
+      "e": 48.67,
+      "sp": "W",
+      "en": "Yeah, we can't afford too much right now.",
+      "ko": "응, 지금은 너무 많이 쓰기 부담스러워."
+    },
+    {
+      "s": 49.17,
+      "e": 51.45,
+      "sp": "M",
+      "en": "This place seems like the best choice.",
+      "ko": "여기가 제일 좋은 선택인 것 같아."
+    },
+    {
+      "s": 52.27,
+      "e": 54.65,
+      "sp": "M",
+      "en": "I'll make a reservation later today.",
+      "ko": "오늘 나중에 예약할게."
+    }
+  ],
+  "glossary": {
+    "narrowed": "좁혔다",
+    "potential": "가능한/후보의",
+    "restaurants": "식당들",
+    "gathering": "모임",
+    "french": "프랑스의",
+    "folks": "부모님/가족",
+    "instead": "대신에",
+    "playroom": "놀이방",
+    "absolutely": "절대적으로/당연히",
+    "price": "가격",
+    "person": "사람",
+    "under": "미만의",
+    "afford": "여유가 되다",
+    "reservation": "예약"
+  },
+  "vocab": [
+    {
+      "w": "narrow down",
+      "ko": "(범위·후보를) 좁히다"
+    },
+    {
+      "w": "potential",
+      "ko": "잠재적인, 후보의"
+    },
+    {
+      "w": "family gathering",
+      "ko": "가족 모임"
+    },
+    {
+      "w": "folks",
+      "ko": "부모님, 가족"
+    },
+    {
+      "w": "afford",
+      "ko": "~할 여유가 되다"
+    },
+    {
+      "w": "make a reservation",
+      "ko": "예약하다"
+    }
+  ],
+  "key": [
+    "korean",
+    "restaurant",
+    "playroom",
+    "price",
+    "under",
+    "reservation"
+  ],
+  "notes": [
+    "음식 종류: 한식 (프랑스 음식 제외)",
+    "조건: 어린이 놀이방 있음, 1인당 $50 미만"
+  ]
+}

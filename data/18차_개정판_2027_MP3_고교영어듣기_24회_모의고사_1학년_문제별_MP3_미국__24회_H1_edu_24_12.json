@@ -1,0 +1,159 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_12",
+  "category": "24회",
+  "name": "H1_edu_24_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_12.mp3",
+  "title": "해변 정화 활동 안내",
+  "lines": [
+    {
+      "s": 9.61,
+      "e": 10.49,
+      "sp": "W",
+      "en": "Hi,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 11.67,
+      "e": 11.85,
+      "sp": "W",
+      "en": "everyone.",
+      "ko": "여러분."
+    },
+    {
+      "s": 12.67,
+      "e": 17.25,
+      "sp": "W",
+      "en": "I'm happy to tell you about our upcoming beach cleanup day.",
+      "ko": "다가오는 해변 정화의 날에 대해 안내해 드리게 되어 기쁩니다."
+    },
+    {
+      "s": 17.73,
+      "e": 22.93,
+      "sp": "W",
+      "en": "It will be held at Sunset Beach this Sunday, starting at 8am.",
+      "ko": "이번 주 일요일 오전 8시부터 선셋 비치에서 열릴 예정입니다."
+    },
+    {
+      "s": 23.89,
+      "e": 26.83,
+      "sp": "W",
+      "en": "You don't need to register in advance to participate.",
+      "ko": "참여하기 위해 미리 등록하실 필요는 없습니다."
+    },
+    {
+      "s": 28.19,
+      "e": 28.47,
+      "sp": "W",
+      "en": "Also,",
+      "ko": "또한,"
+    },
+    {
+      "s": 28.99,
+      "e": 31.49,
+      "sp": "W",
+      "en": "trash bags and gloves will be provided,",
+      "ko": "쓰레기봉투와 장갑이 제공될 예정이니,"
+    },
+    {
+      "s": 32.15,
+      "e": 34.41,
+      "sp": "W",
+      "en": "so just show up and help out.",
+      "ko": "그냥 오셔서 도와주시면 됩니다."
+    },
+    {
+      "s": 35.25,
+      "e": 38.69,
+      "sp": "W",
+      "en": "We'll offer water bottles and some candies as well.",
+      "ko": "생수와 사탕도 함께 드릴 예정입니다."
+    },
+    {
+      "s": 39.49,
+      "e": 40.87,
+      "sp": "W",
+      "en": "After picking up trash,",
+      "ko": "쓰레기를 주운 후에는,"
+    },
+    {
+      "s": 41.59,
+      "e": 46.57,
+      "sp": "W",
+      "en": "you'll be asked to separate it into recyclables and non-recyclables.",
+      "ko": "재활용품과 일반 쓰레기로 분리수거해 주시기 바랍니다."
+    },
+    {
+      "s": 47.29,
+      "e": 51.57,
+      "sp": "W",
+      "en": "The event will end by 11am at the latest.",
+      "ko": "행사는 늦어도 오전 11시에는 끝납니다."
+    },
+    {
+      "s": 52.57,
+      "e": 54.51,
+      "sp": "W",
+      "en": "We hope to see many of you there.",
+      "ko": "그곳에서 많은 분들을 뵙기를 바랍니다."
+    }
+  ],
+  "glossary": {
+    "upcoming": "다가오는",
+    "cleanup": "정화 활동",
+    "register": "등록하다",
+    "in advance": "미리, 사전에",
+    "participate": "참가하다",
+    "provide": "제공하다",
+    "show up": "나타나다, 오다",
+    "separate": "분리하다",
+    "recyclable": "재활용품",
+    "at the latest": "늦어도"
+  },
+  "vocab": [
+    {
+      "w": "upcoming",
+      "ko": "다가오는"
+    },
+    {
+      "w": "register in advance",
+      "ko": "사전 등록하다"
+    },
+    {
+      "w": "participate",
+      "ko": "참여하다"
+    },
+    {
+      "w": "provide",
+      "ko": "제공하다"
+    },
+    {
+      "w": "show up",
+      "ko": "나타나다, 참석하다"
+    },
+    {
+      "w": "separate ~ into",
+      "ko": "~을 …로 분리하다"
+    },
+    {
+      "w": "recyclables",
+      "ko": "재활용 가능 물품"
+    },
+    {
+      "w": "at the latest",
+      "ko": "늦어도"
+    }
+  ],
+  "key": [
+    "Sunset Beach",
+    "8am",
+    "register",
+    "gloves",
+    "recyclables",
+    "11am"
+  ],
+  "notes": [
+    "일시 및 장소: 이번 주 일요일 오전 8시~11시, 선셋 비치",
+    "참여 방법: 사전 등록 불필요, 당일 현장 참여",
+    "제공 물품: 쓰레기봉투, 장갑, 생수, 사탕 (종료 전 분리수거 진행)"
+  ]
+}

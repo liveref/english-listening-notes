@@ -1,0 +1,145 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_14",
+  "category": "11회",
+  "name": "H1_edu_11_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_14.mp3",
+  "title": "매일 걷기의 건강 효과",
+  "lines": [
+    {
+      "s": 9.58,
+      "e": 10.94,
+      "sp": "W",
+      "en": "Hello listeners,",
+      "ko": "안녕하세요, 청취자 여러분,"
+    },
+    {
+      "s": 11.44,
+      "e": 13.38,
+      "sp": "W",
+      "en": "this is the Creativity Center.",
+      "ko": "여기는 창의성 센터입니다."
+    },
+    {
+      "s": 14.3,
+      "e": 16.16,
+      "sp": "W",
+      "en": "How often do you take a walk?",
+      "ko": "여러분은 얼마나 자주 산책을 하시나요?"
+    },
+    {
+      "s": 17.0,
+      "e": 20.28,
+      "sp": "W",
+      "en": "Walking affects our bodies positively in many ways.",
+      "ko": "걷기는 여러 면에서 우리 몸에 긍정적인 영향을 미칩니다."
+    },
+    {
+      "s": 21.12,
+      "e": 26.98,
+      "sp": "W",
+      "en": "It makes you feel better when you take a walk because serotonin and endorphins are produced",
+      "ko": "산책을 하면 세로토닌과 엔도르핀이 분비되어 기분이 좋아지고"
+    },
+    {
+      "s": 27.58,
+      "e": 28.84,
+      "sp": "W",
+      "en": "and stress is relieved.",
+      "ko": "스트레스가 해소됩니다."
+    },
+    {
+      "s": 29.58,
+      "e": 32.72,
+      "sp": "W",
+      "en": "And walking helps blood circulate through your body,",
+      "ko": "그리고 걷기는 혈액이 온몸을 순환하도록 도와,"
+    },
+    {
+      "s": 33.18,
+      "e": 37.94,
+      "sp": "W",
+      "en": "which means more oxygen is delivered to your brain, making it more active.",
+      "ko": "뇌에 더 많은 산소가 공급되어 뇌를 더 활발하게 만듭니다."
+    },
+    {
+      "s": 38.94,
+      "e": 43.04,
+      "sp": "W",
+      "en": "Also, your brain is stimulated by seeing things while you walk,",
+      "ko": "또한 걷는 동안 여러 가지를 보면서 뇌가 자극을 받아,"
+    },
+    {
+      "s": 43.64,
+      "e": 45.56,
+      "sp": "W",
+      "en": "so your creativity increases.",
+      "ko": "창의성이 향상됩니다."
+    },
+    {
+      "s": 46.76,
+      "e": 51.32,
+      "sp": "W",
+      "en": "To make healthy changes in your life, start taking a walk every day.",
+      "ko": "삶에 건강한 변화를 만들기 위해 매일 산책을 시작해 보세요."
+    }
+  ],
+  "glossary": {
+    "listener": "청취자",
+    "creativity": "창의성",
+    "walk": "걷기/산책",
+    "affect": "영향을 미치다",
+    "positively": "긍정적으로",
+    "serotonin": "세로토닌",
+    "endorphin": "엔도르핀",
+    "produce": "생성/분비하다",
+    "relieve": "완화하다/해소하다",
+    "blood": "혈액",
+    "circulate": "순환하다",
+    "oxygen": "산소",
+    "deliver": "전달하다",
+    "brain": "뇌",
+    "active": "활발한",
+    "stimulate": "자극하다",
+    "increase": "증가하다",
+    "healthy": "건강한"
+  },
+  "vocab": [
+    {
+      "w": "take a walk",
+      "ko": "산책하다"
+    },
+    {
+      "w": "relieve stress",
+      "ko": "스트레스를 해소하다"
+    },
+    {
+      "w": "circulate",
+      "ko": "순환하다"
+    },
+    {
+      "w": "oxygen",
+      "ko": "산소"
+    },
+    {
+      "w": "stimulate",
+      "ko": "자극하다"
+    },
+    {
+      "w": "creativity",
+      "ko": "창의성"
+    }
+  ],
+  "key": [
+    "walking",
+    "serotonin",
+    "circulate",
+    "oxygen",
+    "stimulated",
+    "creativity"
+  ],
+  "notes": [
+    "기분/스트레스: 세로토닌과 엔도르핀 생성으로 스트레스 해소",
+    "혈액순환: 뇌에 더 많은 산소를 전달해 뇌 활동 활성화",
+    "창의성: 걷는 동안 시각적 자극으로 뇌가 자극되어 창의성 증가"
+  ]
+}

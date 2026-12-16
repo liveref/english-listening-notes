@@ -1,0 +1,181 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_17",
+  "category": "11회",
+  "name": "H1_edu_11_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_17.mp3",
+  "title": "중국 대사관 가는 길 안내",
+  "lines": [
+    {
+      "s": 1.17,
+      "e": 10.61,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.77,
+      "e": 14.27,
+      "sp": "M",
+      "en": "Excuse me, can I ask for your help?",
+      "ko": "실례합니다, 도움 좀 여쭤봐도 될까요?"
+    },
+    {
+      "s": 14.67,
+      "e": 15.05,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 15.69,
+      "e": 16.43,
+      "sp": "W",
+      "en": "What do you need?",
+      "ko": "무엇이 필요하신가요?"
+    },
+    {
+      "s": 17.19,
+      "e": 18.75,
+      "sp": "M",
+      "en": "I am going to the Chinese embassy.",
+      "ko": "중국 대사관에 가려고 하는데요."
+    },
+    {
+      "s": 19.55,
+      "e": 20.93,
+      "sp": "M",
+      "en": "How can I get there from here?",
+      "ko": "여기서 거기까지 어떻게 갈 수 있나요?"
+    },
+    {
+      "s": 21.55,
+      "e": 22.55,
+      "sp": "W",
+      "en": "You can take the train.",
+      "ko": "기차를 타시면 돼요."
+    },
+    {
+      "s": 23.25,
+      "e": 24.53,
+      "sp": "W",
+      "en": "It only takes 30 minutes.",
+      "ko": "30분밖에 안 걸려요."
+    },
+    {
+      "s": 25.19,
+      "e": 27.35,
+      "sp": "W",
+      "en": "After that, you need to ride a cab.",
+      "ko": "그다음에 택시를 타셔야 해요."
+    },
+    {
+      "s": 28.21,
+      "e": 30.63,
+      "sp": "M",
+      "en": "Are there any other options besides the train?",
+      "ko": "기차 말고 다른 방법도 있나요?"
+    },
+    {
+      "s": 31.17,
+      "e": 32.77,
+      "sp": "W",
+      "en": "You can also take the bus.",
+      "ko": "버스를 타실 수도 있어요."
+    },
+    {
+      "s": 33.67,
+      "e": 33.99,
+      "sp": "W",
+      "en": "It's cheaper.",
+      "ko": "더 저렴해요."
+    },
+    {
+      "s": 34.81,
+      "e": 36.43,
+      "sp": "W",
+      "en": "It'll take you an hour and a half.",
+      "ko": "1시간 반 정도 걸릴 거예요."
+    },
+    {
+      "s": 37.07,
+      "e": 39.11,
+      "sp": "W",
+      "en": "But it'll take you straight to the embassy.",
+      "ko": "하지만 대사관까지 바로 데려다줍니다."
+    },
+    {
+      "s": 39.85,
+      "e": 41.19,
+      "sp": "M",
+      "en": "I'm not really in a hurry.",
+      "ko": "급하지 않아요."
+    },
+    {
+      "s": 41.89,
+      "e": 42.01,
+      "sp": "M",
+      "en": "Besides,",
+      "ko": "게다가,"
+    },
+    {
+      "s": 42.51,
+      "e": 44.45,
+      "sp": "M",
+      "en": "I don't have enough money to take a cab.",
+      "ko": "택시 탈 돈도 충분하지 않거든요."
+    }
+  ],
+  "glossary": {
+    "embassy": "대사관",
+    "train": "기차",
+    "cab": "택시",
+    "option": "선택지",
+    "besides": "~ 외에/게다가",
+    "bus": "버스",
+    "cheaper": "더 저렴한",
+    "hour": "시간",
+    "half": "절반/30분",
+    "straight": "바로/곧장",
+    "hurry": "서두름",
+    "money": "돈"
+  },
+  "vocab": [
+    {
+      "w": "ask for help",
+      "ko": "도움을 요청하다"
+    },
+    {
+      "w": "embassy",
+      "ko": "대사관"
+    },
+    {
+      "w": "ride a cab",
+      "ko": "택시를 타다"
+    },
+    {
+      "w": "besides",
+      "ko": "~ 외에도 / 게다가"
+    },
+    {
+      "w": "be in a hurry",
+      "ko": "서두르다"
+    },
+    {
+      "w": "straight to",
+      "ko": "~까지 바로"
+    }
+  ],
+  "key": [
+    "embassy",
+    "train",
+    "cab",
+    "bus",
+    "cheaper",
+    "hurry"
+  ],
+  "notes": [
+    "기차: 30분 소요 후 택시 환승 필요",
+    "버스: 더 저렴하고 대사관까지 직행(1시간 30분 소요)",
+    "남자 상황: 급하지 않고 택시비가 충분하지 않음"
+  ]
+}

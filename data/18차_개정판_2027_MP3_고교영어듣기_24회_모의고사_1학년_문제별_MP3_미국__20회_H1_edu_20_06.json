@@ -1,0 +1,183 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_06",
+  "category": "20회",
+  "name": "H1_edu_20_06.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_06.mp3",
+  "title": "실내 식물과 스트레스 해소",
+  "lines": [
+    {
+      "s": 2.15,
+      "e": 2.83,
+      "sp": "M",
+      "en": "Hey,",
+      "ko": "야,"
+    },
+    {
+      "s": 10.27,
+      "e": 11.53,
+      "sp": "M",
+      "en": "why do you look so down?",
+      "ko": "왜 그렇게 기운이 없어 보여?"
+    },
+    {
+      "s": 12.35,
+      "e": 14.55,
+      "sp": "W",
+      "en": "I'm just feeling low these days.",
+      "ko": "요즘 그냥 기분이 좀 가라앉아 있어."
+    },
+    {
+      "s": 15.11,
+      "e": 16.19,
+      "sp": "M",
+      "en": "Is something wrong?",
+      "ko": "무슨 일 있어?"
+    },
+    {
+      "s": 16.91,
+      "e": 17.61,
+      "sp": "W",
+      "en": "Not really.",
+      "ko": "딱히 그런 건 아니야."
+    },
+    {
+      "s": 18.39,
+      "e": 20.37,
+      "sp": "W",
+      "en": "It's just that my routine is stressful.",
+      "ko": "그냥 일상이 스트레스가 많이 쌓여서."
+    },
+    {
+      "s": 21.25,
+      "e": 24.65,
+      "sp": "W",
+      "en": "You know, studying at home all day, even on the weekend.",
+      "ko": "있잖아, 주말에도 하루 종일 집에서 공부만 하니까."
+    },
+    {
+      "s": 25.59,
+      "e": 28.67,
+      "sp": "M",
+      "en": "Then how about buying some small indoor plants?",
+      "ko": "그럼 작은 실내 식물들을 좀 사 보는 게 어때?"
+    },
+    {
+      "s": 29.35,
+      "e": 31.97,
+      "sp": "M",
+      "en": "They are supposed to help relieve stress.",
+      "ko": "스트레스 해소에 도움이 된다고 하더라."
+    },
+    {
+      "s": 32.69,
+      "e": 33.27,
+      "sp": "W",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 33.89,
+      "e": 35.21,
+      "sp": "W",
+      "en": "I've never thought of that.",
+      "ko": "한 번도 생각해 본 적 없어."
+    },
+    {
+      "s": 35.69,
+      "e": 42.07,
+      "sp": "M",
+      "en": "Many researchers say that indoor plants can make you feel comfortable and soothed.",
+      "ko": "많은 연구자가 실내 식물이 사람을 편안하고 안정된 기분으로 만들어 준다고 해."
+    },
+    {
+      "s": 42.67,
+      "e": 44.33,
+      "sp": "W",
+      "en": "Do you have plants at your place?",
+      "ko": "너희 집에도 식물 있어?"
+    },
+    {
+      "s": 44.83,
+      "e": 45.19,
+      "sp": "M",
+      "en": "Yeah,",
+      "ko": "응,"
+    },
+    {
+      "s": 45.77,
+      "e": 48.79,
+      "sp": "M",
+      "en": "I grow herbs and even use them for cooking.",
+      "ko": "허브를 키우는데 요리할 때도 써."
+    },
+    {
+      "s": 49.73,
+      "e": 53.79,
+      "sp": "M",
+      "en": "Speaking of which, I'll give you one of my plants as a present.",
+      "ko": "말 나온 김에 내 식물 중 하나를 선물로 줄게."
+    },
+    {
+      "s": 54.59,
+      "e": 56.63,
+      "sp": "W",
+      "en": "Oh, you're such a good friend.",
+      "ko": "아, 너 정말 좋은 친구다."
+    }
+  ],
+  "glossary": {
+    "down": "기운 없는",
+    "low": "우울한",
+    "routine": "일상",
+    "stressful": "스트레스 받는",
+    "weekend": "주말",
+    "indoor": "실내의",
+    "plants": "식물",
+    "relieve": "완화하다",
+    "researchers": "연구자",
+    "comfortable": "편안한",
+    "soothed": "안정된",
+    "herbs": "허브",
+    "cooking": "요리",
+    "present": "선물"
+  },
+  "vocab": [
+    {
+      "w": "feel low",
+      "ko": "기분이 가라앉다"
+    },
+    {
+      "w": "routine",
+      "ko": "일과, 일상"
+    },
+    {
+      "w": "indoor plant",
+      "ko": "실내 식물"
+    },
+    {
+      "w": "relieve stress",
+      "ko": "스트레스를 해소하다"
+    },
+    {
+      "w": "soothed",
+      "ko": "안정된, 달래진"
+    },
+    {
+      "w": "speaking of which",
+      "ko": "말이 나온 김에"
+    }
+  ],
+  "key": [
+    "routine",
+    "stressful",
+    "indoor",
+    "plants",
+    "relieve",
+    "soothed"
+  ],
+  "notes": [
+    "고민: 주말까지 하루 종일 집에서 공부하는 일상이 스트레스",
+    "조언: 실내 식물이 편안함과 안정감을 주어 스트레스 해소에 도움",
+    "제안: 남자가 자신이 키우는 허브 식물 중 하나를 선물하기로 함"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_13",
+  "category": "07회",
+  "name": "H1_edu_07_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_13.mp3",
+  "title": "폐건전지 무료 교환",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 15.22,
+      "sp": "W",
+      "en": "Dad, I need a new battery for my wall clock.",
+      "ko": "아빠, 벽시계에 넣을 새 건전지가 필요해요."
+    },
+    {
+      "s": 15.64,
+      "e": 16.04,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "아,"
+    },
+    {
+      "s": 16.52,
+      "e": 18.78,
+      "sp": "M",
+      "en": "I know where we can get free batteries.",
+      "ko": "어디 가면 공짜 건전지를 받을 수 있는지 알아."
+    },
+    {
+      "s": 19.36,
+      "e": 20.08,
+      "sp": "W",
+      "en": "Free batteries?",
+      "ko": "공짜 건전지라고요?"
+    },
+    {
+      "s": 21.1,
+      "e": 24.38,
+      "sp": "M",
+      "en": "If we take our used batteries to the community center,",
+      "ko": "다 쓴 건전지를 주민센터에 가져다주면,"
+    },
+    {
+      "s": 25.0,
+      "e": 26.7,
+      "sp": "M",
+      "en": "they will give us new batteries.",
+      "ko": "새 건전지로 바꿔 줘."
+    },
+    {
+      "s": 27.58,
+      "e": 27.92,
+      "sp": "W",
+      "en": "So,",
+      "ko": "아,"
+    },
+    {
+      "s": 28.4,
+      "e": 30.84,
+      "sp": "W",
+      "en": "that's why you've been collecting used batteries.",
+      "ko": "그래서 아빠가 다 쓴 건전지를 모으셨군요."
+    },
+    {
+      "s": 31.78,
+      "e": 33.34,
+      "sp": "W",
+      "en": "We have so many of them.",
+      "ko": "정말 많이 모아 뒀잖아요."
+    },
+    {
+      "s": 33.86,
+      "e": 38.2,
+      "sp": "M",
+      "en": "Besides that, batteries contain harmful substances.",
+      "ko": "게다가 건전지에는 해로운 물질이 들어 있어."
+    },
+    {
+      "s": 38.94,
+      "e": 42.3,
+      "sp": "M",
+      "en": "We should never throw them away as household waste.",
+      "ko": "절대 일반 생활 쓰레기로 버리면 안 돼."
+    },
+    {
+      "s": 43.1,
+      "e": 44.2,
+      "sp": "W",
+      "en": "I see, Dad.",
+      "ko": "알겠어요, 아빠."
+    },
+    {
+      "s": 45.0,
+      "e": 48.14,
+      "sp": "W",
+      "en": "How many new batteries do you think we will get?",
+      "ko": "새 건전지를 몇 개나 받을 수 있을까요?"
+    },
+    {
+      "s": 48.86,
+      "e": 52.2,
+      "sp": "M",
+      "en": "20 used batteries will get us two new ones.",
+      "ko": "폐건전지 20개당 새 건전지 2개를 줘."
+    },
+    {
+      "s": 52.96,
+      "e": 54.8,
+      "sp": "M",
+      "en": "Can you count the used batteries?",
+      "ko": "폐건전지 개수 좀 세어 볼래?"
+    },
+    {
+      "s": 54.8,
+      "e": 56.1,
+      "sp": "W",
+      "en": "Of course.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 56.88,
+      "e": 58.12,
+      "sp": "W",
+      "en": "I'll do it right now.",
+      "ko": "지금 당장 해 볼게요."
+    },
+    {
+      "s": 58.64,
+      "e": 58.98,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "고맙구나."
+    }
+  ],
+  "glossary": {
+    "battery": "건전지",
+    "wall": "벽",
+    "clock": "시계",
+    "free": "무료의",
+    "used": "다 쓴/중고의",
+    "community": "지역",
+    "center": "센터",
+    "collecting": "모으는 것",
+    "besides": "게다가",
+    "contain": "포함하다",
+    "harmful": "해로운",
+    "substances": "물질들",
+    "throw": "버리다",
+    "household": "가정의",
+    "waste": "쓰레기",
+    "count": "세다"
+  },
+  "vocab": [
+    {
+      "w": "used battery",
+      "ko": "폐건전지"
+    },
+    {
+      "w": "community center",
+      "ko": "주민센터"
+    },
+    {
+      "w": "besides that",
+      "ko": "그 밖에도, 게다가"
+    },
+    {
+      "w": "harmful substance",
+      "ko": "유해 물질"
+    },
+    {
+      "w": "throw away",
+      "ko": "버리다"
+    },
+    {
+      "w": "household waste",
+      "ko": "생활 쓰레기"
+    }
+  ],
+  "key": [
+    "used",
+    "batteries",
+    "community",
+    "center",
+    "harmful",
+    "substances",
+    "waste"
+  ],
+  "notes": [
+    "장소: 주민센터에서 폐건전지 20개 → 새 건전지 2개 교환",
+    "이유: 유해 물질 포함으로 생활 쓰레기 배출 금지"
+  ]
+}

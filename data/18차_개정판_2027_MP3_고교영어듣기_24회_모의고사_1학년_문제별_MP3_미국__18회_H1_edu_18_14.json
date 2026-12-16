@@ -1,0 +1,142 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_14",
+  "category": "18회",
+  "name": "H1_edu_18_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_14.mp3",
+  "title": "손 씻기가 중요한 이유",
+  "lines": [
+    {
+      "s": 8.88,
+      "e": 10.64,
+      "sp": "W",
+      "en": "Hello listeners!",
+      "ko": "청취자 여러분 안녕하세요!"
+    },
+    {
+      "s": 11.56,
+      "e": 14.32,
+      "sp": "W",
+      "en": "How often do you wash your hands?",
+      "ko": "여러분은 얼마나 자주 손을 씻으시나요?"
+    },
+    {
+      "s": 15.28,
+      "e": 19.42,
+      "sp": "W",
+      "en": "We all know it is important to keep our hands clean,",
+      "ko": "우리 모두 손을 깨끗하게 유지하는 것이 중요하다는 걸 알고 있지만,"
+    },
+    {
+      "s": 20.08,
+      "e": 20.94,
+      "sp": "W",
+      "en": "but why?",
+      "ko": "그 이유는 무엇일까요?"
+    },
+    {
+      "s": 21.92,
+      "e": 27.18,
+      "sp": "W",
+      "en": "It is because our hands are on the front line in fighting off illnesses.",
+      "ko": "우리의 손이 질병과 싸우는 최전선에 있기 때문입니다."
+    },
+    {
+      "s": 28.18,
+      "e": 33.66,
+      "sp": "W",
+      "en": "Our hands pick up germs throughout the day when we touch doorknobs,",
+      "ko": "우리 손은 하루 종일 문손잡이,"
+    },
+    {
+      "s": 34.12,
+      "e": 34.5,
+      "sp": "W",
+      "en": "chairs,",
+      "ko": "의자,"
+    },
+    {
+      "s": 35.04,
+      "e": 37.84,
+      "sp": "W",
+      "en": "food and other people's hands.",
+      "ko": "음식, 다른 사람의 손을 만지면서 세균을 옮겨 묻힙니다."
+    },
+    {
+      "s": 38.9,
+      "e": 47.54,
+      "sp": "W",
+      "en": "How thoroughly and how often you wash your hands determines whether those germs enter your system or not.",
+      "ko": "얼마나 꼼꼼하게, 얼마나 자주 손을 씻느냐가 그 세균들이 몸속으로 들어오는지 아닌지를 결정합니다."
+    },
+    {
+      "s": 48.7,
+      "e": 48.92,
+      "sp": "W",
+      "en": "So,",
+      "ko": "그러니,"
+    },
+    {
+      "s": 49.46,
+      "e": 55.7,
+      "sp": "W",
+      "en": "keep this in mind and put your hands under running water whenever you can.",
+      "ko": "이 점을 명심하시고 가능할 때마다 흐르는 물에 손을 씻으세요."
+    }
+  ],
+  "glossary": {
+    "listeners": "청취자들",
+    "wash": "씻다",
+    "important": "중요한",
+    "clean": "깨끗한",
+    "illnesses": "질병들",
+    "germs": "세균들",
+    "throughout": "~ 내내",
+    "doorknobs": "문손잡이들",
+    "thoroughly": "철저히, 꼼꼼히",
+    "determines": "결정하다",
+    "system": "신체(체내)",
+    "running": "흐르는"
+  },
+  "vocab": [
+    {
+      "w": "on the front line",
+      "ko": "최전선에"
+    },
+    {
+      "w": "fight off",
+      "ko": "물리치다, 퇴치하다"
+    },
+    {
+      "w": "pick up",
+      "ko": "(세균·물건을) 묻히다, 줍다"
+    },
+    {
+      "w": "thoroughly",
+      "ko": "철저히, 꼼꼼히"
+    },
+    {
+      "w": "determine",
+      "ko": "결정하다"
+    },
+    {
+      "w": "keep ~ in mind",
+      "ko": "~을 명심하다"
+    },
+    {
+      "w": "running water",
+      "ko": "흐르는 물"
+    }
+  ],
+  "key": [
+    "wash",
+    "illnesses",
+    "germs",
+    "doorknobs",
+    "thoroughly",
+    "running"
+  ],
+  "notes": [
+    "손은 문손잡이·의자·음식·타인의 손 등을 만지며 세균을 옮기므로 질병 예방의 최전선이다.",
+    "가능할 때마다 흐르는 물에 꼼꼼하고 자주 손을 씻어야 세균의 체내 유입을 막을 수 있다."
+  ]
+}

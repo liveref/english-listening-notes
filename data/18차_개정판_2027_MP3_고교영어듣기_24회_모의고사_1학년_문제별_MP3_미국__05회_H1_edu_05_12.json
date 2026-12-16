@@ -1,0 +1,168 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_12",
+  "category": "05회",
+  "name": "H1_edu_05_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_12.mp3",
+  "title": "영어 말하기 대회 안내",
+  "lines": [
+    {
+      "s": 1.2,
+      "e": 10.54,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.94,
+      "e": 13.56,
+      "sp": "W",
+      "en": "Hello students.",
+      "ko": "학생 여러분, 안녕하세요."
+    },
+    {
+      "s": 14.42,
+      "e": 17.12,
+      "sp": "W",
+      "en": "This is Lynn Markers, your English teacher.",
+      "ko": "영어 교사 린 마커스입니다."
+    },
+    {
+      "s": 18.16,
+      "e": 22.72,
+      "sp": "W",
+      "en": "Let me remind you about the upcoming English Speaking Contest.",
+      "ko": "다가오는 영어 말하기 대회에 대해 다시 알려드리겠습니다."
+    },
+    {
+      "s": 23.74,
+      "e": 27.54,
+      "sp": "W",
+      "en": "All students can apply to participate in this contest.",
+      "ko": "모든 학생이 이 대회에 참가 신청을 할 수 있습니다."
+    },
+    {
+      "s": 27.54,
+      "e": 31.16,
+      "sp": "W",
+      "en": "It will take place next Wednesday,",
+      "ko": "대회는 다음 주 수요일,"
+    },
+    {
+      "s": 31.64,
+      "e": 34.38,
+      "sp": "W",
+      "en": "April 14th, in the student hall.",
+      "ko": "4월 14일에 학생회관에서 열립니다."
+    },
+    {
+      "s": 35.42,
+      "e": 38.18,
+      "sp": "W",
+      "en": "You need to prepare a three-minute speech.",
+      "ko": "3분짜리 연설을 준비해야 합니다."
+    },
+    {
+      "s": 39.26,
+      "e": 43.62,
+      "sp": "W",
+      "en": "You may choose from the five topics posted on the school website.",
+      "ko": "학교 웹사이트에 게시된 다섯 가지 주제 중 하나를 고를 수 있습니다."
+    },
+    {
+      "s": 44.4,
+      "e": 48.76,
+      "sp": "W",
+      "en": "Not only will grammar and language fluency be evaluated,",
+      "ko": "문법과 언어 유창성뿐만 아니라,"
+    },
+    {
+      "s": 49.68,
+      "e": 51.72,
+      "sp": "W",
+      "en": "but also the manner of presentation.",
+      "ko": "발표 태도도 함께 평가됩니다."
+    },
+    {
+      "s": 53.06,
+      "e": 55.22,
+      "sp": "W",
+      "en": "I hope many of you will participate.",
+      "ko": "많은 학생이 참여하길 바랍니다."
+    },
+    {
+      "s": 55.22,
+      "e": 57.3,
+      "sp": "W",
+      "en": "For more information,",
+      "ko": "자세한 정보는,"
+    },
+    {
+      "s": 58.3,
+      "e": 60.16,
+      "sp": "W",
+      "en": "please visit the school website.",
+      "ko": "학교 웹사이트를 방문해 주세요."
+    }
+  ],
+  "glossary": {
+    "remind": "상기시키다, 다시 알리다",
+    "upcoming": "다가오는",
+    "contest": "대회",
+    "apply": "신청하다",
+    "participate": "참가하다",
+    "speech": "연설",
+    "topic": "주제",
+    "post": "게시하다",
+    "website": "웹사이트",
+    "grammar": "문법",
+    "fluency": "유창성",
+    "evaluate": "평가하다",
+    "manner": "태도, 방식",
+    "presentation": "발표",
+    "information": "정보"
+  },
+  "vocab": [
+    {
+      "w": "remind",
+      "ko": "상기시키다"
+    },
+    {
+      "w": "upcoming",
+      "ko": "다가오는"
+    },
+    {
+      "w": "participate in",
+      "ko": "~에 참가하다"
+    },
+    {
+      "w": "take place",
+      "ko": "열리다, 개최되다"
+    },
+    {
+      "w": "fluency",
+      "ko": "유창성"
+    },
+    {
+      "w": "evaluate",
+      "ko": "평가하다"
+    },
+    {
+      "w": "manner of presentation",
+      "ko": "발표 태도"
+    }
+  ],
+  "key": [
+    "contest",
+    "april",
+    "14th",
+    "three-minute",
+    "five",
+    "topics",
+    "evaluate"
+  ],
+  "notes": [
+    "일시·장소: 다음 주 수요일 4월 14일, 학생회관(student hall).",
+    "대상·형식: 전교생 참가 가능, 웹사이트 게시 5개 주제 중 택 1, 3분 연설.",
+    "평가 항목: 문법, 언어 유창성, 발표 태도."
+  ]
+}

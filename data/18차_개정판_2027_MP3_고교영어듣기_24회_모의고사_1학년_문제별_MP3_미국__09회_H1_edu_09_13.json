@@ -1,0 +1,190 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_13",
+  "category": "09회",
+  "name": "H1_edu_09_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_13.mp3",
+  "title": "프린터 고장과 토너 교체",
+  "lines": [
+    {
+      "s": 13.71,
+      "e": 19.03,
+      "sp": "W",
+      "en": "I'm just waiting for this to print out, but it seems like it's taking forever.",
+      "ko": "이게 인쇄되길 기다리고 있는데, 시간이 너무 오래 걸리는 것 같아."
+    },
+    {
+      "s": 19.91,
+      "e": 22.25,
+      "sp": "M",
+      "en": "Maybe it's jammed or out of ink.",
+      "ko": "종이가 걸렸거나 잉크가 다 떨어진 걸지도 몰라."
+    },
+    {
+      "s": 22.79,
+      "e": 23.63,
+      "sp": "W",
+      "en": "You think so?",
+      "ko": "그럴까?"
+    },
+    {
+      "s": 24.25,
+      "e": 25.63,
+      "sp": "M",
+      "en": "Let me take a look.",
+      "ko": "한번 볼게."
+    },
+    {
+      "s": 26.13,
+      "e": 28.77,
+      "sp": "M",
+      "en": "Yes, it's definitely a paper jam.",
+      "ko": "응, 분명히 종이가 걸렸네."
+    },
+    {
+      "s": 28.77,
+      "e": 32.41,
+      "sp": "M",
+      "en": "Two pieces of paper are caught in the machine.",
+      "ko": "종이 두 장이 기계 안에 걸려 있어."
+    },
+    {
+      "s": 33.13,
+      "e": 33.73,
+      "sp": "W",
+      "en": "Again?",
+      "ko": "또야?"
+    },
+    {
+      "s": 34.49,
+      "e": 35.71,
+      "sp": "W",
+      "en": "I will take them out.",
+      "ko": "내가 꺼낼게."
+    },
+    {
+      "s": 36.57,
+      "e": 38.17,
+      "sp": "W",
+      "en": "I hope it works now.",
+      "ko": "이제 작동했으면 좋겠다."
+    },
+    {
+      "s": 38.69,
+      "e": 40.05,
+      "sp": "M",
+      "en": "Now it's working.",
+      "ko": "이제 작동하네."
+    },
+    {
+      "s": 40.87,
+      "e": 41.09,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "어,"
+    },
+    {
+      "s": 41.93,
+      "e": 42.39,
+      "sp": "M",
+      "en": "wait.",
+      "ko": "잠깐만."
+    },
+    {
+      "s": 43.13,
+      "e": 44.13,
+      "sp": "W",
+      "en": "It's printing blurry.",
+      "ko": "흐릿하게 인쇄되고 있어."
+    },
+    {
+      "s": 45.07,
+      "e": 46.91,
+      "sp": "W",
+      "en": "It must be out of ink.",
+      "ko": "잉크가 다 떨어졌나 봐."
+    },
+    {
+      "s": 47.85,
+      "e": 50.41,
+      "sp": "W",
+      "en": "I guess I need to get some new toner.",
+      "ko": "새 토너를 좀 가져와야겠어."
+    },
+    {
+      "s": 51.13,
+      "e": 52.89,
+      "sp": "M",
+      "en": "The management team has some.",
+      "ko": "관리팀에 여분이 있어."
+    },
+    {
+      "s": 53.65,
+      "e": 54.89,
+      "sp": "M",
+      "en": "I'll get it right away.",
+      "ko": "내가 바로 가져올게."
+    }
+  ],
+  "glossary": {
+    "waiting": "기다리는",
+    "print": "인쇄하다",
+    "forever": "영원히, 아주 오래",
+    "jammed": "걸린, 낀",
+    "ink": "잉크",
+    "definitely": "분명히",
+    "paper": "종이",
+    "pieces": "장, 조각",
+    "caught": "걸린",
+    "machine": "기계",
+    "again": "또",
+    "working": "작동하는",
+    "blurry": "흐릿한",
+    "toner": "토너",
+    "management": "관리",
+    "team": "팀"
+  },
+  "vocab": [
+    {
+      "w": "take forever",
+      "ko": "시간이 무척 오래 걸리다"
+    },
+    {
+      "w": "paper jam",
+      "ko": "종이 걸림"
+    },
+    {
+      "w": "be out of ~",
+      "ko": "~이 다 떨어지다"
+    },
+    {
+      "w": "caught in",
+      "ko": "~에 걸린, 낀"
+    },
+    {
+      "w": "blurry",
+      "ko": "흐릿한"
+    },
+    {
+      "w": "toner",
+      "ko": "토너(레이저 프린터 잉크)"
+    },
+    {
+      "w": "right away",
+      "ko": "당장, 즉시"
+    }
+  ],
+  "key": [
+    "print",
+    "jam",
+    "paper",
+    "blurry",
+    "ink",
+    "toner",
+    "management"
+  ],
+  "notes": [
+    "프린터에 종이 두 장이 걸려 인쇄가 지연됨.",
+    "종이를 꺼낸 뒤 다시 작동했으나 인쇄물이 흐릿하게 나옴.",
+    "잉크(토너)가 부족하므로 남자가 관리팀에서 새 토너를 가져오기로 함."
+  ]
+}

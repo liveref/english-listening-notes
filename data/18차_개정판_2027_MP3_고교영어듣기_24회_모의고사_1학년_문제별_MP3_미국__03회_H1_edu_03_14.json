@@ -1,0 +1,145 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_14",
+  "category": "03회",
+  "name": "H1_edu_03_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_14.mp3",
+  "title": "전자책의 장점과 단점",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 9.06,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.94,
+      "e": 13.56,
+      "sp": "W",
+      "en": "Using ebooks has become more common these days.",
+      "ko": "요즘 전자책을 사용하는 것이 점점 더 흔해졌습니다."
+    },
+    {
+      "s": 14.4,
+      "e": 18.02,
+      "sp": "W",
+      "en": "One great thing about them is that they're highly portable.",
+      "ko": "전자책의 큰 장점 중 하나는 휴대성이 매우 좋다는 것입니다."
+    },
+    {
+      "s": 18.96,
+      "e": 22.86,
+      "sp": "W",
+      "en": "You can carry an entire library on a single device.",
+      "ko": "기기 하나에 도서관 전체를 담아 다닐 수 있죠."
+    },
+    {
+      "s": 23.98,
+      "e": 27.0,
+      "sp": "W",
+      "en": "Many ebooks also provide helpful features,",
+      "ko": "많은 전자책은 또한 유용한 기능들을 제공하는데요,"
+    },
+    {
+      "s": 27.5,
+      "e": 32.64,
+      "sp": "W",
+      "en": "such as built-in dictionaries and the ability to change the font size.",
+      "ko": "내장 사전이나 글꼴 크기를 변경하는 기능 같은 것들입니다."
+    },
+    {
+      "s": 33.78,
+      "e": 34.1,
+      "sp": "W",
+      "en": "However,",
+      "ko": "하지만"
+    },
+    {
+      "s": 34.68,
+      "e": 36.18,
+      "sp": "W",
+      "en": "there are some downsides.",
+      "ko": "몇 가지 단점도 있습니다."
+    },
+    {
+      "s": 36.94,
+      "e": 40.72,
+      "sp": "W",
+      "en": "Reading on a screen for long periods can hurt your eyes.",
+      "ko": "화면으로 오랫동안 독서하면 눈이 아플 수 있습니다."
+    },
+    {
+      "s": 41.68,
+      "e": 43.96,
+      "sp": "W",
+      "en": "Battery life can be an issue too.",
+      "ko": "배터리 수명도 문제가 될 수 있죠."
+    },
+    {
+      "s": 45.02,
+      "e": 51.08,
+      "sp": "W",
+      "en": "Also, for some people, flipping through real pages feels more comfortable than using a device.",
+      "ko": "또한 어떤 사람들에게는 기기를 사용하는 것보다 실제 책장을 넘기는 것이 더 편하게 느껴집니다."
+    }
+  ],
+  "glossary": {
+    "ebooks": "전자책",
+    "common": "흔한",
+    "highly": "매우",
+    "portable": "휴대용의",
+    "entire": "전체의",
+    "library": "도서관",
+    "device": "기기",
+    "provide": "제공하다",
+    "features": "기능",
+    "dictionaries": "사전",
+    "ability": "능력, 기능",
+    "font": "글꼴",
+    "downsides": "단점",
+    "periods": "기간",
+    "battery": "배터리",
+    "issue": "문제",
+    "comfortable": "편안한"
+  },
+  "vocab": [
+    {
+      "w": "portable",
+      "ko": "휴대하기 쉬운"
+    },
+    {
+      "w": "entire",
+      "ko": "전체의"
+    },
+    {
+      "w": "built-in",
+      "ko": "내장된"
+    },
+    {
+      "w": "downside",
+      "ko": "단점, 부정적인 면"
+    },
+    {
+      "w": "battery life",
+      "ko": "배터리 수명"
+    },
+    {
+      "w": "flip through",
+      "ko": "(책장을) 훌훌 넘기다"
+    }
+  ],
+  "key": [
+    "ebooks",
+    "portable",
+    "device",
+    "features",
+    "dictionaries",
+    "downsides",
+    "battery"
+  ],
+  "notes": [
+    "전자책 장점: 높은 휴대성(기기 하나에 도서관 전체), 내장 사전, 글꼴 크기 조절",
+    "전자책 단점: 장시간 화면 독서 시 눈 피로, 배터리 수명 문제",
+    "추가 단점: 일부 독자는 실제 종이책 책장을 넘기는 것을 더 편안해함"
+  ]
+}

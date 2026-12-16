@@ -1,0 +1,147 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_20",
+  "category": "07회",
+  "name": "H1_edu_07_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_20.mp3",
+  "title": "농구 경기 대타 부탁",
+  "lines": [
+    {
+      "s": 1.07,
+      "e": 10.69,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.83,
+      "e": 18.69,
+      "sp": "N",
+      "en": "Minho and his friends promised to play a three-on-three basketball game on Saturday.",
+      "ko": "민호와 친구들은 토요일에 3 대 3 농구 경기를 하기로 약속했다."
+    },
+    {
+      "s": 19.69,
+      "e": 21.03,
+      "sp": "N",
+      "en": "But, on Friday,",
+      "ko": "그런데 금요일에,"
+    },
+    {
+      "s": 21.69,
+      "e": 26.93,
+      "sp": "N",
+      "en": "Minho's mother hurt her leg and now she can't move around on her own.",
+      "ko": "민호 어머니가 다리를 다치셔서 혼자 움직이실 수 없게 되었다."
+    },
+    {
+      "s": 26.93,
+      "e": 33.09,
+      "sp": "N",
+      "en": "His father has to go to work and Minho can't leave his mother alone.",
+      "ko": "아버지는 출근하셔야 해서 민호는 어머니를 혼자 둘 수 없다."
+    },
+    {
+      "s": 33.83,
+      "e": 34.61,
+      "sp": "N",
+      "en": "But also,",
+      "ko": "하지만 또한,"
+    },
+    {
+      "s": 35.21,
+      "e": 38.05,
+      "sp": "N",
+      "en": "he doesn't want to ruin his friends' plans.",
+      "ko": "민호는 친구들의 계획을 망치고 싶지 않다."
+    },
+    {
+      "s": 38.89,
+      "e": 40.85,
+      "sp": "N",
+      "en": "He thinks of his friend Winston,",
+      "ko": "그는 친구 윈스턴을 떠올리는데,"
+    },
+    {
+      "s": 41.75,
+      "e": 44.59,
+      "sp": "N",
+      "en": "who is also a good basketball player.",
+      "ko": "윈스턴 역시 농구를 잘하는 친구다."
+    },
+    {
+      "s": 45.33,
+      "e": 50.03,
+      "sp": "N",
+      "en": "He wants to ask Winston to take his position at the game.",
+      "ko": "그는 윈스턴에게 경기에서 자기 자리를 대신해 달라고 부탁하려 한다."
+    },
+    {
+      "s": 50.03,
+      "e": 51.77,
+      "sp": "N",
+      "en": "In this situation,",
+      "ko": "이런 상황에서,"
+    },
+    {
+      "s": 52.53,
+      "e": 56.01,
+      "sp": "N",
+      "en": "what would Minho most likely say to Winston?",
+      "ko": "민호는 윈스턴에게 무엇이라고 말하겠는가?"
+    }
+  ],
+  "glossary": {
+    "promised": "약속했다",
+    "basketball": "농구",
+    "saturday": "토요일",
+    "friday": "금요일",
+    "hurt": "다쳤다",
+    "leg": "다리",
+    "move": "움직이다",
+    "alone": "혼자",
+    "ruin": "망치다",
+    "plans": "계획들",
+    "player": "선수",
+    "position": "자리/포지션",
+    "situation": "상황",
+    "likely": "할 것 같은"
+  },
+  "vocab": [
+    {
+      "w": "three-on-three",
+      "ko": "3 대 3"
+    },
+    {
+      "w": "on her own",
+      "ko": "혼자서, 스스로"
+    },
+    {
+      "w": "leave alone",
+      "ko": "혼자 두다"
+    },
+    {
+      "w": "ruin",
+      "ko": "망치다"
+    },
+    {
+      "w": "take one's position",
+      "ko": "~의 자리를 대신하다"
+    },
+    {
+      "w": "most likely",
+      "ko": "가장 ~할 것 같은"
+    }
+  ],
+  "key": [
+    "basketball",
+    "hurt",
+    "alone",
+    "ruin",
+    "winston",
+    "position"
+  ],
+  "notes": [
+    "민호 어머니가 금요일에 다리를 다쳐 토요일 농구 경기 불참 불가피",
+    "농구를 잘하는 친구 윈스턴에게 대신 뛰어 달라고 부탁할 상황"
+  ]
+}

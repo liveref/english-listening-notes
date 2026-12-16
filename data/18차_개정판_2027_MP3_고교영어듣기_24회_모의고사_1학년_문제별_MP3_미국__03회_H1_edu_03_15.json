@@ -1,0 +1,197 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_15",
+  "category": "03회",
+  "name": "H1_edu_03_15.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_15.mp3",
+  "title": "그림에 맞는 대화 고르기",
+  "lines": [
+    {
+      "s": 7.08,
+      "e": 12.56,
+      "sp": "W",
+      "en": "I love how amazing this TV is.",
+      "ko": "이 TV 정말 멋져서 마음에 들어요."
+    },
+    {
+      "s": 12.88,
+      "e": 14.24,
+      "sp": "M",
+      "en": "It's great, isn't it?",
+      "ko": "정말 좋죠, 그렇지 않나요?"
+    },
+    {
+      "s": 14.92,
+      "e": 17.34,
+      "sp": "M",
+      "en": "It's the one customers buy the most.",
+      "ko": "고객님들께서 가장 많이 구매하시는 제품입니다."
+    },
+    {
+      "s": 18.64,
+      "e": 18.98,
+      "sp": "N",
+      "en": "2.",
+      "ko": "2번."
+    },
+    {
+      "s": 19.92,
+      "e": 23.2,
+      "sp": "W",
+      "en": "Can you help me with my computer programming project?",
+      "ko": "내 컴퓨터 프로그래밍 과제 좀 도와줄 수 있어?"
+    },
+    {
+      "s": 23.76,
+      "e": 24.16,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 24.96,
+      "e": 26.1,
+      "sp": "M",
+      "en": "Did you bring your laptop?",
+      "ko": "노트북 가져왔어?"
+    },
+    {
+      "s": 27.32,
+      "e": 28.14,
+      "sp": "N",
+      "en": "3.",
+      "ko": "3번."
+    },
+    {
+      "s": 28.96,
+      "e": 32.0,
+      "sp": "W",
+      "en": "Can you turn down the volume on the TV?",
+      "ko": "TV 볼륨 좀 줄여 줄 수 있어?"
+    },
+    {
+      "s": 32.54,
+      "e": 32.94,
+      "sp": "M",
+      "en": "Sorry,",
+      "ko": "미안해,"
+    },
+    {
+      "s": 33.4,
+      "e": 35.08,
+      "sp": "M",
+      "en": "I didn't know you were working.",
+      "ko": "일하고 있는 줄 몰랐어."
+    },
+    {
+      "s": 36.06,
+      "e": 36.78,
+      "sp": "N",
+      "en": "4.",
+      "ko": "4번."
+    },
+    {
+      "s": 37.3,
+      "e": 39.84,
+      "sp": "W",
+      "en": "I'd like a refund for this laptop.",
+      "ko": "이 노트북 환불받고 싶습니다."
+    },
+    {
+      "s": 40.76,
+      "e": 42.2,
+      "sp": "W",
+      "en": "The receipt is in the box.",
+      "ko": "영수증은 상자 안에 있어요."
+    },
+    {
+      "s": 42.8,
+      "e": 43.16,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "네,"
+    },
+    {
+      "s": 43.92,
+      "e": 46.84,
+      "sp": "M",
+      "en": "we also need the credit card you paid for it with.",
+      "ko": "결제하셨던 신용카드도 필요합니다."
+    },
+    {
+      "s": 48.28,
+      "e": 48.88,
+      "sp": "N",
+      "en": "5.",
+      "ko": "5번."
+    },
+    {
+      "s": 49.42,
+      "e": 52.22,
+      "sp": "W",
+      "en": "Did you happen to find my credit card?",
+      "ko": "혹시 제 신용카드 찾으셨나요?"
+    },
+    {
+      "s": 52.68,
+      "e": 55.92,
+      "sp": "M",
+      "en": "Yes, it's in the study next to your laptop.",
+      "ko": "네, 서재에 노트북 옆에 있었어요."
+    }
+  ],
+  "glossary": {
+    "amazing": "놀라운, 멋진",
+    "customers": "고객",
+    "programming": "프로그래밍",
+    "project": "과제, 프로젝트",
+    "laptop": "노트북",
+    "volume": "음량, 볼륨",
+    "refund": "환불",
+    "receipt": "영수증",
+    "box": "상자",
+    "credit": "신용",
+    "paid": "결제했다",
+    "happen": "우연히 ~하다",
+    "study": "서재"
+  },
+  "vocab": [
+    {
+      "w": "laptop",
+      "ko": "노트북 컴퓨터"
+    },
+    {
+      "w": "turn down",
+      "ko": "(소리 등을) 줄이다"
+    },
+    {
+      "w": "refund",
+      "ko": "환불"
+    },
+    {
+      "w": "receipt",
+      "ko": "영수증"
+    },
+    {
+      "w": "happen to",
+      "ko": "우연히 ~하다, 혹시 ~하다"
+    },
+    {
+      "w": "study",
+      "ko": "서재"
+    }
+  ],
+  "key": [
+    "customers",
+    "laptop",
+    "volume",
+    "refund",
+    "receipt",
+    "credit",
+    "study"
+  ],
+  "notes": [
+    "1번: 매장에서 TV 추천 / 2번: 컴퓨터 프로그래밍 과제 도움 요청",
+    "3번: TV 볼륨 줄여 달라고 부탁 / 4번: 노트북 환불(영수증+결제 카드 필요)",
+    "5번: 잃어버린 신용카드가 서재 노트북 옆에 있음을 확인"
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_07",
+  "category": "09회",
+  "name": "H1_edu_09_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_07.mp3",
+  "title": "고속버스 표 예매하기",
+  "lines": [
+    {
+      "s": 12.68,
+      "e": 15.02,
+      "sp": "M",
+      "en": "I'm buying them right now.",
+      "ko": "지금 막 사려고 해."
+    },
+    {
+      "s": 15.86,
+      "e": 18.6,
+      "sp": "M",
+      "en": "Should I buy regular Express Bus tickets?",
+      "ko": "일반 고속버스 표를 살까?"
+    },
+    {
+      "s": 19.22,
+      "e": 21.66,
+      "sp": "M",
+      "en": "They are cheaper than Premium tickets.",
+      "ko": "우등 고속버스 표보다 더 저렴해."
+    },
+    {
+      "s": 22.46,
+      "e": 23.76,
+      "sp": "W",
+      "en": "How much are they?",
+      "ko": "얼마인데?"
+    },
+    {
+      "s": 24.3,
+      "e": 28.42,
+      "sp": "M",
+      "en": "The regular Express Bus tickets are $20 each,",
+      "ko": "일반 고속버스 표는 장당 20달러이고,"
+    },
+    {
+      "s": 29.08,
+      "e": 32.92,
+      "sp": "M",
+      "en": "and the premium tickets are $35 each.",
+      "ko": "우등 표는 장당 35달러야."
+    },
+    {
+      "s": 33.62,
+      "e": 36.2,
+      "sp": "W",
+      "en": "Why don't we buy the premium tickets?",
+      "ko": "우리 우등 표를 사는 게 어때?"
+    },
+    {
+      "s": 37.28,
+      "e": 42.88,
+      "sp": "W",
+      "en": "Premium buses have more personal space, which will make the ride more enjoyable.",
+      "ko": "우등 버스는 개인 공간이 더 넓어서 이동이 더 쾌적할 거야."
+    },
+    {
+      "s": 43.78,
+      "e": 44.44,
+      "sp": "M",
+      "en": "You're right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 45.2,
+      "e": 47.16,
+      "sp": "M",
+      "en": "I'll buy two premium tickets.",
+      "ko": "우등 표로 두 장 살게."
+    },
+    {
+      "s": 47.88,
+      "e": 50.06,
+      "sp": "W",
+      "en": "Don't forget to use the coupon.",
+      "ko": "쿠폰 쓰는 거 잊지 마."
+    },
+    {
+      "s": 50.96,
+      "e": 53.26,
+      "sp": "W",
+      "en": "We'll get a 20% discount.",
+      "ko": "20% 할인받을 수 있어."
+    },
+    {
+      "s": 53.98,
+      "e": 54.56,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "그래."
+    },
+    {
+      "s": 55.5,
+      "e": 58.68,
+      "sp": "M",
+      "en": "I'll buy the tickets with the coupon right now.",
+      "ko": "지금 바로 쿠폰 써서 표 살게."
+    }
+  ],
+  "glossary": {
+    "buying": "구매하는",
+    "regular": "일반의",
+    "express": "고속의",
+    "bus": "버스",
+    "tickets": "표, 티켓",
+    "cheaper": "더 저렴한",
+    "premium": "우등의, 프리미엄",
+    "each": "각각, 장당",
+    "personal": "개인의",
+    "space": "공간",
+    "ride": "탑승, 이동",
+    "enjoyable": "즐거운, 쾌적한",
+    "forget": "잊다",
+    "coupon": "쿠폰",
+    "discount": "할인"
+  },
+  "vocab": [
+    {
+      "w": "regular",
+      "ko": "일반의, 보통의"
+    },
+    {
+      "w": "express bus",
+      "ko": "고속버스"
+    },
+    {
+      "w": "premium",
+      "ko": "우등의, 고급의"
+    },
+    {
+      "w": "personal space",
+      "ko": "개인 공간"
+    },
+    {
+      "w": "enjoyable",
+      "ko": "즐거운, 쾌적한"
+    },
+    {
+      "w": "discount",
+      "ko": "할인"
+    }
+  ],
+  "key": [
+    "regular",
+    "premium",
+    "tickets",
+    "coupon",
+    "discount"
+  ],
+  "notes": [
+    "일반 고속버스 표는 장당 $20, 우등(프리미엄) 표는 장당 $35임.",
+    "넓은 개인 공간을 위해 우등 표 2장을 구매하기로 함 ($35 × 2 = $70).",
+    "20% 할인 쿠폰을 적용하면 최종 금액은 $56임."
+  ]
+}

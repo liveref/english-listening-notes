@@ -1,0 +1,192 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_05",
+  "category": "23회",
+  "name": "H1_edu_23_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_05.mp3",
+  "title": "발표 연습 장소 변경",
+  "lines": [
+    {
+      "s": 1.07,
+      "e": 9.59,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 14.87,
+      "e": 15.49,
+      "sp": "W",
+      "en": "Hello.",
+      "ko": "여보세요."
+    },
+    {
+      "s": 16.17,
+      "e": 16.81,
+      "sp": "M",
+      "en": "Hi, Rachel.",
+      "ko": "안녕, 레이첼."
+    },
+    {
+      "s": 17.47,
+      "e": 17.95,
+      "sp": "M",
+      "en": "It's Mark.",
+      "ko": "나 마크야."
+    },
+    {
+      "s": 18.65,
+      "e": 21.97,
+      "sp": "M",
+      "en": "I wanted to talk to you about our science presentation.",
+      "ko": "우리 과학 발표 때문에 이야기 좀 하려고 전화했어."
+    },
+    {
+      "s": 22.87,
+      "e": 23.31,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "그래."
+    },
+    {
+      "s": 23.83,
+      "e": 24.29,
+      "sp": "W",
+      "en": "What's up?",
+      "ko": "무슨 일이야?"
+    },
+    {
+      "s": 24.79,
+      "e": 29.75,
+      "sp": "M",
+      "en": "Well, I was thinking of changing the location for our practice session this week.",
+      "ko": "음, 이번 주 연습 모임 장소를 바꿀까 생각 중이었어."
+    },
+    {
+      "s": 30.43,
+      "e": 33.17,
+      "sp": "W",
+      "en": "No problem, but may I ask why?",
+      "ko": "문제없어, 그런데 왜인지 물어봐도 될까?"
+    },
+    {
+      "s": 33.17,
+      "e": 38.93,
+      "sp": "M",
+      "en": "The student lounge doesn't have any presentation equipment that we can use to practice.",
+      "ko": "학생 휴게실에는 우리가 연습할 때 쓸 발표 장비가 없잖아."
+    },
+    {
+      "s": 39.71,
+      "e": 40.31,
+      "sp": "W",
+      "en": "You're right.",
+      "ko": "네 말이 맞아."
+    },
+    {
+      "s": 41.13,
+      "e": 43.87,
+      "sp": "W",
+      "en": "Do you have any suggestions for another location?",
+      "ko": "다른 장소로 생각해 둔 곳 있어?"
+    },
+    {
+      "s": 44.81,
+      "e": 47.73,
+      "sp": "M",
+      "en": "The study room near the park has a large monitor,",
+      "ko": "공원 근처 스터디룸에 큰 모니터가 있어서,"
+    },
+    {
+      "s": 48.29,
+      "e": 51.91,
+      "sp": "M",
+      "en": "which we can use to bring up our presentation materials.",
+      "ko": "그걸로 우리 발표 자료를 띄울 수 있을 것 같아."
+    },
+    {
+      "s": 52.83,
+      "e": 54.75,
+      "sp": "W",
+      "en": "That sounds like a good idea.",
+      "ko": "좋은 생각인 것 같아."
+    },
+    {
+      "s": 55.67,
+      "e": 60.37,
+      "sp": "W",
+      "en": "Then we can use the screen to practice like it's a real presentation.",
+      "ko": "그럼 화면을 보면서 실제 발표처럼 연습할 수 있겠다."
+    },
+    {
+      "s": 61.13,
+      "e": 61.83,
+      "sp": "M",
+      "en": "Great.",
+      "ko": "좋아."
+    },
+    {
+      "s": 62.49,
+      "e": 65.41,
+      "sp": "M",
+      "en": "I'll text you the location of the study room.",
+      "ko": "스터디룸 위치를 문자로 보내 줄게."
+    }
+  ],
+  "glossary": {
+    "presentation": "발표",
+    "location": "장소, 위치",
+    "practice": "연습",
+    "session": "시간, 모임",
+    "lounge": "휴게실",
+    "equipment": "장비",
+    "suggestion": "제안",
+    "monitor": "모니터",
+    "bring up": "화면에 띄우다",
+    "material": "자료",
+    "screen": "화면",
+    "text": "문자를 보내다"
+  },
+  "vocab": [
+    {
+      "w": "presentation",
+      "ko": "발표"
+    },
+    {
+      "w": "location",
+      "ko": "장소, 위치"
+    },
+    {
+      "w": "student lounge",
+      "ko": "학생 휴게실"
+    },
+    {
+      "w": "equipment",
+      "ko": "장비"
+    },
+    {
+      "w": "suggestion",
+      "ko": "제안"
+    },
+    {
+      "w": "bring up",
+      "ko": "(자료 등을) 화면에 띄우다"
+    },
+    {
+      "w": "presentation materials",
+      "ko": "발표 자료"
+    }
+  ],
+  "key": [
+    "presentation",
+    "location",
+    "lounge",
+    "equipment",
+    "monitor",
+    "study room"
+  ],
+  "notes": [
+    "전화 목적: 이번 주 과학 발표 연습 장소 변경 제안",
+    "변경 이유: 학생 휴게실에 발표 연습용 장비가 없음",
+    "새 장소: 대형 모니터가 있는 공원 근처 스터디룸"
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_17",
+  "category": "13회",
+  "name": "H1_edu_13_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_17.mp3",
+  "title": "트리 학습법 영상 링크 요청",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 15.28,
+      "sp": "M",
+      "en": "I heard you got the top score on the finals.",
+      "ko": "기말고사에서 1등 했다고 들었어."
+    },
+    {
+      "s": 16.72,
+      "e": 16.72,
+      "sp": "M",
+      "en": "Congratulations.",
+      "ko": "축하해."
+    },
+    {
+      "s": 17.66,
+      "e": 18.3,
+      "sp": "W",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 18.96,
+      "e": 19.66,
+      "sp": "W",
+      "en": "I was lucky.",
+      "ko": "운이 좋았어."
+    },
+    {
+      "s": 20.12,
+      "e": 21.58,
+      "sp": "M",
+      "en": "No, you deserve it.",
+      "ko": "아니야, 넌 그럴 자격이 있어."
+    },
+    {
+      "s": 22.24,
+      "e": 24.84,
+      "sp": "M",
+      "en": "I wish I could do well on exams like you.",
+      "ko": "나도 너처럼 시험을 잘 보면 좋겠다."
+    },
+    {
+      "s": 25.32,
+      "e": 31.66,
+      "sp": "W",
+      "en": "If you're interested in improving your test scores, I would recommend the tree learning skills.",
+      "ko": "시험 점수를 올리는 데 관심 있다면 트리 학습법을 추천해."
+    },
+    {
+      "s": 32.48,
+      "e": 33.34,
+      "sp": "M",
+      "en": "What are they?",
+      "ko": "그게 뭔데?"
+    },
+    {
+      "s": 34.04,
+      "e": 42.44,
+      "sp": "W",
+      "en": "It's a group of studying techniques that you use to analyze materials and organize the concepts into the shape of a tree.",
+      "ko": "자료를 분석하고 개념들을 나무 모양으로 정리하는 공부 기법 모음이야."
+    },
+    {
+      "s": 43.1,
+      "e": 44.62,
+      "sp": "M",
+      "en": "That sounds complicated.",
+      "ko": "복잡하게 들리는데."
+    },
+    {
+      "s": 45.8,
+      "e": 47.32,
+      "sp": "M",
+      "en": "Can you show me how to do it?",
+      "ko": "어떻게 하는지 보여 줄 수 있어?"
+    },
+    {
+      "s": 48.0,
+      "e": 49.28,
+      "sp": "W",
+      "en": "I have a better idea.",
+      "ko": "더 좋은 생각이 있어."
+    },
+    {
+      "s": 50.06,
+      "e": 54.6,
+      "sp": "W",
+      "en": "You can find useful video clips about tree learning skills on the Internet.",
+      "ko": "인터넷에서 트리 학습법에 관한 유용한 영상들을 찾을 수 있어."
+    },
+    {
+      "s": 54.6,
+      "e": 55.44,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 56.3,
+      "e": 57.58,
+      "sp": "M",
+      "en": "Can you give me the links?",
+      "ko": "링크 좀 알려 줄 수 있어?"
+    }
+  ],
+  "glossary": {
+    "score": "점수",
+    "finals": "기말고사",
+    "lucky": "운 좋은",
+    "deserve": "자격이 있다",
+    "improve": "향상시키다",
+    "recommend": "추천하다",
+    "technique": "기법",
+    "analyze": "분석하다",
+    "material": "자료",
+    "organize": "정리하다",
+    "concept": "개념",
+    "shape": "모양",
+    "complicated": "복잡한",
+    "useful": "유용한"
+  },
+  "vocab": [
+    {
+      "w": "deserve",
+      "ko": "~할 자격이 있다"
+    },
+    {
+      "w": "technique",
+      "ko": "기법, 기술"
+    },
+    {
+      "w": "analyze",
+      "ko": "분석하다"
+    },
+    {
+      "w": "organize",
+      "ko": "정리하다, 조직하다"
+    },
+    {
+      "w": "concept",
+      "ko": "개념"
+    },
+    {
+      "w": "complicated",
+      "ko": "복잡한"
+    }
+  ],
+  "key": [
+    "finals",
+    "tree",
+    "analyze",
+    "organize",
+    "concepts",
+    "complicated",
+    "links"
+  ],
+  "notes": [
+    "성적: 여자가 기말고사 1등(top score)",
+    "추천 학습법: 자료를 분석하고 개념을 나무 모양으로 정리하는 트리 학습법",
+    "남자의 요청: 관련 인터넷 영상 클립 링크 요청"
+  ]
+}

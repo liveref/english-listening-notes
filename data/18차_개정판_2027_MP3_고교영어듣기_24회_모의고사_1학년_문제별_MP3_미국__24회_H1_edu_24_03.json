@@ -1,0 +1,188 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_03",
+  "category": "24회",
+  "name": "H1_edu_24_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_03.mp3",
+  "title": "빙수 가게 방문 약속",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 8.24,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.28,
+      "e": 9.88,
+      "sp": "W",
+      "en": "Daniel,",
+      "ko": "다니엘,"
+    },
+    {
+      "s": 10.38,
+      "e": 13.5,
+      "sp": "W",
+      "en": "did you see the new Snow Bing in front of the school?",
+      "ko": "학교 앞에 새로 생긴 스노우빙 봤어?"
+    },
+    {
+      "s": 14.28,
+      "e": 16.76,
+      "sp": "M",
+      "en": "Duh, I love their shaved ice.",
+      "ko": "당연하지, 나 거기 빙수 진짜 좋아해."
+    },
+    {
+      "s": 17.42,
+      "e": 20.56,
+      "sp": "W",
+      "en": "That is exactly why I'm talking to you about it.",
+      "ko": "바로 그래서 너한테 얘기하는 거야."
+    },
+    {
+      "s": 21.02,
+      "e": 22.22,
+      "sp": "W",
+      "en": "They open next Tuesday.",
+      "ko": "다음 주 화요일에 문 연대."
+    },
+    {
+      "s": 23.06,
+      "e": 24.38,
+      "sp": "W",
+      "en": "Do you want to come with me?",
+      "ko": "나랑 같이 갈래?"
+    },
+    {
+      "s": 24.86,
+      "e": 26.52,
+      "sp": "M",
+      "en": "I wouldn't miss it for the world.",
+      "ko": "절대 놓칠 수 없지!"
+    },
+    {
+      "s": 27.32,
+      "e": 29.6,
+      "sp": "M",
+      "en": "How about after school on Wednesday?",
+      "ko": "수요일 방과 후는 어때?"
+    },
+    {
+      "s": 30.36,
+      "e": 31.54,
+      "sp": "W",
+      "en": "Why not Tuesday?",
+      "ko": "화요일은 왜 안 돼?"
+    },
+    {
+      "s": 32.56,
+      "e": 33.48,
+      "sp": "W",
+      "en": "I thought you loved it.",
+      "ko": "너 좋아한다며."
+    },
+    {
+      "s": 33.9,
+      "e": 34.64,
+      "sp": "M",
+      "en": "Oh, I do.",
+      "ko": "아, 좋아하지."
+    },
+    {
+      "s": 35.36,
+      "e": 38.0,
+      "sp": "M",
+      "en": "But I'm watching a movie with Sam that day.",
+      "ko": "그런데 그날은 샘이랑 영화 보기로 했어."
+    },
+    {
+      "s": 38.72,
+      "e": 39.38,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "알겠어."
+    },
+    {
+      "s": 40.2,
+      "e": 41.56,
+      "sp": "W",
+      "en": "But I can't go on Wednesday.",
+      "ko": "그런데 나는 수요일에 못 가."
+    },
+    {
+      "s": 42.42,
+      "e": 45.14,
+      "sp": "W",
+      "en": "I have an English tutoring session after school.",
+      "ko": "방과 후에 영어 과외가 있거든."
+    },
+    {
+      "s": 45.92,
+      "e": 46.72,
+      "sp": "M",
+      "en": "Maybe Thursday?",
+      "ko": "그럼 목요일은?"
+    },
+    {
+      "s": 47.38,
+      "e": 47.98,
+      "sp": "W",
+      "en": "Alright.",
+      "ko": "좋아."
+    },
+    {
+      "s": 48.84,
+      "e": 50.62,
+      "sp": "M",
+      "en": "I'll meet you on that day then.",
+      "ko": "그럼 그날 만나자."
+    }
+  ],
+  "glossary": {
+    "shaved ice": "빙수",
+    "exactly": "정확히, 바로",
+    "miss": "놓치다",
+    "after school": "방과 후에",
+    "tutoring": "과외",
+    "session": "수업, 시간"
+  },
+  "vocab": [
+    {
+      "w": "shaved ice",
+      "ko": "빙수"
+    },
+    {
+      "w": "I wouldn't miss it for the world",
+      "ko": "절대 놓치지 않을 거야"
+    },
+    {
+      "w": "after school",
+      "ko": "방과 후에"
+    },
+    {
+      "w": "tutoring session",
+      "ko": "과외 수업"
+    },
+    {
+      "w": "Tuesday",
+      "ko": "화요일"
+    },
+    {
+      "w": "Thursday",
+      "ko": "목요일"
+    }
+  ],
+  "key": [
+    "shaved ice",
+    "Tuesday",
+    "Wednesday",
+    "tutoring",
+    "Thursday"
+  ],
+  "notes": [
+    "화요일 불가: 남자가 샘과 영화 관람 예정",
+    "수요일 불가: 여자가 방과 후 영어 과외 예정",
+    "최종 약속일: 다음 주 목요일"
+  ]
+}

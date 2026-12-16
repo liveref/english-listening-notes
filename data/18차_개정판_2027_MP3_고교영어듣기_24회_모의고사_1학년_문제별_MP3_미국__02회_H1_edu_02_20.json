@@ -1,0 +1,131 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_20",
+  "category": "02회",
+  "name": "H1_edu_02_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_20.mp3",
+  "title": "기차표 시간 앞당기기 제안",
+  "lines": [
+    {
+      "s": 11.38,
+      "e": 21.24,
+      "sp": "N",
+      "en": "So that Vivian could get regular check-ups at a university hospital,",
+      "ko": "비비안이 대학병원에서 정기 검진을 받을 수 있도록,"
+    },
+    {
+      "s": 22.2,
+      "e": 24.1,
+      "sp": "N",
+      "en": "Roy came as her caregiver.",
+      "ko": "로이가 보호자로 동행했습니다."
+    },
+    {
+      "s": 24.86,
+      "e": 27.86,
+      "sp": "N",
+      "en": "The appointment finished much earlier than expected,",
+      "ko": "진료가 예상보다 훨씬 일찍 끝나서,"
+    },
+    {
+      "s": 27.86,
+      "e": 33.2,
+      "sp": "N",
+      "en": "so they arrived at Seoul station ahead of time.",
+      "ko": "그들은 예정보다 일찍 서울역에 도착했습니다."
+    },
+    {
+      "s": 34.16,
+      "e": 41.19,
+      "sp": "N",
+      "en": "Roy went to the ticket office to ask if they could change their train tickets to an earlier departure time.",
+      "ko": "로이는 매표소에 가서 기차표를 더 이른 출발 시간으로 바꿀 수 있는지 물어보았습니다."
+    },
+    {
+      "s": 42.34,
+      "e": 44.24,
+      "sp": "N",
+      "en": "He was told they could do it,",
+      "ko": "그는 변경이 가능하지만,"
+    },
+    {
+      "s": 44.74,
+      "e": 47.08,
+      "sp": "N",
+      "en": "but they would have to pay an extra fee.",
+      "ko": "추가 수수료를 내야 한다는 말을 들었습니다."
+    },
+    {
+      "s": 48.08,
+      "e": 57.28,
+      "sp": "N",
+      "en": "Roy wants to suggest to Vivian that they pay the fee and take an earlier train back home so she doesn't get too tired.",
+      "ko": "로이는 비비안이 너무 피곤해하지 않도록 수수료를 내고 더 이른 기차를 타고 집에 가자고 제안하고 싶어 합니다."
+    },
+    {
+      "s": 57.92,
+      "e": 59.1,
+      "sp": "N",
+      "en": "In this situation,",
+      "ko": "이러한 상황에서,"
+    },
+    {
+      "s": 59.94,
+      "e": 62.88,
+      "sp": "N",
+      "en": "what would Roy most likely say to Vivian?",
+      "ko": "로이는 비비안에게 뭐라고 말할 가능성이 가장 높을까요?"
+    }
+  ],
+  "glossary": {
+    "regular": "정기적인",
+    "hospital": "병원",
+    "caregiver": "보호자, 간병인",
+    "appointment": "예약, 진료",
+    "expected": "예상된",
+    "arrived": "도착했다",
+    "station": "역",
+    "departure": "출발",
+    "extra": "추가의",
+    "fee": "수수료, 요금",
+    "suggest": "제안하다",
+    "tired": "피곤한"
+  },
+  "vocab": [
+    {
+      "w": "check-up",
+      "ko": "건강 검진"
+    },
+    {
+      "w": "caregiver",
+      "ko": "보호자, 간병인"
+    },
+    {
+      "w": "ahead of time",
+      "ko": "예정보다 일찍, 미리"
+    },
+    {
+      "w": "departure time",
+      "ko": "출발 시각"
+    },
+    {
+      "w": "extra fee",
+      "ko": "추가 요금, 수수료"
+    },
+    {
+      "w": "suggest",
+      "ko": "제안하다"
+    }
+  ],
+  "key": [
+    "check-ups",
+    "caregiver",
+    "seoul",
+    "departure",
+    "extra",
+    "fee"
+  ],
+  "notes": [
+    "병원 진료가 일찍 끝나 서울역에 예정보다 먼저 도착했다.",
+    "추가 수수료(extra fee)를 내고 더 이른 기차로 변경해 돌아가자고 제안하려는 상황이다."
+  ]
+}

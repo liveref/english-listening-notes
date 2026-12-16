@@ -1,0 +1,178 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_13",
+  "category": "23회",
+  "name": "H1_edu_23_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_13.mp3",
+  "title": "소풍 출발 전 준비물 확인",
+  "lines": [
+    {
+      "s": 9.38,
+      "e": 10.12,
+      "sp": "W",
+      "en": "Honey,",
+      "ko": "여보,"
+    },
+    {
+      "s": 10.66,
+      "e": 12.38,
+      "sp": "W",
+      "en": "are you ready to go out?",
+      "ko": "나갈 준비 됐어요?"
+    },
+    {
+      "s": 12.9,
+      "e": 13.54,
+      "sp": "M",
+      "en": "Of course.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 14.54,
+      "e": 17.32,
+      "sp": "M",
+      "en": "I've got everything we need for the picnic.",
+      "ko": "소풍에 필요한 건 다 챙겼어."
+    },
+    {
+      "s": 18.04,
+      "e": 19.62,
+      "sp": "W",
+      "en": "Are you sure about that?",
+      "ko": "정말 확실해요?"
+    },
+    {
+      "s": 20.16,
+      "e": 20.4,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 21.2,
+      "e": 24.62,
+      "sp": "M",
+      "en": "I've already put the mat in the car trunk too.",
+      "ko": "돗자리도 이미 차 트렁크에 넣어 뒀어."
+    },
+    {
+      "s": 24.62,
+      "e": 25.74,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "알겠어요."
+    },
+    {
+      "s": 26.52,
+      "e": 27.28,
+      "sp": "W",
+      "en": "By the way,",
+      "ko": "그런데,"
+    },
+    {
+      "s": 27.78,
+      "e": 30.06,
+      "sp": "W",
+      "en": "don't we need something to drink?",
+      "ko": "마실 건 필요 없나요?"
+    },
+    {
+      "s": 30.6,
+      "e": 31.42,
+      "sp": "M",
+      "en": "Don't worry.",
+      "ko": "걱정 마."
+    },
+    {
+      "s": 32.16,
+      "e": 35.68,
+      "sp": "M",
+      "en": "We will drop by a supermarket and buy some juice.",
+      "ko": "슈퍼마켓에 들러서 주스를 좀 살 거야."
+    },
+    {
+      "s": 36.38,
+      "e": 36.98,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "그렇군요."
+    },
+    {
+      "s": 37.92,
+      "e": 38.6,
+      "sp": "W",
+      "en": "Oh, wait.",
+      "ko": "아, 잠깐만요."
+    },
+    {
+      "s": 39.3,
+      "e": 42.22,
+      "sp": "W",
+      "en": "I forgot to put the ice packs in the cooler.",
+      "ko": "아이스박스에 아이스팩 넣는 걸 깜빡했어요."
+    },
+    {
+      "s": 43.06,
+      "e": 45.7,
+      "sp": "M",
+      "en": "I'll get them from the freezer right away.",
+      "ko": "내가 냉동실에서 바로 가져올게."
+    },
+    {
+      "s": 46.3,
+      "e": 47.26,
+      "sp": "W",
+      "en": "Thank you, honey.",
+      "ko": "고마워요, 여보."
+    }
+  ],
+  "glossary": {
+    "picnic": "소풍",
+    "mat": "돗자리",
+    "trunk": "트렁크",
+    "drop by": "들르다",
+    "forgot": "잊었다",
+    "ice pack": "아이스팩",
+    "cooler": "아이스박스",
+    "freezer": "냉동실",
+    "right away": "즉시, 곧바로"
+  },
+  "vocab": [
+    {
+      "w": "picnic",
+      "ko": "소풍"
+    },
+    {
+      "w": "car trunk",
+      "ko": "자동차 트렁크"
+    },
+    {
+      "w": "drop by",
+      "ko": "잠시 들르다"
+    },
+    {
+      "w": "ice pack",
+      "ko": "아이스팩"
+    },
+    {
+      "w": "cooler",
+      "ko": "아이스박스, 보냉통"
+    },
+    {
+      "w": "freezer",
+      "ko": "냉동실"
+    }
+  ],
+  "key": [
+    "picnic",
+    "mat",
+    "supermarket",
+    "ice packs",
+    "cooler",
+    "freezer"
+  ],
+  "notes": [
+    "돗자리: 이미 차 트렁크에 실어 둠",
+    "음료수(주스): 이동 중 슈퍼마켓에 들러 구매 예정",
+    "남자가 바로 할 일: 냉동실에서 아이스팩 가져오기"
+  ]
+}

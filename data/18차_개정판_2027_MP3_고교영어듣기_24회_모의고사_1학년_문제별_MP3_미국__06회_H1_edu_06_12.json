@@ -1,0 +1,161 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_12",
+  "category": "06회",
+  "name": "H1_edu_06_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_12.mp3",
+  "title": "빅토리아 박물관 관람 안내",
+  "lines": [
+    {
+      "s": 8.93,
+      "e": 11.31,
+      "sp": "M",
+      "en": "Welcome to Victoria Museum.",
+      "ko": "빅토리아 박물관에 오신 것을 환영합니다."
+    },
+    {
+      "s": 12.07,
+      "e": 13.51,
+      "sp": "M",
+      "en": "I'm Peter Spencer,",
+      "ko": "저는 피터 스펜서고요,"
+    },
+    {
+      "s": 14.15,
+      "e": 15.57,
+      "sp": "M",
+      "en": "the curator of this museum.",
+      "ko": "이 박물관의 큐레이터입니다."
+    },
+    {
+      "s": 16.35,
+      "e": 21.15,
+      "sp": "M",
+      "en": "We have a variety of artifacts from the 19th century on display.",
+      "ko": "19세기의 다양한 유물이 전시되어 있습니다."
+    },
+    {
+      "s": 22.01,
+      "e": 27.17,
+      "sp": "M",
+      "en": "Right now, there is a special exhibition going on about furniture from this period.",
+      "ko": "지금 이 시대의 가구에 관한 특별전이 진행 중입니다."
+    },
+    {
+      "s": 28.33,
+      "e": 30.29,
+      "sp": "M",
+      "en": "There is no entrance fee for the museum,",
+      "ko": "박물관 입장료는 무료이지만,"
+    },
+    {
+      "s": 31.17,
+      "e": 34.91,
+      "sp": "M",
+      "en": "but you must purchase a ticket for the special exhibition.",
+      "ko": "특별전 티켓은 구매하셔야 합니다."
+    },
+    {
+      "s": 35.97,
+      "e": 38.47,
+      "sp": "M",
+      "en": "We are renovating some parts of the museum,",
+      "ko": "박물관 일부 구역을 보수 공사 중이므로,"
+    },
+    {
+      "s": 39.29,
+      "e": 43.89,
+      "sp": "M",
+      "en": "so please note that entry to some rooms is prohibited.",
+      "ko": "일부 전시실 출입이 금지된다는 점을 유의해 주세요."
+    },
+    {
+      "s": 45.07,
+      "e": 47.35,
+      "sp": "M",
+      "en": "We are closing at 6 o'clock today,",
+      "ko": "오늘은 오후 6시에 문을 닫으며,"
+    },
+    {
+      "s": 47.95,
+      "e": 52.07,
+      "sp": "M",
+      "en": "and visitors must enter the museum by 5 o'clock.",
+      "ko": "관람객은 오후 5시까지 입장하셔야 합니다."
+    },
+    {
+      "s": 52.99,
+      "e": 53.91,
+      "sp": "M",
+      "en": "Enjoy your visit.",
+      "ko": "즐거운 관람 되세요."
+    },
+    {
+      "s": 54.73,
+      "e": 55.23,
+      "sp": "M",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "curator": "큐레이터, 학예사",
+    "variety": "다양함",
+    "artifact": "유물",
+    "century": "세기",
+    "display": "전시",
+    "exhibition": "전시회",
+    "furniture": "가구",
+    "period": "시대, 기간",
+    "entrance": "입장",
+    "fee": "요금",
+    "purchase": "구매하다",
+    "renovate": "보수하다, 개조하다",
+    "prohibit": "금지하다",
+    "visitor": "방문객"
+  },
+  "vocab": [
+    {
+      "w": "curator",
+      "ko": "큐레이터, 학예사"
+    },
+    {
+      "w": "a variety of",
+      "ko": "다양한"
+    },
+    {
+      "w": "artifact",
+      "ko": "유물"
+    },
+    {
+      "w": "on display",
+      "ko": "전시 중인"
+    },
+    {
+      "w": "entrance fee",
+      "ko": "입장료"
+    },
+    {
+      "w": "renovate",
+      "ko": "개조하다, 보수하다"
+    },
+    {
+      "w": "prohibit",
+      "ko": "금지하다"
+    }
+  ],
+  "key": [
+    "19th",
+    "furniture",
+    "exhibition",
+    "fee",
+    "renovating",
+    "prohibited",
+    "5",
+    "6"
+  ],
+  "notes": [
+    "19세기 유물 상설 전시는 무료이나, 19세기 가구 특별전은 유료 티켓 필요.",
+    "일부 전시실은 보수 공사로 출입 금지.",
+    "폐관 시간은 오후 6시이며 입장 마감은 오후 5시."
+  ]
+}

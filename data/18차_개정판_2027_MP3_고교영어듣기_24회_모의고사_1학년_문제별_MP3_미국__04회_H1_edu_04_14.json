@@ -1,0 +1,148 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_14",
+  "category": "04회",
+  "name": "H1_edu_04_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_14.mp3",
+  "title": "기숙사 방문객 규칙 안내",
+  "lines": [
+    {
+      "s": 9.2,
+      "e": 10.98,
+      "sp": "W",
+      "en": "Hello new students!",
+      "ko": "신입생 여러분, 안녕하세요!"
+    },
+    {
+      "s": 11.7,
+      "e": 12.26,
+      "sp": "W",
+      "en": "This is Ms.",
+      "ko": "저는 기숙사 사감 선생님"
+    },
+    {
+      "s": 12.62,
+      "e": 13.78,
+      "sp": "W",
+      "en": "Hill, your house mistress.",
+      "ko": "힐입니다."
+    },
+    {
+      "s": 14.76,
+      "e": 15.58,
+      "sp": "W",
+      "en": "As you're aware,",
+      "ko": "아시다시피,"
+    },
+    {
+      "s": 16.18,
+      "e": 19.08,
+      "sp": "W",
+      "en": "our boarding house allows visitors in your rooms.",
+      "ko": "저희 기숙사는 방 안에 방문객 출입을 허용합니다."
+    },
+    {
+      "s": 19.64,
+      "e": 19.86,
+      "sp": "W",
+      "en": "However,",
+      "ko": "하지만"
+    },
+    {
+      "s": 20.32,
+      "e": 22.32,
+      "sp": "W",
+      "en": "you must strictly follow the instructions.",
+      "ko": "반드시 지침을 엄격히 따라야 합니다."
+    },
+    {
+      "s": 23.82,
+      "e": 30.7,
+      "sp": "W",
+      "en": "First, all visitors must sign in at the front desk and write down the time when they enter the building.",
+      "ko": "먼저 모든 방문객은 안내 데스크에서 입실 서명을 하고 건물에 들어온 시각을 적어야 합니다."
+    },
+    {
+      "s": 30.7,
+      "e": 34.24,
+      "sp": "W",
+      "en": "They may stay until 9 o'clock in the evening,",
+      "ko": "방문객은 저녁 9시까지 머무를 수 있지만,"
+    },
+    {
+      "s": 34.96,
+      "e": 36.94,
+      "sp": "W",
+      "en": "but overnight stays are not permitted.",
+      "ko": "숙박은 허용되지 않습니다."
+    },
+    {
+      "s": 38.0,
+      "e": 41.66,
+      "sp": "W",
+      "en": "When they leave the building, they have to sign out at the front desk.",
+      "ko": "건물을 떠날 때는 안내 데스크에서 퇴실 서명을 해야 합니다."
+    },
+    {
+      "s": 42.54,
+      "e": 45.9,
+      "sp": "W",
+      "en": "Follow these simple rules and everyone will be happy.",
+      "ko": "이 간단한 규칙들을 잘 따르면 모두가 즐거울 것입니다."
+    }
+  ],
+  "glossary": {
+    "aware": "알고 있는",
+    "boarding": "기숙, 하숙",
+    "allows": "허용하다",
+    "visitors": "방문객",
+    "strictly": "엄격하게",
+    "instructions": "지침",
+    "desk": "데스크, 안내대",
+    "enter": "들어가다",
+    "building": "건물",
+    "evening": "저녁",
+    "overnight": "하룻밤의, 숙박의",
+    "permitted": "허용된",
+    "rules": "규칙"
+  },
+  "vocab": [
+    {
+      "w": "house mistress",
+      "ko": "여성 기숙사 사감"
+    },
+    {
+      "w": "boarding house",
+      "ko": "기숙사, 하숙집"
+    },
+    {
+      "w": "sign in / sign out",
+      "ko": "입실 서명하다 / 퇴실 서명하다"
+    },
+    {
+      "w": "overnight stay",
+      "ko": "외박, 숙박"
+    },
+    {
+      "w": "permit",
+      "ko": "허용하다"
+    },
+    {
+      "w": "strictly",
+      "ko": "엄격하게"
+    }
+  ],
+  "key": [
+    "boarding",
+    "visitors",
+    "strictly",
+    "sign",
+    "overnight",
+    "permitted",
+    "rules"
+  ],
+  "notes": [
+    "화자/대상: 기숙사 사감 Ms. Hill이 신입생들에게 방문객 규칙 안내",
+    "입·퇴실 절차: 안내 데스크 입실 서명(입장 시간 기재) 및 퇴실 서명 필수",
+    "체류 제한: 저녁 9시까지 허용, 숙박(overnight stay) 금지"
+  ]
+}

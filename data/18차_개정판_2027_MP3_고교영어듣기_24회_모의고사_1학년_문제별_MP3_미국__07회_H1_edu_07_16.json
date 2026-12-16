@@ -1,0 +1,182 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_16",
+  "category": "07회",
+  "name": "H1_edu_07_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_16.mp3",
+  "title": "해양 프로그램 신청",
+  "lines": [
+    {
+      "s": 11.19,
+      "e": 19.83,
+      "sp": "M",
+      "en": "We should choose a program before we go.",
+      "ko": "가기 전에 프로그램을 하나 골라야 해."
+    },
+    {
+      "s": 20.65,
+      "e": 21.33,
+      "sp": "W",
+      "en": "It sounds good.",
+      "ko": "좋은 생각이야."
+    },
+    {
+      "s": 22.17,
+      "e": 24.55,
+      "sp": "W",
+      "en": "What programs can we register for?",
+      "ko": "어떤 프로그램에 신청할 수 있어?"
+    },
+    {
+      "s": 25.35,
+      "e": 31.05,
+      "sp": "M",
+      "en": "There's one on underwater drone simulators and a show about ocean",
+      "ko": "수중 드론 시뮬레이터 프로그램이랑 해양"
+    },
+    {
+      "s": 31.05,
+      "e": 31.53,
+      "sp": "M",
+      "en": "cleaning robots.",
+      "ko": "청소 로봇 쇼가 있어."
+    },
+    {
+      "s": 32.43,
+      "e": 33.55,
+      "sp": "W",
+      "en": "Both sound interesting,",
+      "ko": "둘 다 재미있겠네,"
+    },
+    {
+      "s": 34.75,
+      "e": 38.25,
+      "sp": "W",
+      "en": "but the drone simulator program seems more exciting.",
+      "ko": "그래도 드론 시뮬레이터 프로그램이 더 흥미로워 보여."
+    },
+    {
+      "s": 39.07,
+      "e": 39.67,
+      "sp": "M",
+      "en": "I agree.",
+      "ko": "나도 동의해."
+    },
+    {
+      "s": 40.51,
+      "e": 42.95,
+      "sp": "M",
+      "en": "I'll check if we can register for it.",
+      "ko": "신청할 수 있는지 확인해 볼게."
+    },
+    {
+      "s": 43.81,
+      "e": 46.43,
+      "sp": "M",
+      "en": "Oh, it's already fully booked.",
+      "ko": "아, 벌써 예약이 꽉 찼네."
+    },
+    {
+      "s": 47.19,
+      "e": 48.17,
+      "sp": "W",
+      "en": "That's too bad.",
+      "ko": "아쉽다."
+    },
+    {
+      "s": 49.07,
+      "e": 51.79,
+      "sp": "W",
+      "en": "What about the Ocean Cleaning Robot Show?",
+      "ko": "해양 청소 로봇 쇼는 어때?"
+    },
+    {
+      "s": 52.59,
+      "e": 55.37,
+      "sp": "M",
+      "en": "It says a few spots are still open.",
+      "ko": "아직 몇 자리가 남아 있다고 하네."
+    },
+    {
+      "s": 56.21,
+      "e": 58.21,
+      "sp": "M",
+      "en": "That also sounds worth trying.",
+      "ko": "그것도 해 볼 만할 것 같아."
+    },
+    {
+      "s": 58.21,
+      "e": 59.99,
+      "sp": "W",
+      "en": "I think so too.",
+      "ko": "나도 그렇게 생각해."
+    },
+    {
+      "s": 60.85,
+      "e": 63.91,
+      "sp": "M",
+      "en": "Then should we sign up for the robot show?",
+      "ko": "그럼 로봇 쇼에 신청할까?"
+    }
+  ],
+  "glossary": {
+    "choose": "고르다",
+    "program": "프로그램",
+    "register": "등록하다",
+    "underwater": "수중의",
+    "drone": "드론",
+    "simulators": "시뮬레이터",
+    "ocean": "해양",
+    "cleaning": "청소하는",
+    "robots": "로봇",
+    "both": "둘 다",
+    "exciting": "신나는",
+    "agree": "동의하다",
+    "fully": "완전히",
+    "booked": "예약된",
+    "spots": "자리",
+    "worth": "가치 있는"
+  },
+  "vocab": [
+    {
+      "w": "register for",
+      "ko": "~에 등록하다"
+    },
+    {
+      "w": "underwater",
+      "ko": "수중의"
+    },
+    {
+      "w": "simulator",
+      "ko": "모의실험 장치"
+    },
+    {
+      "w": "fully booked",
+      "ko": "예약이 꽉 찬"
+    },
+    {
+      "w": "spot",
+      "ko": "자리"
+    },
+    {
+      "w": "worth trying",
+      "ko": "시도해 볼 가치가 있는"
+    },
+    {
+      "w": "sign up for",
+      "ko": "~을 신청하다"
+    }
+  ],
+  "key": [
+    "underwater",
+    "drone",
+    "simulator",
+    "fully",
+    "booked",
+    "ocean",
+    "robot"
+  ],
+  "notes": [
+    "후보: 수중 드론 시뮬레이터 vs 해양 청소 로봇 쇼",
+    "드론 시뮬레이터는 예약 마감 → 자리 남은 로봇 쇼 신청 예정"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_12",
+  "category": "08회",
+  "name": "H1_edu_08_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_12.mp3",
+  "title": "단편 다큐멘터리 공모전",
+  "lines": [
+    {
+      "s": 12.24,
+      "e": 13.56,
+      "sp": "M",
+      "en": "Good afternoon.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 14.52,
+      "e": 15.36,
+      "sp": "M",
+      "en": "This is Mr.",
+      "ko": "저는 여러분의 미술 교사"
+    },
+    {
+      "s": 15.64,
+      "e": 17.24,
+      "sp": "M",
+      "en": "Leviden, your art teacher.",
+      "ko": "레비덴입니다."
+    },
+    {
+      "s": 18.16,
+      "e": 24.28,
+      "sp": "M",
+      "en": "The City Art Association holds a short documentary film contest every year.",
+      "ko": "시 예술 협회에서 매년 단편 다큐멘터리 영화 공모전을 엽니다."
+    },
+    {
+      "s": 24.28,
+      "e": 31.64,
+      "sp": "M",
+      "en": "Any first-year and second-year high school students in our city can enter the contest.",
+      "ko": "우리 시의 고등학교 1·2학년 학생이면 누구나 참가할 수 있습니다."
+    },
+    {
+      "s": 32.56,
+      "e": 33.44,
+      "sp": "M",
+      "en": "To participate,",
+      "ko": "참가하려면,"
+    },
+    {
+      "s": 34.12,
+      "e": 39.92,
+      "sp": "M",
+      "en": "you must make a 15-minute documentary film and submit it by October 10th.",
+      "ko": "15분 분량의 다큐멘터리 영화를 만들어 10월 10일까지 제출해야 합니다."
+    },
+    {
+      "s": 40.68,
+      "e": 43.0,
+      "sp": "M",
+      "en": "The topic and format are your choice.",
+      "ko": "주제와 형식은 자유입니다."
+    },
+    {
+      "s": 43.98,
+      "e": 47.56,
+      "sp": "M",
+      "en": "Application forms are on the Association's website.",
+      "ko": "지원서는 협회 웹사이트에 있습니다."
+    },
+    {
+      "s": 48.62,
+      "e": 52.36,
+      "sp": "M",
+      "en": "This is a great opportunity for future film directors.",
+      "ko": "미래의 영화감독들에게 아주 좋은 기회입니다."
+    },
+    {
+      "s": 52.36,
+      "e": 53.6,
+      "sp": "M",
+      "en": "So,",
+      "ko": "그러니,"
+    },
+    {
+      "s": 54.08,
+      "e": 57.78,
+      "sp": "M",
+      "en": "feel free to drop by my office for more information.",
+      "ko": "더 궁금한 점은 편하게 제 교무실로 들러 주세요."
+    },
+    {
+      "s": 58.94,
+      "e": 59.4,
+      "sp": "M",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "association": "협회",
+    "holds": "개최하다",
+    "documentary": "다큐멘터리",
+    "contest": "대회/공모전",
+    "enter": "참가하다",
+    "participate": "참여하다",
+    "submit": "제출하다",
+    "october": "10월",
+    "topic": "주제",
+    "format": "형식",
+    "application": "지원/신청",
+    "forms": "양식",
+    "directors": "감독들",
+    "office": "교무실/사무실"
+  },
+  "vocab": [
+    {
+      "w": "hold a contest",
+      "ko": "대회를 개최하다"
+    },
+    {
+      "w": "enter the contest",
+      "ko": "대회에 참가하다"
+    },
+    {
+      "w": "submit",
+      "ko": "제출하다"
+    },
+    {
+      "w": "format",
+      "ko": "형식"
+    },
+    {
+      "w": "application form",
+      "ko": "지원서, 신청서"
+    },
+    {
+      "w": "drop by",
+      "ko": "잠깐 들르다"
+    }
+  ],
+  "key": [
+    "documentary",
+    "contest",
+    "submit",
+    "october",
+    "application",
+    "website"
+  ],
+  "notes": [
+    "대상: 시내 고등학교 1·2학년",
+    "분량/마감: 15분 단편 다큐멘터리, 10월 10일까지 제출",
+    "주제·형식 자유, 지원서는 협회 웹사이트"
+  ]
+}

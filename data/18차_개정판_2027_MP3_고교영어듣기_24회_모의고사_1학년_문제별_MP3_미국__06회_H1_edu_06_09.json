@@ -1,0 +1,160 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_09",
+  "category": "06회",
+  "name": "H1_edu_06_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_09.mp3",
+  "title": "뮤지컬 동아리 오디션 대관",
+  "lines": [
+    {
+      "s": 14.74,
+      "e": 19.72,
+      "sp": "M",
+      "en": "I received applications from about 20 students so far.",
+      "ko": "지금까지 약 20명의 학생에게서 지원서를 받았어."
+    },
+    {
+      "s": 20.36,
+      "e": 20.78,
+      "sp": "W",
+      "en": "Wow,",
+      "ko": "와,"
+    },
+    {
+      "s": 21.36,
+      "e": 22.62,
+      "sp": "W",
+      "en": "that's a lot of applicants.",
+      "ko": "지원자가 정말 많네."
+    },
+    {
+      "s": 23.74,
+      "e": 28.56,
+      "sp": "W",
+      "en": "I had no idea that many students were interested in our musical club project.",
+      "ko": "우리 뮤지컬 동아리 프로젝트에 그렇게 많은 학생이 관심 있을 줄 몰랐어."
+    },
+    {
+      "s": 29.06,
+      "e": 29.76,
+      "sp": "M",
+      "en": "Me either.",
+      "ko": "나도 그래."
+    },
+    {
+      "s": 29.76,
+      "e": 34.44,
+      "sp": "M",
+      "en": "I'm worried that we won't be able to finish the auditions in one day.",
+      "ko": "하루 안에 오디션을 다 못 끝낼까 봐 걱정이야."
+    },
+    {
+      "s": 35.08,
+      "e": 36.1,
+      "sp": "W",
+      "en": "What's the problem?",
+      "ko": "무슨 문제인데?"
+    },
+    {
+      "s": 37.06,
+      "e": 40.58,
+      "sp": "W",
+      "en": "I'm guessing the auditions will only take about five hours.",
+      "ko": "오디션은 아마 다섯 시간 정도밖에 안 걸릴 것 같은데."
+    },
+    {
+      "s": 41.12,
+      "e": 45.3,
+      "sp": "M",
+      "en": "Yes, but I only rented the school theater for three hours.",
+      "ko": "맞아, 근데 내가 학교 극장을 세 시간만 빌렸거든."
+    },
+    {
+      "s": 46.0,
+      "e": 46.38,
+      "sp": "W",
+      "en": "Oh,",
+      "ko": "아,"
+    },
+    {
+      "s": 47.04,
+      "e": 49.62,
+      "sp": "W",
+      "en": "I'll check if we can extend the rental time.",
+      "ko": "대관 시간을 연장할 수 있는지 내가 확인해 볼게."
+    },
+    {
+      "s": 50.36,
+      "e": 52.78,
+      "sp": "W",
+      "en": "Could you give me the number for the school theater?",
+      "ko": "학교 극장 전화번호 좀 알려 줄래?"
+    },
+    {
+      "s": 53.28,
+      "e": 53.54,
+      "sp": "M",
+      "en": "Sure,",
+      "ko": "그래,"
+    },
+    {
+      "s": 54.12,
+      "e": 54.68,
+      "sp": "M",
+      "en": "wait a minute.",
+      "ko": "잠깐만."
+    }
+  ],
+  "glossary": {
+    "receive": "받다",
+    "application": "지원서",
+    "applicant": "지원자",
+    "musical": "뮤지컬",
+    "club": "동아리",
+    "audition": "오디션",
+    "guess": "추측하다",
+    "rent": "빌리다, 대관하다",
+    "theater": "극장, 강당",
+    "extend": "연장하다",
+    "rental": "대관, 대여"
+  },
+  "vocab": [
+    {
+      "w": "so far",
+      "ko": "지금까지"
+    },
+    {
+      "w": "applicant",
+      "ko": "지원자"
+    },
+    {
+      "w": "have no idea",
+      "ko": "전혀 모르다"
+    },
+    {
+      "w": "audition",
+      "ko": "오디션"
+    },
+    {
+      "w": "rent",
+      "ko": "대여하다, 빌리다"
+    },
+    {
+      "w": "extend the rental time",
+      "ko": "대관 시간을 연장하다"
+    }
+  ],
+  "key": [
+    "applications",
+    "20",
+    "musical",
+    "auditions",
+    "five",
+    "theater",
+    "extend"
+  ],
+  "notes": [
+    "뮤지컬 동아리 오디션에 약 20명이 지원함.",
+    "예상 소요 시간은 5시간인데 학교 극장은 3시간만 대관된 상태임.",
+    "여자가 대관 시간 연장 가능 여부를 확인하기 위해 극장 번호를 요청함."
+  ]
+}

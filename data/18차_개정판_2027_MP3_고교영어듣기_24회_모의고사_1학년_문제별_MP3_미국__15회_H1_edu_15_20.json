@@ -1,0 +1,158 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_20",
+  "category": "15회",
+  "name": "H1_edu_15_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_20.mp3",
+  "title": "소프트웨어 수업 등록 권유",
+  "lines": [
+    {
+      "s": 0.69,
+      "e": 9.87,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.97,
+      "e": 19.77,
+      "sp": "M",
+      "en": "Morgan is going to register for the Software Development Class for Beginners that will be offered at the Local Lifetime Education Center.",
+      "ko": "모건은 지역 평생교육센터에서 개설되는 ‘초보자를 위한 소프트웨어 개발 수업’에 등록할 예정입니다."
+    },
+    {
+      "s": 20.55,
+      "e": 23.89,
+      "sp": "M",
+      "en": "She wants to become a software engineer in the future,",
+      "ko": "그녀는 미래에 소프트웨어 엔지니어가 되고 싶어 하며,"
+    },
+    {
+      "s": 24.79,
+      "e": 29.51,
+      "sp": "M",
+      "en": "and this could be an opportunity to learn more than her school curriculum provides.",
+      "ko": "이 수업은 학교 교육과정이 제공하는 것 이상을 배울 수 있는 기회가 될 수 있습니다."
+    },
+    {
+      "s": 30.41,
+      "e": 34.73,
+      "sp": "M",
+      "en": "She is excited to learn about brainstorming, data mining,",
+      "ko": "그녀는 브레인스토밍, 데이터 마이닝,"
+    },
+    {
+      "s": 35.43,
+      "e": 36.37,
+      "sp": "M",
+      "en": "computer programming,",
+      "ko": "컴퓨터 프로그래밍"
+    },
+    {
+      "s": 37.15,
+      "e": 37.75,
+      "sp": "M",
+      "en": "and so on.",
+      "ko": "등에 대해 배울 생각에 신이 나 있습니다."
+    },
+    {
+      "s": 38.57,
+      "e": 43.27,
+      "sp": "M",
+      "en": "She finds out that her friend, Kurt, is also interested in this field.",
+      "ko": "그녀는 친구 커트도 이 분야에 관심이 있다는 것을 알게 됩니다."
+    },
+    {
+      "s": 44.37,
+      "e": 44.61,
+      "sp": "M",
+      "en": "So,",
+      "ko": "그래서,"
+    },
+    {
+      "s": 45.21,
+      "e": 49.05,
+      "sp": "M",
+      "en": "she would like to suggest that Kurt register for the class as well.",
+      "ko": "모건은 커트에게도 그 수업에 함께 등록하자고 제안하고 싶습니다."
+    },
+    {
+      "s": 49.77,
+      "e": 50.87,
+      "sp": "M",
+      "en": "In this situation,",
+      "ko": "이 상황에서,"
+    },
+    {
+      "s": 51.83,
+      "e": 55.05,
+      "sp": "M",
+      "en": "what would Morgan most likely say to Kurt?",
+      "ko": "모건이 커트에게 할 말로 가장 적절한 것은 무엇일까요?"
+    },
+    {
+      "s": 55.75,
+      "e": 56.47,
+      "sp": "M",
+      "en": "Kurt.",
+      "ko": "커트."
+    }
+  ],
+  "glossary": {
+    "register": "등록하다",
+    "software": "소프트웨어",
+    "development": "개발",
+    "beginner": "초보자",
+    "offer": "개설하다, 제공하다",
+    "engineer": "엔지니어, 기술자",
+    "opportunity": "기회",
+    "curriculum": "교육과정",
+    "brainstorming": "브레인스토밍",
+    "data mining": "데이터 마이닝",
+    "programming": "프로그래밍",
+    "field": "분야",
+    "suggest": "제안하다"
+  },
+  "vocab": [
+    {
+      "w": "register for",
+      "ko": "~에 등록하다"
+    },
+    {
+      "w": "opportunity",
+      "ko": "기회"
+    },
+    {
+      "w": "curriculum",
+      "ko": "교육과정"
+    },
+    {
+      "w": "data mining",
+      "ko": "데이터 마이닝"
+    },
+    {
+      "w": "find out",
+      "ko": "알아내다, 알게 되다"
+    },
+    {
+      "w": "suggest",
+      "ko": "제안하다"
+    },
+    {
+      "w": "as well",
+      "ko": "~도 또한"
+    }
+  ],
+  "key": [
+    "register",
+    "software",
+    "engineer",
+    "curriculum",
+    "field",
+    "suggest"
+  ],
+  "notes": [
+    "수업명: 지역 평생교육센터 ‘초보자를 위한 소프트웨어 개발 수업’.",
+    "주요 내용: 브레인스토밍, 데이터 마이닝, 컴퓨터 프로그래밍 등.",
+    "상황: 모건이 같은 분야에 관심 있는 친구 커트에게 함께 등록하자고 제안하려는 상황."
+  ]
+}

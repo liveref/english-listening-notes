@@ -1,0 +1,168 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_13",
+  "category": "01회",
+  "name": "H1_edu_01_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_13.mp3",
+  "title": "판매 행사 가격표와 QR코드 준비",
+  "lines": [
+    {
+      "s": 0.78,
+      "e": 19.24,
+      "sp": "W",
+      "en": "I finished checking the list of items.",
+      "ko": "물품 목록 확인을 마쳤어."
+    },
+    {
+      "s": 20.06,
+      "e": 20.38,
+      "sp": "M",
+      "en": "Great.",
+      "ko": "좋아."
+    },
+    {
+      "s": 21.22,
+      "e": 25.7,
+      "sp": "M",
+      "en": "I've already posted the notice on the school bulletin board.",
+      "ko": "학교 게시판에 공지문은 이미 붙여 뒀어."
+    },
+    {
+      "s": 26.26,
+      "e": 26.68,
+      "sp": "W",
+      "en": "Perfect.",
+      "ko": "완벽하네."
+    },
+    {
+      "s": 26.68,
+      "e": 27.82,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "아,"
+    },
+    {
+      "s": 28.34,
+      "e": 31.62,
+      "sp": "W",
+      "en": "I should check the price tags for each item.",
+      "ko": "각 물품의 가격표도 확인해 봐야겠다."
+    },
+    {
+      "s": 32.28,
+      "e": 32.72,
+      "sp": "M",
+      "en": "Right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 33.56,
+      "e": 35.04,
+      "sp": "M",
+      "en": "Are they all printed out?",
+      "ko": "다 인쇄됐어?"
+    },
+    {
+      "s": 35.6,
+      "e": 36.34,
+      "sp": "W",
+      "en": "Let's see.",
+      "ko": "어디 보자."
+    },
+    {
+      "s": 37.2,
+      "e": 40.84,
+      "sp": "W",
+      "en": "Oh, some of them are not printed out.",
+      "ko": "어, 몇 개는 아직 인쇄가 안 됐네."
+    },
+    {
+      "s": 41.58,
+      "e": 43.22,
+      "sp": "M",
+      "en": "I'll print them out now.",
+      "ko": "내가 지금 인쇄해 올게."
+    },
+    {
+      "s": 44.0,
+      "e": 44.42,
+      "sp": "W",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 45.08,
+      "e": 48.52,
+      "sp": "W",
+      "en": "Then I'll make the QR payment code right away.",
+      "ko": "그럼 나는 바로 QR 결제 코드를 만들게."
+    },
+    {
+      "s": 49.2,
+      "e": 49.7,
+      "sp": "M",
+      "en": "Alright.",
+      "ko": "좋아."
+    },
+    {
+      "s": 50.2,
+      "e": 51.92,
+      "sp": "M",
+      "en": "We definitely need that.",
+      "ko": "그게 꼭 필요하지."
+    }
+  ],
+  "glossary": {
+    "finished": "마쳤다",
+    "checking": "확인하는",
+    "items": "물품들",
+    "posted": "게시했다",
+    "notice": "공지문",
+    "bulletin": "게시판의",
+    "board": "판",
+    "price": "가격",
+    "tags": "표, 꼬리표",
+    "printed": "인쇄된",
+    "payment": "결제",
+    "code": "코드",
+    "definitely": "반드시, 확실히"
+  },
+  "vocab": [
+    {
+      "w": "bulletin board",
+      "ko": "게시판"
+    },
+    {
+      "w": "price tag",
+      "ko": "가격표"
+    },
+    {
+      "w": "print out",
+      "ko": "인쇄하다, 출력하다"
+    },
+    {
+      "w": "QR payment code",
+      "ko": "QR 결제 코드"
+    },
+    {
+      "w": "right away",
+      "ko": "곧바로, 즉시"
+    },
+    {
+      "w": "definitely",
+      "ko": "틀림없이, 꼭"
+    }
+  ],
+  "key": [
+    "bulletin",
+    "board",
+    "price",
+    "tags",
+    "printed",
+    "payment"
+  ],
+  "notes": [
+    "완료된 일: 물품 목록 확인(여자), 학교 게시판 공지 부착(남자).",
+    "남자가 할 일: 아직 출력되지 않은 일부 가격표(price tags) 인쇄.",
+    "여자가 할 일: QR 결제 코드(QR payment code) 제작."
+  ]
+}

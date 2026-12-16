@@ -1,0 +1,235 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_05",
+  "category": "07회",
+  "name": "H1_edu_07_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_05.mp3",
+  "title": "독서 모임 장소 변경",
+  "lines": [
+    {
+      "s": 15.78,
+      "e": 16.46,
+      "sp": "M",
+      "en": "Hi,",
+      "ko": "안녕,"
+    },
+    {
+      "s": 17.86,
+      "e": 18.0,
+      "sp": "M",
+      "en": "Sarah.",
+      "ko": "세라."
+    },
+    {
+      "s": 18.66,
+      "e": 19.24,
+      "sp": "M",
+      "en": "It's Mark.",
+      "ko": "나 마크야."
+    },
+    {
+      "s": 20.04,
+      "e": 23.7,
+      "sp": "M",
+      "en": "I wanted to talk to you about the upcoming book club meeting.",
+      "ko": "다가오는 독서 모임에 대해 이야기하려고 했어."
+    },
+    {
+      "s": 24.5,
+      "e": 25.52,
+      "sp": "W",
+      "en": "Oh, hi, Mark.",
+      "ko": "아, 안녕, 마크."
+    },
+    {
+      "s": 26.16,
+      "e": 26.64,
+      "sp": "W",
+      "en": "What's up?",
+      "ko": "무슨 일이야?"
+    },
+    {
+      "s": 27.3,
+      "e": 27.9,
+      "sp": "M",
+      "en": "Unfortunately,",
+      "ko": "아쉽게도,"
+    },
+    {
+      "s": 28.44,
+      "e": 33.48,
+      "sp": "M",
+      "en": "there has been a change in the location of our meeting scheduled for this Saturday.",
+      "ko": "이번 주 토요일로 예정된 모임 장소가 바뀌었어."
+    },
+    {
+      "s": 33.48,
+      "e": 33.76,
+      "sp": "M",
+      "en": "Saturday.",
+      "ko": "토요일 말야."
+    },
+    {
+      "s": 34.24,
+      "e": 34.88,
+      "sp": "W",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 35.42,
+      "e": 36.1,
+      "sp": "W",
+      "en": "What happened?",
+      "ko": "무슨 일이 생겼어?"
+    },
+    {
+      "s": 36.94,
+      "e": 37.92,
+      "sp": "M",
+      "en": "The study cafe,",
+      "ko": "스터디 카페가,"
+    },
+    {
+      "s": 38.58,
+      "e": 39.64,
+      "sp": "M",
+      "en": "where we had booked,",
+      "ko": "우리가 예약했던 곳인데,"
+    },
+    {
+      "s": 40.1,
+      "e": 44.36,
+      "sp": "M",
+      "en": "just informed us that their air conditioner is out of order.",
+      "ko": "방금 에어컨이 고장 났다고 알려왔어."
+    },
+    {
+      "s": 45.14,
+      "e": 45.74,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "그렇구나."
+    },
+    {
+      "s": 46.58,
+      "e": 49.3,
+      "sp": "W",
+      "en": "So where will the meeting be now?",
+      "ko": "그럼 모임은 이제 어디서 해?"
+    },
+    {
+      "s": 49.78,
+      "e": 53.22,
+      "sp": "M",
+      "en": "We managed to secure the community center seminar room.",
+      "ko": "주민센터 세미나실을 가까스로 확보했어."
+    },
+    {
+      "s": 53.96,
+      "e": 54.3,
+      "sp": "W",
+      "en": "Alright.",
+      "ko": "좋아."
+    },
+    {
+      "s": 55.2,
+      "e": 56.8,
+      "sp": "W",
+      "en": "Could you please share the address?",
+      "ko": "주소 좀 공유해 줄 수 있어?"
+    },
+    {
+      "s": 57.46,
+      "e": 58.12,
+      "sp": "M",
+      "en": "No problem.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 58.92,
+      "e": 61.3,
+      "sp": "M",
+      "en": "I'll send you a text message with the details.",
+      "ko": "세부 정보와 함께 문자 메시지를 보내 줄게."
+    },
+    {
+      "s": 61.3,
+      "e": 63.94,
+      "sp": "W",
+      "en": "Thanks for handling the situation,",
+      "ko": "상황 잘 처리해 줘서 고마워,"
+    },
+    {
+      "s": 64.58,
+      "e": 64.7,
+      "sp": "W",
+      "en": "Mark.",
+      "ko": "마크."
+    }
+  ],
+  "glossary": {
+    "upcoming": "다가오는",
+    "club": "동아리/모임",
+    "unfortunately": "유감스럽게도",
+    "location": "장소",
+    "saturday": "토요일",
+    "booked": "예약한",
+    "informed": "알렸다",
+    "air": "공기",
+    "conditioner": "에어컨",
+    "order": "작동/순서",
+    "managed": "간신히 해냈다",
+    "secure": "확보하다",
+    "community": "지역사회",
+    "center": "센터",
+    "seminar": "세미나",
+    "address": "주소",
+    "details": "세부 사항",
+    "handling": "처리하는 것",
+    "situation": "상황"
+  },
+  "vocab": [
+    {
+      "w": "upcoming",
+      "ko": "다가오는"
+    },
+    {
+      "w": "unfortunately",
+      "ko": "불행히도, 유감스럽게도"
+    },
+    {
+      "w": "inform",
+      "ko": "알리다, 통지하다"
+    },
+    {
+      "w": "out of order",
+      "ko": "고장 난"
+    },
+    {
+      "w": "manage to",
+      "ko": "가까스로 ~하다"
+    },
+    {
+      "w": "secure",
+      "ko": "확보하다"
+    },
+    {
+      "w": "handle the situation",
+      "ko": "상황을 처리하다"
+    }
+  ],
+  "key": [
+    "location",
+    "study",
+    "cafe",
+    "conditioner",
+    "community",
+    "seminar",
+    "address"
+  ],
+  "notes": [
+    "이번 주 토요일 독서 모임 장소 변경 통화",
+    "변경 사유: 예약한 스터디 카페 에어컨 고장",
+    "새 장소: 주민센터 세미나실 (주소는 문자로 전송 예정)"
+  ]
+}

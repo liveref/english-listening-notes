@@ -1,0 +1,176 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_01",
+  "category": "14회",
+  "name": "H1_edu_14_01.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_01.mp3",
+  "title": "손잡이 있는 호랑이 유리잔 주문",
+  "lines": [
+    {
+      "s": 12.45,
+      "e": 14.23,
+      "sp": "M",
+      "en": "How time flies!",
+      "ko": "시간이 정말 빠르네요!"
+    },
+    {
+      "s": 15.43,
+      "e": 17.99,
+      "sp": "M",
+      "en": "Shall we give little gifts to our guests?",
+      "ko": "손님들께 작은 선물을 드릴까요?"
+    },
+    {
+      "s": 19.07,
+      "e": 20.57,
+      "sp": "M",
+      "en": "I think glasses would be nice.",
+      "ko": "유리잔이 좋을 것 같아요."
+    },
+    {
+      "s": 21.29,
+      "e": 22.09,
+      "sp": "W",
+      "en": "Good idea.",
+      "ko": "좋은 생각이에요."
+    },
+    {
+      "s": 22.79,
+      "e": 25.01,
+      "sp": "W",
+      "en": "Let's choose a design from the website.",
+      "ko": "웹사이트에서 디자인을 골라 봐요."
+    },
+    {
+      "s": 25.69,
+      "e": 28.11,
+      "sp": "M",
+      "en": "There are two types of glasses here.",
+      "ko": "여기 두 종류의 유리잔이 있네요."
+    },
+    {
+      "s": 28.97,
+      "e": 32.15,
+      "sp": "M",
+      "en": "One with a handle and one without a handle.",
+      "ko": "손잡이가 있는 것과 없는 것이요."
+    },
+    {
+      "s": 32.99,
+      "e": 36.33,
+      "sp": "W",
+      "en": "I think the one with a handle would be more convenient.",
+      "ko": "손잡이가 있는 게 더 편리할 것 같아요."
+    },
+    {
+      "s": 37.05,
+      "e": 37.59,
+      "sp": "M",
+      "en": "I agree.",
+      "ko": "동의해요."
+    },
+    {
+      "s": 38.51,
+      "e": 41.81,
+      "sp": "M",
+      "en": "And we can choose an image for the center of the glasses.",
+      "ko": "그리고 유리잔 가운데에 넣을 그림을 고를 수 있어요."
+    },
+    {
+      "s": 42.75,
+      "e": 45.61,
+      "sp": "W",
+      "en": "Since Kevin was born in the year of the tiger,",
+      "ko": "케빈이 호랑이띠에 태어났으니까,"
+    },
+    {
+      "s": 46.23,
+      "e": 47.39,
+      "sp": "W",
+      "en": "the tiger would be best.",
+      "ko": "호랑이가 제일 좋겠어요."
+    },
+    {
+      "s": 47.99,
+      "e": 48.35,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "좋아요."
+    },
+    {
+      "s": 49.11,
+      "e": 51.89,
+      "sp": "M",
+      "en": "And let's put the letter K at the bottom.",
+      "ko": "그리고 아래쪽에 알파벳 K를 넣죠."
+    },
+    {
+      "s": 51.89,
+      "e": 52.89,
+      "sp": "M",
+      "en": "Great.",
+      "ko": "아주 좋네요."
+    },
+    {
+      "s": 53.73,
+      "e": 55.71,
+      "sp": "W",
+      "en": "I hope our guests like the gifts.",
+      "ko": "손님들이 선물을 좋아하셨으면 좋겠어요."
+    }
+  ],
+  "glossary": {
+    "guest": "손님",
+    "gift": "선물",
+    "glass": "유리잔",
+    "design": "디자인",
+    "website": "웹사이트",
+    "handle": "손잡이",
+    "convenient": "편리한",
+    "agree": "동의하다",
+    "image": "그림, 이미지",
+    "center": "가운데",
+    "tiger": "호랑이",
+    "letter": "글자",
+    "bottom": "아래쪽"
+  },
+  "vocab": [
+    {
+      "w": "how time flies",
+      "ko": "시간이 참 빠르다"
+    },
+    {
+      "w": "handle",
+      "ko": "손잡이"
+    },
+    {
+      "w": "convenient",
+      "ko": "편리한"
+    },
+    {
+      "w": "year of the tiger",
+      "ko": "호랑이띠의 해"
+    },
+    {
+      "w": "letter",
+      "ko": "글자, 알파벳"
+    },
+    {
+      "w": "at the bottom",
+      "ko": "맨 아래에"
+    }
+  ],
+  "key": [
+    "glasses",
+    "handle",
+    "convenient",
+    "center",
+    "tiger",
+    "letter",
+    "bottom"
+  ],
+  "notes": [
+    "품목: 손님 답례품용 유리잔(glasses)",
+    "형태: 손잡이 있는 유형(with a handle) 선택",
+    "디자인: 가운데 호랑이(tiger) 그림, 아래쪽 알파벳 K"
+  ]
+}

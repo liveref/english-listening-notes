@@ -1,0 +1,181 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_02",
+  "category": "17회",
+  "name": "H1_edu_17_02.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_02.mp3",
+  "title": "직소 퍼즐 맞추는 요령",
+  "lines": [
+    {
+      "s": 21.18,
+      "e": 24.14,
+      "sp": "W",
+      "en": "It's not really that difficult.",
+      "ko": "사실 그렇게 어렵지 않아."
+    },
+    {
+      "s": 24.54,
+      "e": 26.32,
+      "sp": "W",
+      "en": "Why don't we work on it together?",
+      "ko": "우리 같이 해 보는 게 어때?"
+    },
+    {
+      "s": 27.08,
+      "e": 28.22,
+      "sp": "W",
+      "en": "I can give you some tips.",
+      "ko": "내가 몇 가지 요령을 알려 줄게."
+    },
+    {
+      "s": 28.22,
+      "e": 29.3,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "좋아,"
+    },
+    {
+      "s": 29.86,
+      "e": 31.2,
+      "sp": "M",
+      "en": "what should we do first?",
+      "ko": "먼저 무엇부터 해야 해?"
+    },
+    {
+      "s": 31.88,
+      "e": 36.38,
+      "sp": "W",
+      "en": "We first need to spread out the pieces and start sorting them.",
+      "ko": "먼저 조각들을 펼쳐 놓고 분류하기 시작해야 해."
+    },
+    {
+      "s": 36.96,
+      "e": 37.62,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "알겠어,"
+    },
+    {
+      "s": 38.12,
+      "e": 41.46,
+      "sp": "M",
+      "en": "you mean sort them based on similar colors and patterns?",
+      "ko": "비슷한 색깔과 무늬를 기준으로 분류하라는 말이야?"
+    },
+    {
+      "s": 42.04,
+      "e": 42.44,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 43.0,
+      "e": 46.24,
+      "sp": "W",
+      "en": "and set aside all the edge pieces as well.",
+      "ko": "그리고 테두리 조각들도 모두 따로 빼 두어."
+    },
+    {
+      "s": 46.86,
+      "e": 47.62,
+      "sp": "M",
+      "en": "That's easy.",
+      "ko": "그건 쉽네."
+    },
+    {
+      "s": 48.5,
+      "e": 51.14,
+      "sp": "M",
+      "en": "Then, should we start assembling the border?",
+      "ko": "그럼 테두리부터 맞추기 시작해야 할까?"
+    },
+    {
+      "s": 51.76,
+      "e": 52.3,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 52.94,
+      "e": 59.12,
+      "sp": "W",
+      "en": "Next, focus on a small section at a time instead of moving all over the puzzle.",
+      "ko": "그다음에는 퍼즐 전체를 옮겨 다니지 말고 한 번에 작은 구역씩 집중해."
+    },
+    {
+      "s": 59.84,
+      "e": 60.28,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 60.92,
+      "e": 62.84,
+      "sp": "M",
+      "en": "I think I'm getting the hang of this.",
+      "ko": "이제 좀 감이 잡히는 것 같아."
+    }
+  ],
+  "glossary": {
+    "difficult": "어려운",
+    "tips": "요령, 조언",
+    "spread": "펼치다",
+    "pieces": "조각들",
+    "sorting": "분류하는 것",
+    "based": "기반으로",
+    "similar": "비슷한",
+    "colors": "색깔들",
+    "patterns": "무늬들",
+    "aside": "따로, 옆에",
+    "edge": "가장자리, 테두리",
+    "assembling": "조립하는 것",
+    "border": "테두리",
+    "focus": "집중하다",
+    "section": "구역, 부분",
+    "instead": "대신에"
+  },
+  "vocab": [
+    {
+      "w": "spread out",
+      "ko": "펼치다"
+    },
+    {
+      "w": "sort",
+      "ko": "분류하다"
+    },
+    {
+      "w": "based on",
+      "ko": "~을 기준으로"
+    },
+    {
+      "w": "set aside",
+      "ko": "따로 빼 두다"
+    },
+    {
+      "w": "edge piece",
+      "ko": "테두리 조각"
+    },
+    {
+      "w": "assemble",
+      "ko": "조립하다, 맞추다"
+    },
+    {
+      "w": "get the hang of",
+      "ko": "~의 요령을 터득하다"
+    }
+  ],
+  "key": [
+    "sort",
+    "similar",
+    "edge",
+    "border",
+    "section",
+    "puzzle"
+  ],
+  "notes": [
+    "1단계: 조각을 펼쳐 놓고 비슷한 색깔·무늬별로 분류하며 테두리 조각을 따로 빼 둔다.",
+    "2단계: 테두리를 먼저 맞춘 뒤 한 번에 작은 구역씩 집중해서 맞춘다."
+  ]
+}

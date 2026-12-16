@@ -1,0 +1,212 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_08",
+  "category": "09회",
+  "name": "H1_edu_09_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_08.mp3",
+  "title": "휴대전화 수리 접수하기",
+  "lines": [
+    {
+      "s": 1.07,
+      "e": 1.59,
+      "sp": "W",
+      "en": "Hello.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 10.33,
+      "e": 11.21,
+      "sp": "W",
+      "en": "Can I ask you something?",
+      "ko": "뭐 좀 여쭤봐도 될까요?"
+    },
+    {
+      "s": 11.65,
+      "e": 11.97,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "네, 물론이죠."
+    },
+    {
+      "s": 12.65,
+      "e": 13.93,
+      "sp": "M",
+      "en": "What can I do for you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 14.29,
+      "e": 16.27,
+      "sp": "W",
+      "en": "I'm here to get my cell phone repaired,",
+      "ko": "휴대전화 수리를 받으러 왔는데,"
+    },
+    {
+      "s": 17.11,
+      "e": 18.49,
+      "sp": "W",
+      "en": "but I don't know where to go.",
+      "ko": "어디로 가야 할지 모르겠어요."
+    },
+    {
+      "s": 19.03,
+      "e": 19.25,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "아,"
+    },
+    {
+      "s": 19.71,
+      "e": 21.47,
+      "sp": "M",
+      "en": "you've come to the right place.",
+      "ko": "잘 찾아오셨어요."
+    },
+    {
+      "s": 22.01,
+      "e": 23.31,
+      "sp": "M",
+      "en": "You can register here.",
+      "ko": "여기서 접수하시면 됩니다."
+    },
+    {
+      "s": 23.89,
+      "e": 24.33,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "잘됐네요."
+    },
+    {
+      "s": 25.01,
+      "e": 26.63,
+      "sp": "W",
+      "en": "Should I fill in a form or something?",
+      "ko": "신청서 같은 걸 작성해야 하나요?"
+    },
+    {
+      "s": 26.63,
+      "e": 27.53,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 28.03,
+      "e": 28.57,
+      "sp": "M",
+      "en": "But first,",
+      "ko": "하지만 먼저,"
+    },
+    {
+      "s": 29.03,
+      "e": 30.51,
+      "sp": "M",
+      "en": "please take this number.",
+      "ko": "이 번호표를 받아가세요."
+    },
+    {
+      "s": 30.99,
+      "e": 31.37,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "네."
+    },
+    {
+      "s": 32.47,
+      "e": 34.23,
+      "sp": "W",
+      "en": "Will I need to wait for long?",
+      "ko": "오래 기다려야 할까요?"
+    },
+    {
+      "s": 34.91,
+      "e": 35.89,
+      "sp": "M",
+      "en": "I don't think so.",
+      "ko": "그렇지는 않을 것 같아요."
+    },
+    {
+      "s": 36.55,
+      "e": 37.39,
+      "sp": "M",
+      "en": "Here's the form.",
+      "ko": "여기 신청서입니다."
+    },
+    {
+      "s": 38.11,
+      "e": 40.13,
+      "sp": "M",
+      "en": "If you fill it in and wait there,",
+      "ko": "작성하신 뒤 저쪽에서 기다리시면,"
+    },
+    {
+      "s": 40.99,
+      "e": 43.45,
+      "sp": "M",
+      "en": "one of our engineers will call your number.",
+      "ko": "저희 기사님 중 한 분이 번호를 불러드릴 겁니다."
+    },
+    {
+      "s": 43.95,
+      "e": 44.65,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "ask": "묻다",
+    "cell": "휴대용",
+    "phone": "전화기",
+    "repaired": "수리된",
+    "right": "올바른",
+    "place": "장소",
+    "register": "접수하다, 등록하다",
+    "fill": "채우다",
+    "form": "양식, 신청서",
+    "first": "먼저",
+    "number": "번호",
+    "wait": "기다리다",
+    "long": "오래",
+    "engineers": "기사, 엔지니어",
+    "call": "부르다"
+  },
+  "vocab": [
+    {
+      "w": "get ~ repaired",
+      "ko": "~을 수리받다"
+    },
+    {
+      "w": "come to the right place",
+      "ko": "잘 찾아오다"
+    },
+    {
+      "w": "register",
+      "ko": "접수하다, 등록하다"
+    },
+    {
+      "w": "fill in a form",
+      "ko": "양식을 작성하다"
+    },
+    {
+      "w": "take a number",
+      "ko": "번호표를 뽑다/받다"
+    },
+    {
+      "w": "engineer",
+      "ko": "수리 기사, 엔지니어"
+    }
+  ],
+  "key": [
+    "phone",
+    "repaired",
+    "register",
+    "form",
+    "number",
+    "engineers"
+  ],
+  "notes": [
+    "여자는 휴대전화 수리를 위해 서비스센터 접수처를 찾음.",
+    "직원의 안내에 따라 번호표를 받고 수리 신청서를 작성해야 함.",
+    "신청서를 작성하고 대기하면 수리 기사가 번호를 호명할 예정임."
+  ]
+}

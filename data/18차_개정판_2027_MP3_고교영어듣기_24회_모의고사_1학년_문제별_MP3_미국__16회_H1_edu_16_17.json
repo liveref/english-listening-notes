@@ -1,0 +1,166 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_17",
+  "category": "16회",
+  "name": "H1_edu_16_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_17.mp3",
+  "title": "식당에 두고 온 재킷 찾기",
+  "lines": [
+    {
+      "s": 7.41,
+      "e": 8.11,
+      "sp": "M",
+      "en": "Hi,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 20.78,
+      "e": 24.56,
+      "sp": "M",
+      "en": "I think I might have left my jacket in the restaurant this afternoon.",
+      "ko": "오늘 오후에 식당에 제 재킷을 두고 온 것 같아요."
+    },
+    {
+      "s": 25.16,
+      "e": 27.04,
+      "sp": "M",
+      "en": "It's a brown leather jacket.",
+      "ko": "갈색 가죽 재킷이에요."
+    },
+    {
+      "s": 27.5,
+      "e": 28.98,
+      "sp": "W",
+      "en": "One moment please.",
+      "ko": "잠시만 기다려 주세요."
+    },
+    {
+      "s": 30.16,
+      "e": 32.5,
+      "sp": "W",
+      "en": "Sir, I think we have your jacket.",
+      "ko": "손님, 저희가 손님 재킷을 보관 중인 것 같습니다."
+    },
+    {
+      "s": 32.5,
+      "e": 36.96,
+      "sp": "W",
+      "en": "It has a stand collar and two zipper chest pockets, right?",
+      "ko": "스탠드 카라에 가슴 지퍼 주머니가 두 개 달린 것 맞으시죠?"
+    },
+    {
+      "s": 37.46,
+      "e": 38.54,
+      "sp": "M",
+      "en": "Yes, that's right.",
+      "ko": "네, 맞습니다."
+    },
+    {
+      "s": 39.1,
+      "e": 40.72,
+      "sp": "M",
+      "en": "I'm so glad it's there.",
+      "ko": "거기에 있다니 정말 다행이네요."
+    },
+    {
+      "s": 41.18,
+      "e": 42.08,
+      "sp": "W",
+      "en": "Don't worry, sir.",
+      "ko": "걱정하지 마세요, 손님."
+    },
+    {
+      "s": 42.56,
+      "e": 45.44,
+      "sp": "W",
+      "en": "We will keep it safe until you come and pick it up.",
+      "ko": "찾으러 오실 때까지 안전하게 보관해 두겠습니다."
+    },
+    {
+      "s": 45.88,
+      "e": 49.84,
+      "sp": "M",
+      "en": "I'm at work, so I will have my son pick it up around five.",
+      "ko": "제가 지금 직장이라 5시쯤에 아들을 보내서 찾아가게 할게요."
+    },
+    {
+      "s": 50.5,
+      "e": 51.24,
+      "sp": "W",
+      "en": "No problem.",
+      "ko": "문제없습니다."
+    },
+    {
+      "s": 51.88,
+      "e": 53.0,
+      "sp": "W",
+      "en": "Can I have your name, please?",
+      "ko": "성함을 알려 주시겠어요?"
+    },
+    {
+      "s": 53.5,
+      "e": 54.98,
+      "sp": "M",
+      "en": "My name is Steve Adams,",
+      "ko": "제 이름은 스티브 애덤스이고,"
+    },
+    {
+      "s": 55.56,
+      "e": 56.76,
+      "sp": "M",
+      "en": "and my son is Harry.",
+      "ko": "아들 이름은 해리입니다."
+    }
+  ],
+  "glossary": {
+    "jacket": "재킷",
+    "restaurant": "식당",
+    "leather": "가죽",
+    "stand collar": "스탠드 카라(차이나 카라)",
+    "zipper": "지퍼",
+    "chest pocket": "가슴 주머니",
+    "safe": "안전한",
+    "pick up": "찾아가다",
+    "work": "직장, 일",
+    "glad": "기쁜, 다행인",
+    "afternoon": "오후"
+  },
+  "vocab": [
+    {
+      "w": "might have p.p.",
+      "ko": "~했을지도 모른다"
+    },
+    {
+      "w": "leather jacket",
+      "ko": "가죽 재킷"
+    },
+    {
+      "w": "stand collar",
+      "ko": "스탠드 카라"
+    },
+    {
+      "w": "keep it safe",
+      "ko": "안전하게 보관하다"
+    },
+    {
+      "w": "have someone do",
+      "ko": "~에게 ~하도록 시키다"
+    },
+    {
+      "w": "chest pocket",
+      "ko": "가슴 주머니"
+    }
+  ],
+  "key": [
+    "brown",
+    "leather",
+    "jacket",
+    "zipper",
+    "five",
+    "harry"
+  ],
+  "notes": [
+    "분실물: 스탠드 카라와 가슴 지퍼 주머니 2개가 달린 갈색 가죽 재킷.",
+    "분실자: 스티브 애덤스 (현재 근무 중).",
+    "수령 계획: 오후 5시경 아들 해리가 대신 수령 예정."
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_06",
+  "category": "24회",
+  "name": "H1_edu_24_06.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_06.mp3",
+  "title": "인도 여행 음식 조언",
+  "lines": [
+    {
+      "s": 8.89,
+      "e": 13.91,
+      "sp": "M",
+      "en": "Hey Ella, you must be excited about the trip to India.",
+      "ko": "안녕, 엘라, 인도 여행 때문에 엄청 들떴겠다."
+    },
+    {
+      "s": 14.59,
+      "e": 15.65,
+      "sp": "M",
+      "en": "Are you all set?",
+      "ko": "준비는 다 됐어?"
+    },
+    {
+      "s": 16.07,
+      "e": 19.35,
+      "sp": "W",
+      "en": "Yes, I can't wait to jump on the plane,",
+      "ko": "응, 빨리 비행기에 타고 싶어,"
+    },
+    {
+      "s": 20.05,
+      "e": 22.69,
+      "sp": "W",
+      "en": "but I'm concerned about one thing.",
+      "ko": "그런데 한 가지 걱정되는 게 있어."
+    },
+    {
+      "s": 23.27,
+      "e": 24.77,
+      "sp": "M",
+      "en": "Oh, what is it?",
+      "ko": "아, 그게 뭔데?"
+    },
+    {
+      "s": 25.44,
+      "e": 28.69,
+      "sp": "W",
+      "en": "I hear that Indian cuisine is very spicy.",
+      "ko": "인도 요리가 엄청 맵다고 들었거든."
+    },
+    {
+      "s": 28.69,
+      "e": 31.15,
+      "sp": "W",
+      "en": "What if I don't like it?",
+      "ko": "내 입맛에 안 맞으면 어쩌지?"
+    },
+    {
+      "s": 31.97,
+      "e": 33.95,
+      "sp": "M",
+      "en": "You never know until you try.",
+      "ko": "먹어 보기 전엔 모르는 거지."
+    },
+    {
+      "s": 34.85,
+      "e": 37.71,
+      "sp": "W",
+      "en": "I'd better bring some Korean food with me.",
+      "ko": "한국 음식을 좀 챙겨 가는 게 좋겠어."
+    },
+    {
+      "s": 38.47,
+      "e": 42.87,
+      "sp": "M",
+      "en": "But one of the beauties of travel is eating the local food.",
+      "ko": "하지만 여행의 묘미 중 하나는 현지 음식을 먹는 거야."
+    },
+    {
+      "s": 43.85,
+      "e": 45.17,
+      "sp": "M",
+      "en": "You should give it a try.",
+      "ko": "한번 시도해 봐."
+    },
+    {
+      "s": 46.13,
+      "e": 48.15,
+      "sp": "W",
+      "en": "I see your point.",
+      "ko": "무슨 말인지 알겠어."
+    },
+    {
+      "s": 48.95,
+      "e": 54.89,
+      "sp": "M",
+      "en": "Trying Indian food is one of the best ways to experience Indian culture.",
+      "ko": "인도 음식을 먹어 보는 게 인도 문화를 경험하는 가장 좋은 방법 중 하나야."
+    },
+    {
+      "s": 54.89,
+      "e": 56.21,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "알겠어,"
+    },
+    {
+      "s": 56.79,
+      "e": 57.89,
+      "sp": "W",
+      "en": "thanks for your advice.",
+      "ko": "조언 고마워."
+    }
+  ],
+  "glossary": {
+    "excited": "들뜬, 신난",
+    "all set": "모든 준비가 된",
+    "concerned": "걱정하는",
+    "cuisine": "요리",
+    "spicy": "매운",
+    "beauty": "묘미, 매력",
+    "local": "현지의",
+    "give it a try": "시도해 보다",
+    "culture": "문화"
+  },
+  "vocab": [
+    {
+      "w": "all set",
+      "ko": "모든 준비가 끝난"
+    },
+    {
+      "w": "be concerned about",
+      "ko": "~에 대해 걱정하다"
+    },
+    {
+      "w": "cuisine",
+      "ko": "(특정 지역의) 요리"
+    },
+    {
+      "w": "spicy",
+      "ko": "매운"
+    },
+    {
+      "w": "local food",
+      "ko": "현지 음식"
+    },
+    {
+      "w": "I see your point",
+      "ko": "네 요지를 알겠다"
+    }
+  ],
+  "key": [
+    "India",
+    "cuisine",
+    "spicy",
+    "local food",
+    "culture"
+  ],
+  "notes": [
+    "여자의 걱정: 인도 요리가 너무 매워 입에 안 맞을까 우려함",
+    "남자의 의견: 현지 음식 체험이 여행의 묘미이자 문화를 경험하는 좋은 방법",
+    "여자의 반응: 남자의 조언을 수긍하고 감사함"
+  ]
+}

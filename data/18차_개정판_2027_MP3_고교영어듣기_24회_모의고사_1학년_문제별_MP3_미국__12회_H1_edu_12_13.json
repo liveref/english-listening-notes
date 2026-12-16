@@ -1,0 +1,160 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_13",
+  "category": "12회",
+  "name": "H1_edu_12_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_13.mp3",
+  "title": "모금 행사 포토부스 기획",
+  "lines": [
+    {
+      "s": 11.6,
+      "e": 16.4,
+      "sp": "W",
+      "en": "I'm supposed to run a booth at our school fundraising event next week,",
+      "ko": "다음 주 학교 모금 행사에서 부스를 운영해야 하는데,"
+    },
+    {
+      "s": 16.88,
+      "e": 18.86,
+      "sp": "W",
+      "en": "but I'm not sure what to do.",
+      "ko": "뭘 해야 할지 잘 모르겠어."
+    },
+    {
+      "s": 19.26,
+      "e": 21.98,
+      "sp": "M",
+      "en": "How about offering face painting for the visitors?",
+      "ko": "방문객들에게 페이스 페인팅을 해주는 건 어때?"
+    },
+    {
+      "s": 22.88,
+      "e": 24.44,
+      "sp": "M",
+      "en": "You're quite good at it.",
+      "ko": "너 그거 꽤 잘하잖아."
+    },
+    {
+      "s": 24.9,
+      "e": 29.8,
+      "sp": "W",
+      "en": "I considered that, but it might take too long for each person.",
+      "ko": "고려해 봤는데 한 사람당 시간이 너무 오래 걸릴 것 같아."
+    },
+    {
+      "s": 29.8,
+      "e": 33.34,
+      "sp": "M",
+      "en": "What about selling cookies or candies?",
+      "ko": "쿠키나 사탕을 파는 건 어때?"
+    },
+    {
+      "s": 33.88,
+      "e": 36.42,
+      "sp": "W",
+      "en": "I'm looking for something more interactive.",
+      "ko": "좀 더 상호작용이 있는 걸 찾고 있어."
+    },
+    {
+      "s": 37.18,
+      "e": 37.5,
+      "sp": "M",
+      "en": "Hmm,",
+      "ko": "음,"
+    },
+    {
+      "s": 38.06,
+      "e": 40.62,
+      "sp": "M",
+      "en": "how about setting up a photo booth then?",
+      "ko": "그럼 포토부스를 설치하는 건 어때?"
+    },
+    {
+      "s": 41.32,
+      "e": 42.12,
+      "sp": "W",
+      "en": "Oh yeah,",
+      "ko": "오 좋아,"
+    },
+    {
+      "s": 42.7,
+      "e": 45.86,
+      "sp": "W",
+      "en": "I could take photos and print them out for the visitors.",
+      "ko": "사진을 찍어서 방문객들에게 인화해 줄 수 있겠다."
+    },
+    {
+      "s": 46.58,
+      "e": 50.26,
+      "sp": "M",
+      "en": "You should offer some fun backgrounds for them to choose from.",
+      "ko": "고를 수 있는 재밌는 배경들도 좀 준비해 둬."
+    },
+    {
+      "s": 50.76,
+      "e": 52.44,
+      "sp": "W",
+      "en": "That's a fantastic idea.",
+      "ko": "정말 멋진 아이디어야."
+    },
+    {
+      "s": 53.24,
+      "e": 57.62,
+      "sp": "W",
+      "en": "I'll go prepare some photo backgrounds on my computer right away.",
+      "ko": "지금 당장 컴퓨터로 사진 배경 몇 개 준비해야겠다."
+    }
+  ],
+  "glossary": {
+    "booth": "부스",
+    "fundraising": "모금",
+    "event": "행사",
+    "offer": "제공하다",
+    "visitor": "방문객",
+    "consider": "고려하다",
+    "interactive": "상호작용하는",
+    "photo": "사진",
+    "print": "인쇄/인화하다",
+    "background": "배경",
+    "fantastic": "환상적인/멋진",
+    "prepare": "준비하다"
+  },
+  "vocab": [
+    {
+      "w": "run a booth",
+      "ko": "부스를 운영하다"
+    },
+    {
+      "w": "fundraising event",
+      "ko": "모금 행사"
+    },
+    {
+      "w": "consider",
+      "ko": "고려하다"
+    },
+    {
+      "w": "interactive",
+      "ko": "상호작용적인"
+    },
+    {
+      "w": "set up a photo booth",
+      "ko": "포토부스를 설치하다"
+    },
+    {
+      "w": "print out",
+      "ko": "출력/인화하다"
+    }
+  ],
+  "key": [
+    "booth",
+    "painting",
+    "cookies",
+    "interactive",
+    "photo",
+    "backgrounds"
+  ],
+  "notes": [
+    "페이스 페인팅 제외: 한 사람당 시간 소요가 너무 큼",
+    "쿠키/사탕 판매 제외: 더 상호작용적인 활동 선호",
+    "최종 결정: 포토부스 운영(재미있는 배경 준비 및 사진 인화)"
+  ]
+}

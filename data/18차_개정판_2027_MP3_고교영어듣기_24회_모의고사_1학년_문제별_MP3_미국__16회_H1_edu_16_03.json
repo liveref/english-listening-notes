@@ -1,0 +1,186 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_03",
+  "category": "16회",
+  "name": "H1_edu_16_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_03.mp3",
+  "title": "헬스장 만날 시간 정하기",
+  "lines": [
+    {
+      "s": 1.23,
+      "e": 7.63,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 12.9,
+      "e": 13.48,
+      "sp": "W",
+      "en": "Hi Ryan,",
+      "ko": "안녕, 라이언,"
+    },
+    {
+      "s": 14.18,
+      "e": 14.82,
+      "sp": "W",
+      "en": "how's it going?",
+      "ko": "어떻게 지내?"
+    },
+    {
+      "s": 15.48,
+      "e": 16.02,
+      "sp": "M",
+      "en": "Hey Lisa,",
+      "ko": "안녕, 리사,"
+    },
+    {
+      "s": 16.6,
+      "e": 18.54,
+      "sp": "M",
+      "en": "I'm planning to hit the gym today.",
+      "ko": "나 오늘 헬스장에 갈 계획이야."
+    },
+    {
+      "s": 19.08,
+      "e": 20.34,
+      "sp": "M",
+      "en": "Do you want to join me?",
+      "ko": "같이 갈래?"
+    },
+    {
+      "s": 20.82,
+      "e": 22.88,
+      "sp": "W",
+      "en": "That sounds like a good idea.",
+      "ko": "좋은 생각인 것 같아."
+    },
+    {
+      "s": 23.72,
+      "e": 25.14,
+      "sp": "W",
+      "en": "When are you thinking of going?",
+      "ko": "언제 갈 생각인데?"
+    },
+    {
+      "s": 25.7,
+      "e": 26.26,
+      "sp": "M",
+      "en": "Let's see.",
+      "ko": "글쎄."
+    },
+    {
+      "s": 26.72,
+      "e": 28.2,
+      "sp": "M",
+      "en": "Are you free at 3pm?",
+      "ko": "오후 3시에 시간 돼?"
+    },
+    {
+      "s": 29.0,
+      "e": 31.74,
+      "sp": "W",
+      "en": "I have chemistry class at that time.",
+      "ko": "그 시간에 화학 수업이 있어."
+    },
+    {
+      "s": 32.34,
+      "e": 33.62,
+      "sp": "W",
+      "en": "What about 6pm?",
+      "ko": "오후 6시는 어때?"
+    },
+    {
+      "s": 33.62,
+      "e": 37.6,
+      "sp": "M",
+      "en": "I'm going out for dinner with some friends at 7pm,",
+      "ko": "오후 7시에 친구들이랑 저녁 먹으러 나가야 해서,"
+    },
+    {
+      "s": 38.24,
+      "e": 41.04,
+      "sp": "M",
+      "en": "so I don't think I can make that time.",
+      "ko": "그 시간은 안 될 것 같아."
+    },
+    {
+      "s": 41.56,
+      "e": 46.78,
+      "sp": "W",
+      "en": "Then how about we meet right after my chemistry class at 5pm?",
+      "ko": "그럼 내 화학 수업이 끝난 직후인 오후 5시에 만나는 건 어때?"
+    },
+    {
+      "s": 47.48,
+      "e": 48.7,
+      "sp": "M",
+      "en": "Sounds good to me.",
+      "ko": "좋아."
+    },
+    {
+      "s": 49.22,
+      "e": 49.58,
+      "sp": "M",
+      "en": "Perfect.",
+      "ko": "완벽해."
+    },
+    {
+      "s": 50.36,
+      "e": 53.0,
+      "sp": "W",
+      "en": "I'll see you at the entrance to the gym then.",
+      "ko": "그럼 헬스장 입구에서 보자."
+    }
+  ],
+  "glossary": {
+    "plan": "계획하다",
+    "hit the gym": "헬스장에 가다",
+    "join": "함께하다",
+    "free": "시간이 있는",
+    "chemistry": "화학",
+    "dinner": "저녁 식사",
+    "make it": "시간을 맞추다, 가다",
+    "entrance": "입구",
+    "gym": "헬스장",
+    "perfect": "완벽한"
+  },
+  "vocab": [
+    {
+      "w": "hit the gym",
+      "ko": "헬스장에 가다, 운동하러 가다"
+    },
+    {
+      "w": "chemistry class",
+      "ko": "화학 수업"
+    },
+    {
+      "w": "make that time",
+      "ko": "그 시간에 맞추다"
+    },
+    {
+      "w": "right after",
+      "ko": "~ 직후에"
+    },
+    {
+      "w": "entrance",
+      "ko": "입구"
+    },
+    {
+      "w": "sounds good",
+      "ko": "좋은 생각이다"
+    }
+  ],
+  "key": [
+    "gym",
+    "3pm",
+    "chemistry",
+    "6pm",
+    "5pm",
+    "entrance"
+  ],
+  "notes": [
+    "오후 3시: 리사의 화학 수업으로 불가.",
+    "오후 6시: 라이언의 오후 7시 저녁 약속으로 불가.",
+    "최종 약속: 오늘 오후 5시, 헬스장 입구에서 만남."
+  ]
+}

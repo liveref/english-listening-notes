@@ -1,0 +1,178 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_01",
+  "category": "10회",
+  "name": "H1_edu_10_01.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_01.mp3",
+  "title": "피크닉 매트 고르기",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 1.73,
+      "sp": "W",
+      "en": "Hello.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 8.79,
+      "e": 10.19,
+      "sp": "W",
+      "en": "Do you have any picnic mats?",
+      "ko": "피크닉 매트 있나요?"
+    },
+    {
+      "s": 10.87,
+      "e": 11.19,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 11.65,
+      "e": 14.13,
+      "sp": "M",
+      "en": "We have striped ones and ones with stars.",
+      "ko": "줄무늬 제품과 별 무늬 제품이 있습니다."
+    },
+    {
+      "s": 15.11,
+      "e": 17.31,
+      "sp": "M",
+      "en": "The striped mats are all waterproof.",
+      "ko": "줄무늬 매트는 모두 방수입니다."
+    },
+    {
+      "s": 18.43,
+      "e": 19.91,
+      "sp": "W",
+      "en": "I like the ones with stars,",
+      "ko": "별 무늬도 마음에 들지만,"
+    },
+    {
+      "s": 20.57,
+      "e": 23.13,
+      "sp": "W",
+      "en": "but I'd better get one of the waterproof mats.",
+      "ko": "방수 매트로 사는 게 낫겠어요."
+    },
+    {
+      "s": 23.83,
+      "e": 24.53,
+      "sp": "M",
+      "en": "Good choice.",
+      "ko": "좋은 선택이십니다."
+    },
+    {
+      "s": 25.37,
+      "e": 30.21,
+      "sp": "M",
+      "en": "Among the striped ones, do you prefer the mats with our flower logo?",
+      "ko": "줄무늬 중에서 저희 꽃 로고가 있는 게 좋으신가요?"
+    },
+    {
+      "s": 30.21,
+      "e": 33.09,
+      "sp": "M",
+      "en": "Or the mats with the tree in the background?",
+      "ko": "아니면 배경에 나무가 그려진 게 좋으신가요?"
+    },
+    {
+      "s": 33.71,
+      "e": 35.19,
+      "sp": "W",
+      "en": "Your logo is pretty,",
+      "ko": "로고도 예쁘지만,"
+    },
+    {
+      "s": 35.85,
+      "e": 36.83,
+      "sp": "W",
+      "en": "but I prefer the tree.",
+      "ko": "나무가 있는 걸 더 선호해요."
+    },
+    {
+      "s": 37.39,
+      "e": 37.79,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 38.45,
+      "e": 41.53,
+      "sp": "M",
+      "en": "Now, would you like the word summer on it?",
+      "ko": "이제 'summer'라는 글자가 들어간 걸 원하시나요?"
+    },
+    {
+      "s": 42.13,
+      "e": 43.73,
+      "sp": "W",
+      "en": "I'd like the one without it.",
+      "ko": "글자가 없는 것으로 할게요."
+    },
+    {
+      "s": 44.47,
+      "e": 46.41,
+      "sp": "M",
+      "en": "Then this one is your choice.",
+      "ko": "그럼 이 제품이 고르신 매트입니다."
+    }
+  ],
+  "glossary": {
+    "picnic": "피크닉, 소풍",
+    "mats": "매트, 돗자리",
+    "striped": "줄무늬의",
+    "stars": "별",
+    "waterproof": "방수의",
+    "choice": "선택",
+    "among": "~중에서",
+    "prefer": "선호하다",
+    "flower": "꽃",
+    "logo": "로고",
+    "tree": "나무",
+    "background": "배경",
+    "pretty": "예쁜",
+    "word": "단어, 글자",
+    "summer": "여름",
+    "without": "~없이"
+  },
+  "vocab": [
+    {
+      "w": "picnic mat",
+      "ko": "피크닉 매트, 돗자리"
+    },
+    {
+      "w": "striped",
+      "ko": "줄무늬의"
+    },
+    {
+      "w": "waterproof",
+      "ko": "방수의"
+    },
+    {
+      "w": "had better",
+      "ko": "~하는 편이 낫다"
+    },
+    {
+      "w": "prefer",
+      "ko": "더 좋아하다, 선호하다"
+    },
+    {
+      "w": "background",
+      "ko": "배경"
+    }
+  ],
+  "key": [
+    "picnic",
+    "striped",
+    "waterproof",
+    "tree",
+    "background",
+    "summer"
+  ],
+  "notes": [
+    "여자는 방수 기능이 있는 줄무늬 피크닉 매트를 선택함.",
+    "꽃 로고 대신 배경에 나무가 그려진 디자인을 선호함.",
+    "'summer'라는 문구가 없는 제품을 최종 선택함."
+  ]
+}

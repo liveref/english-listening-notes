@@ -1,0 +1,214 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_08",
+  "category": "07회",
+  "name": "H1_edu_07_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_08.mp3",
+  "title": "치과 진료 상담",
+  "lines": [
+    {
+      "s": 1.1,
+      "e": 12.04,
+      "sp": "W",
+      "en": "How can I help you today?",
+      "ko": "오늘 어떻게 오셨나요?"
+    },
+    {
+      "s": 12.62,
+      "e": 15.36,
+      "sp": "M",
+      "en": "Hi, I'm having some pain in my tooth.",
+      "ko": "안녕하세요, 이가 좀 아파서요."
+    },
+    {
+      "s": 16.12,
+      "e": 17.62,
+      "sp": "W",
+      "en": "I'm sorry to hear that.",
+      "ko": "고생이 많으시네요."
+    },
+    {
+      "s": 18.02,
+      "e": 19.18,
+      "sp": "W",
+      "en": "When did the pain start?",
+      "ko": "언제부터 통증이 시작됐나요?"
+    },
+    {
+      "s": 19.92,
+      "e": 23.9,
+      "sp": "M",
+      "en": "It started a few days ago, but it's been getting worse.",
+      "ko": "며칠 전부터 시작됐는데 점점 심해지고 있어요."
+    },
+    {
+      "s": 24.6,
+      "e": 25.18,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "네,"
+    },
+    {
+      "s": 25.74,
+      "e": 27.26,
+      "sp": "W",
+      "en": "I'll need to check your tooth.",
+      "ko": "치아를 확인해 봐야겠네요."
+    },
+    {
+      "s": 27.88,
+      "e": 31.08,
+      "sp": "W",
+      "en": "Does it hurt when you eat or drink hot or cold?",
+      "ko": "뜨겁거나 찬 걸 먹거나 마실 때 아프신가요?"
+    },
+    {
+      "s": 31.08,
+      "e": 31.86,
+      "sp": "M",
+      "en": "Yes,",
+      "ko": "네,"
+    },
+    {
+      "s": 32.32,
+      "e": 35.64,
+      "sp": "M",
+      "en": "it hurts with hot and cold foods.",
+      "ko": "뜨겁고 찬 음식을 먹을 때 아파요."
+    },
+    {
+      "s": 36.36,
+      "e": 36.9,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "네,"
+    },
+    {
+      "s": 37.44,
+      "e": 39.18,
+      "sp": "W",
+      "en": "it might be a sensitive nerve.",
+      "ko": "신경이 예민해진 것일 수도 있어요."
+    },
+    {
+      "s": 39.82,
+      "e": 40.74,
+      "sp": "W",
+      "en": "Let me have a look.",
+      "ko": "한번 살펴볼게요."
+    },
+    {
+      "s": 41.2,
+      "e": 43.58,
+      "sp": "M",
+      "en": "I'm just worried it might be a cavity.",
+      "ko": "혹시 충치일까 봐 걱정돼요."
+    },
+    {
+      "s": 44.24,
+      "e": 45.18,
+      "sp": "W",
+      "en": "It's possible,",
+      "ko": "가능성은 있지만,"
+    },
+    {
+      "s": 45.74,
+      "e": 47.08,
+      "sp": "W",
+      "en": "but we'll figure that out.",
+      "ko": "확인해 보겠습니다."
+    },
+    {
+      "s": 47.76,
+      "e": 50.78,
+      "sp": "W",
+      "en": "Have you had any tooth treatments or accidents lately?",
+      "ko": "최근에 치과 치료를 받거나 사고를 당하신 적 있나요?"
+    },
+    {
+      "s": 51.36,
+      "e": 53.02,
+      "sp": "M",
+      "en": "No, nothing like that.",
+      "ko": "아니요, 그런 건 없었어요."
+    },
+    {
+      "s": 53.48,
+      "e": 54.06,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "네,"
+    },
+    {
+      "s": 54.66,
+      "e": 56.5,
+      "sp": "W",
+      "en": "let me examine your tooth closely.",
+      "ko": "치아를 자세히 살펴보겠습니다."
+    }
+  ],
+  "glossary": {
+    "pain": "통증",
+    "tooth": "치아/이",
+    "worse": "더 나쁜",
+    "check": "확인하다",
+    "hurt": "아프다",
+    "hot": "뜨거운",
+    "cold": "찬",
+    "foods": "음식들",
+    "sensitive": "예민한",
+    "nerve": "신경",
+    "worried": "걱정하는",
+    "cavity": "충치",
+    "possible": "가능한",
+    "figure": "알아내다",
+    "treatments": "치료",
+    "accidents": "사고",
+    "lately": "최근에",
+    "examine": "진찰하다",
+    "closely": "자세히"
+  },
+  "vocab": [
+    {
+      "w": "get worse",
+      "ko": "악화되다, 더 심해지다"
+    },
+    {
+      "w": "sensitive nerve",
+      "ko": "예민한 신경"
+    },
+    {
+      "w": "cavity",
+      "ko": "충치"
+    },
+    {
+      "w": "figure out",
+      "ko": "알아내다"
+    },
+    {
+      "w": "treatment",
+      "ko": "치료"
+    },
+    {
+      "w": "lately",
+      "ko": "최근에"
+    },
+    {
+      "w": "examine",
+      "ko": "진찰하다, 조사하다"
+    }
+  ],
+  "key": [
+    "pain",
+    "tooth",
+    "sensitive",
+    "nerve",
+    "cavity",
+    "treatments",
+    "examine"
+  ],
+  "notes": [
+    "장소/관계: 치과 의사(여)와 환자(남)",
+    "증상: 며칠 전 시작된 치통, 뜨겁고 찬 음식에 통증",
+    "가능성: 신경 과민 또는 충치 여부 정밀 검진 예정"
+  ]
+}

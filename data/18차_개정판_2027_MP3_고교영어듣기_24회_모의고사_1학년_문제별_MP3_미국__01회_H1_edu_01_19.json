@@ -1,0 +1,140 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_19",
+  "category": "01회",
+  "name": "H1_edu_01_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_19.mp3",
+  "title": "조사 과제 자료 출처 조언",
+  "lines": [
+    {
+      "s": 9.47,
+      "e": 14.77,
+      "sp": "M",
+      "en": "Have you decided the topic for the school research project?",
+      "ko": "학교 조사 과제 주제는 정했어?"
+    },
+    {
+      "s": 15.43,
+      "e": 21.21,
+      "sp": "W",
+      "en": "I want to research on the life of Queen Seondeok, Korea's first female ruler.",
+      "ko": "한국 최초의 여성 군주인 선덕여왕의 생애에 대해 조사하고 싶어."
+    },
+    {
+      "s": 21.91,
+      "e": 24.15,
+      "sp": "M",
+      "en": "How are you going to find the information?",
+      "ko": "정보는 어떻게 찾을 생각이야?"
+    },
+    {
+      "s": 25.25,
+      "e": 26.43,
+      "sp": "W",
+      "en": "I'll use the internet.",
+      "ko": "인터넷을 이용할 거야."
+    },
+    {
+      "s": 27.11,
+      "e": 29.89,
+      "sp": "W",
+      "en": "It's the easiest and most efficient way.",
+      "ko": "가장 쉽고 효율적인 방법이잖아."
+    },
+    {
+      "s": 29.89,
+      "e": 35.53,
+      "sp": "M",
+      "en": "I wouldn't rely too much on internet sources for research information.",
+      "ko": "조사 정보를 찾을 때 인터넷 자료에 너무 의존하지는 않을 것 같아."
+    },
+    {
+      "s": 36.33,
+      "e": 38.85,
+      "sp": "W",
+      "en": "What's wrong with relying on the internet?",
+      "ko": "인터넷에 의존하는 게 뭐가 문제야?"
+    },
+    {
+      "s": 39.49,
+      "e": 41.89,
+      "sp": "M",
+      "en": "Anyone can put anything online.",
+      "ko": "누구든 온라인에 아무 내용이나 올릴 수 있잖아."
+    },
+    {
+      "s": 42.77,
+      "e": 45.95,
+      "sp": "M",
+      "en": "The information there is not always true.",
+      "ko": "거기 있는 정보가 항상 사실인 건 아니야."
+    },
+    {
+      "s": 46.69,
+      "e": 49.07,
+      "sp": "M",
+      "en": "I trust published books much more.",
+      "ko": "나는 출판된 책을 훨씬 더 신뢰해."
+    },
+    {
+      "s": 49.65,
+      "e": 52.85,
+      "sp": "W",
+      "en": "What do you recommend I do for the research then?",
+      "ko": "그럼 조사를 위해 내가 어떻게 하는 걸 추천해?"
+    }
+  ],
+  "glossary": {
+    "decided": "정했다",
+    "topic": "주제",
+    "research": "조사, 연구",
+    "project": "과제, 프로젝트",
+    "queen": "여왕",
+    "female": "여성의",
+    "ruler": "통치자, 군주",
+    "information": "정보",
+    "efficient": "효율적인",
+    "rely": "의존하다",
+    "sources": "출처, 자료",
+    "trust": "신뢰하다",
+    "published": "출판된",
+    "recommend": "추천하다"
+  },
+  "vocab": [
+    {
+      "w": "research project",
+      "ko": "조사 과제"
+    },
+    {
+      "w": "female ruler",
+      "ko": "여성 통치자"
+    },
+    {
+      "w": "efficient",
+      "ko": "효율적인"
+    },
+    {
+      "w": "rely on",
+      "ko": "~에 의존하다"
+    },
+    {
+      "w": "source",
+      "ko": "출처, 자료원"
+    },
+    {
+      "w": "published book",
+      "ko": "출판된 책"
+    }
+  ],
+  "key": [
+    "topic",
+    "research",
+    "internet",
+    "rely",
+    "published",
+    "books"
+  ],
+  "notes": [
+    "여자는 한국 최초의 여성 통치자인 선덕여왕을 주제로 조사 과제를 하려 한다.",
+    "남자는 인터넷 정보는 항상 사실이 아니므로 출판된 책을 더 신뢰한다고 조언한다."
+  ]
+}

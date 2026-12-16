@@ -1,0 +1,181 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_04",
+  "category": "18회",
+  "name": "H1_edu_18_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_04.mp3",
+  "title": "댄스 수업 결석 이유",
+  "lines": [
+    {
+      "s": 3.58,
+      "e": 4.26,
+      "sp": "M",
+      "en": "Hey,",
+      "ko": "안녕,"
+    },
+    {
+      "s": 5.26,
+      "e": 5.26,
+      "sp": "M",
+      "en": "Jessica.",
+      "ko": "제시카."
+    },
+    {
+      "s": 13.3,
+      "e": 15.28,
+      "sp": "M",
+      "en": "You weren't in the dance studio today.",
+      "ko": "오늘 댄스 스튜디오에 없던데."
+    },
+    {
+      "s": 15.82,
+      "e": 17.76,
+      "sp": "M",
+      "en": "Did you attend an earlier session?",
+      "ko": "더 이른 시간 수업에 들었어?"
+    },
+    {
+      "s": 18.4,
+      "e": 20.46,
+      "sp": "W",
+      "en": "No, I skipped class today.",
+      "ko": "아니, 오늘 수업 빠졌어."
+    },
+    {
+      "s": 20.92,
+      "e": 21.3,
+      "sp": "M",
+      "en": "Why?",
+      "ko": "왜?"
+    },
+    {
+      "s": 21.94,
+      "e": 24.22,
+      "sp": "M",
+      "en": "Is it because midterms are coming up?",
+      "ko": "중간고사가 다가와서 그래?"
+    },
+    {
+      "s": 24.64,
+      "e": 27.12,
+      "sp": "W",
+      "en": "No, it's not because of that.",
+      "ko": "아니, 그 때문은 아니야."
+    },
+    {
+      "s": 27.64,
+      "e": 29.26,
+      "sp": "M",
+      "en": "Then why didn't you come?",
+      "ko": "그럼 왜 안 왔어?"
+    },
+    {
+      "s": 29.26,
+      "e": 32.8,
+      "sp": "W",
+      "en": "I twisted my ankle while jogging yesterday.",
+      "ko": "어제 조깅하다가 발목을 삐었어."
+    },
+    {
+      "s": 33.48,
+      "e": 34.36,
+      "sp": "M",
+      "en": "Oh, no.",
+      "ko": "어머, 안 됐네."
+    },
+    {
+      "s": 35.06,
+      "e": 36.9,
+      "sp": "M",
+      "en": "Did you see a doctor about it?",
+      "ko": "병원에는 가 봤어?"
+    },
+    {
+      "s": 37.26,
+      "e": 37.86,
+      "sp": "W",
+      "en": "No,",
+      "ko": "아니,"
+    },
+    {
+      "s": 38.32,
+      "e": 39.1,
+      "sp": "W",
+      "en": "it's not severe.",
+      "ko": "심하진 않아."
+    },
+    {
+      "s": 40.04,
+      "e": 43.42,
+      "sp": "W",
+      "en": "But I don't think I'll be able to dance for a few more days.",
+      "ko": "하지만 며칠 동안은 춤을 못 출 것 같아."
+    },
+    {
+      "s": 43.96,
+      "e": 44.66,
+      "sp": "M",
+      "en": "I see.",
+      "ko": "알겠어."
+    },
+    {
+      "s": 45.4,
+      "e": 47.16,
+      "sp": "M",
+      "en": "Make sure to rest it properly.",
+      "ko": "꼭 제대로 쉬어 줘."
+    }
+  ],
+  "glossary": {
+    "studio": "스튜디오, 연습실",
+    "attend": "참석하다",
+    "earlier": "더 이른",
+    "session": "수업, 시간",
+    "skipped": "빠졌다, 걸렀다",
+    "midterms": "중간고사",
+    "twisted": "삐었다, 접질렸다",
+    "ankle": "발목",
+    "jogging": "조깅",
+    "severe": "심각한, 심한",
+    "dance": "춤추다",
+    "rest": "쉬다",
+    "properly": "제대로"
+  },
+  "vocab": [
+    {
+      "w": "attend",
+      "ko": "참석하다"
+    },
+    {
+      "w": "skip class",
+      "ko": "수업에 빠지다"
+    },
+    {
+      "w": "midterm",
+      "ko": "중간고사"
+    },
+    {
+      "w": "twist one’s ankle",
+      "ko": "발목을 삐다"
+    },
+    {
+      "w": "severe",
+      "ko": "심각한, 심한"
+    },
+    {
+      "w": "properly",
+      "ko": "제대로, 적절히"
+    }
+  ],
+  "key": [
+    "skipped",
+    "midterms",
+    "twisted",
+    "ankle",
+    "jogging",
+    "severe"
+  ],
+  "notes": [
+    "제시카는 중간고사 때문이 아니라 어제 조깅하다 발목을 삐어 댄스 수업에 빠졌다.",
+    "심한 부상은 아니지만 며칠 동안은 춤을 출 수 없을 것 같아 휴식을 취하기로 했다."
+  ]
+}

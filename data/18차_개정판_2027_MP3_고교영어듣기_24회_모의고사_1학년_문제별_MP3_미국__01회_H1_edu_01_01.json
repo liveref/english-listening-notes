@@ -1,0 +1,217 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_01",
+  "category": "01회",
+  "name": "H1_edu_01_01.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_01.mp3",
+  "title": "아로마 하우스 디퓨저 고르기",
+  "lines": [
+    {
+      "s": 0.72,
+      "e": 9.62,
+      "sp": "M",
+      "en": "Welcome to Aroma House.",
+      "ko": "아로마 하우스에 오신 것을 환영합니다."
+    },
+    {
+      "s": 10.52,
+      "e": 11.82,
+      "sp": "M",
+      "en": "What can I help you with?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 12.52,
+      "e": 12.94,
+      "sp": "W",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 13.42,
+      "e": 16.22,
+      "sp": "W",
+      "en": "I'm looking for a diffuser for my room.",
+      "ko": "제 방에 둘 디퓨저를 찾고 있어요."
+    },
+    {
+      "s": 16.98,
+      "e": 17.44,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 18.16,
+      "e": 21.24,
+      "sp": "M",
+      "en": "We have round bottles and square bottles.",
+      "ko": "둥근 병과 사각형 병이 있습니다."
+    },
+    {
+      "s": 22.2,
+      "e": 23.74,
+      "sp": "M",
+      "en": "Which shape do you prefer?",
+      "ko": "어느 모양을 더 선호하시나요?"
+    },
+    {
+      "s": 24.88,
+      "e": 27.54,
+      "sp": "W",
+      "en": "I think a square bottle looks more stylish.",
+      "ko": "사각형 병이 더 세련돼 보이는 것 같아요."
+    },
+    {
+      "s": 28.5,
+      "e": 29.68,
+      "sp": "W",
+      "en": "I'll take that shape.",
+      "ko": "그 모양으로 할게요."
+    },
+    {
+      "s": 30.62,
+      "e": 31.28,
+      "sp": "M",
+      "en": "Nice choice.",
+      "ko": "좋은 선택이십니다."
+    },
+    {
+      "s": 32.34,
+      "e": 37.44,
+      "sp": "M",
+      "en": "Would you like one with flower shaped sticks instead of normal sticks?",
+      "ko": "일반 스틱 대신 꽃 모양 스틱이 달린 제품으로 하시겠어요?"
+    },
+    {
+      "s": 38.1,
+      "e": 38.5,
+      "sp": "W",
+      "en": "Oh.",
+      "ko": "오."
+    },
+    {
+      "s": 39.0,
+      "e": 40.02,
+      "sp": "W",
+      "en": "That sounds pretty.",
+      "ko": "예쁠 것 같네요."
+    },
+    {
+      "s": 40.94,
+      "e": 41.2,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 41.84,
+      "e": 44.72,
+      "sp": "W",
+      "en": "I'll go with the flower shaped sticks.",
+      "ko": "꽃 모양 스틱으로 할게요."
+    },
+    {
+      "s": 45.44,
+      "e": 45.94,
+      "sp": "M",
+      "en": "Wonderful.",
+      "ko": "좋습니다."
+    },
+    {
+      "s": 47.0,
+      "e": 51.62,
+      "sp": "M",
+      "en": "We also have ones that come with a ribbon on the bottle.",
+      "ko": "병에 리본이 달린 제품도 있습니다."
+    },
+    {
+      "s": 52.34,
+      "e": 52.96,
+      "sp": "W",
+      "en": "No thanks.",
+      "ko": "괜찮습니다."
+    },
+    {
+      "s": 53.62,
+      "e": 55.34,
+      "sp": "W",
+      "en": "I'd rather keep it simple.",
+      "ko": "그냥 단순한 게 좋을 것 같아요."
+    },
+    {
+      "s": 55.34,
+      "e": 56.58,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 57.22,
+      "e": 59.14,
+      "sp": "M",
+      "en": "I'll get that ready for you.",
+      "ko": "그걸로 준비해 드리겠습니다."
+    }
+  ],
+  "glossary": {
+    "welcome": "환영하다",
+    "diffuser": "디퓨저(방향제)",
+    "round": "둥근",
+    "square": "사각형의",
+    "bottle": "병",
+    "shape": "모양",
+    "prefer": "선호하다",
+    "stylish": "세련된",
+    "choice": "선택",
+    "flower": "꽃",
+    "sticks": "막대, 스틱",
+    "normal": "일반적인",
+    "pretty": "예쁜",
+    "ribbon": "리본",
+    "simple": "단순한",
+    "ready": "준비된"
+  },
+  "vocab": [
+    {
+      "w": "look for",
+      "ko": "~을 찾다"
+    },
+    {
+      "w": "diffuser",
+      "ko": "디퓨저, 방향제"
+    },
+    {
+      "w": "prefer",
+      "ko": "더 선호하다"
+    },
+    {
+      "w": "stylish",
+      "ko": "세련된, 멋진"
+    },
+    {
+      "w": "go with",
+      "ko": "~을 선택하다"
+    },
+    {
+      "w": "instead of",
+      "ko": "~ 대신에"
+    },
+    {
+      "w": "come with",
+      "ko": "~이 딸려 있다"
+    }
+  ],
+  "key": [
+    "diffuser",
+    "square",
+    "flower",
+    "sticks",
+    "ribbon",
+    "simple"
+  ],
+  "notes": [
+    "여자는 방에 둘 디퓨저를 구매하려고 한다.",
+    "병 모양은 둥근 병이 아닌 사각형 병(square bottle)을 선택한다.",
+    "일반 스틱 대신 꽃 모양 스틱(flower shaped sticks)을 고르고, 리본은 없는 단순한 디자인으로 결정한다."
+  ]
+}

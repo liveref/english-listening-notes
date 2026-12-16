@@ -1,0 +1,209 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_05",
+  "category": "12회",
+  "name": "H1_edu_12_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_05.mp3",
+  "title": "잔디깎이 설문조사 전화",
+  "lines": [
+    {
+      "s": 2.78,
+      "e": 3.44,
+      "sp": "M",
+      "en": "Hi,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 15.03,
+      "e": 17.13,
+      "sp": "M",
+      "en": "this is the Kyoto Electric Company.",
+      "ko": "교토 전기 회사입니다."
+    },
+    {
+      "s": 17.67,
+      "e": 19.11,
+      "sp": "M",
+      "en": "I'm looking for Ms.",
+      "ko": "미즈 로저스 님을"
+    },
+    {
+      "s": 19.53,
+      "e": 19.53,
+      "sp": "M",
+      "en": "Rogers.",
+      "ko": "찾고 있습니다."
+    },
+    {
+      "s": 20.15,
+      "e": 21.09,
+      "sp": "W",
+      "en": "This is Ms.",
+      "ko": "제가 로저스"
+    },
+    {
+      "s": 21.63,
+      "e": 21.63,
+      "sp": "W",
+      "en": "Rogers.",
+      "ko": "입니다."
+    },
+    {
+      "s": 22.39,
+      "e": 24.37,
+      "sp": "W",
+      "en": "Is it about my electricity bill?",
+      "ko": "전기 요금 때문인가요?"
+    },
+    {
+      "s": 24.89,
+      "e": 26.03,
+      "sp": "M",
+      "en": "Oh, no, ma'am.",
+      "ko": "아, 아닙니다."
+    },
+    {
+      "s": 26.63,
+      "e": 29.39,
+      "sp": "M",
+      "en": "We're the company who sold you your lawnmower.",
+      "ko": "저희는 잔디깎이를 판매한 회사입니다."
+    },
+    {
+      "s": 29.85,
+      "e": 31.25,
+      "sp": "W",
+      "en": "Oh, I remember.",
+      "ko": "아, 기억나네요."
+    },
+    {
+      "s": 32.07,
+      "e": 33.31,
+      "sp": "W",
+      "en": "How can I help you?",
+      "ko": "어떻게 도와드릴까요?"
+    },
+    {
+      "s": 33.31,
+      "e": 34.19,
+      "sp": "M",
+      "en": "Well,",
+      "ko": "음,"
+    },
+    {
+      "s": 34.73,
+      "e": 37.47,
+      "sp": "M",
+      "en": "we're conducting a survey about our product.",
+      "ko": "저희 제품에 대한 설문조사를 진행하고 있습니다."
+    },
+    {
+      "s": 38.15,
+      "e": 39.13,
+      "sp": "M",
+      "en": "Do you have time?",
+      "ko": "시간 괜찮으신가요?"
+    },
+    {
+      "s": 39.59,
+      "e": 40.01,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 40.61,
+      "e": 43.61,
+      "sp": "W",
+      "en": "I was actually quite impressed with your product.",
+      "ko": "사실 귀사 제품에 꽤 만족하고 있었거든요."
+    },
+    {
+      "s": 44.05,
+      "e": 44.61,
+      "sp": "M",
+      "en": "That's great.",
+      "ko": "다행이네요."
+    },
+    {
+      "s": 45.31,
+      "e": 47.23,
+      "sp": "M",
+      "en": "I have some questions here.",
+      "ko": "여기 몇 가지 질문이 있습니다."
+    },
+    {
+      "s": 47.75,
+      "e": 48.75,
+      "sp": "W",
+      "en": "Oh, okay.",
+      "ko": "아, 네."
+    },
+    {
+      "s": 49.49,
+      "e": 50.61,
+      "sp": "W",
+      "en": "Just hold on a minute.",
+      "ko": "잠시만 기다려 주세요."
+    },
+    {
+      "s": 51.09,
+      "e": 52.55,
+      "sp": "W",
+      "en": "I'll just turn off the TV.",
+      "ko": "TV만 끄고 올게요."
+    }
+  ],
+  "glossary": {
+    "electric": "전기의",
+    "company": "회사",
+    "electricity": "전기",
+    "bill": "청구서/요금",
+    "lawnmower": "잔디깎이",
+    "remember": "기억하다",
+    "conduct": "진행하다",
+    "survey": "설문조사",
+    "product": "제품",
+    "impressed": "인상 받은/만족한",
+    "question": "질문",
+    "minute": "잠시/분"
+  },
+  "vocab": [
+    {
+      "w": "electricity bill",
+      "ko": "전기 요금"
+    },
+    {
+      "w": "lawnmower",
+      "ko": "잔디깎이"
+    },
+    {
+      "w": "conduct a survey",
+      "ko": "설문조사를 실시하다"
+    },
+    {
+      "w": "be impressed with",
+      "ko": "~에 깊은 인상을 받다"
+    },
+    {
+      "w": "hold on a minute",
+      "ko": "잠시만 기다리다"
+    },
+    {
+      "w": "turn off",
+      "ko": "(전원을) 끄다"
+    }
+  ],
+  "key": [
+    "electricity",
+    "bill",
+    "lawnmower",
+    "survey",
+    "product",
+    "impressed"
+  ],
+  "notes": [
+    "발신자: 잔디깎이를 판매한 회사(Kyoto Electric Company)",
+    "목적: 전기 요금이 아니라 제품 관련 설문조사 진행",
+    "반응: 로저스 씨가 제품에 매우 만족하며 TV를 끄고 설문 응락"
+  ]
+}

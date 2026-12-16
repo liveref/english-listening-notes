@@ -1,0 +1,186 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_07",
+  "category": "23회",
+  "name": "H1_edu_23_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_07.mp3",
+  "title": "테디베어 인형과 선물 상자 구매",
+  "lines": [
+    {
+      "s": 1.26,
+      "e": 10.74,
+      "sp": "M",
+      "en": "Welcome to the teddy bear shop.",
+      "ko": "테디베어 가게에 오신 것을 환영합니다."
+    },
+    {
+      "s": 11.26,
+      "e": 12.38,
+      "sp": "M",
+      "en": "How may I help you?",
+      "ko": "어떻게 도와드릴까요?"
+    },
+    {
+      "s": 12.78,
+      "e": 13.28,
+      "sp": "W",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 13.86,
+      "e": 17.22,
+      "sp": "W",
+      "en": "I'd like to buy a teddy bear wearing a cap.",
+      "ko": "모자를 쓴 테디베어를 사고 싶어요."
+    },
+    {
+      "s": 17.82,
+      "e": 23.2,
+      "sp": "M",
+      "en": "We have teddy bears with brown caps and teddy bears with rainbow caps.",
+      "ko": "갈색 모자를 쓴 테디베어와 무지개 모자를 쓴 테디베어가 있습니다."
+    },
+    {
+      "s": 23.8,
+      "e": 24.16,
+      "sp": "W",
+      "en": "Good.",
+      "ko": "좋네요."
+    },
+    {
+      "s": 24.72,
+      "e": 25.82,
+      "sp": "W",
+      "en": "How much are they?",
+      "ko": "얼마인가요?"
+    },
+    {
+      "s": 25.82,
+      "e": 33.5,
+      "sp": "M",
+      "en": "The ones with brown caps are $10 and the ones with rainbow caps are $12.",
+      "ko": "갈색 모자는 10달러이고 무지개 모자는 12달러입니다."
+    },
+    {
+      "s": 34.06,
+      "e": 34.64,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "알겠어요."
+    },
+    {
+      "s": 35.16,
+      "e": 39.94,
+      "sp": "W",
+      "en": "I'll buy one brown cap bear and two rainbow cap bears.",
+      "ko": "갈색 모자 인형 하나와 무지개 모자 인형 두 개를 살게요."
+    },
+    {
+      "s": 40.66,
+      "e": 42.76,
+      "sp": "W",
+      "en": "And do you have gift boxes?",
+      "ko": "그리고 선물 상자도 있나요?"
+    },
+    {
+      "s": 43.32,
+      "e": 43.74,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 44.26,
+      "e": 46.4,
+      "sp": "M",
+      "en": "Gift boxes are $2 each.",
+      "ko": "선물 상자는 개당 2달러입니다."
+    },
+    {
+      "s": 47.02,
+      "e": 48.7,
+      "sp": "W",
+      "en": "I'll take three of them.",
+      "ko": "세 개 살게요."
+    },
+    {
+      "s": 49.2,
+      "e": 49.58,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "네."
+    },
+    {
+      "s": 50.14,
+      "e": 51.78,
+      "sp": "M",
+      "en": "Do you need anything else?",
+      "ko": "다른 건 필요 없으신가요?"
+    },
+    {
+      "s": 52.16,
+      "e": 52.58,
+      "sp": "W",
+      "en": "No.",
+      "ko": "아니요."
+    },
+    {
+      "s": 53.06,
+      "e": 53.88,
+      "sp": "W",
+      "en": "That will be all.",
+      "ko": "그게 다예요."
+    }
+  ],
+  "glossary": {
+    "welcome": "환영하다",
+    "wear": "쓰다, 착용하다",
+    "cap": "모자",
+    "brown": "갈색의",
+    "rainbow": "무지개",
+    "gift": "선물",
+    "box": "상자",
+    "each": "각각, 개당",
+    "else": "그 밖에"
+  },
+  "vocab": [
+    {
+      "w": "teddy bear",
+      "ko": "테디베어(곰 인형)"
+    },
+    {
+      "w": "wear a cap",
+      "ko": "모자를 쓰다"
+    },
+    {
+      "w": "rainbow",
+      "ko": "무지개"
+    },
+    {
+      "w": "gift box",
+      "ko": "선물 상자"
+    },
+    {
+      "w": "each",
+      "ko": "각각, 개당"
+    },
+    {
+      "w": "That will be all",
+      "ko": "그게 다입니다"
+    }
+  ],
+  "key": [
+    "brown",
+    "rainbow",
+    "$10",
+    "$12",
+    "gift boxes",
+    "$2"
+  ],
+  "notes": [
+    "갈색 모자 곰 인형: $10 × 1개 = $10",
+    "무지개 모자 곰 인형: $12 × 2개 = $24",
+    "선물 상자: $2 × 3개 = $6",
+    "총 결제 금액 계산: $10 + $24 + $6 = $40"
+  ]
+}

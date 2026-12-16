@@ -1,0 +1,178 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_04",
+  "category": "17회",
+  "name": "H1_edu_17_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_04.mp3",
+  "title": "어머니를 위한 마라톤 참가",
+  "lines": [
+    {
+      "s": 3.4,
+      "e": 4.3,
+      "sp": "W",
+      "en": "Hey, Carl,",
+      "ko": "안녕, 칼,"
+    },
+    {
+      "s": 12.84,
+      "e": 15.88,
+      "sp": "W",
+      "en": "I heard you're running in the city marathon next month.",
+      "ko": "다음 달에 열리는 도시 마라톤에 뛴다고 들었어."
+    },
+    {
+      "s": 16.26,
+      "e": 18.96,
+      "sp": "M",
+      "en": "Yeah, I just signed up last week.",
+      "ko": "응, 지난주에 막 신청했어."
+    },
+    {
+      "s": 19.54,
+      "e": 20.22,
+      "sp": "W",
+      "en": "That's great.",
+      "ko": "멋지다."
+    },
+    {
+      "s": 21.1,
+      "e": 23.26,
+      "sp": "W",
+      "en": "Are you doing it to challenge yourself?",
+      "ko": "스스로에게 도전하려고 나가는 거야?"
+    },
+    {
+      "s": 23.7,
+      "e": 24.44,
+      "sp": "M",
+      "en": "Not really.",
+      "ko": "꼭 그런 건 아니야."
+    },
+    {
+      "s": 25.04,
+      "e": 27.14,
+      "sp": "M",
+      "en": "Actually, I'm doing it for my mom.",
+      "ko": "사실 우리 엄마를 위해서 나가는 거야."
+    },
+    {
+      "s": 27.74,
+      "e": 28.44,
+      "sp": "W",
+      "en": "Your mom?",
+      "ko": "너희 엄마?"
+    },
+    {
+      "s": 28.86,
+      "e": 29.36,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 29.36,
+      "e": 32.46,
+      "sp": "M",
+      "en": "Mom has been training hard for the marathon,",
+      "ko": "엄마가 마라톤을 위해 열심히 훈련해 오셨거든,"
+    },
+    {
+      "s": 33.34,
+      "e": 35.1,
+      "sp": "M",
+      "en": "and I wanted to support her.",
+      "ko": "그래서 응원해 드리고 싶었어."
+    },
+    {
+      "s": 35.7,
+      "e": 37.26,
+      "sp": "W",
+      "en": "That's so sweet of you.",
+      "ko": "정말 다정하구나."
+    },
+    {
+      "s": 37.8,
+      "e": 43.96,
+      "sp": "M",
+      "en": "She's always encouraged me, so now I want to cheer her on by running with her.",
+      "ko": "엄마가 늘 나를 격려해 주셨으니까 이제는 같이 뛰면서 응원해 드리고 싶어."
+    },
+    {
+      "s": 44.6,
+      "e": 47.2,
+      "sp": "W",
+      "en": "I'm sure she really appreciates it.",
+      "ko": "분명 정말 고마워하실 거야."
+    },
+    {
+      "s": 47.78,
+      "e": 49.16,
+      "sp": "W",
+      "en": "Good luck to both of you.",
+      "ko": "두 사람 다 행운을 빌어."
+    },
+    {
+      "s": 49.68,
+      "e": 49.98,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "고마워."
+    }
+  ],
+  "glossary": {
+    "marathon": "마라톤",
+    "signed": "신청했다",
+    "challenge": "도전하다",
+    "yourself": "너 자신",
+    "actually": "사실은",
+    "training": "훈련하는 것",
+    "hard": "열심히",
+    "support": "지지하다, 응원하다",
+    "sweet": "다정한",
+    "encouraged": "격려했다",
+    "cheer": "응원하다",
+    "appreciates": "고마워하다",
+    "luck": "행운"
+  },
+  "vocab": [
+    {
+      "w": "sign up",
+      "ko": "등록하다, 신청하다"
+    },
+    {
+      "w": "challenge oneself",
+      "ko": "스스로에게 도전하다"
+    },
+    {
+      "w": "train",
+      "ko": "훈련하다"
+    },
+    {
+      "w": "support",
+      "ko": "응원하다, 지원하다"
+    },
+    {
+      "w": "encourage",
+      "ko": "격려하다"
+    },
+    {
+      "w": "cheer on",
+      "ko": "응원하다"
+    },
+    {
+      "w": "appreciate",
+      "ko": "감사하다"
+    }
+  ],
+  "key": [
+    "marathon",
+    "challenge",
+    "training",
+    "support",
+    "encouraged",
+    "appreciates"
+  ],
+  "notes": [
+    "남자는 지난주에 다음 달 도시 마라톤에 참가 신청했다.",
+    "자신에게 도전하려는 것이 아니라 열심히 훈련한 어머니를 함께 뛰며 응원하려는 이유이다."
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_04",
+  "category": "08회",
+  "name": "H1_edu_08_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_04.mp3",
+  "title": "우체국에서 열쇠 찾기",
+  "lines": [
+    {
+      "s": 3.55,
+      "e": 4.45,
+      "sp": "M",
+      "en": "Hi, Jessica.",
+      "ko": "안녕, 제시카."
+    },
+    {
+      "s": 11.91,
+      "e": 12.63,
+      "sp": "M",
+      "en": "Where are you headed?",
+      "ko": "어디 가는 길이야?"
+    },
+    {
+      "s": 13.29,
+      "e": 14.79,
+      "sp": "W",
+      "en": "I'm going to the post office.",
+      "ko": "우체국에 가는 길이야."
+    },
+    {
+      "s": 15.45,
+      "e": 17.69,
+      "sp": "M",
+      "en": "Oh, are you sending some packages?",
+      "ko": "아, 소포 보내러 가니?"
+    },
+    {
+      "s": 18.47,
+      "e": 22.53,
+      "sp": "W",
+      "en": "No, I already dropped off my packages earlier today.",
+      "ko": "아니, 소포는 오늘 아까 이미 부쳤어."
+    },
+    {
+      "s": 23.05,
+      "e": 25.67,
+      "sp": "M",
+      "en": "Then, why are you going there again?",
+      "ko": "그럼 거기에 또 왜 가는 거야?"
+    },
+    {
+      "s": 26.21,
+      "e": 28.23,
+      "sp": "W",
+      "en": "I left my keys on the counter.",
+      "ko": "카운터에 열쇠를 두고 왔거든."
+    },
+    {
+      "s": 28.91,
+      "e": 30.77,
+      "sp": "W",
+      "en": "I got a call from the post office.",
+      "ko": "우체국에서 전화가 왔어."
+    },
+    {
+      "s": 30.77,
+      "e": 31.85,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 32.93,
+      "e": 34.73,
+      "sp": "M",
+      "en": "How did they know the keys were yours?",
+      "ko": "열쇠가 네 건지 어떻게 알았대?"
+    },
+    {
+      "s": 35.57,
+      "e": 39.01,
+      "sp": "W",
+      "en": "I included my contact information on the package labels.",
+      "ko": "소포 라벨에 내 연락처 정보를 적어 뒀거든."
+    },
+    {
+      "s": 39.67,
+      "e": 40.61,
+      "sp": "M",
+      "en": "Clever thinking.",
+      "ko": "똑똑한 생각이네."
+    },
+    {
+      "s": 41.45,
+      "e": 43.95,
+      "sp": "M",
+      "en": "You'd better hurry and grab your keys.",
+      "ko": "서둘러서 열쇠 챙기는 게 좋겠다."
+    }
+  ],
+  "glossary": {
+    "headed": "향하는",
+    "post": "우편의",
+    "office": "사무실",
+    "packages": "소포들",
+    "dropped": "맡겼다",
+    "earlier": "더 일찍/아까",
+    "keys": "열쇠",
+    "counter": "카운터",
+    "call": "전화",
+    "included": "포함했다",
+    "contact": "연락처",
+    "information": "정보",
+    "labels": "라벨",
+    "clever": "똑똑한",
+    "hurry": "서두르다"
+  },
+  "vocab": [
+    {
+      "w": "be headed",
+      "ko": "~로 향하다"
+    },
+    {
+      "w": "drop off",
+      "ko": "맡기다, 내려놓다"
+    },
+    {
+      "w": "leave behind",
+      "ko": "두고 오다"
+    },
+    {
+      "w": "contact information",
+      "ko": "연락처 정보"
+    },
+    {
+      "w": "you'd better",
+      "ko": "~하는 게 좋겠다"
+    },
+    {
+      "w": "clever",
+      "ko": "영리한, 똑똑한"
+    }
+  ],
+  "key": [
+    "post",
+    "office",
+    "packages",
+    "keys",
+    "counter",
+    "contact",
+    "labels"
+  ],
+  "notes": [
+    "우체국 재방문 이유: 카운터에 두고 온 열쇠 찾기 (소포 발송 완료)",
+    "우체국이 연락할 수 있었던 이유: 소포 라벨의 연락처 정보"
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_17",
+  "category": "12회",
+  "name": "H1_edu_12_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_17.mp3",
+  "title": "경제·비즈니스 동아리 홍보 영상",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 14.93,
+      "sp": "W",
+      "en": "I saw the video clip promoting your club,",
+      "ko": "너희 동아리 홍보 영상 봤는데,"
+    },
+    {
+      "s": 15.57,
+      "e": 16.51,
+      "sp": "W",
+      "en": "it looked impressive.",
+      "ko": "인상적이더라."
+    },
+    {
+      "s": 17.31,
+      "e": 17.69,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 18.49,
+      "e": 23.11,
+      "sp": "M",
+      "en": "We did our best to appeal to students looking to join a club.",
+      "ko": "동아리 가입을 고민하는 학생들에게 잘 어필하려고 최선을 다했어."
+    },
+    {
+      "s": 23.57,
+      "e": 26.71,
+      "sp": "W",
+      "en": "You seem to be doing a lot of interesting activities.",
+      "ko": "흥미로운 활동을 많이 하는 것 같아."
+    },
+    {
+      "s": 27.31,
+      "e": 28.45,
+      "sp": "M",
+      "en": "Yes, we are.",
+      "ko": "응, 맞아."
+    },
+    {
+      "s": 28.45,
+      "e": 34.31,
+      "sp": "M",
+      "en": "We do volunteer work and initiate businesses that benefit the community.",
+      "ko": "봉사활동도 하고 지역사회에 도움이 되는 사업도 시작해."
+    },
+    {
+      "s": 34.99,
+      "e": 39.43,
+      "sp": "W",
+      "en": "I never thought there were ways we could take part in businesses as students.",
+      "ko": "학생 신분으로 사업에 참여할 수 있는 방법이 있을 줄은 몰랐어."
+    },
+    {
+      "s": 40.01,
+      "e": 41.87,
+      "sp": "M",
+      "en": "You can if you join our club,",
+      "ko": "우리 동아리에 들어오면 할 수 있어,"
+    },
+    {
+      "s": 42.77,
+      "e": 45.89,
+      "sp": "M",
+      "en": "you'll learn a lot about economics and money matters.",
+      "ko": "경제와 돈 문제에 대해서도 많이 배울 수 있을 거야."
+    },
+    {
+      "s": 46.67,
+      "e": 48.49,
+      "sp": "W",
+      "en": "I'll definitely consider it.",
+      "ko": "확실히 고려해 볼게."
+    },
+    {
+      "s": 48.49,
+      "e": 52.69,
+      "sp": "W",
+      "en": "The video clip really made me want to know more about your club.",
+      "ko": "그 영상 덕분에 너희 동아리에 대해 더 알고 싶어졌어."
+    }
+  ],
+  "glossary": {
+    "promote": "홍보하다",
+    "impressive": "인상적인",
+    "appeal": "어필하다/매력을 끌다",
+    "activity": "활동",
+    "volunteer": "자원봉사",
+    "initiate": "시작하다/추진하다",
+    "business": "사업/비즈니스",
+    "benefit": "이익을 주다",
+    "community": "지역사회",
+    "economics": "경제학",
+    "matter": "문제",
+    "definitely": "분명히",
+    "consider": "고려하다"
+  },
+  "vocab": [
+    {
+      "w": "video clip",
+      "ko": "동영상 클립"
+    },
+    {
+      "w": "appeal to",
+      "ko": "~의 관심을 끌다"
+    },
+    {
+      "w": "initiate a business",
+      "ko": "사업을 시작하다"
+    },
+    {
+      "w": "benefit the community",
+      "ko": "지역사회에 도움이 되다"
+    },
+    {
+      "w": "take part in",
+      "ko": "~에 참여하다"
+    },
+    {
+      "w": "economics",
+      "ko": "경제학"
+    }
+  ],
+  "key": [
+    "club",
+    "volunteer",
+    "businesses",
+    "community",
+    "economics"
+  ],
+  "notes": [
+    "동아리 활동: 봉사활동 및 지역사회에 도움이 되는 사업 추진",
+    "학습 내용: 경제학(economics) 및 금융·돈 문제",
+    "반응: 홍보 영상을 보고 가입을 긍정적으로 고려하겠다고 함"
+  ]
+}

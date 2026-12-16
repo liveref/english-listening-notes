@@ -1,0 +1,194 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_07",
+  "category": "22회",
+  "name": "H1_edu_22_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_07.mp3",
+  "title": "샌드위치와 탄산수 주문 계산",
+  "lines": [
+    {
+      "s": 1.04,
+      "e": 1.56,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.3,
+      "e": 10.42,
+      "sp": "M",
+      "en": "Welcome to Wanda's Subs.",
+      "ko": "완다스 서브에 오신 것을 환영합니다."
+    },
+    {
+      "s": 11.04,
+      "e": 11.76,
+      "sp": "M",
+      "en": "May I help you?",
+      "ko": "주문 도와드릴까요?"
+    },
+    {
+      "s": 12.16,
+      "e": 12.74,
+      "sp": "W",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 13.28,
+      "e": 15.4,
+      "sp": "W",
+      "en": "How much is a blue cheese sandwich?",
+      "ko": "블루치즈 샌드위치 얼마예요?"
+    },
+    {
+      "s": 16.16,
+      "e": 22.42,
+      "sp": "M",
+      "en": "It's $6 for a 5-inch blue cheese sandwich and $11 for a 10-inch.",
+      "ko": "5인치 블루치즈 샌드위치는 6달러이고 10인치는 11달러입니다."
+    },
+    {
+      "s": 22.8,
+      "e": 23.38,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "네."
+    },
+    {
+      "s": 23.88,
+      "e": 26.54,
+      "sp": "W",
+      "en": "I'll have two 10-inch sandwiches.",
+      "ko": "10인치 샌드위치 두 개 주세요."
+    },
+    {
+      "s": 27.4,
+      "e": 29.38,
+      "sp": "W",
+      "en": "How much is a sparkling water?",
+      "ko": "탄산수는 얼마예요?"
+    },
+    {
+      "s": 29.38,
+      "e": 31.62,
+      "sp": "M",
+      "en": "It's $1 for a bottle.",
+      "ko": "한 병에 1달러입니다."
+    },
+    {
+      "s": 32.18,
+      "e": 32.58,
+      "sp": "W",
+      "en": "Hmm.",
+      "ko": "음."
+    },
+    {
+      "s": 33.14,
+      "e": 35.02,
+      "sp": "W",
+      "en": "Give me four of them, please.",
+      "ko": "네 병 주세요."
+    },
+    {
+      "s": 35.62,
+      "e": 36.0,
+      "sp": "M",
+      "en": "All right.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 36.88,
+      "e": 42.66,
+      "sp": "M",
+      "en": "Two 10-inch blue cheese sandwiches and four bottles of sparkling water, right?",
+      "ko": "10인치 블루치즈 샌드위치 두 개와 탄산수 네 병 맞으시죠?"
+    },
+    {
+      "s": 43.08,
+      "e": 43.7,
+      "sp": "W",
+      "en": "That's right.",
+      "ko": "맞아요."
+    },
+    {
+      "s": 44.38,
+      "e": 46.62,
+      "sp": "W",
+      "en": "Can I use this $5 off coupon?",
+      "ko": "이 5달러 할인 쿠폰 쓸 수 있나요?"
+    },
+    {
+      "s": 47.32,
+      "e": 47.64,
+      "sp": "M",
+      "en": "Sorry.",
+      "ko": "죄송합니다."
+    },
+    {
+      "s": 48.22,
+      "e": 49.54,
+      "sp": "M",
+      "en": "That promotion is over.",
+      "ko": "그 행사는 끝났습니다."
+    },
+    {
+      "s": 50.28,
+      "e": 50.9,
+      "sp": "W",
+      "en": "Oh, okay.",
+      "ko": "아, 알겠어요."
+    },
+    {
+      "s": 51.66,
+      "e": 52.86,
+      "sp": "W",
+      "en": "Here's my credit card.",
+      "ko": "여기 제 신용카드요."
+    }
+  ],
+  "glossary": {
+    "sandwich": "샌드위치",
+    "sparkling": "탄산의",
+    "bottle": "병",
+    "coupon": "쿠폰",
+    "promotion": "행사, 판촉",
+    "credit": "신용",
+    "card": "카드"
+  },
+  "vocab": [
+    {
+      "w": "sparkling water",
+      "ko": "탄산수"
+    },
+    {
+      "w": "$5 off coupon",
+      "ko": "5달러 할인 쿠폰"
+    },
+    {
+      "w": "promotion",
+      "ko": "판촉 행사, 프로모션"
+    },
+    {
+      "w": "be over",
+      "ko": "끝나다, 종료되다"
+    },
+    {
+      "w": "credit card",
+      "ko": "신용카드"
+    }
+  ],
+  "key": [
+    "$11",
+    "two",
+    "$1",
+    "four",
+    "coupon",
+    "over"
+  ],
+  "notes": [
+    "10인치 블루치즈 샌드위치: $11 × 2개 = $22",
+    "탄산수: $1 × 4병 = $4",
+    "$5 할인 쿠폰은 행사 종료로 사용 불가",
+    "총 지불 금액: $22 + $4 = $26"
+  ]
+}

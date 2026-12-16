@@ -1,0 +1,160 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_17",
+  "category": "19회",
+  "name": "H1_edu_19_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_17.mp3",
+  "title": "케이크 크림 바르기 요령",
+  "lines": [
+    {
+      "s": 9.8,
+      "e": 10.42,
+      "sp": "W",
+      "en": "So,",
+      "ko": "그럼,"
+    },
+    {
+      "s": 12.22,
+      "e": 15.72,
+      "sp": "M",
+      "en": "what do I do after spreading cream on top of this layer?",
+      "ko": "이 층 위에 크림을 바른 다음엔 뭘 하면 돼요?"
+    },
+    {
+      "s": 16.12,
+      "e": 20.22,
+      "sp": "W",
+      "en": "Put on the second layer and brush off the crumbs as you go.",
+      "ko": "두 번째 층을 올리고 진행하면서 부스러기를 털어내세요."
+    },
+    {
+      "s": 20.82,
+      "e": 21.12,
+      "sp": "M",
+      "en": "Why?",
+      "ko": "왜요?"
+    },
+    {
+      "s": 22.2,
+      "e": 24.44,
+      "sp": "W",
+      "en": "Because the crumbs keep the frosting from sticking.",
+      "ko": "부스러기 때문에 아이싱이 잘 안 붙거든요."
+    },
+    {
+      "s": 25.18,
+      "e": 26.04,
+      "sp": "M",
+      "en": "I didn't know that.",
+      "ko": "그건 몰랐네요."
+    },
+    {
+      "s": 26.38,
+      "e": 28.6,
+      "sp": "W",
+      "en": "Putting together a cake can be tough.",
+      "ko": "케이크를 조립하는 건 까다로울 수 있어요."
+    },
+    {
+      "s": 29.04,
+      "e": 29.72,
+      "sp": "M",
+      "en": "But it's fun.",
+      "ko": "그래도 재밌네요."
+    },
+    {
+      "s": 29.72,
+      "e": 32.68,
+      "sp": "W",
+      "en": "Now, put on the first layer of icing.",
+      "ko": "이제 첫 번째 아이싱 층을 발라 보세요."
+    },
+    {
+      "s": 33.6,
+      "e": 35.04,
+      "sp": "W",
+      "en": "Just a thin coating will do.",
+      "ko": "얇게 코팅하기만 하면 됩니다."
+    },
+    {
+      "s": 35.66,
+      "e": 37.48,
+      "sp": "M",
+      "en": "So the final layer will be smooth?",
+      "ko": "그래야 마지막 층이 매끄럽겠네요?"
+    },
+    {
+      "s": 38.22,
+      "e": 38.5,
+      "sp": "W",
+      "en": "Exactly.",
+      "ko": "정확해요."
+    },
+    {
+      "s": 39.6,
+      "e": 40.72,
+      "sp": "W",
+      "en": "Have you done this before?",
+      "ko": "전에 해 보신 적 있으세요?"
+    }
+  ],
+  "glossary": {
+    "spreading": "바르는",
+    "cream": "크림",
+    "layer": "층",
+    "brush": "털어내다",
+    "crumbs": "부스러기",
+    "frosting": "프로스팅/아이싱",
+    "sticking": "달라붙는 것",
+    "together": "함께",
+    "tough": "어려운",
+    "icing": "아이싱",
+    "thin": "얇은",
+    "coating": "코팅",
+    "final": "마지막의",
+    "smooth": "매끄러운",
+    "exactly": "정확히"
+  },
+  "vocab": [
+    {
+      "w": "spread",
+      "ko": "펴 바르다"
+    },
+    {
+      "w": "layer",
+      "ko": "층"
+    },
+    {
+      "w": "crumb",
+      "ko": "빵 부스러기"
+    },
+    {
+      "w": "keep A from -ing",
+      "ko": "A가 ~하지 못하게 하다"
+    },
+    {
+      "w": "put together",
+      "ko": "조립하다, 완성하다"
+    },
+    {
+      "w": "coating",
+      "ko": "얇은 겹, 코팅"
+    },
+    {
+      "w": "smooth",
+      "ko": "매끄러운"
+    }
+  ],
+  "key": [
+    "layer",
+    "crumbs",
+    "frosting",
+    "icing",
+    "coating",
+    "smooth"
+  ],
+  "notes": [
+    "부스러기 제거 이유: 프로스팅이 잘 붙지 않는 것을 방지",
+    "첫 번째 아이싱: 마지막 층이 매끄럽도록 얇게 코팅",
+    "대화 상황: 케이크 만들기/조립 수업 또는 베이킹 실습"
+  ]
+}

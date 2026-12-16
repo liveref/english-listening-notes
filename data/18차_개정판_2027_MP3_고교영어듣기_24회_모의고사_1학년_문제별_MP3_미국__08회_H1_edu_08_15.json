@@ -1,0 +1,214 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_15",
+  "category": "08회",
+  "name": "H1_edu_08_15.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_15.mp3",
+  "title": "그림 상황별 짧은 대화",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 7.12,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 8.22,
+      "e": 8.84,
+      "sp": "N",
+      "en": "One.",
+      "ko": "1번."
+    },
+    {
+      "s": 9.72,
+      "e": 11.7,
+      "sp": "W",
+      "en": "Could you grab that dish for me?",
+      "ko": "저 접시 좀 집어 줄 수 있어?"
+    },
+    {
+      "s": 12.14,
+      "e": 13.06,
+      "sp": "W",
+      "en": "I can't reach it.",
+      "ko": "손이 안 닿아."
+    },
+    {
+      "s": 13.54,
+      "e": 14.16,
+      "sp": "M",
+      "en": "Oh, sure.",
+      "ko": "아, 물론이지."
+    },
+    {
+      "s": 15.12,
+      "e": 16.32,
+      "sp": "M",
+      "en": "Let me get that for you.",
+      "ko": "내가 내려 줄게."
+    },
+    {
+      "s": 17.28,
+      "e": 17.9,
+      "sp": "N",
+      "en": "Two.",
+      "ko": "2번."
+    },
+    {
+      "s": 18.98,
+      "e": 21.0,
+      "sp": "W",
+      "en": "Is there anything you want in particular?",
+      "ko": "특별히 찾으시는 게 있으신가요?"
+    },
+    {
+      "s": 21.76,
+      "e": 22.1,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 22.74,
+      "e": 24.48,
+      "sp": "M",
+      "en": "I'm looking for some plates.",
+      "ko": "접시를 좀 찾고 있어요."
+    },
+    {
+      "s": 25.8,
+      "e": 26.42,
+      "sp": "N",
+      "en": "Three.",
+      "ko": "3번."
+    },
+    {
+      "s": 27.24,
+      "e": 29.8,
+      "sp": "W",
+      "en": "Can you help me organize my bookshelf?",
+      "ko": "책장 정리하는 거 좀 도와줄래?"
+    },
+    {
+      "s": 29.8,
+      "e": 30.72,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 31.52,
+      "e": 33.18,
+      "sp": "M",
+      "en": "Where should I put this book?",
+      "ko": "이 책 어디다 꽂을까?"
+    },
+    {
+      "s": 34.34,
+      "e": 34.94,
+      "sp": "N",
+      "en": "Four.",
+      "ko": "4번."
+    },
+    {
+      "s": 35.72,
+      "e": 36.32,
+      "sp": "W",
+      "en": "Look.",
+      "ko": "봐."
+    },
+    {
+      "s": 36.84,
+      "e": 39.28,
+      "sp": "W",
+      "en": "They're having a huge sale on tableware.",
+      "ko": "식기류 대폭 할인 행사를 하고 있네."
+    },
+    {
+      "s": 39.96,
+      "e": 41.76,
+      "sp": "M",
+      "en": "Let's go and take a look.",
+      "ko": "가서 한번 보자."
+    },
+    {
+      "s": 42.98,
+      "e": 43.58,
+      "sp": "N",
+      "en": "Five.",
+      "ko": "5번."
+    },
+    {
+      "s": 44.66,
+      "e": 46.7,
+      "sp": "W",
+      "en": "Do you know how to use the dishwasher?",
+      "ko": "식기세척기 어떻게 쓰는지 알아?"
+    },
+    {
+      "s": 47.44,
+      "e": 47.88,
+      "sp": "M",
+      "en": "I do.",
+      "ko": "알아."
+    },
+    {
+      "s": 48.66,
+      "e": 50.46,
+      "sp": "M",
+      "en": "Let me show you how to use it.",
+      "ko": "어떻게 쓰는지 보여 줄게."
+    }
+  ],
+  "glossary": {
+    "grab": "집다",
+    "dish": "접시",
+    "reach": "손이 닿다",
+    "particular": "특별한",
+    "plates": "접시들",
+    "organize": "정리하다",
+    "bookshelf": "책장",
+    "huge": "거대한/큰",
+    "sale": "할인 행사",
+    "tableware": "식기류",
+    "dishwasher": "식기세척기"
+  },
+  "vocab": [
+    {
+      "w": "reach",
+      "ko": "닿다, 도달하다"
+    },
+    {
+      "w": "in particular",
+      "ko": "특히, 특별히"
+    },
+    {
+      "w": "organize",
+      "ko": "정리하다"
+    },
+    {
+      "w": "bookshelf",
+      "ko": "책장"
+    },
+    {
+      "w": "tableware",
+      "ko": "식기류"
+    },
+    {
+      "w": "dishwasher",
+      "ko": "식기세척기"
+    }
+  ],
+  "key": [
+    "dish",
+    "reach",
+    "plates",
+    "bookshelf",
+    "tableware",
+    "dishwasher"
+  ],
+  "notes": [
+    "1: 손이 안 닿는 접시 꺼내기 / 2: 접시 쇼핑 / 3: 책장 정리",
+    "4: 식기류 세일 구경 / 5: 식기세척기 사용법 안내"
+  ]
+}

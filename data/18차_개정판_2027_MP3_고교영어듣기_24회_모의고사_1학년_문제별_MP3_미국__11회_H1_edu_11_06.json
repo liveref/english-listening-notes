@@ -1,0 +1,164 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_06",
+  "category": "11회",
+  "name": "H1_edu_11_06.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_06.mp3",
+  "title": "피아노 레슨 지속 여부",
+  "lines": [
+    {
+      "s": 1.01,
+      "e": 12.89,
+      "sp": "M",
+      "en": "I think we should cancel Rachel's piano lessons.",
+      "ko": "레이첼의 피아노 레슨을 취소해야 할 것 같아요."
+    },
+    {
+      "s": 13.53,
+      "e": 14.93,
+      "sp": "W",
+      "en": "What makes you think so?",
+      "ko": "왜 그렇게 생각해요?"
+    },
+    {
+      "s": 15.45,
+      "e": 18.25,
+      "sp": "M",
+      "en": "She needs more time to study math and science.",
+      "ko": "수학과 과학 공부할 시간이 더 필요하거든요."
+    },
+    {
+      "s": 19.09,
+      "e": 24.59,
+      "sp": "W",
+      "en": "I understand what you mean, but I think playing the piano improves her school performance.",
+      "ko": "무슨 말인지 이해하지만, 피아노 연주가 학교 성적을 향상시킨다고 생각해요."
+    },
+    {
+      "s": 25.21,
+      "e": 25.51,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말요?"
+    },
+    {
+      "s": 26.28,
+      "e": 30.49,
+      "sp": "W",
+      "en": "Piano practice enhances cognitive and intellectual abilities.",
+      "ko": "피아노 연습은 인지 능력과 지적 능력을 높여줘요."
+    },
+    {
+      "s": 31.29,
+      "e": 35.11,
+      "sp": "W",
+      "en": "It activates similar parts of the brain used in reasoning and math.",
+      "ko": "추론과 수학에 쓰이는 뇌의 비슷한 부위를 활성화시키거든요."
+    },
+    {
+      "s": 35.65,
+      "e": 35.95,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "오,"
+    },
+    {
+      "s": 36.55,
+      "e": 37.63,
+      "sp": "M",
+      "en": "that's news to me.",
+      "ko": "처음 듣는 얘기네요."
+    },
+    {
+      "s": 38.19,
+      "e": 39.31,
+      "sp": "W",
+      "en": "It also boosts memory.",
+      "ko": "기억력도 높여줘요."
+    },
+    {
+      "s": 40.53,
+      "e": 46.91,
+      "sp": "W",
+      "en": "Children who play the piano for more than two years remember 20% more vocabulary than their peers.",
+      "ko": "2년 이상 피아노를 친 아이들은 또래보다 어휘를 20% 더 많이 기억한대요."
+    },
+    {
+      "s": 47.77,
+      "e": 48.75,
+      "sp": "M",
+      "en": "I didn't know that.",
+      "ko": "그건 몰랐네요."
+    },
+    {
+      "s": 49.39,
+      "e": 51.33,
+      "sp": "M",
+      "en": "We'd better let her continue the lessons.",
+      "ko": "계속 레슨을 받게 하는 게 낫겠어요."
+    }
+  ],
+  "glossary": {
+    "cancel": "취소하다",
+    "lesson": "레슨/수업",
+    "math": "수학",
+    "science": "과학",
+    "improve": "향상시키다",
+    "performance": "성적/수행",
+    "enhance": "높이다/향상시키다",
+    "cognitive": "인지의",
+    "intellectual": "지적인",
+    "ability": "능력",
+    "activate": "활성화하다",
+    "brain": "뇌",
+    "reasoning": "추론",
+    "boost": "높이다/증진시키다",
+    "memory": "기억력",
+    "vocabulary": "어휘",
+    "peer": "또래",
+    "continue": "계속하다"
+  },
+  "vocab": [
+    {
+      "w": "school performance",
+      "ko": "학교 성적"
+    },
+    {
+      "w": "cognitive ability",
+      "ko": "인지 능력"
+    },
+    {
+      "w": "intellectual ability",
+      "ko": "지적 능력"
+    },
+    {
+      "w": "reasoning",
+      "ko": "추론"
+    },
+    {
+      "w": "that's news to me",
+      "ko": "그건 처음 듣는 얘기다"
+    },
+    {
+      "w": "boost memory",
+      "ko": "기억력을 높이다"
+    },
+    {
+      "w": "peer",
+      "ko": "또래"
+    }
+  ],
+  "key": [
+    "piano",
+    "cognitive",
+    "intellectual",
+    "reasoning",
+    "memory",
+    "vocabulary"
+  ],
+  "notes": [
+    "남편의 초기 의견: 수학과 과학 공부 시간을 늘리기 위해 피아노 레슨 중단 제안",
+    "아내의 근거: 인지·지적 능력 향상, 추론·수학 뇌 부위 활성화, 기억력 증진",
+    "통계: 2년 이상 피아노 연주 아동은 또래보다 어휘를 20% 더 기억",
+    "결론: 레슨을 계속 받게 하기로 합의"
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_12",
+  "category": "20회",
+  "name": "H1_edu_20_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_12.mp3",
+  "title": "도서관 도서 기부의 날",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 10.66,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.48,
+      "e": 12.78,
+      "sp": "M",
+      "en": "Hello everyone,",
+      "ko": "안녕하세요 여러분,"
+    },
+    {
+      "s": 13.62,
+      "e": 18.0,
+      "sp": "M",
+      "en": "we are happy to announce our Community Library Donation Day.",
+      "ko": "지역 도서관 도서 기부의 날을 안내하게 되어 기쁩니다."
+    },
+    {
+      "s": 18.7,
+      "e": 23.9,
+      "sp": "M",
+      "en": "It will be held at Green Hill Library at 11 a.m. this Friday.",
+      "ko": "이번 주 금요일 오전 11시에 그린힐 도서관에서 열립니다."
+    },
+    {
+      "s": 24.56,
+      "e": 27.86,
+      "sp": "M",
+      "en": "Anyone can bring books they no longer need.",
+      "ko": "더 이상 필요하지 않은 책이라면 누구나 가져오실 수 있습니다."
+    },
+    {
+      "s": 27.86,
+      "e": 32.0,
+      "sp": "M",
+      "en": "Both new and used books are welcome here.",
+      "ko": "새 책과 헌책 모두 환영합니다."
+    },
+    {
+      "s": 32.88,
+      "e": 41.86,
+      "sp": "M",
+      "en": "Local volunteers will help organize and arrange the donated books on the shelves and also clean up the reading areas.",
+      "ko": "지역 자원봉사자들이 기부된 책을 서가에 정리하고 배열하는 일과 열람실 청소를 도울 예정입니다."
+    },
+    {
+      "s": 42.72,
+      "e": 50.46,
+      "sp": "M",
+      "en": "We'll have some drinks and light snacks for everyone who participates and wants to take a short break.",
+      "ko": "참여하셔서 잠시 휴식을 취하고 싶은 모든 분께 음료와 간단한 간식을 제공합니다."
+    },
+    {
+      "s": 51.44,
+      "e": 53.58,
+      "sp": "M",
+      "en": "The event will run until 4 p.m.",
+      "ko": "행사는 오후 4시까지 진행됩니다."
+    },
+    {
+      "s": 53.58,
+      "e": 61.26,
+      "sp": "M",
+      "en": "Let's work together to make our library a better place for everyone in our neighborhood.",
+      "ko": "우리 동네 모두에게 더 좋은 도서관이 될 수 있도록 함께 힘써 봅시다."
+    }
+  ],
+  "glossary": {
+    "announce": "알리다",
+    "community": "지역사회",
+    "library": "도서관",
+    "donation": "기부",
+    "held": "열리는",
+    "used": "중고의",
+    "volunteers": "자원봉사자",
+    "organize": "정리하다",
+    "arrange": "배열하다",
+    "shelves": "책장/서가",
+    "reading": "독서",
+    "drinks": "음료",
+    "snacks": "간식",
+    "participates": "참여하다",
+    "neighborhood": "이웃/동네"
+  },
+  "vocab": [
+    {
+      "w": "donation",
+      "ko": "기부"
+    },
+    {
+      "w": "no longer",
+      "ko": "더 이상 ~않다"
+    },
+    {
+      "w": "volunteer",
+      "ko": "자원봉사자"
+    },
+    {
+      "w": "organize",
+      "ko": "정리하다"
+    },
+    {
+      "w": "arrange",
+      "ko": "배열하다"
+    },
+    {
+      "w": "participate",
+      "ko": "참여하다"
+    },
+    {
+      "w": "neighborhood",
+      "ko": "동네, 이웃"
+    }
+  ],
+  "key": [
+    "library",
+    "donation",
+    "volunteers",
+    "organize",
+    "shelves",
+    "snacks"
+  ],
+  "notes": [
+    "일시 및 장소: 이번 주 금요일 오전 11시~오후 4시, 그린힐 도서관",
+    "기부 대상: 새 책과 헌책 모두 가능",
+    "봉사 활동: 기부 도서 정리·배열 및 열람실 청소",
+    "제공 사항: 참여자에게 음료와 간단한 간식 제공"
+  ]
+}

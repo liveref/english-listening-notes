@@ -1,0 +1,186 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_10",
+  "category": "21회",
+  "name": "H1_edu_21_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_10.mp3",
+  "title": "태블릿용 터치스크린 펜 고르기",
+  "lines": [
+    {
+      "s": 1.26,
+      "e": 16.58,
+      "sp": "W",
+      "en": "I want to buy a touchscreen pen for my tablet PC.",
+      "ko": "태블릿 PC용 터치스크린 펜을 사고 싶어."
+    },
+    {
+      "s": 17.58,
+      "e": 19.64,
+      "sp": "W",
+      "en": "I'm trying to choose among these five.",
+      "ko": "이 다섯 개 중에서 고르려고 해."
+    },
+    {
+      "s": 20.38,
+      "e": 24.86,
+      "sp": "M",
+      "en": "This one's tip diameter is relatively large compared to the others.",
+      "ko": "이건 다른 것들에 비해 펜촉 지름이 상대적으로 크네."
+    },
+    {
+      "s": 25.7,
+      "e": 27.62,
+      "sp": "M",
+      "en": "Would you be able to take notes with it?",
+      "ko": "이걸로 필기할 수 있겠어?"
+    },
+    {
+      "s": 27.62,
+      "e": 28.62,
+      "sp": "W",
+      "en": "No.",
+      "ko": "아니."
+    },
+    {
+      "s": 29.18,
+      "e": 31.2,
+      "sp": "W",
+      "en": "It will make my handwriting look bad.",
+      "ko": "글씨가 안 예쁘게 써질 거야."
+    },
+    {
+      "s": 31.88,
+      "e": 35.84,
+      "sp": "W",
+      "en": "I should get one with a tip diameter smaller than 10 millimeters.",
+      "ko": "펜촉 지름이 10밀리미터보다 작은 걸로 사야겠어."
+    },
+    {
+      "s": 36.36,
+      "e": 37.88,
+      "sp": "M",
+      "en": "Do you have a budget in mind?",
+      "ko": "생각해 둔 예산 있어?"
+    },
+    {
+      "s": 38.48,
+      "e": 40.66,
+      "sp": "W",
+      "en": "I don't want to spend more than $50.",
+      "ko": "50달러 넘게는 쓰고 싶지 않아."
+    },
+    {
+      "s": 41.54,
+      "e": 43.74,
+      "sp": "M",
+      "en": "These two pens fit your budget.",
+      "ko": "이 두 펜이 네 예산에 맞네."
+    },
+    {
+      "s": 44.56,
+      "e": 47.18,
+      "sp": "M",
+      "en": "Do you think you need one with a magnetic clip?",
+      "ko": "자석 클립이 달린 게 필요할 것 같아?"
+    },
+    {
+      "s": 47.7,
+      "e": 48.12,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 48.72,
+      "e": 53.18,
+      "sp": "W",
+      "en": "That way I can attach it to my tablet PC and carry it around.",
+      "ko": "그래야 태블릿 PC에 붙여서 가지고 다닐 수 있거든."
+    },
+    {
+      "s": 53.96,
+      "e": 54.88,
+      "sp": "M",
+      "en": "That sounds convenient.",
+      "ko": "그거 편리하겠다."
+    },
+    {
+      "s": 55.72,
+      "e": 57.2,
+      "sp": "M",
+      "en": "You should buy this one then.",
+      "ko": "그럼 이걸로 사야겠다."
+    },
+    {
+      "s": 57.2,
+      "e": 58.2,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "응."
+    },
+    {
+      "s": 58.76,
+      "e": 59.54,
+      "sp": "W",
+      "en": "I'll order it.",
+      "ko": "이걸로 주문할게."
+    }
+  ],
+  "glossary": {
+    "touchscreen": "터치스크린",
+    "tip": "끝, 펜촉",
+    "diameter": "지름",
+    "relatively": "상대적으로",
+    "handwriting": "글씨체",
+    "millimeters": "밀리미터",
+    "budget": "예산",
+    "magnetic": "자석의",
+    "clip": "클립",
+    "attach": "붙이다",
+    "convenient": "편리한",
+    "order": "주문하다"
+  },
+  "vocab": [
+    {
+      "w": "diameter",
+      "ko": "지름"
+    },
+    {
+      "w": "relatively",
+      "ko": "상대적으로"
+    },
+    {
+      "w": "compared to",
+      "ko": "~와 비교해서"
+    },
+    {
+      "w": "take notes",
+      "ko": "필기하다"
+    },
+    {
+      "w": "budget",
+      "ko": "예산"
+    },
+    {
+      "w": "magnetic clip",
+      "ko": "자석 클립"
+    },
+    {
+      "w": "attach A to B",
+      "ko": "A를 B에 붙이다"
+    }
+  ],
+  "key": [
+    "diameter",
+    "10 millimeters",
+    "$50",
+    "budget",
+    "magnetic clip",
+    "convenient"
+  ],
+  "notes": [
+    "여자는 다섯 가지 터치스크린 펜 중에서 조건에 맞는 것을 고른다.",
+    "조건 1: 펜촉 지름이 10mm 미만",
+    "조건 2: 가격(예산) $50 이하",
+    "조건 3: 태블릿에 붙일 수 있는 자석 클립(magnetic clip) 포함"
+  ]
+}

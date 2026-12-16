@@ -1,0 +1,157 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_16",
+  "category": "08회",
+  "name": "H1_edu_08_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_16.mp3",
+  "title": "공연 드럼 대타 제안",
+  "lines": [
+    {
+      "s": 8.47,
+      "e": 9.19,
+      "sp": "M",
+      "en": "Yes,",
+      "ko": "네,"
+    },
+    {
+      "s": 13.73,
+      "e": 13.73,
+      "sp": "M",
+      "en": "Ms.",
+      "ko": "헬렌"
+    },
+    {
+      "s": 15.77,
+      "e": 15.77,
+      "sp": "M",
+      "en": "Helen,",
+      "ko": "선생님,"
+    },
+    {
+      "s": 18.29,
+      "e": 21.87,
+      "sp": "M",
+      "en": "thank you so much for all your help in preparing for the concert.",
+      "ko": "공연 준비에 많은 도움을 주셔서 정말 감사합니다."
+    },
+    {
+      "s": 22.71,
+      "e": 23.31,
+      "sp": "W",
+      "en": "No problem.",
+      "ko": "천만에."
+    },
+    {
+      "s": 24.11,
+      "e": 29.03,
+      "sp": "W",
+      "en": "You guys practiced so hard that I'm sure everything will go well.",
+      "ko": "너희들이 정말 열심히 연습했으니 모든 게 잘될 거야."
+    },
+    {
+      "s": 29.03,
+      "e": 30.31,
+      "sp": "M",
+      "en": "I hope so,",
+      "ko": "그랬으면 좋겠지만,"
+    },
+    {
+      "s": 30.97,
+      "e": 34.19,
+      "sp": "M",
+      "en": "but I'm a little worried about our drum player.",
+      "ko": "드럼 연주자 친구가 좀 걱정돼요."
+    },
+    {
+      "s": 35.11,
+      "e": 36.91,
+      "sp": "W",
+      "en": "Is there something wrong with him?",
+      "ko": "그 학생에게 무슨 문제 있니?"
+    },
+    {
+      "s": 37.41,
+      "e": 40.67,
+      "sp": "M",
+      "en": "He said he's starting to feel a little feverish.",
+      "ko": "열이 조금 나기 시작한다고 했거든요."
+    },
+    {
+      "s": 41.39,
+      "e": 42.27,
+      "sp": "M",
+      "en": "If he gets ill,",
+      "ko": "만약 아프기라도 하면,"
+    },
+    {
+      "s": 42.87,
+      "e": 45.53,
+      "sp": "M",
+      "en": "we don't have anyone else who can play the drums.",
+      "ko": "드럼을 칠 줄 아는 다른 사람이 없어요."
+    },
+    {
+      "s": 46.33,
+      "e": 47.89,
+      "sp": "W",
+      "en": "I hope he'll be okay,",
+      "ko": "괜찮아지면 좋겠지만,"
+    },
+    {
+      "s": 48.49,
+      "e": 51.93,
+      "sp": "W",
+      "en": "but if he can't play in the concert, I'll do it for you.",
+      "ko": "만약 공연에서 못 치게 되면 내가 대신 쳐 줄게."
+    }
+  ],
+  "glossary": {
+    "preparing": "준비하는 것",
+    "concert": "공연/콘서트",
+    "practiced": "연습했다",
+    "worried": "걱정하는",
+    "drum": "드럼",
+    "player": "연주자",
+    "wrong": "문제가 있는",
+    "feverish": "열이 있는",
+    "ill": "아픈",
+    "else": "다른"
+  },
+  "vocab": [
+    {
+      "w": "prepare for",
+      "ko": "~을 준비하다"
+    },
+    {
+      "w": "so ~ that",
+      "ko": "매우 ~해서 …하다"
+    },
+    {
+      "w": "be worried about",
+      "ko": "~에 대해 걱정하다"
+    },
+    {
+      "w": "feverish",
+      "ko": "미열이 있는, 열이 나는"
+    },
+    {
+      "w": "get ill",
+      "ko": "아프게 되다"
+    },
+    {
+      "w": "practice",
+      "ko": "연습하다"
+    }
+  ],
+  "key": [
+    "concert",
+    "worried",
+    "drum",
+    "player",
+    "feverish",
+    "ill"
+  ],
+  "notes": [
+    "걱정거리: 드럼 연주자가 미열이 있어 공연 불참 가능성",
+    "여자의 해결책: 드럼 연주자가 못 나오면 본인이 대신 연주"
+  ]
+}

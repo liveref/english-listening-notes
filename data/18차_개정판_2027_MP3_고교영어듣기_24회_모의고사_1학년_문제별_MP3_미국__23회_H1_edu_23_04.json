@@ -1,0 +1,162 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_04",
+  "category": "23회",
+  "name": "H1_edu_23_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_04.mp3",
+  "title": "헤드폰을 파는 이유",
+  "lines": [
+    {
+      "s": 15.3,
+      "e": 18.62,
+      "sp": "M",
+      "en": "I'm going to sell them to a second-hand store.",
+      "ko": "이걸 중고 가게에 팔려고 해."
+    },
+    {
+      "s": 19.18,
+      "e": 19.7,
+      "sp": "W",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 20.44,
+      "e": 21.8,
+      "sp": "W",
+      "en": "But you liked them a lot.",
+      "ko": "너 그거 엄청 좋아했잖아."
+    },
+    {
+      "s": 22.4,
+      "e": 25.36,
+      "sp": "M",
+      "en": "Yes, and I still like how they look.",
+      "ko": "응, 지금도 디자인은 마음에 들어."
+    },
+    {
+      "s": 26.24,
+      "e": 28.74,
+      "sp": "W",
+      "en": "Then, is something wrong with the sound?",
+      "ko": "그럼 소리에 무슨 문제가 있는 거야?"
+    },
+    {
+      "s": 28.74,
+      "e": 32.28,
+      "sp": "M",
+      "en": "No, the sound quality is excellent.",
+      "ko": "아니, 음질은 아주 훌륭해."
+    },
+    {
+      "s": 33.0,
+      "e": 34.66,
+      "sp": "W",
+      "en": "So, what's the issue?",
+      "ko": "그럼 뭐가 문제야?"
+    },
+    {
+      "s": 35.44,
+      "e": 38.12,
+      "sp": "M",
+      "en": "They press too hard against my ears.",
+      "ko": "귀를 너무 세게 눌러."
+    },
+    {
+      "s": 39.0,
+      "e": 43.68,
+      "sp": "M",
+      "en": "After wearing them for a while, I decided they weren't going to work.",
+      "ko": "한동안 써 보다가 계속 쓰기는 어렵겠다고 결정했어."
+    },
+    {
+      "s": 44.24,
+      "e": 45.24,
+      "sp": "W",
+      "en": "That's too bad.",
+      "ko": "안됐다."
+    },
+    {
+      "s": 46.06,
+      "e": 47.1,
+      "sp": "W",
+      "en": "Comfort is important,",
+      "ko": "편안함이 중요하지,"
+    },
+    {
+      "s": 47.86,
+      "e": 50.2,
+      "sp": "W",
+      "en": "especially if you use them a lot.",
+      "ko": "특히 자주 사용한다면 말이야."
+    },
+    {
+      "s": 51.1,
+      "e": 51.42,
+      "sp": "M",
+      "en": "Exactly.",
+      "ko": "맞아."
+    },
+    {
+      "s": 52.18,
+      "e": 54.46,
+      "sp": "M",
+      "en": "I'm going to look for a new pair.",
+      "ko": "새로운 걸 찾아보려고 해."
+    }
+  ],
+  "glossary": {
+    "sell": "팔다",
+    "second-hand": "중고의",
+    "store": "가게",
+    "wrong": "문제가 있는",
+    "quality": "품질, 음질",
+    "excellent": "훌륭한",
+    "issue": "문제",
+    "press": "누르다",
+    "against": "~에 맞닿아",
+    "for a while": "잠시 동안",
+    "decide": "결정하다",
+    "comfort": "편안함",
+    "important": "중요한",
+    "especially": "특히",
+    "pair": "한 쌍, 한 개"
+  },
+  "vocab": [
+    {
+      "w": "second-hand store",
+      "ko": "중고 가게"
+    },
+    {
+      "w": "sound quality",
+      "ko": "음질"
+    },
+    {
+      "w": "issue",
+      "ko": "문제점"
+    },
+    {
+      "w": "press against",
+      "ko": "~을 누르다, 압박하다"
+    },
+    {
+      "w": "for a while",
+      "ko": "한동안, 잠시 동안"
+    },
+    {
+      "w": "comfort",
+      "ko": "편안함"
+    }
+  ],
+  "key": [
+    "second-hand",
+    "sound quality",
+    "press",
+    "ears",
+    "comfort"
+  ],
+  "notes": [
+    "외관과 음질은 모두 만족스러운 상태",
+    "판매 이유: 귀를 너무 세게 눌러 불편하기 때문",
+    "남자의 계획: 중고 가게에 팔고 새 제품 구매 예정"
+  ]
+}

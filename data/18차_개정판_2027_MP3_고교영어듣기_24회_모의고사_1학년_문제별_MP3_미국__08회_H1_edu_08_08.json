@@ -1,0 +1,211 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_08",
+  "category": "08회",
+  "name": "H1_edu_08_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_08.mp3",
+  "title": "헬스장 회원권 상담",
+  "lines": [
+    {
+      "s": 1.14,
+      "e": 2.0,
+      "sp": "W",
+      "en": "Good afternoon.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 10.82,
+      "e": 12.0,
+      "sp": "W",
+      "en": "How can I assist you?",
+      "ko": "어떻게 도와드릴까요?"
+    },
+    {
+      "s": 12.36,
+      "e": 12.62,
+      "sp": "M",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 13.1,
+      "e": 15.04,
+      "sp": "M",
+      "en": "I'm interested in joining the gym.",
+      "ko": "헬스장 등록에 관심이 있어서요."
+    },
+    {
+      "s": 15.78,
+      "e": 17.82,
+      "sp": "W",
+      "en": "Have you been a member here before?",
+      "ko": "예전에 여기 회원이셨나요?"
+    },
+    {
+      "s": 18.26,
+      "e": 18.66,
+      "sp": "M",
+      "en": "No.",
+      "ko": "아니요."
+    },
+    {
+      "s": 19.2,
+      "e": 20.92,
+      "sp": "M",
+      "en": "This would be my first time.",
+      "ko": "이번이 처음이에요."
+    },
+    {
+      "s": 21.38,
+      "e": 23.6,
+      "sp": "M",
+      "en": "A friend recommended this gym to me.",
+      "ko": "친구가 여기 헬스장을 추천해 줬어요."
+    },
+    {
+      "s": 24.0,
+      "e": 25.68,
+      "sp": "W",
+      "en": "That's fantastic to hear.",
+      "ko": "정말 반가운 말씀이네요."
+    },
+    {
+      "s": 26.5,
+      "e": 29.48,
+      "sp": "W",
+      "en": "Do you have any specific fitness goals in mind?",
+      "ko": "생각해 두신 구체적인 운동 목표가 있으신가요?"
+    },
+    {
+      "s": 30.06,
+      "e": 34.56,
+      "sp": "M",
+      "en": "I'm mainly looking to improve my overall health and fitness level.",
+      "ko": "주로 전반적인 건강과 체력 수준을 높이고 싶어요."
+    },
+    {
+      "s": 35.0,
+      "e": 35.54,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "좋습니다."
+    },
+    {
+      "s": 36.44,
+      "e": 40.46,
+      "sp": "W",
+      "en": "We have different types of memberships to suit different people's needs.",
+      "ko": "각자의 필요에 맞는 다양한 회원권이 있습니다."
+    },
+    {
+      "s": 41.46,
+      "e": 43.36,
+      "sp": "W",
+      "en": "Have you decided which one you prefer?",
+      "ko": "어떤 회원권이 좋으신지 정하셨나요?"
+    },
+    {
+      "s": 43.96,
+      "e": 44.6,
+      "sp": "M",
+      "en": "Not yet.",
+      "ko": "아직이요."
+    },
+    {
+      "s": 45.18,
+      "e": 49.06,
+      "sp": "M",
+      "en": "I'd like to learn more about the available facilities and classes.",
+      "ko": "이용 가능한 시설과 수업에 대해 더 알고 싶어요."
+    },
+    {
+      "s": 49.78,
+      "e": 50.26,
+      "sp": "W",
+      "en": "Of course.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 51.32,
+      "e": 55.14,
+      "sp": "W",
+      "en": "Let me give you a tour of the gym and explain our offerings.",
+      "ko": "헬스장을 둘러보면서 저희 프로그램을 설명해 드릴게요."
+    },
+    {
+      "s": 55.88,
+      "e": 56.92,
+      "sp": "M",
+      "en": "That would be wonderful.",
+      "ko": "그러면 정말 좋겠네요."
+    },
+    {
+      "s": 57.8,
+      "e": 57.84,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "assist": "돕다",
+    "interested": "관심 있는",
+    "joining": "가입하는",
+    "gym": "헬스장",
+    "member": "회원",
+    "recommended": "추천했다",
+    "fantastic": "멋진",
+    "specific": "구체적인",
+    "fitness": "체력/피트니스",
+    "goals": "목표",
+    "overall": "전반적인",
+    "memberships": "회원권",
+    "suit": "맞다/적합하다",
+    "facilities": "시설",
+    "classes": "수업",
+    "tour": "견학/둘러보기",
+    "offerings": "제공 프로그램"
+  },
+  "vocab": [
+    {
+      "w": "be interested in",
+      "ko": "~에 관심이 있다"
+    },
+    {
+      "w": "recommend",
+      "ko": "추천하다"
+    },
+    {
+      "w": "specific",
+      "ko": "구체적인"
+    },
+    {
+      "w": "overall",
+      "ko": "전반적인"
+    },
+    {
+      "w": "suit",
+      "ko": "맞다, 적합하다"
+    },
+    {
+      "w": "facility",
+      "ko": "시설"
+    },
+    {
+      "w": "give a tour",
+      "ko": "안내하며 둘러보게 하다"
+    }
+  ],
+  "key": [
+    "gym",
+    "member",
+    "fitness",
+    "goals",
+    "memberships",
+    "facilities",
+    "tour"
+  ],
+  "notes": [
+    "관계: 헬스장 직원(여)과 신규 등록 희망자(남)",
+    "친구 추천으로 방문, 시설 및 수업 안내를 받기 위해 둘러볼 예정"
+  ]
+}

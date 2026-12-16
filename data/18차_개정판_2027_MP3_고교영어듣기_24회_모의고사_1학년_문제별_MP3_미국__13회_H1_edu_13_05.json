@@ -1,0 +1,198 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_05",
+  "category": "13회",
+  "name": "H1_edu_13_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_05.mp3",
+  "title": "공항 분실물 발견 안내 전화",
+  "lines": [
+    {
+      "s": 1.17,
+      "e": 8.83,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 14.02,
+      "e": 14.72,
+      "sp": "M",
+      "en": "Hello,",
+      "ko": "여보세요,"
+    },
+    {
+      "s": 15.3,
+      "e": 17.1,
+      "sp": "M",
+      "en": "Mother Tongue Publishing Company.",
+      "ko": "마더텅 출판사입니다."
+    },
+    {
+      "s": 17.62,
+      "e": 18.88,
+      "sp": "W",
+      "en": "May I speak to Mr.",
+      "ko": "스티븐 씨와 통화할 수 있을까요?"
+    },
+    {
+      "s": 19.3,
+      "e": 19.38,
+      "sp": "W",
+      "en": "Stephen?",
+      "ko": "(스티븐 씨)"
+    },
+    {
+      "s": 19.9,
+      "e": 20.62,
+      "sp": "M",
+      "en": "This is he.",
+      "ko": "접니다."
+    },
+    {
+      "s": 21.14,
+      "e": 25.16,
+      "sp": "W",
+      "en": "This is Incheon International Airport Customer Service Center.",
+      "ko": "인천국제공항 고객서비스센터입니다."
+    },
+    {
+      "s": 25.74,
+      "e": 28.64,
+      "sp": "W",
+      "en": "You reported a missing article three days ago.",
+      "ko": "사흘 전에 분실물을 신고하셨지요."
+    },
+    {
+      "s": 29.06,
+      "e": 29.76,
+      "sp": "W",
+      "en": "Is this correct?",
+      "ko": "맞으신가요?"
+    },
+    {
+      "s": 30.34,
+      "e": 30.74,
+      "sp": "M",
+      "en": "Yes,",
+      "ko": "네,"
+    },
+    {
+      "s": 31.2,
+      "e": 31.9,
+      "sp": "M",
+      "en": "a brown trunk.",
+      "ko": "갈색 트렁크요."
+    },
+    {
+      "s": 32.6,
+      "e": 33.66,
+      "sp": "W",
+      "en": "We've found it, Mr.",
+      "ko": "찾았습니다, 스티븐 씨."
+    },
+    {
+      "s": 34.14,
+      "e": 34.22,
+      "sp": "W",
+      "en": "Stephen.",
+      "ko": "(스티븐 씨)"
+    },
+    {
+      "s": 34.22,
+      "e": 35.16,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말요?"
+    },
+    {
+      "s": 35.96,
+      "e": 36.44,
+      "sp": "M",
+      "en": "What a relief.",
+      "ko": "다행이네요."
+    },
+    {
+      "s": 37.28,
+      "e": 39.0,
+      "sp": "M",
+      "en": "Could you send it to my house?",
+      "ko": "집으로 보내 주실 수 있나요?"
+    },
+    {
+      "s": 39.48,
+      "e": 39.96,
+      "sp": "W",
+      "en": "Of course.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 40.68,
+      "e": 45.46,
+      "sp": "W",
+      "en": "Please let me know your address and your trunk will be there by tomorrow afternoon.",
+      "ko": "주소를 알려 주시면 내일 오후까지 트렁크가 도착할 겁니다."
+    },
+    {
+      "s": 46.1,
+      "e": 47.24,
+      "sp": "M",
+      "en": "Thank you so much.",
+      "ko": "정말 감사합니다."
+    }
+  ],
+  "glossary": {
+    "publishing": "출판",
+    "company": "회사",
+    "airport": "공항",
+    "customer": "고객",
+    "service": "서비스",
+    "report": "신고하다",
+    "missing": "분실된",
+    "article": "물품",
+    "correct": "맞는",
+    "brown": "갈색의",
+    "trunk": "트렁크",
+    "relief": "안도",
+    "address": "주소",
+    "tomorrow": "내일",
+    "afternoon": "오후"
+  },
+  "vocab": [
+    {
+      "w": "customer service center",
+      "ko": "고객서비스센터"
+    },
+    {
+      "w": "report",
+      "ko": "신고하다, 보고하다"
+    },
+    {
+      "w": "missing article",
+      "ko": "분실물"
+    },
+    {
+      "w": "What a relief",
+      "ko": "정말 다행이다"
+    },
+    {
+      "w": "address",
+      "ko": "주소"
+    },
+    {
+      "w": "by tomorrow afternoon",
+      "ko": "내일 오후까지"
+    }
+  ],
+  "key": [
+    "airport",
+    "missing",
+    "article",
+    "trunk",
+    "relief",
+    "address"
+  ],
+  "notes": [
+    "발신처: 인천국제공항 고객서비스센터",
+    "분실물: 사흘 전 신고한 갈색 트렁크(brown trunk) 발견",
+    "배송 예정: 주소를 알려 주면 내일 오후까지 자택 배송"
+  ]
+}

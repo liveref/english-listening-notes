@@ -1,0 +1,219 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_01",
+  "category": "03회",
+  "name": "H1_edu_03_01.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_01.mp3",
+  "title": "아기용 빨대컵 구매",
+  "lines": [
+    {
+      "s": 0.75,
+      "e": 10.95,
+      "sp": "M",
+      "en": "Welcome to Baby's First Shop.",
+      "ko": "베이비스 퍼스트 숍에 오신 것을 환영합니다."
+    },
+    {
+      "s": 11.47,
+      "e": 12.69,
+      "sp": "M",
+      "en": "How may I help you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 13.27,
+      "e": 13.69,
+      "sp": "W",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 14.27,
+      "e": 16.95,
+      "sp": "W",
+      "en": "I'm looking for a training cup for my boy.",
+      "ko": "제 아들을 위한 연습용 컵을 찾고 있어요."
+    },
+    {
+      "s": 17.45,
+      "e": 18.67,
+      "sp": "W",
+      "en": "Could you recommend one?",
+      "ko": "하나 추천해 주실 수 있나요?"
+    },
+    {
+      "s": 19.27,
+      "e": 19.81,
+      "sp": "M",
+      "en": "Of course.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 20.81,
+      "e": 22.79,
+      "sp": "M",
+      "en": "These are our best options.",
+      "ko": "이것들이 저희 최고의 제품들입니다."
+    },
+    {
+      "s": 23.65,
+      "e": 27.59,
+      "sp": "M",
+      "en": "A cup with a straw or a cup with a spout.",
+      "ko": "빨대가 달린 컵과 주둥이가 달린 컵이 있습니다."
+    },
+    {
+      "s": 28.31,
+      "e": 30.69,
+      "sp": "W",
+      "en": "I'll choose the cup with the straw.",
+      "ko": "빨대가 달린 컵으로 고를게요."
+    },
+    {
+      "s": 31.39,
+      "e": 32.13,
+      "sp": "M",
+      "en": "Good choice.",
+      "ko": "좋은 선택입니다."
+    },
+    {
+      "s": 33.25,
+      "e": 34.61,
+      "sp": "M",
+      "en": "How about the handles?",
+      "ko": "손잡이는 어떻게 하실까요?"
+    },
+    {
+      "s": 35.71,
+      "e": 39.93,
+      "sp": "M",
+      "en": "We have cups with either one handle or two handles.",
+      "ko": "손잡이가 하나인 컵과 두 개인 컵이 있습니다."
+    },
+    {
+      "s": 40.55,
+      "e": 42.49,
+      "sp": "W",
+      "en": "Two handles would be better.",
+      "ko": "손잡이가 두 개인 게 더 좋겠어요."
+    },
+    {
+      "s": 43.11,
+      "e": 45.73,
+      "sp": "W",
+      "en": "It'll be easier for my baby to hold.",
+      "ko": "아기가 잡기에 더 쉬울 것 같아서요."
+    },
+    {
+      "s": 46.55,
+      "e": 46.97,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 47.77,
+      "e": 52.07,
+      "sp": "M",
+      "en": "What about this one with cartoon characters printed on it?",
+      "ko": "만화 캐릭터가 인쇄된 이 제품은 어떠신가요?"
+    },
+    {
+      "s": 52.69,
+      "e": 56.35,
+      "sp": "W",
+      "en": "I'd prefer something plain without any characters.",
+      "ko": "캐릭터가 없는 무지 디자인이 더 좋겠어요."
+    },
+    {
+      "s": 57.27,
+      "e": 60.11,
+      "sp": "M",
+      "en": "Then this one would be perfect for you.",
+      "ko": "그렇다면 이 제품이 딱 맞으시겠네요."
+    },
+    {
+      "s": 60.55,
+      "e": 60.91,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "좋아요."
+    },
+    {
+      "s": 61.51,
+      "e": 62.19,
+      "sp": "W",
+      "en": "I'll take it.",
+      "ko": "이걸로 할게요."
+    },
+    {
+      "s": 62.81,
+      "e": 63.49,
+      "sp": "W",
+      "en": "Here's my card.",
+      "ko": "여기 제 카드입니다."
+    }
+  ],
+  "glossary": {
+    "welcome": "환영하다",
+    "training": "연습용",
+    "recommend": "추천하다",
+    "options": "선택지",
+    "straw": "빨대",
+    "spout": "주둥이",
+    "choose": "선택하다",
+    "handles": "손잡이",
+    "either": "어느 한쪽",
+    "easier": "더 쉬운",
+    "hold": "잡다",
+    "cartoon": "만화",
+    "characters": "캐릭터",
+    "printed": "인쇄된",
+    "prefer": "선호하다",
+    "plain": "무지의, 단순한",
+    "perfect": "완벽한"
+  },
+  "vocab": [
+    {
+      "w": "training cup",
+      "ko": "유아용 연습 컵"
+    },
+    {
+      "w": "recommend",
+      "ko": "추천하다"
+    },
+    {
+      "w": "spout",
+      "ko": "(컵·주전자 등의) 주둥이"
+    },
+    {
+      "w": "handle",
+      "ko": "손잡이"
+    },
+    {
+      "w": "prefer",
+      "ko": "선호하다"
+    },
+    {
+      "w": "plain",
+      "ko": "무지의, 꾸미지 않은"
+    },
+    {
+      "w": "cartoon character",
+      "ko": "만화 캐릭터"
+    }
+  ],
+  "key": [
+    "training",
+    "straw",
+    "handles",
+    "plain",
+    "characters",
+    "recommend",
+    "prefer"
+  ],
+  "notes": [
+    "구매 품목: 아기를 위한 연습용 컵 (training cup)",
+    "선택 옵션: 빨대형(straw) + 손잡이 2개(two handles)",
+    "디자인 선호: 만화 캐릭터가 없는 무지(plain) 디자인"
+  ]
+}

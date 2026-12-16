@@ -1,0 +1,201 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_19",
+  "category": "06회",
+  "name": "H1_edu_06_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_19.mp3",
+  "title": "테마파크 놀이기구 대기 시간",
+  "lines": [
+    {
+      "s": 0.82,
+      "e": 10.3,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.98,
+      "e": 11.7,
+      "sp": "M",
+      "en": "Riley,",
+      "ko": "라일리,"
+    },
+    {
+      "s": 12.38,
+      "e": 15.06,
+      "sp": "M",
+      "en": "did you download the theme park app?",
+      "ko": "테마파크 앱 다운로드했어?"
+    },
+    {
+      "s": 15.84,
+      "e": 19.52,
+      "sp": "M",
+      "en": "Let's decide which rides we want to go on first.",
+      "ko": "먼저 어떤 놀이기구를 탈지 정하자."
+    },
+    {
+      "s": 20.24,
+      "e": 21.74,
+      "sp": "W",
+      "en": "Yeah, I've got it.",
+      "ko": "응, 받아 뒀어."
+    },
+    {
+      "s": 22.78,
+      "e": 24.24,
+      "sp": "W",
+      "en": "Two rides caught my eye.",
+      "ko": "눈에 띄는 놀이기구가 두 개 있네."
+    },
+    {
+      "s": 25.02,
+      "e": 27.12,
+      "sp": "W",
+      "en": "Storm Chaser and Tidal Rush.",
+      "ko": "스톰 체이서랑 타이달 러시야."
+    },
+    {
+      "s": 27.12,
+      "e": 29.18,
+      "sp": "W",
+      "en": "Both seem exciting,",
+      "ko": "둘 다 신나 보이는데,"
+    },
+    {
+      "s": 29.8,
+      "e": 32.96,
+      "sp": "M",
+      "en": "but I think Storm Chaser looks more fun.",
+      "ko": "나는 스톰 체이서가 더 재밌어 보여."
+    },
+    {
+      "s": 33.46,
+      "e": 33.96,
+      "sp": "W",
+      "en": "I agree.",
+      "ko": "나도 동의해."
+    },
+    {
+      "s": 34.6,
+      "e": 35.94,
+      "sp": "W",
+      "en": "Let's go for that one.",
+      "ko": "그걸로 타러 가자."
+    },
+    {
+      "s": 36.78,
+      "e": 37.56,
+      "sp": "W",
+      "en": "Oh,",
+      "ko": "어,"
+    },
+    {
+      "s": 38.2,
+      "e": 42.1,
+      "sp": "W",
+      "en": "the wait time for Storm Chaser is 120 minutes.",
+      "ko": "스톰 체이서 대기 시간이 120분이네."
+    },
+    {
+      "s": 43.02,
+      "e": 43.56,
+      "sp": "M",
+      "en": "Seriously?",
+      "ko": "진짜로?"
+    },
+    {
+      "s": 44.48,
+      "e": 45.72,
+      "sp": "M",
+      "en": "That's way too long.",
+      "ko": "그건 너무 길다."
+    },
+    {
+      "s": 46.54,
+      "e": 48.92,
+      "sp": "M",
+      "en": "What's the wait time for Tidal Rush?",
+      "ko": "타이달 러시 대기 시간은 얼마야?"
+    },
+    {
+      "s": 49.58,
+      "e": 50.62,
+      "sp": "W",
+      "en": "Only 20 minutes.",
+      "ko": "겨우 20분이야."
+    },
+    {
+      "s": 51.34,
+      "e": 53.12,
+      "sp": "W",
+      "en": "That seems like the better choice.",
+      "ko": "그게 더 나은 선택 같아."
+    },
+    {
+      "s": 53.12,
+      "e": 54.34,
+      "sp": "W",
+      "en": "Yeah.",
+      "ko": "응."
+    },
+    {
+      "s": 55.06,
+      "e": 57.52,
+      "sp": "M",
+      "en": "Should we head to Tidal Rush first then?",
+      "ko": "그럼 먼저 타이달 러시로 갈까?"
+    }
+  ],
+  "glossary": {
+    "download": "다운로드하다",
+    "theme": "테마",
+    "decide": "결정하다",
+    "ride": "놀이기구",
+    "exciting": "신나는",
+    "wait": "대기",
+    "minute": "분",
+    "seriously": "진심으로, 정말로",
+    "choice": "선택",
+    "head": "향하다"
+  },
+  "vocab": [
+    {
+      "w": "theme park",
+      "ko": "테마파크, 놀이공원"
+    },
+    {
+      "w": "go on a ride",
+      "ko": "놀이기구를 타다"
+    },
+    {
+      "w": "catch one's eye",
+      "ko": "눈길을 끌다"
+    },
+    {
+      "w": "wait time",
+      "ko": "대기 시간"
+    },
+    {
+      "w": "way too long",
+      "ko": "지나치게 긴"
+    },
+    {
+      "w": "head to",
+      "ko": "~로 향하다"
+    }
+  ],
+  "key": [
+    "storm",
+    "chaser",
+    "120",
+    "minutes",
+    "tidal",
+    "rush",
+    "20"
+  ],
+  "notes": [
+    "스톰 체이서(Storm Chaser) 대기 시간: 120분.",
+    "타이달 러시(Tidal Rush) 대기 시간: 20분.",
+    "대기 시간이 훨씬 짧은 타이달 러시를 먼저 타러 가기로 함."
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_08",
+  "category": "21회",
+  "name": "H1_edu_21_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_08.mp3",
+  "title": "미술관 투어 및 관람 규정",
+  "lines": [
+    {
+      "s": 0.78,
+      "e": 9.64,
+      "sp": "M",
+      "en": "Welcome, everyone.",
+      "ko": "여러분, 환영합니다."
+    },
+    {
+      "s": 10.68,
+      "e": 11.28,
+      "sp": "M",
+      "en": "Shall we begin?",
+      "ko": "시작할까요?"
+    },
+    {
+      "s": 12.08,
+      "e": 13.06,
+      "sp": "W",
+      "en": "Excuse me.",
+      "ko": "실례합니다."
+    },
+    {
+      "s": 13.58,
+      "e": 15.22,
+      "sp": "W",
+      "en": "How long will the tour take?",
+      "ko": "투어는 얼마나 걸리나요?"
+    },
+    {
+      "s": 16.14,
+      "e": 17.04,
+      "sp": "M",
+      "en": "About an hour.",
+      "ko": "약 1시간 정도 걸립니다."
+    },
+    {
+      "s": 17.66,
+      "e": 19.64,
+      "sp": "M",
+      "en": "As I guide you through the halls,",
+      "ko": "전시관을 안내해 드리는 동안,"
+    },
+    {
+      "s": 20.18,
+      "e": 24.64,
+      "sp": "M",
+      "en": "you'll hear interesting stories and insights about the paintings.",
+      "ko": "그림에 관한 흥미로운 이야기와 통찰을 들으실 수 있습니다."
+    },
+    {
+      "s": 25.62,
+      "e": 25.96,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "좋네요."
+    },
+    {
+      "s": 26.48,
+      "e": 28.14,
+      "sp": "W",
+      "en": "Are we allowed to take pictures?",
+      "ko": "사진 촬영이 허용되나요?"
+    },
+    {
+      "s": 28.96,
+      "e": 31.54,
+      "sp": "M",
+      "en": "You can take pictures in most areas,",
+      "ko": "대부분의 구역에서 촬영할 수 있지만,"
+    },
+    {
+      "s": 32.04,
+      "e": 34.52,
+      "sp": "M",
+      "en": "but flash photography is not permitted.",
+      "ko": "플래시 촬영은 금지됩니다."
+    },
+    {
+      "s": 35.4,
+      "e": 35.84,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "네."
+    },
+    {
+      "s": 36.5,
+      "e": 38.72,
+      "sp": "W",
+      "en": "And can I bring my drink inside?",
+      "ko": "그리고 안에 음료를 들고 들어가도 되나요?"
+    },
+    {
+      "s": 39.66,
+      "e": 40.62,
+      "sp": "M",
+      "en": "I'm afraid not.",
+      "ko": "죄송하지만 안 됩니다."
+    },
+    {
+      "s": 41.3,
+      "e": 45.02,
+      "sp": "M",
+      "en": "Food and drinks are not allowed in the exhibition halls.",
+      "ko": "전시관 안에는 음식물과 음료 반입이 금지됩니다."
+    },
+    {
+      "s": 45.92,
+      "e": 46.44,
+      "sp": "W",
+      "en": "Got it.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 47.3,
+      "e": 48.3,
+      "sp": "W",
+      "en": "One last question.",
+      "ko": "마지막 질문 하나만요."
+    },
+    {
+      "s": 49.24,
+      "e": 51.3,
+      "sp": "W",
+      "en": "Is there a place to leave my backpack?",
+      "ko": "배낭을 맡길 곳이 있나요?"
+    },
+    {
+      "s": 52.02,
+      "e": 52.58,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 53.28,
+      "e": 55.56,
+      "sp": "M",
+      "en": "There are free lockers near the entrance.",
+      "ko": "입구 근처에 무료 사물함이 있습니다."
+    },
+    {
+      "s": 55.56,
+      "e": 56.64,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "좋네요."
+    },
+    {
+      "s": 57.14,
+      "e": 57.54,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "tour": "투어, 견학",
+    "guide": "안내하다",
+    "halls": "전시관",
+    "insights": "통찰",
+    "paintings": "그림들",
+    "allowed": "허용된",
+    "flash": "플래시",
+    "photography": "사진 촬영",
+    "permitted": "허가된",
+    "exhibition": "전시회",
+    "backpack": "배낭",
+    "lockers": "사물함",
+    "entrance": "입구"
+  },
+  "vocab": [
+    {
+      "w": "be allowed to",
+      "ko": "~하는 것이 허용되다"
+    },
+    {
+      "w": "flash photography",
+      "ko": "플래시 촬영"
+    },
+    {
+      "w": "permit",
+      "ko": "허락하다, 허용하다"
+    },
+    {
+      "w": "exhibition hall",
+      "ko": "전시관"
+    },
+    {
+      "w": "free locker",
+      "ko": "무료 사물함"
+    },
+    {
+      "w": "entrance",
+      "ko": "입구"
+    }
+  ],
+  "key": [
+    "hour",
+    "flash",
+    "not permitted",
+    "drinks",
+    "free lockers",
+    "entrance"
+  ],
+  "notes": [
+    "소요 시간: 약 1시간(그림에 관한 이야기·통찰 제공)",
+    "사진 촬영: 대부분 구역 가능, 플래시 촬영 금지",
+    "음식물·음료: 전시관 내 반입 금지",
+    "물품 보관: 입구 근처 무료 사물함 이용 가능"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_20",
+  "category": "22회",
+  "name": "H1_edu_22_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_20.mp3",
+  "title": "꽃집 방향 잘못 가는 친구",
+  "lines": [
+    {
+      "s": 0.75,
+      "e": 10.79,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.79,
+      "e": 16.45,
+      "sp": "M",
+      "en": "Ethan is on his way home after school and sees his classmate,",
+      "ko": "이든은 방과 후 집에 가는 길에 반 친구인"
+    },
+    {
+      "s": 17.09,
+      "e": 17.35,
+      "sp": "M",
+      "en": "Allison,",
+      "ko": "앨리슨이"
+    },
+    {
+      "s": 18.27,
+      "e": 21.23,
+      "sp": "M",
+      "en": "waiting to cross the road in front of the library.",
+      "ko": "도서관 앞에서 길을 건너려고 기다리는 걸 봅니다."
+    },
+    {
+      "s": 22.27,
+      "e": 27.67,
+      "sp": "M",
+      "en": "Earlier that day, Allison had asked Ethan where the flower shop was.",
+      "ko": "그날 앞서 앨리슨은 이든에게 꽃집이 어디 있는지 물어보았습니다."
+    },
+    {
+      "s": 27.67,
+      "e": 31.41,
+      "sp": "M",
+      "en": "She was going to buy flowers for her mom's birthday,",
+      "ko": "어머니 생신 선물을 위해 꽃을 사려 했기 때문입니다,"
+    },
+    {
+      "s": 31.97,
+      "e": 33.15,
+      "sp": "M",
+      "en": "right after school.",
+      "ko": "방과 후 바로 말이죠."
+    },
+    {
+      "s": 34.11,
+      "e": 37.77,
+      "sp": "M",
+      "en": "Ethan told her to turn left when she got to the library,",
+      "ko": "이든은 도서관에 도착하면 왼쪽으로 돌라고 말했습니다,"
+    },
+    {
+      "s": 38.55,
+      "e": 41.77,
+      "sp": "M",
+      "en": "instead of crossing the road and going to the right.",
+      "ko": "길을 건너 오른쪽으로 가지 말고 말이죠."
+    },
+    {
+      "s": 42.89,
+      "e": 45.39,
+      "sp": "M",
+      "en": "Allison is going in the wrong direction.",
+      "ko": "앨리슨이 잘못된 방향으로 가고 있습니다."
+    },
+    {
+      "s": 46.21,
+      "e": 46.49,
+      "sp": "M",
+      "en": "So,",
+      "ko": "그래서,"
+    },
+    {
+      "s": 46.99,
+      "e": 49.19,
+      "sp": "M",
+      "en": "he would like to tell her to turn left,",
+      "ko": "이든은 그녀에게 왼쪽으로 돌라고 말하고 싶습니다,"
+    },
+    {
+      "s": 50.05,
+      "e": 51.31,
+      "sp": "M",
+      "en": "which is the right way.",
+      "ko": "그게 맞는 길이니까요."
+    },
+    {
+      "s": 51.31,
+      "e": 53.25,
+      "sp": "M",
+      "en": "In this situation,",
+      "ko": "이 상황에서,"
+    },
+    {
+      "s": 54.13,
+      "e": 56.89,
+      "sp": "M",
+      "en": "what would Ethan most likely say to Allison?",
+      "ko": "이든이 앨리슨에게 가장 할 법한 말은 무엇일까요?"
+    }
+  ],
+  "glossary": {
+    "classmate": "반 친구",
+    "cross": "건너다",
+    "library": "도서관",
+    "earlier": "더 일찍",
+    "flower": "꽃",
+    "instead": "대신에",
+    "wrong": "잘못된",
+    "direction": "방향",
+    "situation": "상황"
+  },
+  "vocab": [
+    {
+      "w": "on one's way home",
+      "ko": "집에 가는 길에"
+    },
+    {
+      "w": "cross the road",
+      "ko": "길을 건너다"
+    },
+    {
+      "w": "instead of",
+      "ko": "~ 대신에"
+    },
+    {
+      "w": "wrong direction",
+      "ko": "잘못된 방향"
+    },
+    {
+      "w": "most likely",
+      "ko": "가장 ~할 것 같은"
+    }
+  ],
+  "key": [
+    "library",
+    "flower shop",
+    "turn left",
+    "wrong direction",
+    "right way"
+  ],
+  "notes": [
+    "앨리슨은 어머니 생신 꽃을 사러 꽃집에 가는 길이다.",
+    "도서관에서 길을 건너 오른쪽이 아닌 왼쪽(turn left)으로 돌아야 한다.",
+    "잘못된 방향으로 가려는 앨리슨을 불러 세워 바른 방향을 알려주려는 상황이다."
+  ]
+}

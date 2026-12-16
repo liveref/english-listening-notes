@@ -1,0 +1,172 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_16",
+  "category": "14회",
+  "name": "H1_edu_14_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_16.mp3",
+  "title": "어린 사촌들과 할 놀이 아이디어",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 10.62,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 12.04,
+      "e": 12.72,
+      "sp": "W",
+      "en": "Freddy,",
+      "ko": "프레디,"
+    },
+    {
+      "s": 13.4,
+      "e": 16.04,
+      "sp": "W",
+      "en": "do you want to watch a movie after school?",
+      "ko": "방과 후에 영화 보러 갈래?"
+    },
+    {
+      "s": 16.58,
+      "e": 17.6,
+      "sp": "M",
+      "en": "I'd love to,",
+      "ko": "가고 싶은데,"
+    },
+    {
+      "s": 18.16,
+      "e": 23.22,
+      "sp": "M",
+      "en": "but my relatives are coming to visit, and I have to take care of my cousins.",
+      "ko": "친척들이 방문하셔서 내가 사촌들을 돌봐야 해."
+    },
+    {
+      "s": 24.0,
+      "e": 24.64,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "그렇구나."
+    },
+    {
+      "s": 25.36,
+      "e": 26.52,
+      "sp": "W",
+      "en": "Are they quite young?",
+      "ko": "사촌들이 꽤 어려?"
+    },
+    {
+      "s": 27.08,
+      "e": 27.5,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 28.54,
+      "e": 32.66,
+      "sp": "M",
+      "en": "Kindergarteners, and I have no idea what to do with them.",
+      "ko": "유치원생들인데 어떻게 놀아 줘야 할지 전혀 모르겠어."
+    },
+    {
+      "s": 33.4,
+      "e": 35.24,
+      "sp": "W",
+      "en": "You can let them watch TV?",
+      "ko": "TV 보게 하면 안 돼?"
+    },
+    {
+      "s": 35.96,
+      "e": 38.94,
+      "sp": "M",
+      "en": "Well, my parents wouldn't like that.",
+      "ko": "음, 부모님이 싫어하실 거야."
+    },
+    {
+      "s": 39.78,
+      "e": 46.44,
+      "sp": "W",
+      "en": "Then, how about taking some things out of your recycling bin and letting your cousins paint them?",
+      "ko": "그럼 재활용함에서 물건을 좀 꺼내서 사촌들에게 색칠해 보게 하는 건 어때?"
+    },
+    {
+      "s": 47.06,
+      "e": 48.6,
+      "sp": "M",
+      "en": "Sounds like a good idea.",
+      "ko": "좋은 생각 같네."
+    },
+    {
+      "s": 49.42,
+      "e": 51.46,
+      "sp": "W",
+      "en": "Young children love this activity,",
+      "ko": "어린아이들은 이 활동을 정말 좋아해,"
+    },
+    {
+      "s": 52.04,
+      "e": 54.04,
+      "sp": "W",
+      "en": "as long as you're okay with the cleanup.",
+      "ko": "뒷정리만 괜찮다면 말이야."
+    },
+    {
+      "s": 54.04,
+      "e": 58.54,
+      "sp": "W",
+      "en": "I saw my uncle do it, and my cousins loved it.",
+      "ko": "삼촌이 하는 걸 봤는데 사촌들이 아주 좋아했어."
+    }
+  ],
+  "glossary": {
+    "relative": "친척",
+    "cousin": "사촌",
+    "kindergartener": "유치원생",
+    "parent": "부모님",
+    "recycling": "재활용",
+    "bin": "통",
+    "paint": "색칠하다",
+    "activity": "활동",
+    "cleanup": "뒷정리",
+    "uncle": "삼촌"
+  },
+  "vocab": [
+    {
+      "w": "relative",
+      "ko": "친척"
+    },
+    {
+      "w": "take care of",
+      "ko": "~을 돌보다"
+    },
+    {
+      "w": "kindergartener",
+      "ko": "유치원생"
+    },
+    {
+      "w": "recycling bin",
+      "ko": "분리수거함"
+    },
+    {
+      "w": "cleanup",
+      "ko": "뒷정리, 청소"
+    },
+    {
+      "w": "as long as",
+      "ko": "~하기만 하면"
+    }
+  ],
+  "key": [
+    "relatives",
+    "cousins",
+    "kindergarteners",
+    "recycling",
+    "paint",
+    "cleanup"
+  ],
+  "notes": [
+    "남자 상황: 방과 후 유치원생 사촌들을 돌봐야 해서 영화 관람 불가",
+    "추천 놀이: 재활용품 꺼내서 색칠하기(TV 시청은 부모님이 반대)",
+    "유의 사항: 뒷정리(cleanup)가 필요함"
+  ]
+}

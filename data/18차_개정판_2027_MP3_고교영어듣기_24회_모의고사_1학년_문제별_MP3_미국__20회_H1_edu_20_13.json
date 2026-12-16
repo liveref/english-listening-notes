@@ -1,0 +1,181 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_13",
+  "category": "20회",
+  "name": "H1_edu_20_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_13.mp3",
+  "title": "호텔 체크인 신분증 확인",
+  "lines": [
+    {
+      "s": 2.22,
+      "e": 2.86,
+      "sp": "W",
+      "en": "Hello,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 10.8,
+      "e": 13.14,
+      "sp": "M",
+      "en": "I have a reservation for tonight.",
+      "ko": "오늘 밤 예약을 했습니다."
+    },
+    {
+      "s": 13.8,
+      "e": 14.44,
+      "sp": "W",
+      "en": "Welcome.",
+      "ko": "환영합니다."
+    },
+    {
+      "s": 15.16,
+      "e": 17.18,
+      "sp": "W",
+      "en": "May I see your ID, please?",
+      "ko": "신분증 좀 보여 주시겠어요?"
+    },
+    {
+      "s": 17.64,
+      "e": 18.38,
+      "sp": "M",
+      "en": "Oh, no.",
+      "ko": "아이쿠."
+    },
+    {
+      "s": 19.04,
+      "e": 21.96,
+      "sp": "M",
+      "en": "I think I left my wallet in my car outside.",
+      "ko": "밖에 있는 제 차에 지갑을 두고 온 것 같아요."
+    },
+    {
+      "s": 22.94,
+      "e": 23.64,
+      "sp": "W",
+      "en": "That's okay.",
+      "ko": "괜찮습니다."
+    },
+    {
+      "s": 24.32,
+      "e": 27.5,
+      "sp": "W",
+      "en": "Are you parked nearby in our guest parking lot?",
+      "ko": "저희 고객 주차장 근처에 주차하셨나요?"
+    },
+    {
+      "s": 27.82,
+      "e": 28.2,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 28.66,
+      "e": 30.86,
+      "sp": "M",
+      "en": "It's just in the parking lot right now.",
+      "ko": "지금 바로 주차장에 있어요."
+    },
+    {
+      "s": 30.86,
+      "e": 32.46,
+      "sp": "M",
+      "en": "Right outside the main entrance.",
+      "ko": "정문 바로 바깥에요."
+    },
+    {
+      "s": 33.18,
+      "e": 33.7,
+      "sp": "W",
+      "en": "Alright.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 34.36,
+      "e": 38.22,
+      "sp": "W",
+      "en": "Could you please get your ID and bring it back here when you're ready?",
+      "ko": "준비되시면 신분증을 가져와서 여기로 다시 와 주시겠어요?"
+    },
+    {
+      "s": 38.68,
+      "e": 38.88,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "네."
+    },
+    {
+      "s": 39.78,
+      "e": 43.1,
+      "sp": "M",
+      "en": "I'll go get it now and come right back to the front desk.",
+      "ko": "지금 바로 가져와서 프런트 데스크로 돌아올게요."
+    },
+    {
+      "s": 43.94,
+      "e": 44.46,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    },
+    {
+      "s": 45.14,
+      "e": 46.92,
+      "sp": "W",
+      "en": "I'll keep your reservation ready.",
+      "ko": "예약은 그대로 준비해 두겠습니다."
+    }
+  ],
+  "glossary": {
+    "reservation": "예약",
+    "tonight": "오늘 밤",
+    "wallet": "지갑",
+    "outside": "바깥에",
+    "parked": "주차된",
+    "nearby": "근처에",
+    "guest": "고객/손님",
+    "parking": "주차",
+    "entrance": "입구",
+    "ready": "준비된",
+    "front": "프런트",
+    "desk": "데스크"
+  },
+  "vocab": [
+    {
+      "w": "reservation",
+      "ko": "예약"
+    },
+    {
+      "w": "ID",
+      "ko": "신분증"
+    },
+    {
+      "w": "nearby",
+      "ko": "근처에"
+    },
+    {
+      "w": "parking lot",
+      "ko": "주차장"
+    },
+    {
+      "w": "main entrance",
+      "ko": "정문"
+    },
+    {
+      "w": "front desk",
+      "ko": "프런트 데스크"
+    }
+  ],
+  "key": [
+    "reservation",
+    "wallet",
+    "parked",
+    "entrance",
+    "front",
+    "desk"
+  ],
+  "notes": [
+    "장소: 호텔 프런트 데스크 (체크인 상황)",
+    "문제: 손님이 지갑(신분증)을 정문 앞 주차장의 차 안에 두고 옴",
+    "다음 행동: 남자가 차에서 신분증을 가져와 체크인 진행 예정"
+  ]
+}

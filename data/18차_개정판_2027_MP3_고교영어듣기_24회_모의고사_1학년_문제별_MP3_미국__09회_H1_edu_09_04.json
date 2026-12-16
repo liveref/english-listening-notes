@@ -1,0 +1,199 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_04",
+  "category": "09회",
+  "name": "H1_edu_09_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_04.mp3",
+  "title": "해외 봉사활동 취소 이유",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 17.77,
+      "sp": "M",
+      "en": "I heard that you signed up for the Overseas Volunteer Program.",
+      "ko": "해외 봉사활동 프로그램에 신청했다고 들었어."
+    },
+    {
+      "s": 18.25,
+      "e": 18.91,
+      "sp": "W",
+      "en": "Actually,",
+      "ko": "사실은,"
+    },
+    {
+      "s": 19.43,
+      "e": 21.77,
+      "sp": "W",
+      "en": "I won't be able to go after all.",
+      "ko": "결국 못 가게 됐어."
+    },
+    {
+      "s": 22.15,
+      "e": 22.35,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 23.21,
+      "e": 23.53,
+      "sp": "M",
+      "en": "What happened?",
+      "ko": "무슨 일이야?"
+    },
+    {
+      "s": 24.31,
+      "e": 29.03,
+      "sp": "W",
+      "en": "I just realized I forgot to get one of the required vaccinations.",
+      "ko": "필수 예방접종 중 하나를 맞는 걸 깜빡했다는 걸 방금 알았어."
+    },
+    {
+      "s": 29.75,
+      "e": 30.93,
+      "sp": "M",
+      "en": "Oh, no.",
+      "ko": "아이고, 어쩌나."
+    },
+    {
+      "s": 31.67,
+      "e": 32.97,
+      "sp": "M",
+      "en": "Can't you get it now?",
+      "ko": "지금 맞으면 안 돼?"
+    },
+    {
+      "s": 33.79,
+      "e": 34.51,
+      "sp": "W",
+      "en": "Unfortunately,",
+      "ko": "안타깝게도,"
+    },
+    {
+      "s": 34.99,
+      "e": 37.47,
+      "sp": "W",
+      "en": "there isn't enough time to get it.",
+      "ko": "맞을 시간이 충분하지 않아."
+    },
+    {
+      "s": 38.03,
+      "e": 41.69,
+      "sp": "W",
+      "en": "The program requires proof of all vaccinations in advance.",
+      "ko": "그 프로그램은 모든 예방접종 증명서를 미리 요구하거든."
+    },
+    {
+      "s": 42.33,
+      "e": 43.65,
+      "sp": "M",
+      "en": "That's really unfortunate.",
+      "ko": "정말 안됐다."
+    },
+    {
+      "s": 44.67,
+      "e": 45.93,
+      "sp": "M",
+      "en": "You must be disappointed.",
+      "ko": "실망이 크겠네."
+    },
+    {
+      "s": 46.83,
+      "e": 47.11,
+      "sp": "W",
+      "en": "Yeah,",
+      "ko": "응,"
+    },
+    {
+      "s": 47.59,
+      "e": 49.89,
+      "sp": "W",
+      "en": "I was really looking forward to it.",
+      "ko": "정말 많이 기대하고 있었거든."
+    },
+    {
+      "s": 50.29,
+      "e": 53.03,
+      "sp": "M",
+      "en": "I hope you can join the program in the future.",
+      "ko": "다음에는 그 프로그램에 꼭 참여할 수 있길 바라."
+    },
+    {
+      "s": 53.65,
+      "e": 54.11,
+      "sp": "W",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 54.61,
+      "e": 57.43,
+      "sp": "W",
+      "en": "I'll make sure to prepare better next time.",
+      "ko": "다음에는 꼭 더 잘 준비해야겠어."
+    }
+  ],
+  "glossary": {
+    "overseas": "해외의",
+    "volunteer": "자원봉사",
+    "program": "프로그램",
+    "actually": "사실은",
+    "realized": "깨달았다",
+    "forgot": "잊어버렸다",
+    "required": "필수의",
+    "vaccinations": "예방접종",
+    "unfortunately": "안타깝게도",
+    "enough": "충분한",
+    "proof": "증명서, 증거",
+    "advance": "미리, 사전",
+    "disappointed": "실망한",
+    "future": "미래",
+    "prepare": "준비하다"
+  },
+  "vocab": [
+    {
+      "w": "sign up for",
+      "ko": "~에 신청하다, 등록하다"
+    },
+    {
+      "w": "after all",
+      "ko": "결국"
+    },
+    {
+      "w": "required",
+      "ko": "필수의"
+    },
+    {
+      "w": "vaccination",
+      "ko": "예방접종"
+    },
+    {
+      "w": "unfortunately",
+      "ko": "안타깝게도"
+    },
+    {
+      "w": "proof",
+      "ko": "증명, 증거"
+    },
+    {
+      "w": "in advance",
+      "ko": "미리, 사전에"
+    },
+    {
+      "w": "disappointed",
+      "ko": "실망한"
+    }
+  ],
+  "key": [
+    "overseas",
+    "volunteer",
+    "vaccinations",
+    "required",
+    "proof",
+    "advance"
+  ],
+  "notes": [
+    "여자는 해외 봉사활동 프로그램에 신청했으나 결국 가지 못하게 됨.",
+    "필수 예방접종 중 하나를 누락했고, 사전 증명서 제출 기한이 촉박함.",
+    "다음 기회에 더 철저히 준비해 참여하기로 다짐함."
+  ]
+}

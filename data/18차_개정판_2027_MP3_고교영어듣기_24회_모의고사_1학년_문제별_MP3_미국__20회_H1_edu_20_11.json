@@ -1,0 +1,139 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_11",
+  "category": "20회",
+  "name": "H1_edu_20_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_11.mp3",
+  "title": "로즈 미술관 투어 안내",
+  "lines": [
+    {
+      "s": 8.37,
+      "e": 10.97,
+      "sp": "W",
+      "en": "Welcome to Rose Museum.",
+      "ko": "로즈 미술관에 오신 것을 환영합니다."
+    },
+    {
+      "s": 11.89,
+      "e": 16.69,
+      "sp": "W",
+      "en": "Our museum is famous for having many impressionist paintings.",
+      "ko": "우리 미술관은 인상주의 회화를 많이 소장한 것으로 유명합니다."
+    },
+    {
+      "s": 17.55,
+      "e": 21.95,
+      "sp": "W",
+      "en": "You can view the work of artists like Monet, Degas,",
+      "ko": "모네, 드가, 그리고"
+    },
+    {
+      "s": 22.57,
+      "e": 24.81,
+      "sp": "W",
+      "en": "and Renoir all through the year.",
+      "ko": "르누아르 같은 작가들의 작품을 연중 내내 감상하실 수 있습니다."
+    },
+    {
+      "s": 25.93,
+      "e": 29.29,
+      "sp": "W",
+      "en": "Rose Museum has six special exhibition halls.",
+      "ko": "로즈 미술관에는 여섯 개의 특별 전시관이 있습니다."
+    },
+    {
+      "s": 30.49,
+      "e": 36.43,
+      "sp": "W",
+      "en": "One of them houses the collection of the late Madam Rose who founded this museum.",
+      "ko": "그중 한 곳에는 이 미술관을 설립하신 고(故) 마담 로즈의 소장품이 전시되어 있습니다."
+    },
+    {
+      "s": 37.39,
+      "e": 38.81,
+      "sp": "W",
+      "en": "As you may have noticed,",
+      "ko": "아셨을지 모르겠지만,"
+    },
+    {
+      "s": 39.39,
+      "e": 41.85,
+      "sp": "W",
+      "en": "admission to our museum is free,",
+      "ko": "우리 미술관 입장료는 무료입니다만,"
+    },
+    {
+      "s": 42.65,
+      "e": 44.99,
+      "sp": "W",
+      "en": "but we welcome your kind donations.",
+      "ko": "여러분의 소중한 기부금은 환영합니다."
+    },
+    {
+      "s": 46.31,
+      "e": 48.37,
+      "sp": "W",
+      "en": "Now let's begin the tour.",
+      "ko": "이제 투어를 시작하겠습니다."
+    }
+  ],
+  "glossary": {
+    "museum": "미술관",
+    "famous": "유명한",
+    "impressionist": "인상주의의",
+    "paintings": "그림",
+    "artists": "예술가",
+    "special": "특별한",
+    "exhibition": "전시",
+    "halls": "전시관",
+    "collection": "소장품",
+    "late": "고(故)",
+    "founded": "설립했다",
+    "noticed": "알아챘다",
+    "admission": "입장료",
+    "donations": "기부금",
+    "tour": "투어"
+  },
+  "vocab": [
+    {
+      "w": "impressionist",
+      "ko": "인상주의의"
+    },
+    {
+      "w": "exhibition hall",
+      "ko": "전시관"
+    },
+    {
+      "w": "collection",
+      "ko": "소장품"
+    },
+    {
+      "w": "late",
+      "ko": "고(故), 작고한"
+    },
+    {
+      "w": "found",
+      "ko": "설립하다"
+    },
+    {
+      "w": "admission",
+      "ko": "입장, 입장료"
+    },
+    {
+      "w": "donation",
+      "ko": "기부금"
+    }
+  ],
+  "key": [
+    "impressionist",
+    "exhibition",
+    "collection",
+    "founded",
+    "admission",
+    "donations"
+  ],
+  "notes": [
+    "소장 작품: 모네, 드가, 르누아르 등 인상주의 회화 (연중 관람 가능)",
+    "시설: 특별 전시관 6개 (1개는 설립자 마담 로즈 소장품)",
+    "요금: 입장료 무료 (자발적 기부 환영)"
+  ]
+}

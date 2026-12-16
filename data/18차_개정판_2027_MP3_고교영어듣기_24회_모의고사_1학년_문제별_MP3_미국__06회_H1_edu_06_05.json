@@ -1,0 +1,200 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_05",
+  "category": "06회",
+  "name": "H1_edu_06_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_05.mp3",
+  "title": "사진 콘테스트 참가 권유",
+  "lines": [
+    {
+      "s": 3.59,
+      "e": 4.39,
+      "sp": "M",
+      "en": "Hi,",
+      "ko": "안녕,"
+    },
+    {
+      "s": 16.53,
+      "e": 16.75,
+      "sp": "W",
+      "en": "David.",
+      "ko": "데이비드."
+    },
+    {
+      "s": 17.25,
+      "e": 17.75,
+      "sp": "W",
+      "en": "What's up?",
+      "ko": "무슨 일이야?"
+    },
+    {
+      "s": 18.47,
+      "e": 18.93,
+      "sp": "M",
+      "en": "Hey, Lisa.",
+      "ko": "안녕, 리사."
+    },
+    {
+      "s": 19.69,
+      "e": 22.03,
+      "sp": "M",
+      "en": "I'm calling to ask you something.",
+      "ko": "뭐 좀 물어보려고 전화했어."
+    },
+    {
+      "s": 22.77,
+      "e": 24.97,
+      "sp": "M",
+      "en": "Are you still interested in photography?",
+      "ko": "너 아직 사진 찍는 데 관심 있어?"
+    },
+    {
+      "s": 25.67,
+      "e": 26.35,
+      "sp": "W",
+      "en": "Of course.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 27.07,
+      "e": 30.15,
+      "sp": "W",
+      "en": "I always take pictures everywhere I go.",
+      "ko": "가는 곳마다 항상 사진을 찍는걸."
+    },
+    {
+      "s": 30.91,
+      "e": 31.91,
+      "sp": "W",
+      "en": "Why do you ask?",
+      "ko": "왜 물어봐?"
+    },
+    {
+      "s": 31.91,
+      "e": 36.97,
+      "sp": "M",
+      "en": "My photography club is organizing a photo contest next month,",
+      "ko": "우리 사진 동아리에서 다음 달에 사진 콘테스트를 여는데,"
+    },
+    {
+      "s": 37.57,
+      "e": 39.13,
+      "sp": "M",
+      "en": "and we need more participants.",
+      "ko": "참가자가 더 필요하거든."
+    },
+    {
+      "s": 40.19,
+      "e": 40.59,
+      "sp": "W",
+      "en": "Oh,",
+      "ko": "오,"
+    },
+    {
+      "s": 41.07,
+      "e": 42.37,
+      "sp": "W",
+      "en": "that sounds interesting.",
+      "ko": "재미있겠네."
+    },
+    {
+      "s": 43.23,
+      "e": 44.93,
+      "sp": "M",
+      "en": "Would you like to enter the contest?",
+      "ko": "대회에 참가해 볼래?"
+    },
+    {
+      "s": 45.91,
+      "e": 49.83,
+      "sp": "M",
+      "en": "It's a great opportunity to show off your photography skills.",
+      "ko": "네 사진 실력을 뽐낼 좋은 기회야."
+    },
+    {
+      "s": 50.61,
+      "e": 51.01,
+      "sp": "W",
+      "en": "Well,",
+      "ko": "음,"
+    },
+    {
+      "s": 51.55,
+      "e": 52.81,
+      "sp": "W",
+      "en": "let me think about it.",
+      "ko": "한번 생각해 볼게."
+    },
+    {
+      "s": 53.41,
+      "e": 55.27,
+      "sp": "W",
+      "en": "When is the deadline to apply?",
+      "ko": "신청 마감일이 언제야?"
+    },
+    {
+      "s": 56.23,
+      "e": 59.39,
+      "sp": "M",
+      "en": "Applications are due by the second week of June.",
+      "ko": "6월 둘째 주까지 신청하면 돼."
+    }
+  ],
+  "glossary": {
+    "interested": "관심 있는",
+    "photography": "사진 촬영",
+    "club": "동아리",
+    "organize": "개최하다, 조직하다",
+    "contest": "대회, 콘테스트",
+    "participant": "참가자",
+    "enter": "참가하다",
+    "opportunity": "기회",
+    "skill": "실력, 기술",
+    "deadline": "마감일",
+    "apply": "신청하다",
+    "application": "신청서",
+    "due": "마감인",
+    "june": "6월"
+  },
+  "vocab": [
+    {
+      "w": "photography",
+      "ko": "사진, 사진술"
+    },
+    {
+      "w": "organize",
+      "ko": "조직하다, 개최하다"
+    },
+    {
+      "w": "participant",
+      "ko": "참가자"
+    },
+    {
+      "w": "enter a contest",
+      "ko": "대회에 참가하다"
+    },
+    {
+      "w": "show off",
+      "ko": "뽐내다, 자랑하다"
+    },
+    {
+      "w": "deadline",
+      "ko": "마감 기한"
+    },
+    {
+      "w": "be due by",
+      "ko": "~까지 제출·마감이다"
+    }
+  ],
+  "key": [
+    "photography",
+    "club",
+    "contest",
+    "participants",
+    "deadline",
+    "june"
+  ],
+  "notes": [
+    "남자(David)의 사진 동아리가 다음 달 사진 콘테스트를 개최함.",
+    "여자(Lisa)에게 참가를 권유했으며, 신청 마감일은 6월 둘째 주임."
+  ]
+}

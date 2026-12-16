@@ -1,0 +1,161 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_12",
+  "category": "09회",
+  "name": "H1_edu_09_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_12.mp3",
+  "title": "크리스탈 돔 동굴 투어",
+  "lines": [
+    {
+      "s": 10.6,
+      "e": 13.78,
+      "sp": "W",
+      "en": "Welcome to Crystal Dome Cave, everyone!",
+      "ko": "여러분, 크리스탈 돔 동굴에 오신 것을 환영합니다!"
+    },
+    {
+      "s": 14.76,
+      "e": 20.04,
+      "sp": "W",
+      "en": "You're about to enjoy one of the most fascinating natural wonders in the world.",
+      "ko": "여러분은 곧 세계에서 가장 매혹적인 자연의 경이로움 중 하나를 감상하게 될 것입니다."
+    },
+    {
+      "s": 20.82,
+      "e": 22.04,
+      "sp": "W",
+      "en": "Inside the cave,",
+      "ko": "동굴 내부에서는,"
+    },
+    {
+      "s": 22.64,
+      "e": 26.38,
+      "sp": "W",
+      "en": "you'll see sparkling crystals covering the walls and ceiling.",
+      "ko": "벽과 천장을 뒤덮고 있는 반짝이는 수정들을 보실 수 있습니다."
+    },
+    {
+      "s": 27.24,
+      "e": 28.72,
+      "sp": "W",
+      "en": "It is truly amazing.",
+      "ko": "정말 놀라운 광경입니다."
+    },
+    {
+      "s": 29.84,
+      "e": 35.84,
+      "sp": "W",
+      "en": "The cave was accidentally discovered in the 19th century by a group of miners.",
+      "ko": "이 동굴은 19세기에 한 무리의 광부들에 의해 우연히 발견되었습니다."
+    },
+    {
+      "s": 36.78,
+      "e": 37.38,
+      "sp": "W",
+      "en": "Today,",
+      "ko": "오늘날,"
+    },
+    {
+      "s": 37.84,
+      "e": 43.74,
+      "sp": "W",
+      "en": "it is accessible only through guided tours, which are offered several times a day.",
+      "ko": "하루에 여러 번 제공되는 가이드 투어를 통해서만 출입할 수 있습니다."
+    },
+    {
+      "s": 44.4,
+      "e": 47.8,
+      "sp": "W",
+      "en": "You are allowed to touch the crystals as we go by.",
+      "ko": "지나가면서 수정들을 만져보시는 것은 허용됩니다."
+    },
+    {
+      "s": 48.38,
+      "e": 48.72,
+      "sp": "W",
+      "en": "However,",
+      "ko": "하지만,"
+    },
+    {
+      "s": 49.4,
+      "e": 54.12,
+      "sp": "W",
+      "en": "please note that you are not allowed to take anything out of the cave.",
+      "ko": "동굴 밖으로 아무것도 가지고 나가실 수 없다는 점을 유의해 주세요."
+    },
+    {
+      "s": 54.9,
+      "e": 56.2,
+      "sp": "W",
+      "en": "Now, let's go inside.",
+      "ko": "자, 이제 안으로 들어가겠습니다."
+    }
+  ],
+  "glossary": {
+    "welcome": "환영하다",
+    "cave": "동굴",
+    "enjoy": "즐기다",
+    "fascinating": "매혹적인",
+    "natural": "자연의",
+    "wonders": "경이로움",
+    "inside": "안쪽에",
+    "sparkling": "반짝이는",
+    "crystals": "수정, 결정",
+    "covering": "덮고 있는",
+    "walls": "벽",
+    "ceiling": "천장",
+    "amazing": "놀라운",
+    "accidentally": "우연히",
+    "discovered": "발견된",
+    "century": "세기",
+    "miners": "광부들",
+    "accessible": "접근 가능한",
+    "guided": "가이드가 있는",
+    "allowed": "허용되는",
+    "touch": "만지다",
+    "note": "유의하다"
+  },
+  "vocab": [
+    {
+      "w": "fascinating",
+      "ko": "매혹적인"
+    },
+    {
+      "w": "natural wonder",
+      "ko": "자연의 경이"
+    },
+    {
+      "w": "sparkling",
+      "ko": "반짝이는"
+    },
+    {
+      "w": "accidentally",
+      "ko": "우연히"
+    },
+    {
+      "w": "miner",
+      "ko": "광부"
+    },
+    {
+      "w": "accessible",
+      "ko": "접근 가능한"
+    },
+    {
+      "w": "be allowed to",
+      "ko": "~하는 것이 허용되다"
+    }
+  ],
+  "key": [
+    "crystal",
+    "cave",
+    "miners",
+    "guided",
+    "tours",
+    "touch",
+    "allowed"
+  ],
+  "notes": [
+    "크리스탈 돔 동굴은 19세기에 광부들에 의해 우연히 발견됨.",
+    "하루에 여러 번 운영되는 가이드 투어를 통해서만 입장할 수 있음.",
+    "수정을 만지는 것은 가능하지만, 동굴 밖으로 반출하는 것은 금지됨."
+  ]
+}

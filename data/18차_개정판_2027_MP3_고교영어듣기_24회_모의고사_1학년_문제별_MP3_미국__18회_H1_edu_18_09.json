@@ -1,0 +1,165 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_09",
+  "category": "18회",
+  "name": "H1_edu_18_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_09.mp3",
+  "title": "손님맞이 준비 역할 분담",
+  "lines": [
+    {
+      "s": 8.32,
+      "e": 9.08,
+      "sp": "W",
+      "en": "Oh,",
+      "ko": "어머,"
+    },
+    {
+      "s": 11.28,
+      "e": 11.56,
+      "sp": "W",
+      "en": "no!",
+      "ko": "안 돼!"
+    },
+    {
+      "s": 12.36,
+      "e": 14.14,
+      "sp": "W",
+      "en": "It's already 5:30!",
+      "ko": "벌써 5시 30분이야!"
+    },
+    {
+      "s": 14.7,
+      "e": 16.16,
+      "sp": "M",
+      "en": "What's wrong, honey?",
+      "ko": "무슨 일이야, 여보?"
+    },
+    {
+      "s": 17.06,
+      "e": 21.18,
+      "sp": "W",
+      "en": "Katie's classmates are coming over to have dinner with us at 6.",
+      "ko": "케이티 반 친구들이 6시에 우리 집에 저녁 먹으러 오잖아."
+    },
+    {
+      "s": 22.08,
+      "e": 24.18,
+      "sp": "M",
+      "en": "Have you finished cooking dinner?",
+      "ko": "저녁 요리 다 끝냈어?"
+    },
+    {
+      "s": 24.56,
+      "e": 25.48,
+      "sp": "W",
+      "en": "Not yet.",
+      "ko": "아직."
+    },
+    {
+      "s": 26.26,
+      "e": 26.92,
+      "sp": "W",
+      "en": "Actually,",
+      "ko": "사실,"
+    },
+    {
+      "s": 27.44,
+      "e": 31.82,
+      "sp": "W",
+      "en": "I promised to pick them up at the bus stop in 15 minutes.",
+      "ko": "15분 뒤에 버스 정류장으로 마중 나가기로 약속했어."
+    },
+    {
+      "s": 32.66,
+      "e": 35.88,
+      "sp": "M",
+      "en": "I think it is impossible to do both.",
+      "ko": "둘 다 하는 건 불가능할 것 같네."
+    },
+    {
+      "s": 36.5,
+      "e": 37.94,
+      "sp": "W",
+      "en": "Yeah, you're right.",
+      "ko": "응, 맞아."
+    },
+    {
+      "s": 38.84,
+      "e": 41.2,
+      "sp": "W",
+      "en": "Could you finish cooking this stew for me?",
+      "ko": "나 대신 이 스튜 요리 좀 마무리해 줄 수 있어?"
+    },
+    {
+      "s": 41.72,
+      "e": 42.52,
+      "sp": "M",
+      "en": "Don't worry.",
+      "ko": "걱정 마."
+    },
+    {
+      "s": 43.14,
+      "e": 46.36,
+      "sp": "M",
+      "en": "I'll take the cupcakes out of the oven, too.",
+      "ko": "오븐에서 컵케이크도 꺼내 놓을게."
+    },
+    {
+      "s": 46.92,
+      "e": 47.5,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "고마워."
+    }
+  ],
+  "glossary": {
+    "already": "벌써",
+    "classmates": "반 친구들",
+    "dinner": "저녁 식사",
+    "finished": "끝냈다",
+    "promised": "약속했다",
+    "stop": "정류장",
+    "minutes": "분",
+    "impossible": "불가능한",
+    "stew": "스튜, 찌개",
+    "cupcakes": "컵케이크",
+    "oven": "오븐"
+  },
+  "vocab": [
+    {
+      "w": "come over",
+      "ko": "놀러 오다, 들르다"
+    },
+    {
+      "w": "classmate",
+      "ko": "반 친구"
+    },
+    {
+      "w": "pick up",
+      "ko": "데리러 가다, 픽업하다"
+    },
+    {
+      "w": "impossible",
+      "ko": "불가능한"
+    },
+    {
+      "w": "stew",
+      "ko": "스튜, 찌개"
+    },
+    {
+      "w": "take out of",
+      "ko": "~에서 꺼내다"
+    }
+  ],
+  "key": [
+    "classmates",
+    "promised",
+    "bus",
+    "impossible",
+    "stew",
+    "cupcakes"
+  ],
+  "notes": [
+    "현재 시각 5시 30분이며, 케이티 친구들은 6시에 저녁을 먹으러 온다.",
+    "여자는 15분 뒤(5시 45분) 버스 정류장으로 아이들을 데리러 가고, 남자는 스튜 마무리와 컵케이크 꺼내기를 맡는다."
+  ]
+}

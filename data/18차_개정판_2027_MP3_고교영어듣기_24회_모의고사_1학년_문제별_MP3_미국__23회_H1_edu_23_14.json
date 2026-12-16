@@ -1,0 +1,156 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_14",
+  "category": "23회",
+  "name": "H1_edu_23_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_14.mp3",
+  "title": "도시락을 싸 다니는 이유",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 8.98,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.78,
+      "e": 11.92,
+      "sp": "W",
+      "en": "Hello modern life listeners.",
+      "ko": "'모던 라이프' 청취자 여러분 안녕하세요."
+    },
+    {
+      "s": 12.74,
+      "e": 16.34,
+      "sp": "W",
+      "en": "These days many people bring their own lunch to work,",
+      "ko": "요즘 많은 사람들이 직장에 도시락을 직접 싸 오는데요,"
+    },
+    {
+      "s": 16.86,
+      "e": 19.08,
+      "sp": "W",
+      "en": "and they have good reasons to do so.",
+      "ko": "그럴 만한 충분한 이유가 있습니다."
+    },
+    {
+      "s": 20.12,
+      "e": 21.8,
+      "sp": "W",
+      "en": "First, you can save money.",
+      "ko": "첫째, 돈을 아낄 수 있습니다."
+    },
+    {
+      "s": 22.64,
+      "e": 26.24,
+      "sp": "W",
+      "en": "It usually costs 10 to 15 dollars to buy lunch.",
+      "ko": "점심을 사 먹으면 보통 10달러에서 15달러가 듭니다."
+    },
+    {
+      "s": 27.14,
+      "e": 29.26,
+      "sp": "W",
+      "en": "But homemade lunches are much cheaper.",
+      "ko": "하지만 집에서 싼 도시락은 훨씬 저렴하죠."
+    },
+    {
+      "s": 30.12,
+      "e": 30.72,
+      "sp": "W",
+      "en": "Second,",
+      "ko": "둘째,"
+    },
+    {
+      "s": 31.2,
+      "e": 33.06,
+      "sp": "W",
+      "en": "it's a good way to stay in shape.",
+      "ko": "건강과 몸매를 유지하는 좋은 방법입니다."
+    },
+    {
+      "s": 33.96,
+      "e": 38.88,
+      "sp": "W",
+      "en": "You can choose healthy foods and control the amount of food you eat more easily.",
+      "ko": "건강한 음식을 고르고 식사량을 더 쉽게 조절할 수 있거든요."
+    },
+    {
+      "s": 40.04,
+      "e": 43.6,
+      "sp": "W",
+      "en": "Lastly, by packing your lunch in a reusable container,",
+      "ko": "마지막으로, 다회용 용기에 도시락을 싸면,"
+    },
+    {
+      "s": 44.38,
+      "e": 46.26,
+      "sp": "W",
+      "en": "you can reduce packaging and trash.",
+      "ko": "포장재와 쓰레기를 줄일 수 있습니다."
+    },
+    {
+      "s": 47.58,
+      "e": 50.66,
+      "sp": "W",
+      "en": "Now, why don't you start packing your own lunch today?",
+      "ko": "자, 오늘부터 직접 도시락을 싸기 시작해 보는 건 어떨까요?"
+    }
+  ],
+  "glossary": {
+    "save": "아끼다, 절약하다",
+    "cost": "비용이 들다",
+    "homemade": "집에서 만든",
+    "stay in shape": "건강·몸매를 유지하다",
+    "healthy": "건강한",
+    "control": "조절하다",
+    "amount": "양",
+    "reusable": "재사용 가능한",
+    "container": "용기",
+    "reduce": "줄이다",
+    "packaging": "포장재",
+    "trash": "쓰레기"
+  },
+  "vocab": [
+    {
+      "w": "save money",
+      "ko": "돈을 절약하다"
+    },
+    {
+      "w": "homemade",
+      "ko": "집에서 만든"
+    },
+    {
+      "w": "stay in shape",
+      "ko": "건강과 몸매를 유지하다"
+    },
+    {
+      "w": "control",
+      "ko": "조절하다, 통제하다"
+    },
+    {
+      "w": "amount",
+      "ko": "양"
+    },
+    {
+      "w": "reusable container",
+      "ko": "다회용 용기"
+    },
+    {
+      "w": "packaging",
+      "ko": "포장재"
+    }
+  ],
+  "key": [
+    "lunch",
+    "save money",
+    "stay in shape",
+    "reusable",
+    "trash"
+  ],
+  "notes": [
+    "장점 1: 비용 절약 (외식 보통 $10~$15 대비 저렴)",
+    "장점 2: 건강 관리 (건강한 식단 및 식사량 조절 용이)",
+    "장점 3: 환경 보호 (다회용 용기 사용으로 쓰레기 감소)"
+  ]
+}

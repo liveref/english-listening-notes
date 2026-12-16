@@ -1,0 +1,158 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_05",
+  "category": "11회",
+  "name": "H1_edu_11_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_05.mp3",
+  "title": "역사 프로젝트 모임 시간 변경",
+  "lines": [
+    {
+      "s": 19.04,
+      "e": 21.12,
+      "sp": "M",
+      "en": "I'm really sorry, Emily,",
+      "ko": "정말 미안해, 에밀리,"
+    },
+    {
+      "s": 21.74,
+      "e": 28.12,
+      "sp": "M",
+      "en": "but I just realized that I have school orchestra practice at 5pm tomorrow.",
+      "ko": "방금 알았는데 내일 오후 5시에 학교 오케스트라 연습이 있어."
+    },
+    {
+      "s": 28.12,
+      "e": 34.56,
+      "sp": "W",
+      "en": "We're supposed to meet to work on our history project tomorrow at that time.",
+      "ko": "내일 그 시간에 만나서 역사 프로젝트를 하기로 했잖아."
+    },
+    {
+      "s": 35.34,
+      "e": 35.98,
+      "sp": "M",
+      "en": "I know,",
+      "ko": "알아,"
+    },
+    {
+      "s": 36.46,
+      "e": 42.6,
+      "sp": "M",
+      "en": "but I think I can still make it if we meet at 4pm instead of 5pm.",
+      "ko": "하지만 5시 대신 4시에 만나면 참석할 수 있을 것 같아."
+    },
+    {
+      "s": 43.28,
+      "e": 43.92,
+      "sp": "W",
+      "en": "Well,",
+      "ko": "음,"
+    },
+    {
+      "s": 44.5,
+      "e": 49.4,
+      "sp": "W",
+      "en": "let me ask our other teammates if that time works for them first.",
+      "ko": "먼저 다른 팀원들에게 그 시간이 괜찮은지 물어볼게."
+    },
+    {
+      "s": 50.36,
+      "e": 52.56,
+      "sp": "W",
+      "en": "I hope they say it's okay.",
+      "ko": "괜찮다고 하면 좋겠네."
+    },
+    {
+      "s": 53.32,
+      "e": 55.72,
+      "sp": "M",
+      "en": "I apologize for the inconvenience.",
+      "ko": "불편을 끼쳐서 사과해."
+    },
+    {
+      "s": 56.42,
+      "e": 57.36,
+      "sp": "W",
+      "en": "No problem.",
+      "ko": "괜찮아."
+    },
+    {
+      "s": 58.22,
+      "e": 60.52,
+      "sp": "W",
+      "en": "I'll let you know once it's confirmed.",
+      "ko": "확정되면 알려줄게."
+    },
+    {
+      "s": 61.44,
+      "e": 62.86,
+      "sp": "M",
+      "en": "Thanks a million, Emily.",
+      "ko": "정말 고마워, 에밀리."
+    },
+    {
+      "s": 63.52,
+      "e": 64.32,
+      "sp": "M",
+      "en": "I owe you one.",
+      "ko": "신세 졌어."
+    }
+  ],
+  "glossary": {
+    "realize": "깨닫다",
+    "orchestra": "오케스트라",
+    "practice": "연습",
+    "tomorrow": "내일",
+    "supposed": "~하기로 되어 있는",
+    "history": "역사",
+    "project": "프로젝트",
+    "instead": "대신에",
+    "teammate": "팀원",
+    "apologize": "사과하다",
+    "inconvenience": "불편",
+    "confirm": "확정하다",
+    "owe": "신세를 지다"
+  },
+  "vocab": [
+    {
+      "w": "be supposed to",
+      "ko": "~하기로 되어 있다"
+    },
+    {
+      "w": "make it",
+      "ko": "(약속에) 참석하다"
+    },
+    {
+      "w": "instead of",
+      "ko": "~ 대신에"
+    },
+    {
+      "w": "apologize for",
+      "ko": "~에 대해 사과하다"
+    },
+    {
+      "w": "inconvenience",
+      "ko": "불편"
+    },
+    {
+      "w": "once it's confirmed",
+      "ko": "확정되면"
+    },
+    {
+      "w": "I owe you one.",
+      "ko": "너한테 신세 졌어."
+    }
+  ],
+  "key": [
+    "orchestra",
+    "history",
+    "project",
+    "4pm",
+    "teammates",
+    "confirmed"
+  ],
+  "notes": [
+    "원래 약속: 내일 오후 5시 역사 프로젝트 모임",
+    "변경 사유: 남자의 학교 오케스트라 연습이 내일 오후 5시에 있음",
+    "제안: 오후 4시로 변경 요청 → 에밀리가 팀원들에게 확인 후 연락 예정"
+  ]
+}

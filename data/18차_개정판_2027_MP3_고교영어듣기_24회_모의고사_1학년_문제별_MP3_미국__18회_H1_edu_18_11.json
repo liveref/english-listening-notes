@@ -1,0 +1,146 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_11",
+  "category": "18회",
+  "name": "H1_edu_18_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_11.mp3",
+  "title": "오크빌 마을 소개",
+  "lines": [
+    {
+      "s": 7.55,
+      "e": 8.23,
+      "sp": "W",
+      "en": "Hi,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 9.61,
+      "e": 11.65,
+      "sp": "W",
+      "en": "welcome to the town of Oakville.",
+      "ko": "오크빌 마을에 오신 것을 환영합니다."
+    },
+    {
+      "s": 12.37,
+      "e": 13.71,
+      "sp": "W",
+      "en": "My name is Judy Malone,",
+      "ko": "제 이름은 주디 멀론이고,"
+    },
+    {
+      "s": 14.39,
+      "e": 16.39,
+      "sp": "W",
+      "en": "and I am a member of the Town Council.",
+      "ko": "마을 의회 의원입니다."
+    },
+    {
+      "s": 17.27,
+      "e": 21.85,
+      "sp": "W",
+      "en": "Our town is located in the beautiful Lakeside area of Tahoe.",
+      "ko": "우리 마을은 아름다운 타호 호숫가 지역에 위치해 있습니다."
+    },
+    {
+      "s": 22.49,
+      "e": 27.93,
+      "sp": "W",
+      "en": "Oakville was founded by the early settlers of Mabel Ranch back in 1885.",
+      "ko": "오크빌은 1885년 메이블 목장의 초기 정착민들에 의해 세워졌습니다."
+    },
+    {
+      "s": 28.87,
+      "e": 29.93,
+      "sp": "W",
+      "en": "It began small,",
+      "ko": "작게 시작했지만,"
+    },
+    {
+      "s": 30.49,
+      "e": 35.97,
+      "sp": "W",
+      "en": "but the town has grown over the decades thanks to horse breeding and the corn trade.",
+      "ko": "말 사육과 옥수수 무역 덕분에 수십 년에 걸쳐 성장해 왔습니다."
+    },
+    {
+      "s": 36.81,
+      "e": 37.35,
+      "sp": "W",
+      "en": "Today,",
+      "ko": "오늘날,"
+    },
+    {
+      "s": 37.83,
+      "e": 42.35,
+      "sp": "W",
+      "en": "Oakville boasts a well-preserved, natural setting and a clean environment.",
+      "ko": "오크빌은 잘 보존된 자연환경과 깨끗한 환경을 자랑합니다."
+    },
+    {
+      "s": 43.65,
+      "e": 47.15,
+      "sp": "W",
+      "en": "Now, let me show you some slides of our beautiful town.",
+      "ko": "자, 이제 우리 아름다운 마을의 슬라이드 사진들을 보여 드리겠습니다."
+    }
+  ],
+  "glossary": {
+    "town": "마을",
+    "member": "구성원, 의원",
+    "council": "의회",
+    "located": "위치한",
+    "lakeside": "호숫가",
+    "founded": "설립된",
+    "early": "초기의",
+    "settlers": "정착민들",
+    "ranch": "목장",
+    "decades": "수십 년",
+    "breeding": "사육, 번식",
+    "trade": "무역",
+    "boasts": "자랑하다",
+    "preserved": "보존된",
+    "environment": "환경"
+  },
+  "vocab": [
+    {
+      "w": "town council",
+      "ko": "마을 의회"
+    },
+    {
+      "w": "be founded by",
+      "ko": "~에 의해 설립되다"
+    },
+    {
+      "w": "settler",
+      "ko": "정착민"
+    },
+    {
+      "w": "decade",
+      "ko": "10년"
+    },
+    {
+      "w": "horse breeding",
+      "ko": "말 사육"
+    },
+    {
+      "w": "boast",
+      "ko": "자랑하다"
+    },
+    {
+      "w": "well-preserved",
+      "ko": "잘 보존된"
+    }
+  ],
+  "key": [
+    "oakville",
+    "tahoe",
+    "founded",
+    "settlers",
+    "breeding",
+    "trade",
+    "environment"
+  ],
+  "notes": [
+    "위치: 타호 호숫가 지역. 설립: 1885년 메이블 목장의 초기 정착민들.",
+    "성장 배경: 말 사육(horse breeding)과 옥수수 무역(corn trade)으로 성장했다."
+  ]
+}

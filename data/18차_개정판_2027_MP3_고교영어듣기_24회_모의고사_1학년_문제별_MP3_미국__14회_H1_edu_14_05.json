@@ -1,0 +1,153 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_05",
+  "category": "14회",
+  "name": "H1_edu_14_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_05.mp3",
+  "title": "스터디룸 좌석 위치 및 예약 문의",
+  "lines": [
+    {
+      "s": 8.28,
+      "e": 9.12,
+      "sp": "M",
+      "en": "Hi,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 19.46,
+      "e": 22.86,
+      "sp": "M",
+      "en": "I have a question about using your study room.",
+      "ko": "스터디룸 이용에 관해 질문이 있습니다."
+    },
+    {
+      "s": 23.36,
+      "e": 25.66,
+      "sp": "W",
+      "en": "Sure, what would you like to know?",
+      "ko": "물론이죠, 무엇이 궁금하신가요?"
+    },
+    {
+      "s": 26.24,
+      "e": 30.0,
+      "sp": "M",
+      "en": "I heard there are quiet seats and group seats.",
+      "ko": "조용한 좌석과 그룹 좌석이 있다고 들었어요."
+    },
+    {
+      "s": 30.46,
+      "e": 34.28,
+      "sp": "W",
+      "en": "Yes, quiet seats are on the second floor.",
+      "ko": "네, 조용한 좌석은 2층에 있습니다."
+    },
+    {
+      "s": 34.28,
+      "e": 37.68,
+      "sp": "W",
+      "en": "And group seats are on the third floor.",
+      "ko": "그리고 그룹 좌석은 3층에 있습니다."
+    },
+    {
+      "s": 38.52,
+      "e": 38.98,
+      "sp": "M",
+      "en": "I see.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 39.84,
+      "e": 44.86,
+      "sp": "M",
+      "en": "I'm thinking of reserving a seat in the quiet area tomorrow afternoon.",
+      "ko": "내일 오후에 조용한 구역 좌석을 예약하려고 합니다."
+    },
+    {
+      "s": 45.74,
+      "e": 47.28,
+      "sp": "M",
+      "en": "How can I make a reservation?",
+      "ko": "어떻게 예약할 수 있나요?"
+    },
+    {
+      "s": 48.36,
+      "e": 51.44,
+      "sp": "W",
+      "en": "You can make a reservation through our app.",
+      "ko": "저희 앱을 통해 예약하실 수 있습니다."
+    },
+    {
+      "s": 52.14,
+      "e": 53.18,
+      "sp": "M",
+      "en": "Oh, I see.",
+      "ko": "아, 그렇군요."
+    },
+    {
+      "s": 53.98,
+      "e": 54.42,
+      "sp": "M",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    },
+    {
+      "s": 54.82,
+      "e": 55.4,
+      "sp": "W",
+      "en": "No problem.",
+      "ko": "천만에요."
+    }
+  ],
+  "glossary": {
+    "question": "질문",
+    "study": "공부",
+    "quiet": "조용한",
+    "seat": "좌석",
+    "group": "그룹",
+    "floor": "층",
+    "reserve": "예약하다",
+    "area": "구역",
+    "tomorrow": "내일",
+    "afternoon": "오후",
+    "reservation": "예약",
+    "through": "~을 통해"
+  },
+  "vocab": [
+    {
+      "w": "quiet seat",
+      "ko": "조용한 좌석"
+    },
+    {
+      "w": "group seat",
+      "ko": "그룹 좌석"
+    },
+    {
+      "w": "second floor",
+      "ko": "2층"
+    },
+    {
+      "w": "make a reservation",
+      "ko": "예약하다"
+    },
+    {
+      "w": "through",
+      "ko": "~을 통하여"
+    },
+    {
+      "w": "study room",
+      "ko": "스터디룸, 열람실"
+    }
+  ],
+  "key": [
+    "study",
+    "quiet",
+    "second",
+    "third",
+    "reservation",
+    "app"
+  ],
+  "notes": [
+    "층별 안내: 조용한 좌석 2층, 그룹 좌석 3층",
+    "예약 계획: 내일 오후 조용한 구역 좌석",
+    "예약 방법: 전용 앱(app) 이용"
+  ]
+}

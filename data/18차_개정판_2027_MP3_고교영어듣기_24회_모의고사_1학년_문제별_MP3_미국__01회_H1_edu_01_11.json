@@ -1,0 +1,138 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_11",
+  "category": "01회",
+  "name": "H1_edu_01_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_11.mp3",
+  "title": "화이트필드 대학 수학 경시대회",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 10.08,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.02,
+      "e": 12.28,
+      "sp": "N",
+      "en": "Hello listeners!",
+      "ko": "청취자 여러분 안녕하세요!"
+    },
+    {
+      "s": 13.7,
+      "e": 18.82,
+      "sp": "N",
+      "en": "Every autumn, the University of Whitefield organizes a mathematics competition.",
+      "ko": "매년 가을 화이트필드 대학교에서는 수학 경시대회를 개최합니다."
+    },
+    {
+      "s": 19.88,
+      "e": 24.08,
+      "sp": "N",
+      "en": "It is open to all high school juniors enrolled at Whitefield.",
+      "ko": "화이트필드 소재 고등학교에 재학 중인 모든 3학년(주니어) 학생이 참가할 수 있습니다."
+    },
+    {
+      "s": 24.82,
+      "e": 32.02,
+      "sp": "N",
+      "en": "Students with the top three scores are awarded a scholarship for full tuition at the University of Whitefield.",
+      "ko": "상위 3명의 성적을 거둔 학생들에게는 화이트필드 대학교 전액 장학금이 수여됩니다."
+    },
+    {
+      "s": 32.88,
+      "e": 35.86,
+      "sp": "N",
+      "en": "The participants will take two sets of examinations.",
+      "ko": "참가자들은 두 차례의 시험을 치르게 됩니다."
+    },
+    {
+      "s": 37.08,
+      "e": 43.82,
+      "sp": "N",
+      "en": "The exams require a sound knowledge of high school mathematics as well as mathematical insight.",
+      "ko": "시험은 고등학교 수학에 대한 탄탄한 지식과 수학적 통찰력을 요구합니다."
+    },
+    {
+      "s": 44.9,
+      "e": 45.9,
+      "sp": "N",
+      "en": "To enter the competition,",
+      "ko": "대회에 참가하시려면,"
+    },
+    {
+      "s": 46.62,
+      "e": 49.9,
+      "sp": "N",
+      "en": "please submit your application through the University website.",
+      "ko": "대학교 웹사이트를 통해 지원서를 제출해 주세요."
+    }
+  ],
+  "glossary": {
+    "listeners": "청취자들",
+    "autumn": "가을",
+    "university": "대학교",
+    "organizes": "개최한다, 조직한다",
+    "mathematics": "수학",
+    "competition": "경시대회",
+    "juniors": "고등학생 2학년(미국 11학년)",
+    "enrolled": "재학 중인, 등록된",
+    "awarded": "수여된다",
+    "scholarship": "장학금",
+    "tuition": "등록금, 수업료",
+    "participants": "참가자들",
+    "examinations": "시험들",
+    "require": "요구하다",
+    "insight": "통찰력",
+    "submit": "제출하다",
+    "application": "지원서"
+  },
+  "vocab": [
+    {
+      "w": "organize",
+      "ko": "조직하다, 개최하다"
+    },
+    {
+      "w": "enroll",
+      "ko": "등록하다, 입학하다"
+    },
+    {
+      "w": "scholarship",
+      "ko": "장학금"
+    },
+    {
+      "w": "full tuition",
+      "ko": "전액 등록금"
+    },
+    {
+      "w": "participant",
+      "ko": "참가자"
+    },
+    {
+      "w": "insight",
+      "ko": "통찰력"
+    },
+    {
+      "w": "submit",
+      "ko": "제출하다"
+    },
+    {
+      "w": "application",
+      "ko": "지원서, 신청서"
+    }
+  ],
+  "key": [
+    "autumn",
+    "whitefield",
+    "scholarship",
+    "tuition",
+    "examinations",
+    "website"
+  ],
+  "notes": [
+    "매년 가을 화이트필드 대학교에서 수학 경시대회를 개최한다.",
+    "상위 3명에게는 화이트필드 대학교 전액 장학금(full tuition)을 수여한다.",
+    "시험은 2회(two sets) 실시되며, 대학교 웹사이트를 통해 지원서를 제출한다."
+  ]
+}

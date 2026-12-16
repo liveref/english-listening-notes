@@ -1,0 +1,178 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_02",
+  "category": "21회",
+  "name": "H1_edu_21_02.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_02.mp3",
+  "title": "플라스틱 사용 줄이는 방법",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 8.64,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.58,
+      "e": 10.22,
+      "sp": "W",
+      "en": "Robert,",
+      "ko": "로버트,"
+    },
+    {
+      "s": 10.68,
+      "e": 12.52,
+      "sp": "W",
+      "en": "is that a metal straw you are using?",
+      "ko": "네가 쓰고 있는 거 금속 빨대야?"
+    },
+    {
+      "s": 13.06,
+      "e": 13.42,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 13.94,
+      "e": 17.96,
+      "sp": "M",
+      "en": "I've decided to stop using single-use plastic straws.",
+      "ko": "일회용 플라스틱 빨대를 쓰지 않기로 결심했어."
+    },
+    {
+      "s": 18.66,
+      "e": 20.82,
+      "sp": "M",
+      "en": "I'm going to cut back on plastic waste.",
+      "ko": "플라스틱 쓰레기를 줄여 보려고 해."
+    },
+    {
+      "s": 21.5,
+      "e": 23.1,
+      "sp": "W",
+      "en": "How are you going to do that?",
+      "ko": "어떻게 그렇게 할 건데?"
+    },
+    {
+      "s": 23.7,
+      "e": 29.18,
+      "sp": "M",
+      "en": "I will bring my own cup and my own shopping bag when I go to a coffee shop or go shopping.",
+      "ko": "카페에 가거나 쇼핑할 때 개인 컵이랑 장바구니를 챙겨 갈 거야."
+    },
+    {
+      "s": 29.18,
+      "e": 32.4,
+      "sp": "M",
+      "en": "You can even get a discount for doing that.",
+      "ko": "그렇게 하면 할인도 받을 수 있어."
+    },
+    {
+      "s": 32.96,
+      "e": 34.52,
+      "sp": "W",
+      "en": "Oh, I've heard about that.",
+      "ko": "아, 그건 나도 들어 봤어."
+    },
+    {
+      "s": 35.12,
+      "e": 39.42,
+      "sp": "M",
+      "en": "Do you know clothing is a major source of microplastic pollution?",
+      "ko": "의류가 미세 플라스틱 오염의 주요 원인이라는 거 알아?"
+    },
+    {
+      "s": 40.16,
+      "e": 47.12,
+      "sp": "M",
+      "en": "Materials like polyester and nylon are types of plastic and they are used in most clothing.",
+      "ko": "폴리에스터와 나일론 같은 소재는 플라스틱의 일종이고 대부분의 옷에 사용돼."
+    },
+    {
+      "s": 47.96,
+      "e": 50.0,
+      "sp": "W",
+      "en": "I never thought about clothes that way.",
+      "ko": "옷을 그런 식으로 생각해 본 적은 없었어."
+    },
+    {
+      "s": 50.5,
+      "e": 55.74,
+      "sp": "M",
+      "en": "So buying second-hand clothes is also a good way to reduce plastic use.",
+      "ko": "그래서 중고 옷을 사는 것도 플라스틱 사용을 줄이는 좋은 방법이야."
+    },
+    {
+      "s": 55.74,
+      "e": 56.82,
+      "sp": "W",
+      "en": "Wow,",
+      "ko": "와,"
+    },
+    {
+      "s": 57.36,
+      "e": 58.98,
+      "sp": "W",
+      "en": "that's really useful information.",
+      "ko": "정말 유용한 정보네."
+    }
+  ],
+  "glossary": {
+    "metal": "금속",
+    "straw": "빨대",
+    "waste": "쓰레기, 폐기물",
+    "discount": "할인",
+    "clothing": "의류",
+    "major": "주요한",
+    "source": "원인, 출처",
+    "microplastic": "미세 플라스틱",
+    "pollution": "오염",
+    "material": "소재, 재료",
+    "polyester": "폴리에스터",
+    "nylon": "나일론",
+    "reduce": "줄이다",
+    "useful": "유용한"
+  },
+  "vocab": [
+    {
+      "w": "single-use",
+      "ko": "일회용의"
+    },
+    {
+      "w": "cut back on",
+      "ko": "~을 줄이다"
+    },
+    {
+      "w": "get a discount",
+      "ko": "할인을 받다"
+    },
+    {
+      "w": "microplastic pollution",
+      "ko": "미세 플라스틱 오염"
+    },
+    {
+      "w": "second-hand",
+      "ko": "중고의"
+    },
+    {
+      "w": "reduce",
+      "ko": "줄이다"
+    }
+  ],
+  "key": [
+    "metal straw",
+    "single-use",
+    "waste",
+    "microplastic",
+    "polyester",
+    "second-hand",
+    "reduce"
+  ],
+  "notes": [
+    "남자는 일회용 플라스틱 빨대 대신 금속 빨대를 사용한다.",
+    "카페·쇼핑 시 개인 컵과 장바구니 지참(할인 혜택 가능)을 실천한다.",
+    "폴리에스터·나일론 등 플라스틱 소재가 의류에 많이 쓰여 미세 플라스틱 오염의 원인이 된다.",
+    "중고 의류 구매도 플라스틱 사용을 줄이는 방법으로 소개한다."
+  ]
+}

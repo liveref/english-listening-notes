@@ -1,0 +1,175 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_13",
+  "category": "03회",
+  "name": "H1_edu_03_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_13.mp3",
+  "title": "공항 탑승구 안내",
+  "lines": [
+    {
+      "s": 15.68,
+      "e": 20.08,
+      "sp": "W",
+      "en": "I'm sorry, I just wanted to get a closer look at the screen.",
+      "ko": "죄송해요, 전광판을 좀 더 가까이 보려다가요."
+    },
+    {
+      "s": 20.86,
+      "e": 23.18,
+      "sp": "W",
+      "en": "I'm looking for the gate for my flight.",
+      "ko": "제 항공편 탑승구를 찾고 있어요."
+    },
+    {
+      "s": 23.78,
+      "e": 26.26,
+      "sp": "M",
+      "en": "In that case, let me help you.",
+      "ko": "그러시다면 제가 도와드리겠습니다."
+    },
+    {
+      "s": 26.86,
+      "e": 28.16,
+      "sp": "M",
+      "en": "What's your flight number?",
+      "ko": "항공편 번호가 어떻게 되시나요?"
+    },
+    {
+      "s": 28.16,
+      "e": 32.38,
+      "sp": "W",
+      "en": "It's MA-312 to Tokyo.",
+      "ko": "도쿄행 MA-312편입니다."
+    },
+    {
+      "s": 33.14,
+      "e": 33.48,
+      "sp": "M",
+      "en": "Hmm,",
+      "ko": "음,"
+    },
+    {
+      "s": 34.14,
+      "e": 36.16,
+      "sp": "M",
+      "en": "that flight leaves from Gate 24.",
+      "ko": "그 항공편은 24번 탑승구에서 출발합니다."
+    },
+    {
+      "s": 37.36,
+      "e": 40.4,
+      "sp": "M",
+      "en": "To get to it, you should take the shuttle train.",
+      "ko": "거기 가시려면 셔틀 열차를 타셔야 해요."
+    },
+    {
+      "s": 40.96,
+      "e": 41.92,
+      "sp": "M",
+      "en": "It's that way.",
+      "ko": "저쪽 방향입니다."
+    },
+    {
+      "s": 42.5,
+      "e": 43.32,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    },
+    {
+      "s": 43.8,
+      "e": 46.64,
+      "sp": "W",
+      "en": "I didn't know there was a train inside the airport.",
+      "ko": "공항 안에 열차가 있는 줄 몰랐네요."
+    },
+    {
+      "s": 47.34,
+      "e": 49.78,
+      "sp": "M",
+      "en": "Well, this is a large airport.",
+      "ko": "음, 여기가 큰 공항이거든요."
+    },
+    {
+      "s": 50.42,
+      "e": 51.06,
+      "sp": "W",
+      "en": "Thanks again.",
+      "ko": "다시 한번 감사드려요."
+    },
+    {
+      "s": 51.78,
+      "e": 53.52,
+      "sp": "W",
+      "en": "I'll get the shuttle right now.",
+      "ko": "지금 바로 셔틀 타러 갈게요."
+    },
+    {
+      "s": 53.92,
+      "e": 54.56,
+      "sp": "M",
+      "en": "You're welcome.",
+      "ko": "천만에요."
+    },
+    {
+      "s": 55.28,
+      "e": 56.58,
+      "sp": "M",
+      "en": "Go straight that way.",
+      "ko": "저쪽으로 직진하세요."
+    }
+  ],
+  "glossary": {
+    "closer": "더 가까운",
+    "screen": "화면, 전광판",
+    "gate": "탑승구",
+    "flight": "항공편",
+    "case": "경우",
+    "leaves": "출발하다",
+    "shuttle": "셔틀",
+    "train": "열차",
+    "inside": "안쪽에",
+    "airport": "공항",
+    "large": "큰",
+    "straight": "똑바로, 직진으로"
+  },
+  "vocab": [
+    {
+      "w": "get a closer look",
+      "ko": "더 가까이서 보다"
+    },
+    {
+      "w": "in that case",
+      "ko": "그렇다면, 그런 경우에"
+    },
+    {
+      "w": "flight number",
+      "ko": "항공편 번호"
+    },
+    {
+      "w": "gate",
+      "ko": "(공항) 탑승구"
+    },
+    {
+      "w": "shuttle train",
+      "ko": "셔틀 열차"
+    },
+    {
+      "w": "go straight",
+      "ko": "직진하다"
+    }
+  ],
+  "key": [
+    "screen",
+    "gate",
+    "flight",
+    "shuttle",
+    "train",
+    "airport",
+    "straight"
+  ],
+  "notes": [
+    "장소: 대형 공항 내부 안내 전광판 앞",
+    "항공편: 도쿄행 MA-312 → 24번 탑승구(Gate 24) 출발",
+    "이동 방법: 저쪽 방향으로 직진해 공항 내 셔틀 열차 탑승"
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_08",
+  "category": "13회",
+  "name": "H1_edu_13_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_08.mp3",
+  "title": "허리케인 피해 현장 생중계 보도",
+  "lines": [
+    {
+      "s": 7.46,
+      "e": 16.86,
+      "sp": "M",
+      "en": "As you can see in the video, trees were uprooted and the crops were totally destroyed because of the hurricane the other day.",
+      "ko": "영상에서 보시다시피 며칠 전 허리케인 때문에 나무가 뿌리째 뽑히고 농작물이 완전히 파괴되었습니다."
+    },
+    {
+      "s": 17.3,
+      "e": 17.8,
+      "sp": "W",
+      "en": "Edward,",
+      "ko": "에드워드,"
+    },
+    {
+      "s": 18.34,
+      "e": 20.44,
+      "sp": "W",
+      "en": "how much was the total damage?",
+      "ko": "총 피해 규모는 얼마나 되나요?"
+    },
+    {
+      "s": 21.36,
+      "e": 24.28,
+      "sp": "M",
+      "en": "It is estimated to be around $100 million.",
+      "ko": "약 1억 달러로 추정됩니다."
+    },
+    {
+      "s": 25.38,
+      "e": 26.56,
+      "sp": "W",
+      "en": "Any casualties?",
+      "ko": "인명 피해는 있었나요?"
+    },
+    {
+      "s": 27.46,
+      "e": 27.68,
+      "sp": "M",
+      "en": "None.",
+      "ko": "없었습니다."
+    },
+    {
+      "s": 27.68,
+      "e": 34.74,
+      "sp": "M",
+      "en": "I talked to the farmers here and they told me as soon as they heard there was going to be a typhoon,",
+      "ko": "이곳 농부들과 이야기를 나눴는데 태풍이 온다는 소식을 듣자마자,"
+    },
+    {
+      "s": 35.4,
+      "e": 35.98,
+      "sp": "M",
+      "en": "they evacuated.",
+      "ko": "대피했다고 합니다."
+    },
+    {
+      "s": 36.86,
+      "e": 39.28,
+      "sp": "W",
+      "en": "Good to know that there were no casualties.",
+      "ko": "인명 피해가 없다니 다행이네요."
+    },
+    {
+      "s": 39.96,
+      "e": 40.58,
+      "sp": "M",
+      "en": "However,",
+      "ko": "하지만,"
+    },
+    {
+      "s": 41.26,
+      "e": 43.5,
+      "sp": "M",
+      "en": "the area was completely devastated,",
+      "ko": "그 지역은 완전히 황폐해졌고,"
+    },
+    {
+      "s": 44.32,
+      "e": 46.2,
+      "sp": "M",
+      "en": "leaving several families homeless.",
+      "ko": "여러 가정이 집을 잃었습니다."
+    },
+    {
+      "s": 47.1,
+      "e": 47.92,
+      "sp": "W",
+      "en": "Thank you, Eddie.",
+      "ko": "고맙습니다, 에디."
+    },
+    {
+      "s": 48.76,
+      "e": 52.06,
+      "sp": "W",
+      "en": "That was Edward Smith reporting live from Jackson City.",
+      "ko": "잭슨 시티에서 에드워드 스미스 기자가 생중계로 전해 드렸습니다."
+    },
+    {
+      "s": 52.86,
+      "e": 56.2,
+      "sp": "W",
+      "en": "After the break, we'll hear the weather report from Mark Johnson.",
+      "ko": "잠시 후 마크 존슨의 일기 예보를 전해 드리겠습니다."
+    }
+  ],
+  "glossary": {
+    "uproot": "뿌리째 뽑다",
+    "crop": "농작물",
+    "destroy": "파괴하다",
+    "hurricane": "허리케인",
+    "damage": "피해",
+    "estimate": "추정하다",
+    "million": "백만",
+    "casualty": "인명 피해",
+    "farmer": "농부",
+    "typhoon": "태풍",
+    "evacuate": "대피하다",
+    "completely": "완전히",
+    "devastate": "황폐하게 하다",
+    "homeless": "집 없는",
+    "live": "생중계로"
+  },
+  "vocab": [
+    {
+      "w": "uproot",
+      "ko": "뿌리째 뽑다"
+    },
+    {
+      "w": "be estimated to",
+      "ko": "~로 추정되다"
+    },
+    {
+      "w": "casualties",
+      "ko": "사상자, 인명 피해"
+    },
+    {
+      "w": "as soon as",
+      "ko": "~하자마자"
+    },
+    {
+      "w": "evacuate",
+      "ko": "대피하다"
+    },
+    {
+      "w": "devastate",
+      "ko": "황폐하게 만들다"
+    },
+    {
+      "w": "leave ~ homeless",
+      "ko": "~가 집을 잃게 만들다"
+    }
+  ],
+  "key": [
+    "uprooted",
+    "crops",
+    "damage",
+    "estimated",
+    "casualties",
+    "evacuated",
+    "devastated"
+  ],
+  "notes": [
+    "추정 피해액: 약 1억 달러($100 million)",
+    "인명 피해: 없음(주민들이 사전 대피)",
+    "피해 지역: 잭슨 시티(Jackson City), 나무 뽑힘·농작물 파괴·이재민 발생"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_01",
+  "category": "24회",
+  "name": "H1_edu_24_01.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_01.mp3",
+  "title": "아기 티셔츠 구매",
+  "lines": [
+    {
+      "s": 2.51,
+      "e": 3.19,
+      "sp": "W",
+      "en": "Hello,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 11.09,
+      "e": 14.67,
+      "sp": "M",
+      "en": "I'm looking for a t-shirt for my friend's baby.",
+      "ko": "친구 아기에게 줄 티셔츠를 찾고 있어요."
+    },
+    {
+      "s": 15.29,
+      "e": 17.31,
+      "sp": "M",
+      "en": "Do you have any recommendations?",
+      "ko": "추천해 주실 만한 게 있나요?"
+    },
+    {
+      "s": 18.19,
+      "e": 18.87,
+      "sp": "W",
+      "en": "Sure,",
+      "ko": "물론이죠,"
+    },
+    {
+      "s": 19.39,
+      "e": 24.25,
+      "sp": "W",
+      "en": "would you like a short-sleeved t-shirt or a long-sleeved one?",
+      "ko": "반소매 티셔츠를 찾으세요, 긴소매 티셔츠를 찾으세요?"
+    },
+    {
+      "s": 24.87,
+      "e": 31.05,
+      "sp": "M",
+      "en": "The summer is nearly gone, so perhaps it's not a good idea to get a short-sleeved t-shirt.",
+      "ko": "여름이 거의 다 지나가서 반소매는 별로일 것 같아요."
+    },
+    {
+      "s": 31.87,
+      "e": 32.75,
+      "sp": "W",
+      "en": "I agree.",
+      "ko": "동의해요."
+    },
+    {
+      "s": 33.73,
+      "e": 36.61,
+      "sp": "W",
+      "en": "How about this one with a pig on it?",
+      "ko": "돼지가 그려진 이 옷은 어때요?"
+    },
+    {
+      "s": 37.15,
+      "e": 38.27,
+      "sp": "W",
+      "en": "It's really cute.",
+      "ko": "정말 귀엽거든요."
+    },
+    {
+      "s": 38.91,
+      "e": 39.55,
+      "sp": "M",
+      "en": "Hmm.",
+      "ko": "음."
+    },
+    {
+      "s": 40.09,
+      "e": 42.53,
+      "sp": "M",
+      "en": "Do you have any other animal designs?",
+      "ko": "다른 동물 디자인은 없나요?"
+    },
+    {
+      "s": 43.43,
+      "e": 48.45,
+      "sp": "W",
+      "en": "Yes, this one with a rabbit on it is very popular too.",
+      "ko": "네, 토끼가 그려진 이 옷도 인기가 많아요."
+    },
+    {
+      "s": 49.07,
+      "e": 49.81,
+      "sp": "M",
+      "en": "That's nice.",
+      "ko": "좋네요."
+    },
+    {
+      "s": 50.61,
+      "e": 52.11,
+      "sp": "M",
+      "en": "Does it have a hood on it?",
+      "ko": "모자(후드)가 달려 있나요?"
+    },
+    {
+      "s": 52.71,
+      "e": 56.81,
+      "sp": "W",
+      "en": "No, but we do have the same design with a hood.",
+      "ko": "아니요, 하지만 같은 디자인에 모자가 달린 제품도 있습니다."
+    },
+    {
+      "s": 57.43,
+      "e": 58.25,
+      "sp": "W",
+      "en": "Here you are.",
+      "ko": "여기 있습니다."
+    },
+    {
+      "s": 58.25,
+      "e": 60.41,
+      "sp": "M",
+      "en": "Oh, that's perfect.",
+      "ko": "오, 완벽하네요."
+    },
+    {
+      "s": 61.11,
+      "e": 62.13,
+      "sp": "M",
+      "en": "I'll take that one.",
+      "ko": "그걸로 살게요."
+    }
+  ],
+  "glossary": {
+    "recommendation": "추천",
+    "short-sleeved": "반소매의",
+    "long-sleeved": "긴소매의",
+    "nearly": "거의",
+    "perhaps": "아마도",
+    "pig": "돼지",
+    "cute": "귀여운",
+    "design": "디자인",
+    "rabbit": "토끼",
+    "popular": "인기 있는",
+    "hood": "후드, 모자",
+    "perfect": "완벽한"
+  },
+  "vocab": [
+    {
+      "w": "recommendation",
+      "ko": "추천"
+    },
+    {
+      "w": "short-sleeved",
+      "ko": "반소매의"
+    },
+    {
+      "w": "long-sleeved",
+      "ko": "긴소매의"
+    },
+    {
+      "w": "nearly",
+      "ko": "거의"
+    },
+    {
+      "w": "popular",
+      "ko": "인기 있는"
+    },
+    {
+      "w": "hood",
+      "ko": "후드, 모자"
+    }
+  ],
+  "key": [
+    "t-shirt",
+    "long-sleeved",
+    "rabbit",
+    "hood"
+  ],
+  "notes": [
+    "소매 길이: 여름이 끝나 가므로 긴소매 선택",
+    "무늬: 돼지 대신 인기 있는 토끼 디자인 선택",
+    "추가 옵션: 후드(모자)가 달린 제품으로 최종 구매"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_18",
+  "category": "22회",
+  "name": "H1_edu_22_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_18.mp3",
+  "title": "다친 친구 집까지 바래다주기",
+  "lines": [
+    {
+      "s": 3.96,
+      "e": 4.52,
+      "sp": "W",
+      "en": "Hey,",
+      "ko": "어,"
+    },
+    {
+      "s": 11.68,
+      "e": 12.14,
+      "sp": "W",
+      "en": "what happened?",
+      "ko": "무슨 일이야?"
+    },
+    {
+      "s": 12.96,
+      "e": 13.9,
+      "sp": "W",
+      "en": "Your knee is bleeding.",
+      "ko": "무릎에서 피가 나잖아."
+    },
+    {
+      "s": 14.74,
+      "e": 16.24,
+      "sp": "M",
+      "en": "I fell down at the playground.",
+      "ko": "놀이터에서 넘어졌어."
+    },
+    {
+      "s": 17.08,
+      "e": 20.58,
+      "sp": "W",
+      "en": "Oh, you should put on some ointment and a bandage.",
+      "ko": "어머, 연고 바르고 밴드 붙여야겠다."
+    },
+    {
+      "s": 21.06,
+      "e": 22.66,
+      "sp": "W",
+      "en": "Here, use this tissue.",
+      "ko": "자, 이 휴지 써."
+    },
+    {
+      "s": 23.28,
+      "e": 23.66,
+      "sp": "M",
+      "en": "Thank you.",
+      "ko": "고마워."
+    },
+    {
+      "s": 24.36,
+      "e": 26.5,
+      "sp": "M",
+      "en": "Can you hold my bag for me for a minute?",
+      "ko": "잠깐 내 가방 좀 들어 줄래?"
+    },
+    {
+      "s": 27.06,
+      "e": 27.46,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 27.94,
+      "e": 29.38,
+      "sp": "W",
+      "en": "I'll just walk you home.",
+      "ko": "그냥 내가 집까지 바래다줄게."
+    },
+    {
+      "s": 29.38,
+      "e": 31.34,
+      "sp": "M",
+      "en": "You don't need to do that.",
+      "ko": "그럴 필요 없어."
+    },
+    {
+      "s": 31.72,
+      "e": 32.38,
+      "sp": "W",
+      "en": "It's okay.",
+      "ko": "괜찮아."
+    },
+    {
+      "s": 32.96,
+      "e": 33.84,
+      "sp": "W",
+      "en": "Where's your house?",
+      "ko": "집이 어디야?"
+    },
+    {
+      "s": 34.56,
+      "e": 36.22,
+      "sp": "M",
+      "en": "It's right beside the post office.",
+      "ko": "우체국 바로 옆이야."
+    },
+    {
+      "s": 37.0,
+      "e": 38.5,
+      "sp": "M",
+      "en": "Thank you so much, Susie.",
+      "ko": "정말 고마워, 수지야."
+    }
+  ],
+  "glossary": {
+    "knee": "무릎",
+    "bleeding": "피가 나는",
+    "playground": "놀이터",
+    "ointment": "연고",
+    "bandage": "밴드, 붕대",
+    "tissue": "휴지",
+    "hold": "들다, 잡다",
+    "beside": "옆에",
+    "post": "우편",
+    "office": "사무소"
+  },
+  "vocab": [
+    {
+      "w": "bleed",
+      "ko": "피가 나다"
+    },
+    {
+      "w": "ointment",
+      "ko": "연고"
+    },
+    {
+      "w": "bandage",
+      "ko": "반창고, 붕대"
+    },
+    {
+      "w": "walk someone home",
+      "ko": "~를 집까지 바래다주다"
+    },
+    {
+      "w": "post office",
+      "ko": "우체국"
+    }
+  ],
+  "key": [
+    "knee",
+    "bleeding",
+    "ointment",
+    "bandage",
+    "post office"
+  ],
+  "notes": [
+    "남자가 놀이터에서 넘어져 무릎에서 피가 난다.",
+    "수지는 연고·밴드를 권하고 휴지를 건넨 뒤 우체국 바로 옆 남자 집까지 바래다주기로 한다."
+  ]
+}

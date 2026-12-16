@@ -1,0 +1,180 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_10",
+  "category": "06회",
+  "name": "H1_edu_06_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_10.mp3",
+  "title": "아기 식판 고르기",
+  "lines": [
+    {
+      "s": 13.64,
+      "e": 16.76,
+      "sp": "W",
+      "en": "I'm browsing baby food trays online.",
+      "ko": "온라인으로 아기 식판을 둘러보고 있어요."
+    },
+    {
+      "s": 17.62,
+      "e": 19.14,
+      "sp": "W",
+      "en": "Can you help me choose one?",
+      "ko": "고르는 것 좀 도와줄래요?"
+    },
+    {
+      "s": 19.56,
+      "e": 21.42,
+      "sp": "M",
+      "en": "Sure, let's take a look.",
+      "ko": "물론이죠, 같이 봐요."
+    },
+    {
+      "s": 22.3,
+      "e": 25.02,
+      "sp": "M",
+      "en": "There are two options for the material,",
+      "ko": "재질은 두 가지 선택지가 있네요,"
+    },
+    {
+      "s": 25.9,
+      "e": 27.58,
+      "sp": "M",
+      "en": "stainless steel or silicone.",
+      "ko": "스테인리스 스틸 아니면 실리콘이에요."
+    },
+    {
+      "s": 28.4,
+      "e": 30.82,
+      "sp": "M",
+      "en": "Which one do you think is better?",
+      "ko": "어느 게 더 나은 것 같아요?"
+    },
+    {
+      "s": 31.56,
+      "e": 33.98,
+      "sp": "W",
+      "en": "I think silicone would be more suitable.",
+      "ko": "실리콘이 더 적합할 것 같아요."
+    },
+    {
+      "s": 34.52,
+      "e": 35.0,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "알겠어요,"
+    },
+    {
+      "s": 35.68,
+      "e": 38.1,
+      "sp": "M",
+      "en": "how many food compartments do you want?",
+      "ko": "칸은 몇 개짜리가 좋아요?"
+    },
+    {
+      "s": 38.88,
+      "e": 44.44,
+      "sp": "W",
+      "en": "I think five compartments would be ideal in order to serve different types of food.",
+      "ko": "다양한 종류의 음식을 담으려면 5칸짜리가 이상적일 것 같아요."
+    },
+    {
+      "s": 44.92,
+      "e": 46.64,
+      "sp": "M",
+      "en": "Got it, anything else?",
+      "ko": "알았어요, 다른 조건은요?"
+    },
+    {
+      "s": 47.36,
+      "e": 48.04,
+      "sp": "W",
+      "en": "Well,",
+      "ko": "음,"
+    },
+    {
+      "s": 48.64,
+      "e": 52.84,
+      "sp": "W",
+      "en": "I believe one with a lid would be convenient for storing leftovers.",
+      "ko": "남은 음식을 보관하기에 뚜껑이 있는 게 편리할 것 같아요."
+    },
+    {
+      "s": 53.5,
+      "e": 57.14,
+      "sp": "M",
+      "en": "This model here seems to meet all your requirements.",
+      "ko": "여기 이 모델이 원하는 조건을 다 충족하는 것 같네요."
+    },
+    {
+      "s": 57.88,
+      "e": 58.74,
+      "sp": "W",
+      "en": "It looks perfect.",
+      "ko": "완벽해 보여요."
+    },
+    {
+      "s": 59.42,
+      "e": 60.54,
+      "sp": "W",
+      "en": "I'll order this one.",
+      "ko": "이걸로 주문할게요."
+    }
+  ],
+  "glossary": {
+    "browse": "둘러보다",
+    "tray": "식판, 쟁반",
+    "material": "재질, 소재",
+    "stainless": "스테인리스의",
+    "silicone": "실리콘",
+    "suitable": "적합한",
+    "compartment": "구분된 칸",
+    "ideal": "이상적인",
+    "serve": "담아내다, 제공하다",
+    "lid": "뚜껑",
+    "convenient": "편리한",
+    "store": "보관하다",
+    "leftover": "남은 음식",
+    "requirement": "요구 조건"
+  },
+  "vocab": [
+    {
+      "w": "browse online",
+      "ko": "온라인으로 둘러보다"
+    },
+    {
+      "w": "suitable",
+      "ko": "적합한"
+    },
+    {
+      "w": "compartment",
+      "ko": "칸, 구획"
+    },
+    {
+      "w": "in order to",
+      "ko": "~하기 위해서"
+    },
+    {
+      "w": "lid",
+      "ko": "뚜껑"
+    },
+    {
+      "w": "leftovers",
+      "ko": "남은 음식"
+    },
+    {
+      "w": "meet requirements",
+      "ko": "조건을 충족하다"
+    }
+  ],
+  "key": [
+    "silicone",
+    "five",
+    "compartments",
+    "lid",
+    "leftovers",
+    "requirements"
+  ],
+  "notes": [
+    "선택 조건 ① 재질: 실리콘(스테인리스 스틸 제외).",
+    "선택 조건 ② 구성: 5칸(five compartments).",
+    "선택 조건 ③ 옵션: 남은 음식 보관용 뚜껑(lid) 포함."
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_10",
+  "category": "24회",
+  "name": "H1_edu_24_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_10.mp3",
+  "title": "무선 마우스 선택",
+  "lines": [
+    {
+      "s": 12.46,
+      "e": 16.64,
+      "sp": "W",
+      "en": "I'm trying to choose which wireless mouse to buy.",
+      "ko": "어떤 무선 마우스를 살지 고르는 중이에요."
+    },
+    {
+      "s": 17.42,
+      "e": 18.28,
+      "sp": "W",
+      "en": "Can you help me?",
+      "ko": "좀 도와줄 수 있어요?"
+    },
+    {
+      "s": 18.88,
+      "e": 19.36,
+      "sp": "M",
+      "en": "Of course.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 20.52,
+      "e": 21.46,
+      "sp": "M",
+      "en": "Let me see.",
+      "ko": "어디 한번 보자."
+    },
+    {
+      "s": 22.44,
+      "e": 24.88,
+      "sp": "M",
+      "en": "You have two options for the connection,",
+      "ko": "연결 방식은 두 가지 옵션이 있네요,"
+    },
+    {
+      "s": 26.0,
+      "e": 28.0,
+      "sp": "M",
+      "en": "USB or Bluetooth.",
+      "ko": "USB 아니면 블루투스."
+    },
+    {
+      "s": 29.0,
+      "e": 30.44,
+      "sp": "M",
+      "en": "In my experience,",
+      "ko": "제 경험상,"
+    },
+    {
+      "s": 31.02,
+      "e": 34.04,
+      "sp": "M",
+      "en": "there are fewer errors with a USB connection.",
+      "ko": "USB 연결이 오류가 더 적더라고요."
+    },
+    {
+      "s": 35.12,
+      "e": 35.58,
+      "sp": "W",
+      "en": "Hmm.",
+      "ko": "음."
+    },
+    {
+      "s": 36.38,
+      "e": 37.74,
+      "sp": "W",
+      "en": "I'll go for Bluetooth.",
+      "ko": "저는 블루투스로 할래요."
+    },
+    {
+      "s": 38.62,
+      "e": 41.98,
+      "sp": "W",
+      "en": "I could use an extra USB port on my laptop.",
+      "ko": "노트북에 여분의 USB 포트가 필요하거든요."
+    },
+    {
+      "s": 42.56,
+      "e": 43.02,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "알겠어요."
+    },
+    {
+      "s": 43.74,
+      "e": 46.12,
+      "sp": "M",
+      "en": "Do you have any price range in mind?",
+      "ko": "생각해 둔 가격대가 있나요?"
+    },
+    {
+      "s": 46.78,
+      "e": 49.82,
+      "sp": "W",
+      "en": "I think I want to spend less than $30.",
+      "ko": "30달러 미만으로 쓰고 싶어요."
+    },
+    {
+      "s": 50.66,
+      "e": 51.3,
+      "sp": "M",
+      "en": "Alright.",
+      "ko": "좋아요."
+    },
+    {
+      "s": 52.0,
+      "e": 54.24,
+      "sp": "M",
+      "en": "Now, which color do you prefer?",
+      "ko": "이제 어떤 색상을 선호하세요?"
+    },
+    {
+      "s": 54.96,
+      "e": 56.14,
+      "sp": "W",
+      "en": "I prefer white.",
+      "ko": "흰색이 좋아요."
+    },
+    {
+      "s": 56.14,
+      "e": 59.12,
+      "sp": "W",
+      "en": "I'm a little bored with black ones.",
+      "ko": "검은색은 좀 질리거든요."
+    },
+    {
+      "s": 59.6,
+      "e": 60.3,
+      "sp": "M",
+      "en": "Good choice.",
+      "ko": "좋은 선택이에요."
+    },
+    {
+      "s": 61.32,
+      "e": 62.96,
+      "sp": "M",
+      "en": "Now you have your mouse.",
+      "ko": "이제 마우스를 고르셨네요."
+    },
+    {
+      "s": 63.7,
+      "e": 64.36,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "고마워요."
+    },
+    {
+      "s": 64.98,
+      "e": 66.02,
+      "sp": "W",
+      "en": "I'll order it now.",
+      "ko": "지금 주문할게요."
+    }
+  ],
+  "glossary": {
+    "wireless": "무선의",
+    "connection": "연결",
+    "experience": "경험",
+    "error": "오류",
+    "extra": "여분의",
+    "port": "포트, 단자",
+    "laptop": "노트북",
+    "price range": "가격대",
+    "prefer": "선호하다",
+    "bored": "지루해하는, 질린",
+    "order": "주문하다"
+  },
+  "vocab": [
+    {
+      "w": "wireless",
+      "ko": "무선의"
+    },
+    {
+      "w": "connection",
+      "ko": "연결, 접속"
+    },
+    {
+      "w": "go for",
+      "ko": "~을 선택하다"
+    },
+    {
+      "w": "extra",
+      "ko": "여분의, 추가의"
+    },
+    {
+      "w": "price range",
+      "ko": "가격대"
+    },
+    {
+      "w": "be bored with",
+      "ko": "~에 싫증이 나다"
+    }
+  ],
+  "key": [
+    "wireless mouse",
+    "Bluetooth",
+    "USB port",
+    "$30",
+    "white"
+  ],
+  "notes": [
+    "연결 방식: 여분의 USB 포트를 확보하기 위해 블루투스 선택",
+    "가격 조건: $30 미만",
+    "색상 조건: 검은색 대신 흰색 선택"
+  ]
+}

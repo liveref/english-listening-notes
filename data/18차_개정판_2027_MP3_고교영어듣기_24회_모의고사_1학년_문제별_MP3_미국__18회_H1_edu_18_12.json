@@ -1,0 +1,138 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_12",
+  "category": "18회",
+  "name": "H1_edu_18_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_12.mp3",
+  "title": "크리스마스 자선 바자회 의류 기부",
+  "lines": [
+    {
+      "s": 10.22,
+      "e": 12.48,
+      "sp": "M",
+      "en": "Good morning students.",
+      "ko": "학생 여러분 좋은 아침입니다."
+    },
+    {
+      "s": 13.48,
+      "e": 15.7,
+      "sp": "M",
+      "en": "This is your principal Ralph Jackson.",
+      "ko": "교장 랠프 잭슨입니다."
+    },
+    {
+      "s": 16.42,
+      "e": 20.9,
+      "sp": "M",
+      "en": "I hope you're all looking forward to the Christmas charity bazaar.",
+      "ko": "모두 크리스마스 자선 바자회를 기대하고 있기를 바랍니다."
+    },
+    {
+      "s": 21.76,
+      "e": 24.62,
+      "sp": "M",
+      "en": "There's only a week left before the event.",
+      "ko": "행사까지 이제 일주일밖에 남지 않았습니다."
+    },
+    {
+      "s": 25.52,
+      "e": 28.3,
+      "sp": "M",
+      "en": "If you'd like to donate clothes for the bazaar,",
+      "ko": "바자회에 옷을 기부하고 싶다면,"
+    },
+    {
+      "s": 29.2,
+      "e": 31.3,
+      "sp": "M",
+      "en": "please bring them to school on Friday.",
+      "ko": "금요일에 학교로 가져와 주세요."
+    },
+    {
+      "s": 32.3,
+      "e": 37.62,
+      "sp": "M",
+      "en": "We accept any old clothes for all seasons that are still wearable.",
+      "ko": "계절에 상관없이 아직 입을 수 있는 헌 옷이면 무엇이든 받습니다."
+    },
+    {
+      "s": 38.8,
+      "e": 43.16,
+      "sp": "M",
+      "en": "But make sure they're all clean before you bring them in.",
+      "ko": "다만 가져오시기 전에 모두 깨끗하게 세탁해 주세요."
+    },
+    {
+      "s": 43.9,
+      "e": 44.7,
+      "sp": "M",
+      "en": "This year,",
+      "ko": "올해는,"
+    },
+    {
+      "s": 45.28,
+      "e": 49.54,
+      "sp": "M",
+      "en": "the charity money will go to children in need in our neighborhood.",
+      "ko": "자선 기금이 우리 이웃의 도움이 필요한 어린이들에게 전달될 예정입니다."
+    },
+    {
+      "s": 49.54,
+      "e": 56.78,
+      "sp": "M",
+      "en": "I hope for a successful event and a warm Christmas for everyone.",
+      "ko": "성공적인 행사가 되고 모두가 따뜻한 크리스마스를 보내기를 바랍니다."
+    }
+  ],
+  "glossary": {
+    "principal": "교장",
+    "charity": "자선",
+    "bazaar": "바자회",
+    "event": "행사",
+    "donate": "기부하다",
+    "clothes": "옷들",
+    "accept": "받아들이다",
+    "seasons": "계절들",
+    "wearable": "입을 수 있는",
+    "clean": "깨끗한",
+    "neighborhood": "이웃, 지역",
+    "successful": "성공적인"
+  },
+  "vocab": [
+    {
+      "w": "look forward to",
+      "ko": "~을 기대하다"
+    },
+    {
+      "w": "charity bazaar",
+      "ko": "자선 바자회"
+    },
+    {
+      "w": "donate",
+      "ko": "기부하다"
+    },
+    {
+      "w": "wearable",
+      "ko": "입을 수 있는"
+    },
+    {
+      "w": "in need",
+      "ko": "어려움에 처한"
+    },
+    {
+      "w": "neighborhood",
+      "ko": "이웃, 동네"
+    }
+  ],
+  "key": [
+    "charity",
+    "bazaar",
+    "donate",
+    "friday",
+    "wearable",
+    "clean"
+  ],
+  "notes": [
+    "크리스마스 자선 바자회가 일주일 남았으며, 기부할 의류는 금요일에 학교로 가져온다.",
+    "모든 계절의 입을 수 있는 깨끗한 헌 옷을 받으며, 수익금은 이웃의 어려운 어린이들에게 전달된다."
+  ]
+}

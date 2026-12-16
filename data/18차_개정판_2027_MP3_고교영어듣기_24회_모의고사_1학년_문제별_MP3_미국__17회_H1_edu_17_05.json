@@ -1,0 +1,178 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_05",
+  "category": "17회",
+  "name": "H1_edu_17_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_05.mp3",
+  "title": "무선 키보드 재고 문의",
+  "lines": [
+    {
+      "s": 7.71,
+      "e": 8.51,
+      "sp": "M",
+      "en": "Hi,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 20.98,
+      "e": 25.6,
+      "sp": "M",
+      "en": "I'm interested in buying a wireless keyboard from your store.",
+      "ko": "귀사 매장에서 무선 키보드를 구매하는 데 관심이 있습니다."
+    },
+    {
+      "s": 26.08,
+      "e": 26.64,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "네,"
+    },
+    {
+      "s": 27.22,
+      "e": 29.58,
+      "sp": "W",
+      "en": "do you have a specific model in mind?",
+      "ko": "생각해 두신 특정 모델이 있으신가요?"
+    },
+    {
+      "s": 29.58,
+      "e": 30.76,
+      "sp": "M",
+      "en": "Yes,",
+      "ko": "네,"
+    },
+    {
+      "s": 31.24,
+      "e": 37.88,
+      "sp": "M",
+      "en": "I looked at your website and I was wondering if you still have the black ergonomic keyboard.",
+      "ko": "웹사이트를 봤는데 검정색 인체공학적 키보드 재고가 아직 있는지 궁금합니다."
+    },
+    {
+      "s": 38.46,
+      "e": 41.42,
+      "sp": "W",
+      "en": "Yes, that model is in stock now.",
+      "ko": "네, 그 모델은 현재 재고가 있습니다."
+    },
+    {
+      "s": 42.12,
+      "e": 43.28,
+      "sp": "W",
+      "en": "If you order online,",
+      "ko": "온라인으로 주문하시면,"
+    },
+    {
+      "s": 44.08,
+      "e": 46.36,
+      "sp": "W",
+      "en": "we can have it delivered to your home.",
+      "ko": "집으로 배송해 드릴 수 있습니다."
+    },
+    {
+      "s": 47.12,
+      "e": 49.96,
+      "sp": "M",
+      "en": "How long will it take to have it delivered?",
+      "ko": "배송되는 데 얼마나 걸릴까요?"
+    },
+    {
+      "s": 50.7,
+      "e": 51.78,
+      "sp": "W",
+      "en": "About two days.",
+      "ko": "이틀 정도 걸립니다."
+    },
+    {
+      "s": 52.72,
+      "e": 53.16,
+      "sp": "M",
+      "en": "I see.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 53.88,
+      "e": 55.72,
+      "sp": "M",
+      "en": "I will order online then.",
+      "ko": "그럼 온라인으로 주문하겠습니다."
+    },
+    {
+      "s": 56.48,
+      "e": 56.74,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "감사합니다."
+    },
+    {
+      "s": 56.74,
+      "e": 57.86,
+      "sp": "W",
+      "en": "You're welcome.",
+      "ko": "천만에요."
+    },
+    {
+      "s": 58.68,
+      "e": 59.42,
+      "sp": "W",
+      "en": "Have a nice day.",
+      "ko": "좋은 하루 보내세요."
+    }
+  ],
+  "glossary": {
+    "interested": "관심이 있는",
+    "wireless": "무선의",
+    "keyboard": "키보드",
+    "store": "매장",
+    "specific": "특정한",
+    "model": "모델",
+    "website": "웹사이트",
+    "wondering": "궁금해하는",
+    "ergonomic": "인체공학적인",
+    "stock": "재고",
+    "order": "주문하다",
+    "online": "온라인으로",
+    "delivered": "배송되는"
+  },
+  "vocab": [
+    {
+      "w": "be interested in",
+      "ko": "~에 관심이 있다"
+    },
+    {
+      "w": "wireless",
+      "ko": "무선의"
+    },
+    {
+      "w": "specific",
+      "ko": "특정한"
+    },
+    {
+      "w": "in mind",
+      "ko": "염두에 둔"
+    },
+    {
+      "w": "ergonomic",
+      "ko": "인체공학적인"
+    },
+    {
+      "w": "in stock",
+      "ko": "재고가 있는"
+    },
+    {
+      "w": "deliver",
+      "ko": "배송하다"
+    }
+  ],
+  "key": [
+    "wireless",
+    "keyboard",
+    "ergonomic",
+    "stock",
+    "delivered",
+    "online"
+  ],
+  "notes": [
+    "검정색 인체공학적 무선 키보드(black ergonomic keyboard)는 현재 재고가 있다.",
+    "온라인 주문 시 배송 기간은 약 2일이며, 남자는 온라인으로 주문하기로 결정했다."
+  ]
+}

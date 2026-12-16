@@ -1,0 +1,217 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_03",
+  "category": "19회",
+  "name": "H1_edu_19_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_03.mp3",
+  "title": "새 카페 방문 약속 시간",
+  "lines": [
+    {
+      "s": 8.03,
+      "e": 8.71,
+      "sp": "W",
+      "en": "Hey,",
+      "ko": "야,"
+    },
+    {
+      "s": 9.23,
+      "e": 9.47,
+      "sp": "W",
+      "en": "Jim,",
+      "ko": "짐,"
+    },
+    {
+      "s": 10.11,
+      "e": 14.49,
+      "sp": "W",
+      "en": "have you heard about the new coffee shop that just opened downtown?",
+      "ko": "시내에 새로 문 연 카페 얘기 들었어?"
+    },
+    {
+      "s": 15.15,
+      "e": 17.19,
+      "sp": "M",
+      "en": "No, what's special about it?",
+      "ko": "아니, 거기 뭐가 특별한데?"
+    },
+    {
+      "s": 17.75,
+      "e": 23.35,
+      "sp": "W",
+      "en": "They offer special kinds of fancy coffees and tasty pastries.",
+      "ko": "특별한 고급 커피들과 맛있는 페이스트리를 판대."
+    },
+    {
+      "s": 24.07,
+      "e": 26.41,
+      "sp": "M",
+      "en": "That sounds like my kind of place.",
+      "ko": "딱 내 취향인 곳 같네."
+    },
+    {
+      "s": 27.21,
+      "e": 28.73,
+      "sp": "M",
+      "en": "When do you want to check it out?",
+      "ko": "언제 가볼까?"
+    },
+    {
+      "s": 29.25,
+      "e": 31.41,
+      "sp": "W",
+      "en": "How about tomorrow afternoon?",
+      "ko": "내일 오후 어때?"
+    },
+    {
+      "s": 32.31,
+      "e": 35.77,
+      "sp": "W",
+      "en": "I heard they have live music performances on Saturdays.",
+      "ko": "토요일에는 라이브 음악 공연도 한다고 들었어."
+    },
+    {
+      "s": 36.61,
+      "e": 37.91,
+      "sp": "M",
+      "en": "That sounds great.",
+      "ko": "좋다."
+    },
+    {
+      "s": 38.57,
+      "e": 39.79,
+      "sp": "M",
+      "en": "What time should we go?",
+      "ko": "몇 시에 갈까?"
+    },
+    {
+      "s": 40.31,
+      "e": 42.35,
+      "sp": "W",
+      "en": "How about 2 p.m.?",
+      "ko": "오후 2시 어때?"
+    },
+    {
+      "s": 42.35,
+      "e": 42.77,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "좋아."
+    },
+    {
+      "s": 43.65,
+      "e": 44.77,
+      "sp": "M",
+      "en": "Oh, wait.",
+      "ko": "아, 잠깐만."
+    },
+    {
+      "s": 45.47,
+      "e": 48.59,
+      "sp": "M",
+      "en": "I have a hairdresser's appointment at 1 p.m.",
+      "ko": "나 오후 1시에 미용실 예약이 있어."
+    },
+    {
+      "s": 48.89,
+      "e": 51.33,
+      "sp": "M",
+      "en": "It will take about two hours.",
+      "ko": "두 시간 정도 걸릴 거야."
+    },
+    {
+      "s": 52.03,
+      "e": 52.53,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "알았어,"
+    },
+    {
+      "s": 53.01,
+      "e": 54.69,
+      "sp": "W",
+      "en": "let's meet at 4 p.m.",
+      "ko": "그럼 오후 4시에"
+    },
+    {
+      "s": 54.81,
+      "e": 55.13,
+      "sp": "W",
+      "en": "instead.",
+      "ko": "대신 만나자."
+    },
+    {
+      "s": 55.69,
+      "e": 57.67,
+      "sp": "M",
+      "en": "I think I can make it then.",
+      "ko": "그때는 갈 수 있을 것 같아."
+    },
+    {
+      "s": 57.67,
+      "e": 59.41,
+      "sp": "W",
+      "en": "I'll see you there.",
+      "ko": "거기서 봐."
+    }
+  ],
+  "glossary": {
+    "heard": "들었다",
+    "opened": "열었다",
+    "downtown": "시내",
+    "special": "특별한",
+    "offer": "제공하다",
+    "fancy": "고급의",
+    "tasty": "맛있는",
+    "pastries": "페이스트리",
+    "afternoon": "오후",
+    "live": "라이브의",
+    "performances": "공연",
+    "saturdays": "토요일마다",
+    "hairdresser": "미용사",
+    "appointment": "예약",
+    "hours": "시간",
+    "instead": "대신에"
+  },
+  "vocab": [
+    {
+      "w": "downtown",
+      "ko": "시내, 도심"
+    },
+    {
+      "w": "fancy",
+      "ko": "고급의, 화려한"
+    },
+    {
+      "w": "pastry",
+      "ko": "페이스트리"
+    },
+    {
+      "w": "check out",
+      "ko": "확인해 보다, 가보다"
+    },
+    {
+      "w": "performance",
+      "ko": "공연"
+    },
+    {
+      "w": "appointment",
+      "ko": "예약"
+    },
+    {
+      "w": "make it",
+      "ko": "(시간을 맞춰) 가다"
+    }
+  ],
+  "key": [
+    "downtown",
+    "pastries",
+    "performances",
+    "appointment",
+    "instead"
+  ],
+  "notes": [
+    "장소: 시내에 새로 연 카페 (토요일 라이브 공연)",
+    "초기 제안: 내일(토요일) 오후 2시",
+    "일정 충돌: 남자가 오후 1시부터 2시간 미용실 예약",
+    "변경된 약속 시간: 오후 4시"
+  ]
+}

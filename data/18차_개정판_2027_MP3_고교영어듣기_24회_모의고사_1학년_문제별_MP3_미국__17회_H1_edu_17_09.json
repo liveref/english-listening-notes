@@ -1,0 +1,177 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_09",
+  "category": "17회",
+  "name": "H1_edu_17_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_09.mp3",
+  "title": "집들이 선물 오배송 확인",
+  "lines": [
+    {
+      "s": 11.25,
+      "e": 19.21,
+      "sp": "W",
+      "en": "I'm checking to see if I've got all the items I ordered online.",
+      "ko": "온라인으로 주문한 물건들이 다 왔는지 확인 중이야."
+    },
+    {
+      "s": 19.99,
+      "e": 23.73,
+      "sp": "M",
+      "en": "Did you buy some wine for Claire's housewarming party tomorrow?",
+      "ko": "내일 클레어 집들이 파티에 가져갈 와인 샀어?"
+    },
+    {
+      "s": 24.45,
+      "e": 30.23,
+      "sp": "W",
+      "en": "Actually, I texted Claire to ask what she wanted for a housewarming gift.",
+      "ko": "사실 클레어한테 집들이 선물로 뭐가 필요한지 문자로 물어봤어."
+    },
+    {
+      "s": 30.99,
+      "e": 32.41,
+      "sp": "M",
+      "en": "That was a good idea.",
+      "ko": "좋은 생각이었네."
+    },
+    {
+      "s": 33.01,
+      "e": 34.61,
+      "sp": "M",
+      "en": "It's more practical that way.",
+      "ko": "그게 더 실용적이지."
+    },
+    {
+      "s": 35.43,
+      "e": 38.67,
+      "sp": "W",
+      "en": "She said she needed a toaster instead of wine,",
+      "ko": "와인 대신 토스터가 필요하다고 하더라고,"
+    },
+    {
+      "s": 39.27,
+      "e": 40.77,
+      "sp": "W",
+      "en": "so I ordered a toaster.",
+      "ko": "그래서 토스터를 주문했어."
+    },
+    {
+      "s": 41.13,
+      "e": 41.59,
+      "sp": "M",
+      "en": "Great.",
+      "ko": "좋다."
+    },
+    {
+      "s": 42.33,
+      "e": 43.11,
+      "sp": "M",
+      "en": "Let's see it.",
+      "ko": "한번 보자."
+    },
+    {
+      "s": 43.85,
+      "e": 46.47,
+      "sp": "W",
+      "en": "Oh, I don't think this is what I ordered.",
+      "ko": "어, 이거 내가 주문한 게 아닌 것 같아."
+    },
+    {
+      "s": 47.27,
+      "e": 48.43,
+      "sp": "W",
+      "en": "It's a different model.",
+      "ko": "다른 모델이야."
+    },
+    {
+      "s": 49.09,
+      "e": 51.01,
+      "sp": "W",
+      "en": "There seems to have been a mix-up.",
+      "ko": "착오가 있었던 것 같아."
+    },
+    {
+      "s": 51.01,
+      "e": 53.99,
+      "sp": "W",
+      "en": "We should call the customer service center.",
+      "ko": "고객센터에 전화해야겠다."
+    },
+    {
+      "s": 54.79,
+      "e": 55.53,
+      "sp": "W",
+      "en": "Can you do that?",
+      "ko": "네가 해 줄 수 있어?"
+    },
+    {
+      "s": 55.93,
+      "e": 56.21,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 56.91,
+      "e": 57.49,
+      "sp": "M",
+      "en": "No problem.",
+      "ko": "문제없어."
+    }
+  ],
+  "glossary": {
+    "checking": "확인하는 것",
+    "items": "물품들",
+    "ordered": "주문했다",
+    "online": "온라인으로",
+    "wine": "와인",
+    "housewarming": "집들이",
+    "texted": "문자 보냈다",
+    "gift": "선물",
+    "practical": "실용적인",
+    "toaster": "토스터",
+    "instead": "대신에",
+    "different": "다른",
+    "model": "모델",
+    "mixup": "착오, 혼선",
+    "customer": "고객",
+    "service": "서비스"
+  },
+  "vocab": [
+    {
+      "w": "housewarming party",
+      "ko": "집들이"
+    },
+    {
+      "w": "practical",
+      "ko": "실용적인"
+    },
+    {
+      "w": "instead of",
+      "ko": "~ 대신에"
+    },
+    {
+      "w": "mix-up",
+      "ko": "착오, 혼선"
+    },
+    {
+      "w": "customer service center",
+      "ko": "고객센터"
+    },
+    {
+      "w": "check to see if",
+      "ko": "~인지 확인하다"
+    }
+  ],
+  "key": [
+    "housewarming",
+    "practical",
+    "toaster",
+    "model",
+    "mixup",
+    "customer"
+  ],
+  "notes": [
+    "클레어가 와인 대신 토스터를 원해서 온라인으로 주문했으나 다른 모델이 배송되었다.",
+    "여자의 부탁을 받아 남자가 고객센터에 전화해 오배송 문제를 문의하기로 했다."
+  ]
+}

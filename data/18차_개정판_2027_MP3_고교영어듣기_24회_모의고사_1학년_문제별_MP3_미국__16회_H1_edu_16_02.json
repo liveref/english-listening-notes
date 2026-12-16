@@ -1,0 +1,204 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_02",
+  "category": "16회",
+  "name": "H1_edu_16_02.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_02.mp3",
+  "title": "안전한 비밀번호 설정 조언",
+  "lines": [
+    {
+      "s": 1.04,
+      "e": 8.92,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.74,
+      "e": 10.46,
+      "sp": "W",
+      "en": "Max,",
+      "ko": "맥스,"
+    },
+    {
+      "s": 10.98,
+      "e": 12.76,
+      "sp": "W",
+      "en": "what are you doing on your laptop?",
+      "ko": "노트북으로 뭐 하고 있어?"
+    },
+    {
+      "s": 13.56,
+      "e": 15.5,
+      "sp": "M",
+      "en": "I'm changing my email password.",
+      "ko": "이메일 비밀번호를 바꾸고 있어."
+    },
+    {
+      "s": 16.32,
+      "e": 17.84,
+      "sp": "W",
+      "en": "Is there a particular reason?",
+      "ko": "특별한 이유가 있어?"
+    },
+    {
+      "s": 18.78,
+      "e": 20.54,
+      "sp": "M",
+      "en": "I change my password regularly.",
+      "ko": "난 정기적으로 비밀번호를 바꾸거든."
+    },
+    {
+      "s": 21.56,
+      "e": 25.5,
+      "sp": "M",
+      "en": "It's one of the simplest ways to protect myself from cybercrime.",
+      "ko": "사이버 범죄로부터 나를 보호하는 가장 간단한 방법 중 하나야."
+    },
+    {
+      "s": 26.22,
+      "e": 27.2,
+      "sp": "W",
+      "en": "Oh, I see.",
+      "ko": "아, 그렇구나."
+    },
+    {
+      "s": 28.02,
+      "e": 29.88,
+      "sp": "W",
+      "en": "I'd better change mine right now.",
+      "ko": "나도 지금 당장 내 비밀번호를 바꿔야겠다."
+    },
+    {
+      "s": 29.88,
+      "e": 29.94,
+      "sp": "W",
+      "en": "Oh.",
+      "ko": "아."
+    },
+    {
+      "s": 30.32,
+      "e": 33.76,
+      "sp": "M",
+      "en": "Make sure you don't use your birthday or phone number.",
+      "ko": "생일이나 전화번호는 쓰지 않도록 해."
+    },
+    {
+      "s": 34.5,
+      "e": 36.28,
+      "sp": "M",
+      "en": "Those are really insecure passwords.",
+      "ko": "그런 건 정말 안전하지 않은 비밀번호야."
+    },
+    {
+      "s": 37.2,
+      "e": 37.6,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "알겠어."
+    },
+    {
+      "s": 38.62,
+      "e": 40.16,
+      "sp": "W",
+      "en": "Anything else I should keep in mind?",
+      "ko": "또 명심해야 할 게 있어?"
+    },
+    {
+      "s": 40.72,
+      "e": 42.18,
+      "sp": "M",
+      "en": "Don't just use numbers.",
+      "ko": "숫자만 쓰지 마."
+    },
+    {
+      "s": 42.88,
+      "e": 47.4,
+      "sp": "M",
+      "en": "Try to include uppercase and lowercase letters and symbols in your password.",
+      "ko": "비밀번호에 대문자, 소문자, 기호를 포함해 봐."
+    },
+    {
+      "s": 48.32,
+      "e": 50.94,
+      "sp": "M",
+      "en": "They will make it difficult for hackers to crack it.",
+      "ko": "그러면 해커들이 해독하기 어려워질 거야."
+    },
+    {
+      "s": 51.48,
+      "e": 52.1,
+      "sp": "W",
+      "en": "I will.",
+      "ko": "그럴게."
+    },
+    {
+      "s": 52.72,
+      "e": 54.38,
+      "sp": "W",
+      "en": "Thank you so much for the advice.",
+      "ko": "조언해 줘서 정말 고마워."
+    }
+  ],
+  "glossary": {
+    "password": "비밀번호",
+    "regularly": "정기적으로",
+    "protect": "보호하다",
+    "cybercrime": "사이버 범죄",
+    "birthday": "생일",
+    "insecure": "불안전한, 취약한",
+    "keep in mind": "명심하다",
+    "include": "포함하다",
+    "uppercase": "대문자의",
+    "lowercase": "소문자의",
+    "symbol": "기호",
+    "hacker": "해커",
+    "crack": "해독하다, 풀다"
+  },
+  "vocab": [
+    {
+      "w": "regularly",
+      "ko": "정기적으로, 규칙적으로"
+    },
+    {
+      "w": "cybercrime",
+      "ko": "사이버 범죄"
+    },
+    {
+      "w": "insecure",
+      "ko": "안전하지 않은, 보안이 취약한"
+    },
+    {
+      "w": "keep in mind",
+      "ko": "명심하다, 기억해 두다"
+    },
+    {
+      "w": "uppercase",
+      "ko": "대문자"
+    },
+    {
+      "w": "lowercase",
+      "ko": "소문자"
+    },
+    {
+      "w": "symbol",
+      "ko": "기호"
+    },
+    {
+      "w": "crack",
+      "ko": "(암호 등을) 해독하다"
+    }
+  ],
+  "key": [
+    "password",
+    "regularly",
+    "cybercrime",
+    "insecure",
+    "uppercase",
+    "symbols"
+  ],
+  "notes": [
+    "남자는 사이버 범죄 예방을 위해 비밀번호를 정기적으로 변경함.",
+    "피해야 할 것: 생일, 전화번호, 숫자만 사용하는 것.",
+    "권장 사항: 대문자, 소문자, 기호를 모두 포함해 해킹을 어렵게 만들기."
+  ]
+}

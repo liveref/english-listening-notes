@@ -1,0 +1,140 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_14",
+  "category": "14회",
+  "name": "H1_edu_14_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_14.mp3",
+  "title": "자외선으로부터 피부 보호하기",
+  "lines": [
+    {
+      "s": 9.27,
+      "e": 11.15,
+      "sp": "W",
+      "en": "Hello listeners,",
+      "ko": "청취자 여러분, 안녕하세요."
+    },
+    {
+      "s": 11.81,
+      "e": 14.21,
+      "sp": "W",
+      "en": "I'm Andrea from Expert Advice.",
+      "ko": "전문가 조언 프로그램의 안드레아입니다."
+    },
+    {
+      "s": 15.25,
+      "e": 18.19,
+      "sp": "W",
+      "en": "To reduce stress and get vitamin D,",
+      "ko": "스트레스를 줄이고 비타민 D를 얻으려면,"
+    },
+    {
+      "s": 18.85,
+      "e": 20.39,
+      "sp": "W",
+      "en": "we should spend time outside.",
+      "ko": "밖에서 시간을 보내야 합니다."
+    },
+    {
+      "s": 21.57,
+      "e": 26.11,
+      "sp": "W",
+      "en": "However, we are all worried about harmful ultraviolet rays.",
+      "ko": "하지만 우리는 모두 해로운 자외선을 걱정합니다."
+    },
+    {
+      "s": 26.11,
+      "e": 32.93,
+      "sp": "W",
+      "en": "So, I'm going to share some tips on how to protect your skin from the sun.",
+      "ko": "그래서 햇볕으로부터 피부를 보호하는 몇 가지 요령을 알려 드리겠습니다."
+    },
+    {
+      "s": 34.31,
+      "e": 38.29,
+      "sp": "W",
+      "en": "First, use sunscreen every day, even when it's cloudy.",
+      "ko": "첫째, 흐린 날에도 매일 자외선 차단제를 바르세요."
+    },
+    {
+      "s": 39.87,
+      "e": 46.59,
+      "sp": "W",
+      "en": "Apply it at least 20 minutes before going outside and reapply every two hours.",
+      "ko": "외출 최소 20분 전에 바르고 2시간마다 덧바르세요."
+    },
+    {
+      "s": 47.73,
+      "e": 48.13,
+      "sp": "W",
+      "en": "Second,",
+      "ko": "둘째,"
+    },
+    {
+      "s": 48.59,
+      "e": 55.33,
+      "sp": "W",
+      "en": "wear a long-sleeved shirt and long pants made with special sun-protective materials.",
+      "ko": "특수 자외선 차단 소재로 만든 긴팔 셔츠와 긴 바지를 입으세요."
+    },
+    {
+      "s": 55.33,
+      "e": 59.11,
+      "sp": "W",
+      "en": "Remember these tips before heading out.",
+      "ko": "외출 전에 이 요령들을 기억하세요."
+    }
+  ],
+  "glossary": {
+    "expert": "전문가",
+    "advice": "조언",
+    "reduce": "줄이다",
+    "vitamin": "비타민",
+    "harmful": "해로운",
+    "ultraviolet": "자외선의",
+    "ray": "광선",
+    "protect": "보호하다",
+    "sunscreen": "자외선 차단제",
+    "cloudy": "흐린",
+    "apply": "바르다",
+    "reapply": "다시 바르다",
+    "sleeve": "소매",
+    "material": "소재"
+  },
+  "vocab": [
+    {
+      "w": "ultraviolet rays",
+      "ko": "자외선"
+    },
+    {
+      "w": "sunscreen",
+      "ko": "자외선 차단제"
+    },
+    {
+      "w": "apply",
+      "ko": "(크림 등을) 바르다"
+    },
+    {
+      "w": "reapply",
+      "ko": "덧바르다"
+    },
+    {
+      "w": "long-sleeved",
+      "ko": "긴팔의"
+    },
+    {
+      "w": "sun-protective",
+      "ko": "자외선 차단 기능이 있는"
+    }
+  ],
+  "key": [
+    "vitamin",
+    "ultraviolet",
+    "sunscreen",
+    "cloudy",
+    "reapply",
+    "protective"
+  ],
+  "notes": [
+    "수칙 1: 흐린 날 포함 매일 자외선 차단제 사용 (외출 20분 전 도포, 2시간마다 덧바르기)",
+    "수칙 2: 특수 자외선 차단 소재의 긴팔·긴바지 착용"
+  ]
+}

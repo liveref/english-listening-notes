@@ -1,0 +1,217 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_10",
+  "category": "23회",
+  "name": "H1_edu_23_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_10.mp3",
+  "title": "식기세척기 모델 선택",
+  "lines": [
+    {
+      "s": 1.1,
+      "e": 9.3,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.26,
+      "e": 14.3,
+      "sp": "M",
+      "en": "Honey, we finally saved enough money to buy a dishwasher.",
+      "ko": "여보, 드디어 식기세척기를 살 만큼 돈을 모았어."
+    },
+    {
+      "s": 15.2,
+      "e": 15.52,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "잘됐네요."
+    },
+    {
+      "s": 16.24,
+      "e": 17.8,
+      "sp": "W",
+      "en": "Do you have any models in mind?",
+      "ko": "생각해 둔 모델이 있어요?"
+    },
+    {
+      "s": 18.52,
+      "e": 20.02,
+      "sp": "M",
+      "en": "I've looked at some on the internet.",
+      "ko": "인터넷으로 몇 가지 좀 찾아봤어."
+    },
+    {
+      "s": 21.04,
+      "e": 22.28,
+      "sp": "M",
+      "en": "You can have a look here.",
+      "ko": "여기 한번 봐 봐."
+    },
+    {
+      "s": 22.9,
+      "e": 23.28,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "좋아요."
+    },
+    {
+      "s": 24.12,
+      "e": 27.48,
+      "sp": "W",
+      "en": "Do the place settings refer to the capacity of the dishwasher?",
+      "ko": "'인용(place settings)'은 식기세척기 용량을 말하는 건가요?"
+    },
+    {
+      "s": 28.04,
+      "e": 28.66,
+      "sp": "M",
+      "en": "That's right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 28.66,
+      "e": 32.0,
+      "sp": "M",
+      "en": "A place setting is the tableware per person.",
+      "ko": "한 인용은 한 사람당 필요한 식기류를 뜻해."
+    },
+    {
+      "s": 32.52,
+      "e": 34.06,
+      "sp": "M",
+      "en": "Usually needed for a dinner.",
+      "ko": "보통 저녁 식사에 필요한 정도지."
+    },
+    {
+      "s": 34.82,
+      "e": 39.34,
+      "sp": "W",
+      "en": "Then a dishwasher for six place settings would be too small for us, right?",
+      "ko": "그럼 6인용 식기세척기는 우리에게 너무 작겠죠?"
+    },
+    {
+      "s": 39.74,
+      "e": 40.06,
+      "sp": "M",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 40.7,
+      "e": 44.22,
+      "sp": "M",
+      "en": "I prefer to have a larger capacity to fit everything in.",
+      "ko": "모든 걸 다 넣을 수 있게 더 큰 용량이 좋아."
+    },
+    {
+      "s": 44.9,
+      "e": 45.24,
+      "sp": "W",
+      "en": "Good.",
+      "ko": "좋아요."
+    },
+    {
+      "s": 45.96,
+      "e": 48.08,
+      "sp": "W",
+      "en": "How about an automatic door release?",
+      "ko": "자동 문 열림 기능은 어때요?"
+    },
+    {
+      "s": 48.92,
+      "e": 56.0,
+      "sp": "M",
+      "en": "It would be convenient if the door opened automatically after the wash cycle and left the dishes to dry completely.",
+      "ko": "세척 과정이 끝난 뒤 문이 자동으로 열려서 그릇이 완전히 마르면 편리하겠지."
+    },
+    {
+      "s": 56.74,
+      "e": 57.34,
+      "sp": "W",
+      "en": "I agree.",
+      "ko": "동의해요."
+    },
+    {
+      "s": 58.28,
+      "e": 63.64,
+      "sp": "W",
+      "en": "Now I think anything over $1,000 is too much to spend on a dishwasher.",
+      "ko": "음, 식기세척기에 1,000달러 넘게 쓰는 건 너무 비싼 것 같아요."
+    },
+    {
+      "s": 64.32,
+      "e": 64.84,
+      "sp": "M",
+      "en": "You're right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 65.48,
+      "e": 67.4,
+      "sp": "M",
+      "en": "So let's order this one.",
+      "ko": "그럼 이걸로 주문하자."
+    }
+  ],
+  "glossary": {
+    "dishwasher": "식기세척기",
+    "place setting": "1인용 식기",
+    "refer to": "~을 가리키다",
+    "capacity": "용량",
+    "tableware": "식기류",
+    "per person": "1인당",
+    "fit": "들어가다, 맞다",
+    "automatic": "자동의",
+    "release": "열림, 해제",
+    "convenient": "편리한",
+    "cycle": "주기, 과정",
+    "completely": "완전히",
+    "order": "주문하다"
+  },
+  "vocab": [
+    {
+      "w": "dishwasher",
+      "ko": "식기세척기"
+    },
+    {
+      "w": "place setting",
+      "ko": "1인용 식기 세트"
+    },
+    {
+      "w": "refer to",
+      "ko": "~을 의미하다, 가리키다"
+    },
+    {
+      "w": "capacity",
+      "ko": "용량, 수용력"
+    },
+    {
+      "w": "tableware",
+      "ko": "식기류"
+    },
+    {
+      "w": "automatic",
+      "ko": "자동의"
+    },
+    {
+      "w": "convenient",
+      "ko": "편리한"
+    },
+    {
+      "w": "completely",
+      "ko": "완전히"
+    }
+  ],
+  "key": [
+    "dishwasher",
+    "capacity",
+    "six place settings",
+    "automatic door release",
+    "$1,000"
+  ],
+  "notes": [
+    "용량 조건: 6인용보다 큰 대용량 선호",
+    "필수 기능: 세척 후 자동 문 열림(automatic door release) 기능 포함",
+    "가격 조건: $1,000 이하 모델 선택"
+  ]
+}

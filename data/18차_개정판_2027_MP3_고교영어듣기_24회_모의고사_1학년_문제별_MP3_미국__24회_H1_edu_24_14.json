@@ -1,0 +1,186 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_14",
+  "category": "24회",
+  "name": "H1_edu_24_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_14.mp3",
+  "title": "필체와 성격의 관계",
+  "lines": [
+    {
+      "s": 1.1,
+      "e": 8.78,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.64,
+      "e": 12.94,
+      "sp": "M",
+      "en": "Do you know what your handwriting says about you?",
+      "ko": "여러분의 필체가 자신에 대해 무엇을 말해 주는지 아시나요?"
+    },
+    {
+      "s": 13.8,
+      "e": 15.44,
+      "sp": "M",
+      "en": "According to handwriting analysis,",
+      "ko": "필체 분석에 따르면,"
+    },
+    {
+      "s": 16.28,
+      "e": 18.88,
+      "sp": "M",
+      "en": "your handwriting can tell about your personality.",
+      "ko": "필체는 여러분의 성격을 알려 줄 수 있습니다."
+    },
+    {
+      "s": 19.92,
+      "e": 20.34,
+      "sp": "M",
+      "en": "For example,",
+      "ko": "예를 들어,"
+    },
+    {
+      "s": 20.82,
+      "e": 24.96,
+      "sp": "M",
+      "en": "the size of your handwriting can determine the type of personality you have.",
+      "ko": "글씨의 크기는 여러분의 성격 유형을 결정짓습니다."
+    },
+    {
+      "s": 25.76,
+      "e": 27.62,
+      "sp": "M",
+      "en": "If the size of your letters is big,",
+      "ko": "글자 크기가 크다면,"
+    },
+    {
+      "s": 28.14,
+      "e": 30.42,
+      "sp": "M",
+      "en": "you tend to be outgoing and love attention.",
+      "ko": "외향적이고 주목받는 것을 좋아하는 경향이 있습니다."
+    },
+    {
+      "s": 31.34,
+      "e": 34.42,
+      "sp": "M",
+      "en": "On the other hand, if the size of your letters is small,",
+      "ko": "반면에 글자 크기가 작다면,"
+    },
+    {
+      "s": 35.08,
+      "e": 35.98,
+      "sp": "M",
+      "en": "you tend to be shy,",
+      "ko": "수줍음을 타는 경향이 있지만,"
+    },
+    {
+      "s": 36.46,
+      "e": 38.16,
+      "sp": "M",
+      "en": "but you can concentrate easily.",
+      "ko": "쉽게 집중할 수 있습니다."
+    },
+    {
+      "s": 39.18,
+      "e": 44.34,
+      "sp": "M",
+      "en": "Also, people who leave large gaps between words tend to enjoy their freedom,",
+      "ko": "또한 단어 사이 간격이 넓은 사람들은 자유를 즐기는 경향이 있고,"
+    },
+    {
+      "s": 44.82,
+      "e": 48.94,
+      "sp": "M",
+      "en": "while people who write words close together can't stand to be alone.",
+      "ko": "단어를 바짝 붙여 쓰는 사람들은 혼자 있는 것을 견디지 못합니다."
+    },
+    {
+      "s": 49.84,
+      "e": 52.08,
+      "sp": "M",
+      "en": "Finally, if someone writes quickly,",
+      "ko": "마지막으로, 글씨를 빨리 쓰는 사람은,"
+    },
+    {
+      "s": 52.66,
+      "e": 54.72,
+      "sp": "M",
+      "en": "they are impatient and dislike delays.",
+      "ko": "성급하고 지연을 싫어합니다."
+    },
+    {
+      "s": 55.68,
+      "e": 56.78,
+      "sp": "M",
+      "en": "Slow writers, however,",
+      "ko": "하지만 천천히 쓰는 사람들은,"
+    },
+    {
+      "s": 57.36,
+      "e": 58.8,
+      "sp": "M",
+      "en": "tend to be self-reliant.",
+      "ko": "자립심이 강한 경향이 있습니다."
+    }
+  ],
+  "glossary": {
+    "handwriting": "필체",
+    "analysis": "분석",
+    "personality": "성격",
+    "determine": "결정하다",
+    "tend to": "~하는 경향이 있다",
+    "outgoing": "외향적인",
+    "attention": "관심, 주목",
+    "concentrate": "집중하다",
+    "gap": "간격",
+    "freedom": "자유",
+    "impatient": "성급한",
+    "delay": "지연",
+    "self-reliant": "자립심이 강한"
+  },
+  "vocab": [
+    {
+      "w": "handwriting analysis",
+      "ko": "필체 분석"
+    },
+    {
+      "w": "personality",
+      "ko": "성격"
+    },
+    {
+      "w": "determine",
+      "ko": "결정하다, 밝히다"
+    },
+    {
+      "w": "outgoing",
+      "ko": "외향적인"
+    },
+    {
+      "w": "concentrate",
+      "ko": "집중하다"
+    },
+    {
+      "w": "impatient",
+      "ko": "성급한, 참을성 없는"
+    },
+    {
+      "w": "self-reliant",
+      "ko": "자립적인"
+    }
+  ],
+  "key": [
+    "handwriting",
+    "personality",
+    "outgoing",
+    "gaps",
+    "impatient",
+    "self-reliant"
+  ],
+  "notes": [
+    "글자 크기: 크면 외향적, 작으면 수줍음·집중력 우수",
+    "단어 간격: 넓으면 자유 추구, 좁으면 혼자 있기 싫어함",
+    "쓰는 속도: 빠르면 성급함, 느리면 자립심 강함"
+  ]
+}

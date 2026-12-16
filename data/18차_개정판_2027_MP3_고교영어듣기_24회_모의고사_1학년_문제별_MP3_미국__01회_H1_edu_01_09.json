@@ -1,0 +1,159 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_09",
+  "category": "01회",
+  "name": "H1_edu_01_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_09.mp3",
+  "title": "결혼식 전 운동 및 식단 상담",
+  "lines": [
+    {
+      "s": 13.03,
+      "e": 15.11,
+      "sp": "W",
+      "en": "How do they look?",
+      "ko": "결과가 어때 보여요?"
+    },
+    {
+      "s": 15.89,
+      "e": 20.41,
+      "sp": "M",
+      "en": "Well, your muscle mass is way too small compared to your fat mass.",
+      "ko": "음, 지방량에 비해 근육량이 너무 적습니다."
+    },
+    {
+      "s": 21.19,
+      "e": 23.57,
+      "sp": "W",
+      "en": "What should I do to build muscle?",
+      "ko": "근육을 키우려면 어떻게 해야 할까요?"
+    },
+    {
+      "s": 24.67,
+      "e": 26.93,
+      "sp": "M",
+      "en": "I recommend that you do weight training.",
+      "ko": "웨이트 트레이닝을 하시는 걸 추천합니다."
+    },
+    {
+      "s": 27.61,
+      "e": 30.55,
+      "sp": "M",
+      "en": "It will burn fat and increase muscle mass.",
+      "ko": "지방을 태우고 근육량을 늘려 줄 거예요."
+    },
+    {
+      "s": 31.21,
+      "e": 31.71,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "네,"
+    },
+    {
+      "s": 32.33,
+      "e": 36.01,
+      "sp": "W",
+      "en": "I just really want to look good on my wedding day.",
+      "ko": "결혼식 날 정말 멋지게 보이고 싶거든요."
+    },
+    {
+      "s": 36.75,
+      "e": 39.75,
+      "sp": "W",
+      "en": "I have only three months to get in shape.",
+      "ko": "몸을 만들 시간이 세 달밖에 없어요."
+    },
+    {
+      "s": 40.43,
+      "e": 44.37,
+      "sp": "M",
+      "en": "You'll look great if you reduce your carbohydrate intake as well.",
+      "ko": "탄수화물 섭취도 줄이시면 아주 좋아질 겁니다."
+    },
+    {
+      "s": 45.05,
+      "e": 47.57,
+      "sp": "W",
+      "en": "That'll be the hardest part for me.",
+      "ko": "그게 저한테 가장 어려운 부분일 거예요."
+    },
+    {
+      "s": 48.41,
+      "e": 50.01,
+      "sp": "W",
+      "en": "Could you help me plan a diet?",
+      "ko": "식단 계획 세우는 걸 도와주실 수 있나요?"
+    },
+    {
+      "s": 50.59,
+      "e": 52.39,
+      "sp": "M",
+      "en": "Sure, that's what I'm here for.",
+      "ko": "물론이죠, 제가 여기 있는 이유가 그거니까요."
+    },
+    {
+      "s": 53.09,
+      "e": 56.15,
+      "sp": "M",
+      "en": "I guarantee that you'll see results within a month.",
+      "ko": "한 달 안에 효과를 보실 거라고 장담합니다."
+    }
+  ],
+  "glossary": {
+    "muscle": "근육",
+    "mass": "질량, 양",
+    "compared": "비교된",
+    "fat": "지방",
+    "build": "키우다, 만들다",
+    "recommend": "추천하다",
+    "weight": "무게, 웨이트",
+    "training": "훈련, 트레이닝",
+    "burn": "태우다",
+    "increase": "늘리다",
+    "wedding": "결혼식",
+    "shape": "체형, 몸매",
+    "reduce": "줄이다",
+    "carbohydrate": "탄수화물",
+    "intake": "섭취",
+    "diet": "식단",
+    "guarantee": "장담하다, 보장하다",
+    "results": "결과, 효과"
+  },
+  "vocab": [
+    {
+      "w": "muscle mass",
+      "ko": "근육량"
+    },
+    {
+      "w": "compared to",
+      "ko": "~와 비교하여"
+    },
+    {
+      "w": "weight training",
+      "ko": "근력 운동, 웨이트 트레이닝"
+    },
+    {
+      "w": "get in shape",
+      "ko": "몸을 만들다, 건강을 가꾸다"
+    },
+    {
+      "w": "carbohydrate intake",
+      "ko": "탄수화물 섭취"
+    },
+    {
+      "w": "guarantee",
+      "ko": "장담하다, 보증하다"
+    }
+  ],
+  "key": [
+    "muscle",
+    "fat",
+    "weight",
+    "wedding",
+    "carbohydrate",
+    "diet"
+  ],
+  "notes": [
+    "여자는 3개월 뒤 결혼식을 위해 체형을 관리하려고 한다.",
+    "남자(트레이너)는 지방량 대비 근육량이 적어 웨이트 트레이닝과 탄수화물 섭취 감소를 권한다.",
+    "식단 계획을 함께 세우면 한 달 안에 효과를 볼 수 있다고 장담한다."
+  ]
+}

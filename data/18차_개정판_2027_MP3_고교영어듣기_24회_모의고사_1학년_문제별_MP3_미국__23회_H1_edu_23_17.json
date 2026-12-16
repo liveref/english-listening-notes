@@ -1,0 +1,169 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_17",
+  "category": "23회",
+  "name": "H1_edu_23_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_17.mp3",
+  "title": "병원 예약 일정 변경",
+  "lines": [
+    {
+      "s": 14.79,
+      "e": 15.39,
+      "sp": "W",
+      "en": "Hi,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 21.23,
+      "e": 23.43,
+      "sp": "W",
+      "en": "I'm calling to reschedule an appointment.",
+      "ko": "예약 일정을 변경하려고 전화드렸습니다."
+    },
+    {
+      "s": 23.87,
+      "e": 24.23,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "네."
+    },
+    {
+      "s": 24.99,
+      "e": 26.43,
+      "sp": "M",
+      "en": "Can I have your name, please?",
+      "ko": "성함이 어떻게 되시나요?"
+    },
+    {
+      "s": 27.21,
+      "e": 27.63,
+      "sp": "W",
+      "en": "Of course.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 28.37,
+      "e": 29.81,
+      "sp": "W",
+      "en": "My name is Julia Winger.",
+      "ko": "제 이름은 줄리아 윙거입니다."
+    },
+    {
+      "s": 30.39,
+      "e": 31.89,
+      "sp": "M",
+      "en": "Please wait a moment, Mrs.",
+      "ko": "잠시만 기다려 주세요, 윙거 씨."
+    },
+    {
+      "s": 32.07,
+      "e": 32.25,
+      "sp": "M",
+      "en": "Winger.",
+      "ko": "윙거."
+    },
+    {
+      "s": 35.31,
+      "e": 38.09,
+      "sp": "M",
+      "en": "You were originally scheduled to see Dr.",
+      "ko": "원래 이번 주 금요일에 스미스 선생님 진료로"
+    },
+    {
+      "s": 38.59,
+      "e": 39.83,
+      "sp": "M",
+      "en": "Smith this Friday, right?",
+      "ko": "예약되어 계시죠?"
+    },
+    {
+      "s": 40.29,
+      "e": 44.03,
+      "sp": "W",
+      "en": "Yes, but I will be out of town that day on business.",
+      "ko": "네, 그런데 그날 출장으로 다른 지역에 나가 있어야 해서요."
+    },
+    {
+      "s": 44.99,
+      "e": 46.61,
+      "sp": "W",
+      "en": "Is it possible to change the date?",
+      "ko": "날짜를 바꿀 수 있을까요?"
+    },
+    {
+      "s": 47.13,
+      "e": 47.73,
+      "sp": "M",
+      "en": "No problem.",
+      "ko": "문제없습니다."
+    },
+    {
+      "s": 48.73,
+      "e": 50.73,
+      "sp": "M",
+      "en": "What day can you come in for an appointment?",
+      "ko": "어느 날에 진료 보러 오실 수 있나요?"
+    },
+    {
+      "s": 51.61,
+      "e": 52.07,
+      "sp": "W",
+      "en": "Will Dr.",
+      "ko": "다음 주 월요일에 스미스 선생님께서"
+    },
+    {
+      "s": 52.37,
+      "e": 54.05,
+      "sp": "W",
+      "en": "Smith be available next Monday?",
+      "ko": "가능하실까요?"
+    }
+  ],
+  "glossary": {
+    "reschedule": "일정을 변경하다",
+    "appointment": "예약",
+    "originally": "원래",
+    "scheduled": "예정된",
+    "out of town": "타지에, 출장 중인",
+    "on business": "업무차, 출장으로",
+    "possible": "가능한",
+    "available": "시간이 되는, 가능한"
+  },
+  "vocab": [
+    {
+      "w": "reschedule",
+      "ko": "일정을 다시 잡다"
+    },
+    {
+      "w": "appointment",
+      "ko": "예약, 약속"
+    },
+    {
+      "w": "originally",
+      "ko": "원래"
+    },
+    {
+      "w": "out of town",
+      "ko": "다른 도시에 나가 있는"
+    },
+    {
+      "w": "on business",
+      "ko": "출장으로, 업무차"
+    },
+    {
+      "w": "available",
+      "ko": "이용/면담 가능한"
+    }
+  ],
+  "key": [
+    "reschedule",
+    "this Friday",
+    "out of town",
+    "on business",
+    "next Monday"
+  ],
+  "notes": [
+    "기존 예약: 이번 주 금요일, 스미스 의사(Dr. Smith)",
+    "변경 이유: 업무상 출장으로 부재",
+    "희망 변경일: 다음 주 월요일 가능 여부 문의 중"
+  ]
+}

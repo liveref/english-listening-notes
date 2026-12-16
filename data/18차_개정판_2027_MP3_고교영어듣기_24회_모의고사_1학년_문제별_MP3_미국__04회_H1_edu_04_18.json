@@ -1,0 +1,169 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_18",
+  "category": "04회",
+  "name": "H1_edu_04_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_18.mp3",
+  "title": "무대 공포증과 긴장 조절",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 15.44,
+      "sp": "M",
+      "en": "I think so, Mrs.",
+      "ko": "그런 것 같아요,"
+    },
+    {
+      "s": 15.66,
+      "e": 15.82,
+      "sp": "M",
+      "en": "Jones,",
+      "ko": "존스 선생님,"
+    },
+    {
+      "s": 16.42,
+      "e": 19.86,
+      "sp": "M",
+      "en": "but this is my first time acting in front of an audience,",
+      "ko": "하지만 관객 앞에서 연기하는 건 처음이라"
+    },
+    {
+      "s": 20.62,
+      "e": 22.16,
+      "sp": "M",
+      "en": "and I feel very nervous.",
+      "ko": "정말 많이 긴장돼요."
+    },
+    {
+      "s": 23.02,
+      "e": 28.58,
+      "sp": "W",
+      "en": "It's natural to feel nervous, and it isn't necessarily a bad thing, as long as it's controlled.",
+      "ko": "긴장하는 건 자연스러운 일이고, 조절할 수만 있다면 꼭 나쁜 건 아니란다."
+    },
+    {
+      "s": 28.58,
+      "e": 29.6,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말요?"
+    },
+    {
+      "s": 30.34,
+      "e": 31.12,
+      "sp": "M",
+      "en": "What do you mean?",
+      "ko": "무슨 말씀이신가요?"
+    },
+    {
+      "s": 31.88,
+      "e": 32.92,
+      "sp": "W",
+      "en": "If you're nervous,",
+      "ko": "긴장하면"
+    },
+    {
+      "s": 33.62,
+      "e": 35.08,
+      "sp": "W",
+      "en": "you tend to prepare more thoroughly.",
+      "ko": "더 철저하게 준비하는 경향이 있거든."
+    },
+    {
+      "s": 36.12,
+      "e": 36.36,
+      "sp": "M",
+      "en": "Right.",
+      "ko": "맞아요."
+    },
+    {
+      "s": 37.1,
+      "e": 38.4,
+      "sp": "M",
+      "en": "If I didn't feel nervous,",
+      "ko": "제가 긴장하지 않았다면"
+    },
+    {
+      "s": 39.14,
+      "e": 42.56,
+      "sp": "M",
+      "en": "I probably would have spent less time practicing my lines.",
+      "ko": "대사 연습에 시간을 덜 썼을 것 같아요."
+    },
+    {
+      "s": 43.12,
+      "e": 43.32,
+      "sp": "W",
+      "en": "Exactly.",
+      "ko": "정확해."
+    },
+    {
+      "s": 44.4,
+      "e": 46.04,
+      "sp": "W",
+      "en": "But don't let it overwhelm you.",
+      "ko": "하지만 긴장이 너를 압도하게 두지는 마라."
+    },
+    {
+      "s": 46.94,
+      "e": 49.2,
+      "sp": "M",
+      "en": "Then how can I control my nervousness?",
+      "ko": "그럼 긴장을 어떻게 조절할 수 있을까요?"
+    }
+  ],
+  "glossary": {
+    "acting": "연기하기",
+    "audience": "관객",
+    "nervous": "긴장한",
+    "natural": "자연스러운",
+    "necessarily": "반드시",
+    "controlled": "조절되는",
+    "tend": "~하는 경향이 있다",
+    "prepare": "준비하다",
+    "thoroughly": "철저하게",
+    "practicing": "연습하기",
+    "lines": "대사",
+    "overwhelm": "압도하다",
+    "nervousness": "긴장감"
+  },
+  "vocab": [
+    {
+      "w": "in front of",
+      "ko": "~ 앞에서"
+    },
+    {
+      "w": "as long as",
+      "ko": "~하기만 하면"
+    },
+    {
+      "w": "tend to",
+      "ko": "~하는 경향이 있다"
+    },
+    {
+      "w": "thoroughly",
+      "ko": "철저하게"
+    },
+    {
+      "w": "lines",
+      "ko": "(연극·영화의) 대사"
+    },
+    {
+      "w": "overwhelm",
+      "ko": "압도하다"
+    }
+  ],
+  "key": [
+    "acting",
+    "audience",
+    "nervous",
+    "controlled",
+    "thoroughly",
+    "lines",
+    "overwhelm"
+  ],
+  "notes": [
+    "등장인물: 첫 무대 연기를 앞둔 학생(남자)과 지도 교사 Mrs. Jones(여자)",
+    "선생님 의견: 적당한 긴장은 철저한 준비(대사 연습 등)로 이어져 긍정적일 수 있음",
+    "마지막 질문: 긴장에 압도되지 않고 조절할 수 있는 방법 질문"
+  ]
+}

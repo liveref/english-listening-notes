@@ -1,0 +1,171 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_16",
+  "category": "06회",
+  "name": "H1_edu_06_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_16.mp3",
+  "title": "반려 토끼 돌보기와 훈련",
+  "lines": [
+    {
+      "s": 10.82,
+      "e": 12.1,
+      "sp": "W",
+      "en": "Hey Grace,",
+      "ko": "안녕 그레이스,"
+    },
+    {
+      "s": 12.68,
+      "e": 15.06,
+      "sp": "M",
+      "en": "do you still have your pet rabbit?",
+      "ko": "아직 반려 토끼 키우고 있어?"
+    },
+    {
+      "s": 15.74,
+      "e": 16.9,
+      "sp": "W",
+      "en": "Yes, I do.",
+      "ko": "응, 키우고 있어."
+    },
+    {
+      "s": 17.5,
+      "e": 18.42,
+      "sp": "W",
+      "en": "His name is Coco,",
+      "ko": "이름은 코코고,"
+    },
+    {
+      "s": 19.04,
+      "e": 21.34,
+      "sp": "W",
+      "en": "and he's really active these days.",
+      "ko": "요즘 정말 활발해."
+    },
+    {
+      "s": 21.66,
+      "e": 22.52,
+      "sp": "M",
+      "en": "That's cute.",
+      "ko": "귀엽네."
+    },
+    {
+      "s": 23.38,
+      "e": 25.5,
+      "sp": "M",
+      "en": "Do you let him run around the house?",
+      "ko": "집 안을 돌아다니게 해?"
+    },
+    {
+      "s": 26.32,
+      "e": 29.78,
+      "sp": "W",
+      "en": "Sometimes, but I need to watch him carefully,",
+      "ko": "가끔 그러는데, 잘 지켜봐야 해,"
+    },
+    {
+      "s": 30.28,
+      "e": 31.88,
+      "sp": "W",
+      "en": "so he doesn't chew on things.",
+      "ko": "물건들을 갉아먹지 않게 말이야."
+    },
+    {
+      "s": 32.56,
+      "e": 34.56,
+      "sp": "M",
+      "en": "I used to have a rabbit too.",
+      "ko": "나도 예전에 토끼를 키웠었어."
+    },
+    {
+      "s": 35.3,
+      "e": 37.28,
+      "sp": "M",
+      "en": "I know how much care they need.",
+      "ko": "토끼한테 얼마나 많은 보살핌이 필요한지 잘 알아."
+    },
+    {
+      "s": 37.96,
+      "e": 39.68,
+      "sp": "W",
+      "en": "It's a lot of work, really.",
+      "ko": "정말 손이 많이 가."
+    },
+    {
+      "s": 40.54,
+      "e": 41.24,
+      "sp": "M",
+      "en": "If you want,",
+      "ko": "원한다면,"
+    },
+    {
+      "s": 41.7,
+      "e": 43.88,
+      "sp": "M",
+      "en": "I can teach you how to train him.",
+      "ko": "훈련시키는 방법 알려 줄 수 있어."
+    },
+    {
+      "s": 44.38,
+      "e": 45.06,
+      "sp": "W",
+      "en": "Train him?",
+      "ko": "훈련시킨다고?"
+    },
+    {
+      "s": 45.9,
+      "e": 47.88,
+      "sp": "W",
+      "en": "I didn't know rabbits could be trained.",
+      "ko": "토끼도 훈련시킬 수 있는 줄 몰랐어."
+    }
+  ],
+  "glossary": {
+    "pet": "반려동물",
+    "rabbit": "토끼",
+    "active": "활발한",
+    "cute": "귀여운",
+    "house": "집",
+    "carefully": "주의 깊게",
+    "chew": "씹다, 갉아먹다",
+    "care": "돌봄, 보살핌",
+    "teach": "가르치다",
+    "train": "훈련시키다"
+  },
+  "vocab": [
+    {
+      "w": "pet rabbit",
+      "ko": "반려 토끼"
+    },
+    {
+      "w": "active",
+      "ko": "활발한, 활동적인"
+    },
+    {
+      "w": "chew on",
+      "ko": "~을 갉다, 씹다"
+    },
+    {
+      "w": "used to",
+      "ko": "예전에 ~하곤 했다"
+    },
+    {
+      "w": "a lot of work",
+      "ko": "손이 많이 가는 일"
+    },
+    {
+      "w": "train",
+      "ko": "훈련시키다"
+    }
+  ],
+  "key": [
+    "rabbit",
+    "coco",
+    "active",
+    "chew",
+    "care",
+    "train"
+  ],
+  "notes": [
+    "여자(Grace)가 활발한 반려 토끼 코코를 키우며 물건을 갉지 않게 신경 쓰고 있음.",
+    "토끼를 키워 본 남자가 훈련시키는 방법을 알려 주겠다고 제안함."
+  ]
+}

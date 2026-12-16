@@ -1,0 +1,159 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_17",
+  "category": "08회",
+  "name": "H1_edu_08_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_17.mp3",
+  "title": "제로 웨이스트 여행 계획",
+  "lines": [
+    {
+      "s": 11.67,
+      "e": 16.53,
+      "sp": "M",
+      "en": "You know that I'm interested in the idea of zero waste, right?",
+      "ko": "제가 제로 웨이스트에 관심이 있다는 거 아시죠?"
+    },
+    {
+      "s": 17.19,
+      "e": 21.85,
+      "sp": "W",
+      "en": "Yes, it's good that you try to produce as little trash as possible.",
+      "ko": "응, 쓰레기를 최대한 적게 만들려고 노력하는 건 좋은 일이지."
+    },
+    {
+      "s": 22.75,
+      "e": 27.21,
+      "sp": "M",
+      "en": "I want to try a zero waste trip when we go on holiday next month.",
+      "ko": "다음 달 휴가 때 제로 웨이스트 여행을 해 보고 싶어요."
+    },
+    {
+      "s": 27.21,
+      "e": 28.37,
+      "sp": "W",
+      "en": "Well,",
+      "ko": "음,"
+    },
+    {
+      "s": 28.83,
+      "e": 29.87,
+      "sp": "W",
+      "en": "that's a good idea,",
+      "ko": "좋은 생각이긴 한데,"
+    },
+    {
+      "s": 30.49,
+      "e": 32.33,
+      "sp": "W",
+      "en": "but it'll take a lot of effort.",
+      "ko": "노력이 많이 필요할 거야."
+    },
+    {
+      "s": 32.85,
+      "e": 33.39,
+      "sp": "M",
+      "en": "I know.",
+      "ko": "알아요."
+    },
+    {
+      "s": 34.15,
+      "e": 39.37,
+      "sp": "M",
+      "en": "We'll have to take a lot of items with us to avoid using disposable products.",
+      "ko": "일회용품 사용을 피하려면 챙겨 갈 물건이 많겠죠."
+    },
+    {
+      "s": 40.05,
+      "e": 40.47,
+      "sp": "W",
+      "en": "Exactly.",
+      "ko": "바로 그거야."
+    },
+    {
+      "s": 41.37,
+      "e": 43.05,
+      "sp": "W",
+      "en": "Are you sure you want to do it?",
+      "ko": "정말 해 보고 싶은 거니?"
+    },
+    {
+      "s": 43.53,
+      "e": 44.07,
+      "sp": "M",
+      "en": "Yes, Mom.",
+      "ko": "네, 엄마."
+    },
+    {
+      "s": 44.75,
+      "e": 46.37,
+      "sp": "M",
+      "en": "I'm serious about this.",
+      "ko": "저 진지해요."
+    },
+    {
+      "s": 47.01,
+      "e": 47.65,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "알았어,"
+    },
+    {
+      "s": 48.15,
+      "e": 52.27,
+      "sp": "W",
+      "en": "I'm with you, but you'll need to persuade your dad and sister.",
+      "ko": "난 찬성이야, 그런데 아빠랑 누나도 설득해야 할 거야."
+    }
+  ],
+  "glossary": {
+    "zero": "영/제로",
+    "waste": "쓰레기/폐기물",
+    "produce": "만들어내다",
+    "trash": "쓰레기",
+    "holiday": "휴가",
+    "effort": "노력",
+    "items": "물품들",
+    "avoid": "피하다",
+    "disposable": "일회용의",
+    "products": "제품들",
+    "serious": "진지한",
+    "persuade": "설득하다"
+  },
+  "vocab": [
+    {
+      "w": "zero waste",
+      "ko": "쓰레기 없애기 운동"
+    },
+    {
+      "w": "as ~ as possible",
+      "ko": "가능한 한 ~하게"
+    },
+    {
+      "w": "take effort",
+      "ko": "노력이 들다"
+    },
+    {
+      "w": "disposable product",
+      "ko": "일회용품"
+    },
+    {
+      "w": "persuade",
+      "ko": "설득하다"
+    },
+    {
+      "w": "be serious about",
+      "ko": "~에 대해 진지하다"
+    }
+  ],
+  "key": [
+    "zero",
+    "waste",
+    "holiday",
+    "effort",
+    "disposable",
+    "persuade"
+  ],
+  "notes": [
+    "아들이 다음 달 가족 휴가에서 제로 웨이스트 여행을 제안",
+    "엄마는 찬성하며 아빠와 누나를 설득하라고 조언"
+  ]
+}

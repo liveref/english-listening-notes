@@ -1,0 +1,155 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_19",
+  "category": "13회",
+  "name": "H1_edu_13_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_19.mp3",
+  "title": "UN 해외 봉사 프로그램 신청 문의",
+  "lines": [
+    {
+      "s": 7.23,
+      "e": 10.31,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 17.11,
+      "e": 25.39,
+      "sp": "M",
+      "en": "I just saw this online advertisement that the UN needs volunteers for a program called Hero.",
+      "ko": "방금 온라인 광고를 봤는데 유엔에서 히어로라는 프로그램의 자원봉사자를 모집한대."
+    },
+    {
+      "s": 26.11,
+      "e": 28.81,
+      "sp": "W",
+      "en": "What is this Hero program all about?",
+      "ko": "이 히어로 프로그램은 어떤 거야?"
+    },
+    {
+      "s": 28.81,
+      "e": 29.79,
+      "sp": "M",
+      "en": "Basically,",
+      "ko": "기본적으로,"
+    },
+    {
+      "s": 30.25,
+      "e": 36.37,
+      "sp": "M",
+      "en": "youth volunteers would be sent to Africa to help out in feeding and educational",
+      "ko": "청소년 자원봉사자들을 아프리카에 파견해서 급식과 교육 프로그램을 돕게 하는 거야."
+    },
+    {
+      "s": 37.01,
+      "e": 37.39,
+      "sp": "M",
+      "en": "programs.",
+      "ko": "(프로그램)"
+    },
+    {
+      "s": 37.85,
+      "e": 39.71,
+      "sp": "W",
+      "en": "That seems like a good program.",
+      "ko": "좋은 프로그램인 것 같네."
+    },
+    {
+      "s": 40.45,
+      "e": 43.23,
+      "sp": "W",
+      "en": "I guess we could learn a lot from that experience.",
+      "ko": "그 경험에서 많은 걸 배울 수 있을 것 같아."
+    },
+    {
+      "s": 43.89,
+      "e": 44.27,
+      "sp": "M",
+      "en": "Exactly.",
+      "ko": "바로 그거야."
+    },
+    {
+      "s": 45.25,
+      "e": 48.59,
+      "sp": "M",
+      "en": "But there are only limited slots for the volunteers,",
+      "ko": "하지만 자원봉사자 자리가 한정되어 있어서,"
+    },
+    {
+      "s": 49.39,
+      "e": 52.87,
+      "sp": "M",
+      "en": "so we should hurry if we want to apply for it.",
+      "ko": "지원하고 싶으면 서둘러야 해."
+    },
+    {
+      "s": 52.87,
+      "e": 53.59,
+      "sp": "W",
+      "en": "Right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 54.37,
+      "e": 55.77,
+      "sp": "W",
+      "en": "So, how can we do that?",
+      "ko": "그럼 어떻게 지원할 수 있어?"
+    }
+  ],
+  "glossary": {
+    "advertisement": "광고",
+    "volunteer": "자원봉사자",
+    "basically": "기본적으로",
+    "youth": "청소년",
+    "africa": "아프리카",
+    "feeding": "급식",
+    "educational": "교육적인",
+    "experience": "경험",
+    "exactly": "정확히",
+    "limited": "한정된",
+    "slot": "자리",
+    "hurry": "서두르다",
+    "apply": "지원하다"
+  },
+  "vocab": [
+    {
+      "w": "advertisement",
+      "ko": "광고"
+    },
+    {
+      "w": "volunteer",
+      "ko": "자원봉사자"
+    },
+    {
+      "w": "youth",
+      "ko": "청년, 청소년"
+    },
+    {
+      "w": "help out",
+      "ko": "돕다"
+    },
+    {
+      "w": "limited slot",
+      "ko": "제한된 자리"
+    },
+    {
+      "w": "apply for",
+      "ko": "~에 지원하다"
+    }
+  ],
+  "key": [
+    "advertisement",
+    "volunteers",
+    "hero",
+    "africa",
+    "feeding",
+    "limited",
+    "apply"
+  ],
+  "notes": [
+    "프로그램: 유엔(UN) 청소년 해외 봉사 프로그램 Hero",
+    "활동 내용: 아프리카 급식(feeding) 및 교육(educational) 지원",
+    "특이사항: 모집 인원이 제한되어 있어 빠른 지원 필요"
+  ]
+}

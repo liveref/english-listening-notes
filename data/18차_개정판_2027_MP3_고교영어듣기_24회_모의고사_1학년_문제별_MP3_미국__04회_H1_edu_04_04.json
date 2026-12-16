@@ -1,0 +1,184 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_04",
+  "category": "04회",
+  "name": "H1_edu_04_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_04.mp3",
+  "title": "도서관 애니메이션 감독 강연",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 9.46,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.3,
+      "e": 15.06,
+      "sp": "W",
+      "en": "Tom, let's go to the movies this Saturday afternoon.",
+      "ko": "톰, 이번 주 토요일 오후에 영화 보러 가자."
+    },
+    {
+      "s": 15.68,
+      "e": 17.58,
+      "sp": "M",
+      "en": "Sorry, but I can't.",
+      "ko": "미안한데 못 갈 것 같아."
+    },
+    {
+      "s": 18.06,
+      "e": 20.72,
+      "sp": "M",
+      "en": "I have to go to the library on Saturday.",
+      "ko": "토요일에 도서관에 가야 하거든."
+    },
+    {
+      "s": 21.54,
+      "e": 22.04,
+      "sp": "W",
+      "en": "Why?",
+      "ko": "왜?"
+    },
+    {
+      "s": 22.66,
+      "e": 23.76,
+      "sp": "W",
+      "en": "To do your homework?",
+      "ko": "숙제하러?"
+    },
+    {
+      "s": 24.72,
+      "e": 26.58,
+      "sp": "W",
+      "en": "You have the whole day on Sunday.",
+      "ko": "일요일 하루 종일 시간 있잖아."
+    },
+    {
+      "s": 26.58,
+      "e": 27.72,
+      "sp": "M",
+      "en": "Well,",
+      "ko": "음,"
+    },
+    {
+      "s": 28.24,
+      "e": 31.84,
+      "sp": "M",
+      "en": "the library is holding a special event this Saturday.",
+      "ko": "이번 주 토요일에 도서관에서 특별 행사를 열거든."
+    },
+    {
+      "s": 32.68,
+      "e": 33.26,
+      "sp": "W",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 33.8,
+      "e": 35.64,
+      "sp": "W",
+      "en": "What kind of event is it?",
+      "ko": "어떤 행사인데?"
+    },
+    {
+      "s": 36.32,
+      "e": 39.4,
+      "sp": "M",
+      "en": "There will be a talk by the animation director,",
+      "ko": "애니메이션 감독"
+    },
+    {
+      "s": 39.9,
+      "e": 40.76,
+      "sp": "M",
+      "en": "James Khan.",
+      "ko": "제임스 칸의 강연이 있을 거야."
+    },
+    {
+      "s": 41.54,
+      "e": 41.98,
+      "sp": "W",
+      "en": "Oh,",
+      "ko": "아,"
+    },
+    {
+      "s": 42.64,
+      "e": 45.38,
+      "sp": "W",
+      "en": "he is your favorite director, isn't he?",
+      "ko": "네가 가장 좋아하는 감독님이지, 그렇지?"
+    },
+    {
+      "s": 45.88,
+      "e": 46.22,
+      "sp": "M",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 46.68,
+      "e": 49.16,
+      "sp": "M",
+      "en": "I'm really looking forward to it.",
+      "ko": "정말 기대하고 있어."
+    }
+  ],
+  "glossary": {
+    "movies": "영화",
+    "saturday": "토요일",
+    "afternoon": "오후",
+    "library": "도서관",
+    "homework": "숙제",
+    "whole": "전체의",
+    "holding": "개최하는",
+    "special": "특별한",
+    "event": "행사",
+    "talk": "강연",
+    "animation": "애니메이션",
+    "director": "감독",
+    "favorite": "가장 좋아하는",
+    "forward": "앞으로"
+  },
+  "vocab": [
+    {
+      "w": "go to the movies",
+      "ko": "영화 보러 가다"
+    },
+    {
+      "w": "hold an event",
+      "ko": "행사를 개최하다"
+    },
+    {
+      "w": "animation director",
+      "ko": "애니메이션 감독"
+    },
+    {
+      "w": "talk",
+      "ko": "강연, 좌담"
+    },
+    {
+      "w": "look forward to",
+      "ko": "~을 학수고대하다, 기대하다"
+    },
+    {
+      "w": "whole day",
+      "ko": "하루 종일"
+    }
+  ],
+  "key": [
+    "library",
+    "saturday",
+    "holding",
+    "event",
+    "animation",
+    "director",
+    "forward"
+  ],
+  "notes": [
+    "여자의 제안: 이번 주 토요일 오후에 영화 보러 가자고 제안",
+    "남자의 거절 이유: 토요일 도서관 특별 행사 참석 예정",
+    "행사 내용: 남자가 가장 좋아하는 애니메이션 감독 James Khan의 강연"
+  ]
+}

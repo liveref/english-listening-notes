@@ -1,0 +1,185 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_06",
+  "category": "04회",
+  "name": "H1_edu_04_06.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_06.mp3",
+  "title": "동네 중고 거래 앱의 장점",
+  "lines": [
+    {
+      "s": 8.78,
+      "e": 12.16,
+      "sp": "M",
+      "en": "What are you looking at on your phone, Bella?",
+      "ko": "휴대전화로 뭐 보고 있어, 벨라?"
+    },
+    {
+      "s": 12.98,
+      "e": 16.16,
+      "sp": "W",
+      "en": "I'm trying to buy a small table for my grandmother.",
+      "ko": "할머니께 드릴 작은 탁자를 사려고 보고 있어."
+    },
+    {
+      "s": 16.9,
+      "e": 17.4,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "그래."
+    },
+    {
+      "s": 18.08,
+      "e": 20.0,
+      "sp": "M",
+      "en": "Have you found anything nice?",
+      "ko": "괜찮은 거 찾았어?"
+    },
+    {
+      "s": 20.5,
+      "e": 20.88,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 21.58,
+      "e": 24.42,
+      "sp": "W",
+      "en": "I've found a fairly new one in my neighborhood.",
+      "ko": "우리 동네에서 꽤 새것 같은 걸 하나 찾았어."
+    },
+    {
+      "s": 25.38,
+      "e": 28.26,
+      "sp": "M",
+      "en": "What do you mean by a fairly new one?",
+      "ko": "꽤 새것 같다는 게 무슨 말이야?"
+    },
+    {
+      "s": 28.26,
+      "e": 35.76,
+      "sp": "W",
+      "en": "Oh, this is a smartphone application you can use to sell and buy used things in your neighborhood.",
+      "ko": "아, 이건 동네에서 중고 물건을 사고팔 수 있는 스마트폰 앱이야."
+    },
+    {
+      "s": 36.52,
+      "e": 37.86,
+      "sp": "M",
+      "en": "That sounds interesting.",
+      "ko": "흥미롭네."
+    },
+    {
+      "s": 38.78,
+      "e": 39.38,
+      "sp": "M",
+      "en": "Is it useful?",
+      "ko": "유용해?"
+    },
+    {
+      "s": 40.22,
+      "e": 40.66,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 41.28,
+      "e": 42.48,
+      "sp": "W",
+      "en": "But most importantly,",
+      "ko": "그런데 가장 중요한 건,"
+    },
+    {
+      "s": 43.16,
+      "e": 46.9,
+      "sp": "W",
+      "en": "we can save a lot of resources by reusing things.",
+      "ko": "물건을 재사용해서 많은 자원을 아낄 수 있다는 거야."
+    },
+    {
+      "s": 47.48,
+      "e": 50.42,
+      "sp": "W",
+      "en": "People usually sell very usable things.",
+      "ko": "사람들이 보통 아주 쓸 만한 물건을 팔거든."
+    },
+    {
+      "s": 51.22,
+      "e": 53.12,
+      "sp": "M",
+      "en": "I guess it reduces waste.",
+      "ko": "쓰레기도 줄겠구나."
+    },
+    {
+      "s": 53.72,
+      "e": 54.62,
+      "sp": "W",
+      "en": "That's the point.",
+      "ko": "바로 그거야."
+    },
+    {
+      "s": 54.62,
+      "e": 59.26,
+      "sp": "W",
+      "en": "I think more people should make use of applications like this.",
+      "ko": "더 많은 사람들이 이런 앱을 활용해야 한다고 생각해."
+    }
+  ],
+  "glossary": {
+    "table": "탁자",
+    "grandmother": "할머니",
+    "fairly": "꽤, 상당히",
+    "neighborhood": "동네, 이웃",
+    "application": "앱, 응용프로그램",
+    "used": "중고의",
+    "interesting": "흥미로운",
+    "useful": "유용한",
+    "importantly": "중요하게도",
+    "save": "아끼다, 절약하다",
+    "resources": "자원",
+    "reusing": "재사용하기",
+    "usable": "사용할 수 있는",
+    "reduces": "줄이다",
+    "waste": "쓰레기, 낭비"
+  },
+  "vocab": [
+    {
+      "w": "fairly",
+      "ko": "꽤, 상당히"
+    },
+    {
+      "w": "neighborhood",
+      "ko": "동네, 인근 지역"
+    },
+    {
+      "w": "used things",
+      "ko": "중고 물품"
+    },
+    {
+      "w": "resource",
+      "ko": "자원"
+    },
+    {
+      "w": "usable",
+      "ko": "쓸 만한, 사용 가능한"
+    },
+    {
+      "w": "make use of",
+      "ko": "~을 활용하다"
+    }
+  ],
+  "key": [
+    "neighborhood",
+    "application",
+    "used",
+    "resources",
+    "reusing",
+    "reduces",
+    "waste"
+  ],
+  "notes": [
+    "구매 대상: 할머니를 위한 작은 탁자 (동네 중고 거래 앱에서 검색)",
+    "앱 기능: 같은 동네 주민 간 중고 물품 매매",
+    "핵심 의견: 재사용으로 자원을 절약하고 쓰레기를 줄일 수 있어 더 많은 활용 필요"
+  ]
+}

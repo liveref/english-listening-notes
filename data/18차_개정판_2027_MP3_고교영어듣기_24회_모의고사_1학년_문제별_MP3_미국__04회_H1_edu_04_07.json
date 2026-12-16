@@ -1,0 +1,180 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_07",
+  "category": "04회",
+  "name": "H1_edu_04_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_07.mp3",
+  "title": "피자와 갈릭 브레드 주문",
+  "lines": [
+    {
+      "s": 1.04,
+      "e": 9.52,
+      "sp": "M",
+      "en": "Welcome to Tasty Pizza.",
+      "ko": "테이스티 피자에 오신 것을 환영합니다."
+    },
+    {
+      "s": 10.46,
+      "e": 11.74,
+      "sp": "M",
+      "en": "What can I get for you?",
+      "ko": "무엇을 드릴까요?"
+    },
+    {
+      "s": 12.38,
+      "e": 12.8,
+      "sp": "W",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 13.54,
+      "e": 16.06,
+      "sp": "W",
+      "en": "How much is a cheese pizza?",
+      "ko": "치즈 피자는 얼마인가요?"
+    },
+    {
+      "s": 16.62,
+      "e": 19.78,
+      "sp": "M",
+      "en": "A cheese pizza is $12 for a small,",
+      "ko": "치즈 피자는 스몰이 12달러,"
+    },
+    {
+      "s": 20.76,
+      "e": 22.78,
+      "sp": "M",
+      "en": "$18 for a medium,",
+      "ko": "미디엄이 18달러,"
+    },
+    {
+      "s": 23.58,
+      "e": 26.22,
+      "sp": "M",
+      "en": "and $25 for a large.",
+      "ko": "라지가 25달러입니다."
+    },
+    {
+      "s": 26.22,
+      "e": 30.58,
+      "sp": "W",
+      "en": "I'll have two medium cheese pizzas, please.",
+      "ko": "미디엄 치즈 피자 두 판 주세요."
+    },
+    {
+      "s": 31.4,
+      "e": 33.56,
+      "sp": "W",
+      "en": "How much are the garlic breadsticks?",
+      "ko": "갈릭 브레드스틱은 얼마인가요?"
+    },
+    {
+      "s": 34.32,
+      "e": 38.32,
+      "sp": "M",
+      "en": "Garlic breadsticks are $5 for an order of 6,",
+      "ko": "갈릭 브레드스틱은 6개짜리가 5달러,"
+    },
+    {
+      "s": 38.8,
+      "e": 41.86,
+      "sp": "M",
+      "en": "or $9 for an order of 12.",
+      "ko": "12개짜리가 9달러입니다."
+    },
+    {
+      "s": 42.6,
+      "e": 45.42,
+      "sp": "W",
+      "en": "I'll take an order of 12, please.",
+      "ko": "12개짜리 하나로 주세요."
+    },
+    {
+      "s": 46.06,
+      "e": 46.86,
+      "sp": "M",
+      "en": "Great choice.",
+      "ko": "좋은 선택이십니다."
+    },
+    {
+      "s": 47.6,
+      "e": 52.84,
+      "sp": "M",
+      "en": "That's two medium cheese pizzas and an order of 12 garlic breadsticks.",
+      "ko": "미디엄 치즈 피자 두 판과 갈릭 브레드스틱 12개짜리 하나입니다."
+    },
+    {
+      "s": 52.84,
+      "e": 55.2,
+      "sp": "M",
+      "en": "Will that be all for you today?",
+      "ko": "오늘 주문은 이게 다일까요?"
+    },
+    {
+      "s": 55.82,
+      "e": 57.12,
+      "sp": "W",
+      "en": "Yes, that's it.",
+      "ko": "네, 그게 다예요."
+    },
+    {
+      "s": 57.68,
+      "e": 58.98,
+      "sp": "W",
+      "en": "Here's my credit card.",
+      "ko": "여기 제 신용카드입니다."
+    }
+  ],
+  "glossary": {
+    "welcome": "환영하다",
+    "cheese": "치즈",
+    "small": "스몰, 작은 크기",
+    "medium": "미디엄, 중간 크기",
+    "large": "라지, 큰 크기",
+    "garlic": "마늘",
+    "breadsticks": "브레드스틱",
+    "order": "주문",
+    "choice": "선택",
+    "credit": "신용",
+    "card": "카드"
+  },
+  "vocab": [
+    {
+      "w": "what can I get for you?",
+      "ko": "무엇을 주문하시겠어요?"
+    },
+    {
+      "w": "garlic breadsticks",
+      "ko": "갈릭 브레드스틱"
+    },
+    {
+      "w": "an order of",
+      "ko": "~ 1인분/1세트"
+    },
+    {
+      "w": "will that be all?",
+      "ko": "그게 다인가요?"
+    },
+    {
+      "w": "credit card",
+      "ko": "신용카드"
+    },
+    {
+      "w": "medium",
+      "ko": "중간 사이즈"
+    }
+  ],
+  "key": [
+    "cheese",
+    "medium",
+    "garlic",
+    "breadsticks",
+    "order",
+    "credit"
+  ],
+  "notes": [
+    "치즈 피자 단가: 스몰 $12, 미디엄 $18, 라지 $25 → 미디엄 2판 = $36",
+    "갈릭 브레드스틱 단가: 6개 $5, 12개 $9 → 12개 1세트 = $9",
+    "총 결제 금액: $36 + $9 = $45 (신용카드 결제)"
+  ]
+}

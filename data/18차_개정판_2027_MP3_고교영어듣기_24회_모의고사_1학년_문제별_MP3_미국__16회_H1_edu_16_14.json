@@ -1,0 +1,142 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_14",
+  "category": "16회",
+  "name": "H1_edu_16_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_14.mp3",
+  "title": "겨울철 자동차 관리 요령",
+  "lines": [
+    {
+      "s": 10.02,
+      "e": 11.86,
+      "sp": "M",
+      "en": "Hello Drivers!",
+      "ko": "운전자 여러분, 안녕하세요!"
+    },
+    {
+      "s": 12.74,
+      "e": 14.86,
+      "sp": "M",
+      "en": "This is Adam from Drivers News.",
+      "ko": "드라이버스 뉴스의 애덤입니다."
+    },
+    {
+      "s": 15.92,
+      "e": 19.78,
+      "sp": "M",
+      "en": "Properly maintaining your car ensures safety on the road.",
+      "ko": "자동차를 올바르게 관리하면 도로 위 안전이 보장됩니다."
+    },
+    {
+      "s": 20.6,
+      "e": 23.26,
+      "sp": "M",
+      "en": "While maintenance is important year-round,",
+      "ko": "관리는 연중 내내 중요하지만,"
+    },
+    {
+      "s": 23.74,
+      "e": 31.08,
+      "sp": "M",
+      "en": "it's especially important in the maintenance.",
+      "ko": "겨울철에는 특히 더 중요합니다."
+    },
+    {
+      "s": 32.14,
+      "e": 32.46,
+      "sp": "M",
+      "en": "First,",
+      "ko": "첫째,"
+    },
+    {
+      "s": 32.92,
+      "e": 38.58,
+      "sp": "M",
+      "en": "regularly check your tire pressure as it tends to decrease in colder temperatures.",
+      "ko": "기온이 낮아지면 타이어 공기압이 낮아지는 경향이 있으므로 정기적으로 확인하세요."
+    },
+    {
+      "s": 39.76,
+      "e": 43.16,
+      "sp": "M",
+      "en": "Second, pay attention to your car's battery condition.",
+      "ko": "둘째, 자동차 배터리 상태에 신경 쓰세요."
+    },
+    {
+      "s": 44.0,
+      "e": 46.12,
+      "sp": "M",
+      "en": "Cold weather drains battery power,",
+      "ko": "추운 날씨는 배터리 전력을 소모시키므로,"
+    },
+    {
+      "s": 46.58,
+      "e": 48.9,
+      "sp": "M",
+      "en": "so make sure your battery is fully charged.",
+      "ko": "배터리가 완전히 충전되어 있는지 꼭 확인하세요."
+    },
+    {
+      "s": 50.0,
+      "e": 53.8,
+      "sp": "M",
+      "en": "Follow these tips to ensure safety on the road during the winter.",
+      "ko": "겨울철 도로 안전을 보장하기 위해 이 요령들을 따라 주세요."
+    }
+  ],
+  "glossary": {
+    "properly": "올바르게, 적절히",
+    "maintain": "관리하다, 유지하다",
+    "ensure": "보장하다",
+    "safety": "안전",
+    "year-round": "연중 내내",
+    "tire pressure": "타이어 공기압",
+    "decrease": "감소하다, 낮아지다",
+    "temperature": "온도, 기온",
+    "condition": "상태",
+    "drain": "소모시키다, 방전시키다",
+    "charge": "충전하다"
+  },
+  "vocab": [
+    {
+      "w": "maintain",
+      "ko": "유지하다, 관리하다"
+    },
+    {
+      "w": "ensure",
+      "ko": "보장하다, 확보하다"
+    },
+    {
+      "w": "year-round",
+      "ko": "연중 내내"
+    },
+    {
+      "w": "tire pressure",
+      "ko": "타이어 공기압"
+    },
+    {
+      "w": "tend to",
+      "ko": "~하는 경향이 있다"
+    },
+    {
+      "w": "drain",
+      "ko": "소모시키다, 고갈시키다"
+    },
+    {
+      "w": "fully charged",
+      "ko": "완전히 충전된"
+    }
+  ],
+  "key": [
+    "maintenance",
+    "winter",
+    "tire pressure",
+    "decrease",
+    "battery",
+    "charged"
+  ],
+  "notes": [
+    "겨울철에는 자동차 관리가 특히 중요함.",
+    "요령 1: 추운 날씨에 공기압이 낮아지므로 타이어 공기압 정기 점검.",
+    "요령 2: 추위가 배터리 전력을 소모하므로 배터리 완충 상태 유지."
+  ]
+}

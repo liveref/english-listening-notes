@@ -1,0 +1,180 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_18",
+  "category": "16회",
+  "name": "H1_edu_16_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_18.mp3",
+  "title": "피로 해소를 위한 홈트레이닝",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 10.2,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.86,
+      "e": 12.3,
+      "sp": "W",
+      "en": "Nathan,",
+      "ko": "네이선,"
+    },
+    {
+      "s": 13.02,
+      "e": 13.82,
+      "sp": "W",
+      "en": "you look tired.",
+      "ko": "피곤해 보인다."
+    },
+    {
+      "s": 14.52,
+      "e": 15.18,
+      "sp": "W",
+      "en": "Are you okay?",
+      "ko": "괜찮아?"
+    },
+    {
+      "s": 15.78,
+      "e": 16.1,
+      "sp": "M",
+      "en": "Well,",
+      "ko": "음,"
+    },
+    {
+      "s": 16.82,
+      "e": 19.58,
+      "sp": "M",
+      "en": "I feel tired all the time these days.",
+      "ko": "요즘 항상 피곤함을 느껴."
+    },
+    {
+      "s": 20.3,
+      "e": 22.26,
+      "sp": "W",
+      "en": "Maybe you should go see a doctor.",
+      "ko": "병원에 가 보는 게 좋지 않을까."
+    },
+    {
+      "s": 22.92,
+      "e": 25.6,
+      "sp": "M",
+      "en": "I have, but there's nothing wrong with me.",
+      "ko": "이미 가 봤는데 몸에는 아무 이상이 없대."
+    },
+    {
+      "s": 25.9,
+      "e": 28.0,
+      "sp": "M",
+      "en": "I just don't have much energy.",
+      "ko": "그냥 기운이 많이 없을 뿐이야."
+    },
+    {
+      "s": 28.78,
+      "e": 29.42,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "그렇구나."
+    },
+    {
+      "s": 30.22,
+      "e": 30.66,
+      "sp": "W",
+      "en": "You know what?",
+      "ko": "그거 알아?"
+    },
+    {
+      "s": 31.22,
+      "e": 35.28,
+      "sp": "W",
+      "en": "Exercising really helped me to relieve stress and become energetic.",
+      "ko": "운동하는 게 스트레스를 풀고 활기차지는 데 정말 도움이 됐어."
+    },
+    {
+      "s": 36.34,
+      "e": 40.86,
+      "sp": "M",
+      "en": "I know it's good for me, but I find it hard to motivate myself.",
+      "ko": "좋은 건 아는데 스스로 동기부여하기가 어렵더라고."
+    },
+    {
+      "s": 41.6,
+      "e": 44.46,
+      "sp": "W",
+      "en": "Have you thought about getting some personal training?",
+      "ko": "퍼스널 트레이닝(PT) 받아 볼 생각은 해 봤어?"
+    },
+    {
+      "s": 45.06,
+      "e": 47.94,
+      "sp": "M",
+      "en": "Yes, but it's too expensive for me.",
+      "ko": "응, 근데 나한테는 너무 비싸."
+    },
+    {
+      "s": 48.58,
+      "e": 50.7,
+      "sp": "W",
+      "en": "Then you should try home training.",
+      "ko": "그럼 홈트레이닝을 해 봐."
+    },
+    {
+      "s": 51.46,
+      "e": 56.12,
+      "sp": "W",
+      "en": "There are lots of free videos online that show you how to exercise at home.",
+      "ko": "집에서 운동하는 법을 알려 주는 무료 영상이 온라인에 아주 많아."
+    }
+  ],
+  "glossary": {
+    "tired": "피곤한",
+    "energy": "에너지, 기운",
+    "exercise": "운동하다",
+    "relieve": "해소하다, 덜다",
+    "stress": "스트레스",
+    "energetic": "활기찬",
+    "motivate": "동기를 부여하다",
+    "personal training": "퍼스널 트레이닝",
+    "expensive": "비싼",
+    "home training": "홈트레이닝",
+    "free": "무료의"
+  },
+  "vocab": [
+    {
+      "w": "see a doctor",
+      "ko": "병원에 가다, 진찰받다"
+    },
+    {
+      "w": "relieve stress",
+      "ko": "스트레스를 해소하다"
+    },
+    {
+      "w": "energetic",
+      "ko": "활기찬, 에너지 넘치는"
+    },
+    {
+      "w": "motivate",
+      "ko": "동기 부여하다"
+    },
+    {
+      "w": "personal training",
+      "ko": "개인 맞춤형 트레이닝(PT)"
+    },
+    {
+      "w": "home training",
+      "ko": "홈트레이닝"
+    }
+  ],
+  "key": [
+    "tired",
+    "doctor",
+    "exercising",
+    "motivate",
+    "personal training",
+    "home training"
+  ],
+  "notes": [
+    "남자는 병원 검진상 이상이 없으나 요즘 계속 피곤하고 기운이 없음.",
+    "PT는 비용이 너무 비싸 부담스러운 상황.",
+    "여자의 최종 제안: 온라인 무료 영상을 활용한 홈트레이닝."
+  ]
+}

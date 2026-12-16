@@ -1,0 +1,213 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_07",
+  "category": "06회",
+  "name": "H1_edu_06_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_07.mp3",
+  "title": "영화관 간식 주문 계산",
+  "lines": [
+    {
+      "s": 2.13,
+      "e": 2.85,
+      "sp": "W",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 9.01,
+      "e": 11.57,
+      "sp": "M",
+      "en": "Would you like to order some snacks or drinks?",
+      "ko": "간식이나 음료 주문하시겠어요?"
+    },
+    {
+      "s": 12.51,
+      "e": 12.83,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 13.33,
+      "e": 14.37,
+      "sp": "W",
+      "en": "How much is the popcorn?",
+      "ko": "팝콘은 얼마인가요?"
+    },
+    {
+      "s": 15.27,
+      "e": 22.11,
+      "sp": "M",
+      "en": "It's $4 for a regular-sized popcorn and $6 for a regular popcorn combo.",
+      "ko": "보통 크기 팝콘은 4달러, 보통 팝콘 콤보는 6달러입니다."
+    },
+    {
+      "s": 22.87,
+      "e": 24.61,
+      "sp": "M",
+      "en": "If you want a large popcorn,",
+      "ko": "라지 사이즈 팝콘을 원하시면,"
+    },
+    {
+      "s": 25.37,
+      "e": 26.53,
+      "sp": "M",
+      "en": "it's a dollar more.",
+      "ko": "1달러가 추가됩니다."
+    },
+    {
+      "s": 27.27,
+      "e": 30.11,
+      "sp": "W",
+      "en": "I'll have one large popcorn combo.",
+      "ko": "라지 팝콘 콤보 하나로 할게요."
+    },
+    {
+      "s": 30.61,
+      "e": 33.83,
+      "sp": "W",
+      "en": "Mix the salted and caramel flavors, please.",
+      "ko": "소금 맛이랑 카라멜 맛 섞어 주세요."
+    },
+    {
+      "s": 34.37,
+      "e": 34.89,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 35.43,
+      "e": 36.25,
+      "sp": "M",
+      "en": "Anything else?",
+      "ko": "다른 건 필요하신가요?"
+    },
+    {
+      "s": 36.77,
+      "e": 38.73,
+      "sp": "W",
+      "en": "How much are the nachos?",
+      "ko": "나초는 얼마인가요?"
+    },
+    {
+      "s": 39.35,
+      "e": 40.35,
+      "sp": "M",
+      "en": "They're $5.",
+      "ko": "5달러입니다."
+    },
+    {
+      "s": 41.13,
+      "e": 44.33,
+      "sp": "M",
+      "en": "If you want cheese dip, it's a dollar extra.",
+      "ko": "치즈 딥을 원하시면 1달러 추가입니다."
+    },
+    {
+      "s": 45.09,
+      "e": 45.49,
+      "sp": "W",
+      "en": "Hmm.",
+      "ko": "음."
+    },
+    {
+      "s": 46.29,
+      "e": 49.81,
+      "sp": "W",
+      "en": "I'll take two nacho trays and one cheese dip.",
+      "ko": "나초 트레이 두 개랑 치즈 딥 하나 주세요."
+    },
+    {
+      "s": 50.25,
+      "e": 50.63,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "네."
+    },
+    {
+      "s": 51.39,
+      "e": 52.45,
+      "sp": "M",
+      "en": "One large combo,",
+      "ko": "라지 콤보 하나,"
+    },
+    {
+      "s": 53.17,
+      "e": 56.41,
+      "sp": "M",
+      "en": "two nacho trays and one cheese dip, right?",
+      "ko": "나초 트레이 두 개, 치즈 딥 하나, 맞으시죠?"
+    },
+    {
+      "s": 56.91,
+      "e": 57.49,
+      "sp": "W",
+      "en": "That's right.",
+      "ko": "맞습니다."
+    },
+    {
+      "s": 58.17,
+      "e": 59.39,
+      "sp": "W",
+      "en": "Here's my credit card.",
+      "ko": "여기 신용카드 있습니다."
+    }
+  ],
+  "glossary": {
+    "snack": "간식",
+    "drink": "음료",
+    "regular": "보통 크기의",
+    "combo": "콤보, 세트",
+    "large": "큰, 라지",
+    "mix": "섞다",
+    "salted": "소금 맛의",
+    "caramel": "카라멜",
+    "flavor": "맛",
+    "nacho": "나초",
+    "cheese": "치즈",
+    "dip": "찍어 먹는 소스, 딥",
+    "extra": "추가의",
+    "tray": "쟁반, 트레이"
+  },
+  "vocab": [
+    {
+      "w": "regular-sized",
+      "ko": "보통 크기의"
+    },
+    {
+      "w": "popcorn combo",
+      "ko": "팝콘 세트"
+    },
+    {
+      "w": "salted",
+      "ko": "소금을 친, 짭짤한"
+    },
+    {
+      "w": "extra",
+      "ko": "추가의"
+    },
+    {
+      "w": "tray",
+      "ko": "트레이, 쟁반"
+    },
+    {
+      "w": "credit card",
+      "ko": "신용카드"
+    }
+  ],
+  "key": [
+    "large",
+    "combo",
+    "nacho",
+    "trays",
+    "cheese",
+    "dip",
+    "extra"
+  ],
+  "notes": [
+    "라지 팝콘 콤보 1개: $6 + $1(사이즈 업) = $7",
+    "나초 트레이 2개: $5 × 2 = $10",
+    "치즈 딥 1개: $1",
+    "총 결제 금액: $7 + $10 + $1 = $18"
+  ]
+}

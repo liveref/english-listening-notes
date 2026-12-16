@@ -1,0 +1,171 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_17",
+  "category": "24회",
+  "name": "H1_edu_24_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_17.mp3",
+  "title": "연극부 리허설 장소 문제",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 10.56,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.86,
+      "e": 12.48,
+      "sp": "W",
+      "en": "Mr.",
+      "ko": "카터 선생님, 목요일로 잡은 리허설에 문제가 생겼어요."
+    },
+    {
+      "s": 12.66,
+      "e": 12.78,
+      "sp": "W",
+      "en": "Carter,",
+      "ko": "카터 선생님,"
+    },
+    {
+      "s": 13.26,
+      "e": 16.66,
+      "sp": "W",
+      "en": "I have a problem with the rehearsal we scheduled for Thursday.",
+      "ko": "목요일로 잡았던 리허설에 문제가 생겼어요."
+    },
+    {
+      "s": 17.5,
+      "e": 20.62,
+      "sp": "M",
+      "en": "You mean the final rehearsal of our drama club?",
+      "ko": "우리 연극부 최종 리허설 말인가?"
+    },
+    {
+      "s": 21.16,
+      "e": 21.66,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "네,"
+    },
+    {
+      "s": 22.34,
+      "e": 25.46,
+      "sp": "W",
+      "en": "I think we should change the date or location.",
+      "ko": "날짜나 장소를 바꿔야 할 것 같아요."
+    },
+    {
+      "s": 26.24,
+      "e": 28.42,
+      "sp": "M",
+      "en": "The play goes on stage on Friday.",
+      "ko": "연극이 금요일에 무대에 올라가잖니."
+    },
+    {
+      "s": 29.26,
+      "e": 30.62,
+      "sp": "M",
+      "en": "We can't change the date.",
+      "ko": "날짜는 바꿀 수 없어."
+    },
+    {
+      "s": 31.24,
+      "e": 31.9,
+      "sp": "M",
+      "en": "What happened?",
+      "ko": "무슨 일인데?"
+    },
+    {
+      "s": 32.72,
+      "e": 37.42,
+      "sp": "W",
+      "en": "The school orchestra has already booked the gym for Thursday afternoon.",
+      "ko": "학교 오케스트라가 목요일 오후 체육관을 이미 예약했대요."
+    },
+    {
+      "s": 38.3,
+      "e": 40.62,
+      "sp": "M",
+      "en": "Can we move the rehearsal to the morning?",
+      "ko": "리허설을 오전으로 옮길 수 있을까?"
+    },
+    {
+      "s": 41.42,
+      "e": 44.42,
+      "sp": "W",
+      "en": "I checked, but there will be gym classes then.",
+      "ko": "확인해 봤는데 그때는 체육 수업이 있대요."
+    },
+    {
+      "s": 45.02,
+      "e": 45.4,
+      "sp": "M",
+      "en": "Hmm.",
+      "ko": "음."
+    },
+    {
+      "s": 46.4,
+      "e": 48.38,
+      "sp": "M",
+      "en": "Then we should look for a new place.",
+      "ko": "그럼 새 장소를 찾아봐야겠네."
+    },
+    {
+      "s": 49.06,
+      "e": 57.06,
+      "sp": "W",
+      "en": "Actually, I was hoping you could talk to either the music teacher or gym teacher to see if they have any flexibility.",
+      "ko": "사실 선생님께서 음악 선생님이나 체육 선생님께 말씀드려 일정 조율이 가능한지 알아봐 주셨으면 했어요."
+    }
+  ],
+  "glossary": {
+    "rehearsal": "리허설, 예행연습",
+    "schedule": "일정을 잡다",
+    "drama club": "연극부",
+    "location": "장소",
+    "stage": "무대",
+    "orchestra": "오케스트라",
+    "book": "예약하다",
+    "gym": "체육관",
+    "flexibility": "유연성, 조율 가능성"
+  },
+  "vocab": [
+    {
+      "w": "rehearsal",
+      "ko": "리허설, 예행연습"
+    },
+    {
+      "w": "drama club",
+      "ko": "연극부"
+    },
+    {
+      "w": "go on stage",
+      "ko": "무대에 오르다"
+    },
+    {
+      "w": "book",
+      "ko": "예약하다"
+    },
+    {
+      "w": "gym class",
+      "ko": "체육 수업"
+    },
+    {
+      "w": "flexibility",
+      "ko": "융통성, 조율 가능성"
+    }
+  ],
+  "key": [
+    "rehearsal",
+    "Thursday",
+    "Friday",
+    "orchestra",
+    "gym",
+    "flexibility"
+  ],
+  "notes": [
+    "문제: 금요일 공연 전날(목요일) 오후 체육관을 오케스트라가 선점",
+    "대안 검토: 목요일 오전에는 체육 수업이 있어 사용 불가",
+    "여자의 요청: 음악/체육 교사와 일정 조율 가능 여부 확인 부탁"
+  ]
+}

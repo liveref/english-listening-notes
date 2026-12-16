@@ -1,0 +1,151 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_06",
+  "category": "14회",
+  "name": "H1_edu_14_06.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_06.mp3",
+  "title": "구매 전 고객 후기 확인의 장점",
+  "lines": [
+    {
+      "s": 17.2,
+      "e": 20.0,
+      "sp": "W",
+      "en": "It seems expensive for a fan,",
+      "ko": "선풍기치고는 비싼 것 같은데,"
+    },
+    {
+      "s": 20.58,
+      "e": 23.46,
+      "sp": "W",
+      "en": "why don't you give it some time before you buy one?",
+      "ko": "사기 전에 시간을 좀 가져 보는 게 어때?"
+    },
+    {
+      "s": 23.8,
+      "e": 24.58,
+      "sp": "M",
+      "en": "Time for what?",
+      "ko": "무슨 시간?"
+    },
+    {
+      "s": 25.16,
+      "e": 26.56,
+      "sp": "W",
+      "en": "Time to do some research.",
+      "ko": "좀 조사해 볼 시간."
+    },
+    {
+      "s": 26.56,
+      "e": 26.82,
+      "sp": "M",
+      "en": "Research.",
+      "ko": "조사?"
+    },
+    {
+      "s": 27.22,
+      "e": 30.66,
+      "sp": "W",
+      "en": "I usually spend a few days looking up customer reviews.",
+      "ko": "난 보통 며칠 동안 고객 후기를 찾아보거든."
+    },
+    {
+      "s": 31.22,
+      "e": 31.66,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 32.22,
+      "e": 33.04,
+      "sp": "M",
+      "en": "How does it help?",
+      "ko": "그게 어떻게 도움이 돼?"
+    },
+    {
+      "s": 33.7,
+      "e": 39.32,
+      "sp": "W",
+      "en": "By reading a wide number of reviews, I can decide if the product is really the right one for me.",
+      "ko": "많은 후기를 읽으면 그 제품이 나한테 정말 맞는지 결정할 수 있어."
+    },
+    {
+      "s": 39.86,
+      "e": 40.76,
+      "sp": "M",
+      "en": "That makes sense.",
+      "ko": "일리가 있네."
+    },
+    {
+      "s": 41.72,
+      "e": 44.16,
+      "sp": "M",
+      "en": "People who have used the product would know best.",
+      "ko": "직접 써 본 사람들이 가장 잘 알 테니까."
+    },
+    {
+      "s": 44.94,
+      "e": 45.78,
+      "sp": "W",
+      "en": "That's the idea.",
+      "ko": "바로 그거야."
+    },
+    {
+      "s": 46.72,
+      "e": 49.06,
+      "sp": "W",
+      "en": "Doing so also keeps you from overspending.",
+      "ko": "그렇게 하면 과소비도 막아 줘."
+    }
+  ],
+  "glossary": {
+    "expensive": "비싼",
+    "fan": "선풍기",
+    "research": "조사",
+    "usually": "보통",
+    "customer": "고객",
+    "review": "후기",
+    "decide": "결정하다",
+    "product": "제품",
+    "sense": "이치, 의미",
+    "overspend": "과소비하다"
+  },
+  "vocab": [
+    {
+      "w": "do some research",
+      "ko": "조사를 좀 하다"
+    },
+    {
+      "w": "look up",
+      "ko": "찾아보다"
+    },
+    {
+      "w": "customer review",
+      "ko": "고객 후기"
+    },
+    {
+      "w": "make sense",
+      "ko": "일리가 있다"
+    },
+    {
+      "w": "keep ~ from -ing",
+      "ko": "~가 …하지 못하게 막다"
+    },
+    {
+      "w": "overspend",
+      "ko": "과소비하다"
+    }
+  ],
+  "key": [
+    "fan",
+    "research",
+    "customer",
+    "reviews",
+    "product",
+    "overspending"
+  ],
+  "notes": [
+    "상황: 남자가 비싼 선풍기를 사려는 상황",
+    "조언: 며칠 동안 고객 후기(customer reviews)를 찾아보고 결정하기",
+    "효과: 나에게 맞는 제품인지 판단 가능하고 과소비(overspending) 방지"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_11",
+  "category": "21회",
+  "name": "H1_edu_21_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_11.mp3",
+  "title": "그레이슨 서점 5월 북토크",
+  "lines": [
+    {
+      "s": 1.07,
+      "e": 8.71,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.95,
+      "e": 10.75,
+      "sp": "M",
+      "en": "Hello listeners,",
+      "ko": "청취자 여러분, 안녕하세요,"
+    },
+    {
+      "s": 11.67,
+      "e": 15.73,
+      "sp": "M",
+      "en": "we are proud to present a special event that you'll all enjoy.",
+      "ko": "여러분 모두가 즐길 수 있는 특별한 행사를 소개하게 되어 자랑스럽습니다."
+    },
+    {
+      "s": 16.65,
+      "e": 22.31,
+      "sp": "M",
+      "en": "It's the May Book Talk, hosted by the century-old Grayson Bookstore.",
+      "ko": "100년 역사의 그레이슨 서점이 주최하는 5월 북토크입니다."
+    },
+    {
+      "s": 23.19,
+      "e": 26.03,
+      "sp": "M",
+      "en": "Our bookstore has invited Rosemary Harris,",
+      "ko": "저희 서점은 로즈메리 해리스를 초청했습니다,"
+    },
+    {
+      "s": 26.57,
+      "e": 30.33,
+      "sp": "M",
+      "en": "the author of the best-seller, The Faults in Our Universe,",
+      "ko": "베스트셀러 '우리 우주의 결함들'의 저자입니다,"
+    },
+    {
+      "s": 30.93,
+      "e": 35.09,
+      "sp": "M",
+      "en": "to give a talk about her book and share her thoughts with the audience.",
+      "ko": "자신의 책에 대해 이야기하고 청중과 생각을 나누기 위해 모셨습니다."
+    },
+    {
+      "s": 36.13,
+      "e": 41.57,
+      "sp": "M",
+      "en": "This event will be held on the second floor of the store on May 12th at 7 p.m.",
+      "ko": "이 행사는 5월 12일 오후 7시에 서점 2층에서 열립니다."
+    },
+    {
+      "s": 42.21,
+      "e": 43.27,
+      "sp": "M",
+      "en": "For further information,",
+      "ko": "자세한 내용은,"
+    },
+    {
+      "s": 44.01,
+      "e": 45.05,
+      "sp": "M",
+      "en": "please check our website.",
+      "ko": "저희 웹사이트를 확인해 주세요."
+    },
+    {
+      "s": 46.09,
+      "e": 46.47,
+      "sp": "M",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "listeners": "청취자들",
+    "proud": "자랑스러운",
+    "present": "소개하다",
+    "hosted": "주최되는",
+    "century-old": "100년 된",
+    "invited": "초청했다",
+    "author": "저자",
+    "thoughts": "생각들",
+    "audience": "청중",
+    "further": "더 이상의, 추가의",
+    "information": "정보",
+    "website": "웹사이트"
+  },
+  "vocab": [
+    {
+      "w": "be proud to",
+      "ko": "~하게 되어 자랑스럽다"
+    },
+    {
+      "w": "century-old",
+      "ko": "100년 역사의"
+    },
+    {
+      "w": "author",
+      "ko": "저자"
+    },
+    {
+      "w": "audience",
+      "ko": "청중, 관객"
+    },
+    {
+      "w": "be held",
+      "ko": "개최되다"
+    },
+    {
+      "w": "further information",
+      "ko": "추가 정보"
+    }
+  ],
+  "key": [
+    "May Book Talk",
+    "Grayson Bookstore",
+    "Rosemary Harris",
+    "May 12th",
+    "7 p.m."
+  ],
+  "notes": [
+    "행사명: 5월 북토크 (May Book Talk), 주최: Grayson Bookstore",
+    "초청 저자: Rosemary Harris (저서: The Faults in Our Universe)",
+    "일시 및 장소: 5월 12일 오후 7시, 서점 2층",
+    "추가 정보는 웹사이트에서 확인 가능"
+  ]
+}

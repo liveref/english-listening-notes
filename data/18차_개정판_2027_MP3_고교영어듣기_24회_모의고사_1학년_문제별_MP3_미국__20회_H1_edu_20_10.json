@@ -1,0 +1,183 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_10",
+  "category": "20회",
+  "name": "H1_edu_20_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_10.mp3",
+  "title": "칫솔 살균기 고르기",
+  "lines": [
+    {
+      "s": 14.68,
+      "e": 19.26,
+      "sp": "W",
+      "en": "I'm trying to buy a toothbrush sanitizer for my bathroom.",
+      "ko": "욕실에 둘 칫솔 살균기를 사려고 하는데요."
+    },
+    {
+      "s": 20.02,
+      "e": 21.42,
+      "sp": "W",
+      "en": "Can you help me?",
+      "ko": "도와주실 수 있나요?"
+    },
+    {
+      "s": 22.08,
+      "e": 22.42,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 23.1,
+      "e": 23.8,
+      "sp": "M",
+      "en": "Let me see.",
+      "ko": "어디 봅시다."
+    },
+    {
+      "s": 24.5,
+      "e": 27.78,
+      "sp": "M",
+      "en": "How many toothbrushes does it need to store?",
+      "ko": "칫솔을 몇 개나 보관해야 하나요?"
+    },
+    {
+      "s": 27.78,
+      "e": 30.96,
+      "sp": "W",
+      "en": "There are four people in my family,",
+      "ko": "가족이 네 명이라서요,"
+    },
+    {
+      "s": 31.64,
+      "e": 35.88,
+      "sp": "W",
+      "en": "so I need one that can store at least four toothbrushes.",
+      "ko": "최소 네 개는 보관할 수 있는 제품이 필요해요."
+    },
+    {
+      "s": 36.66,
+      "e": 37.26,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "알겠습니다,"
+    },
+    {
+      "s": 37.88,
+      "e": 40.58,
+      "sp": "M",
+      "en": "does it need to store a razor as well?",
+      "ko": "면도기도 함께 보관해야 하나요?"
+    },
+    {
+      "s": 41.02,
+      "e": 41.62,
+      "sp": "W",
+      "en": "No,",
+      "ko": "아니요,"
+    },
+    {
+      "s": 42.14,
+      "e": 45.62,
+      "sp": "W",
+      "en": "I'm fine with one that just stores toothbrushes.",
+      "ko": "칫솔만 보관할 수 있어도 괜찮아요."
+    },
+    {
+      "s": 46.36,
+      "e": 49.68,
+      "sp": "M",
+      "en": "Do you want one that can be mounted to the wall?",
+      "ko": "벽에 부착할 수 있는 걸 원하시나요?"
+    },
+    {
+      "s": 50.16,
+      "e": 52.12,
+      "sp": "W",
+      "en": "Yes, that would save space.",
+      "ko": "네, 그러면 공간을 절약할 수 있겠네요."
+    },
+    {
+      "s": 52.88,
+      "e": 56.02,
+      "sp": "M",
+      "en": "Looks like this model meets all your needs.",
+      "ko": "이 모델이 원하시는 조건을 다 충족하는 것 같네요."
+    },
+    {
+      "s": 56.02,
+      "e": 57.1,
+      "sp": "W",
+      "en": "Perfect.",
+      "ko": "완벽하네요."
+    },
+    {
+      "s": 57.82,
+      "e": 58.94,
+      "sp": "W",
+      "en": "I'll get that one.",
+      "ko": "그걸로 할게요."
+    },
+    {
+      "s": 59.66,
+      "e": 60.7,
+      "sp": "M",
+      "en": "Thanks for your help.",
+      "ko": "도움 주셔서 감사합니다."
+    }
+  ],
+  "glossary": {
+    "toothbrush": "칫솔",
+    "sanitizer": "살균기",
+    "bathroom": "욕실",
+    "store": "보관하다",
+    "family": "가족",
+    "least": "적어도",
+    "razor": "면도기",
+    "mounted": "장착된",
+    "wall": "벽",
+    "save": "절약하다",
+    "space": "공간",
+    "model": "모델",
+    "meets": "충족하다",
+    "needs": "요구사항"
+  },
+  "vocab": [
+    {
+      "w": "sanitizer",
+      "ko": "살균기, 소독제"
+    },
+    {
+      "w": "store",
+      "ko": "보관하다"
+    },
+    {
+      "w": "at least",
+      "ko": "최소한"
+    },
+    {
+      "w": "razor",
+      "ko": "면도기"
+    },
+    {
+      "w": "mount",
+      "ko": "고정하다, 부착하다"
+    },
+    {
+      "w": "meet one's needs",
+      "ko": "요구 사항을 충족하다"
+    }
+  ],
+  "key": [
+    "toothbrush",
+    "sanitizer",
+    "store",
+    "razor",
+    "mounted",
+    "space"
+  ],
+  "notes": [
+    "보관 개수: 가족 4명 → 최소 4개 보관 가능",
+    "면도기 보관: 불필요 (칫솔 전용)",
+    "설치 방식: 공간 절약용 벽걸이형(wall-mounted)"
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_04",
+  "category": "16회",
+  "name": "H1_edu_16_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_04.mp3",
+  "title": "음악실에 가는 이유",
+  "lines": [
+    {
+      "s": 3.74,
+      "e": 4.52,
+      "sp": "M",
+      "en": "Hi, Amy.",
+      "ko": "안녕, 에이미."
+    },
+    {
+      "s": 11.66,
+      "e": 12.42,
+      "sp": "M",
+      "en": "Where are you going?",
+      "ko": "어디 가니?"
+    },
+    {
+      "s": 13.06,
+      "e": 13.5,
+      "sp": "W",
+      "en": "Hey, Matt.",
+      "ko": "안녕, 맷."
+    },
+    {
+      "s": 14.0,
+      "e": 15.22,
+      "sp": "W",
+      "en": "I'm going to the music room.",
+      "ko": "음악실에 가는 중이야."
+    },
+    {
+      "s": 15.68,
+      "e": 16.38,
+      "sp": "M",
+      "en": "Same here.",
+      "ko": "나도 그래."
+    },
+    {
+      "s": 17.22,
+      "e": 19.02,
+      "sp": "M",
+      "en": "I need to find my cell phone.",
+      "ko": "휴대전화를 찾아야 하거든."
+    },
+    {
+      "s": 19.68,
+      "e": 21.6,
+      "sp": "M",
+      "en": "I think I left it there after class.",
+      "ko": "수업 끝나고 거기에 두고 온 것 같아."
+    },
+    {
+      "s": 22.44,
+      "e": 24.3,
+      "sp": "W",
+      "en": "Oh, I hope you can find it.",
+      "ko": "아, 찾을 수 있기를 바랄게."
+    },
+    {
+      "s": 24.64,
+      "e": 25.0,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 25.72,
+      "e": 26.54,
+      "sp": "M",
+      "en": "How about you?",
+      "ko": "넌 어때?"
+    },
+    {
+      "s": 27.22,
+      "e": 29.52,
+      "sp": "M",
+      "en": "Is it your turn to clean the music room?",
+      "ko": "네가 음악실 청소할 차례야?"
+    },
+    {
+      "s": 29.52,
+      "e": 30.72,
+      "sp": "W",
+      "en": "No.",
+      "ko": "아니."
+    },
+    {
+      "s": 31.16,
+      "e": 32.66,
+      "sp": "W",
+      "en": "I already cleaned it last week.",
+      "ko": "난 지난주에 이미 청소했어."
+    },
+    {
+      "s": 33.4,
+      "e": 35.72,
+      "sp": "M",
+      "en": "Then why are you going to the music room?",
+      "ko": "그럼 왜 음악실에 가는 거야?"
+    },
+    {
+      "s": 36.42,
+      "e": 38.36,
+      "sp": "W",
+      "en": "I'm going there for choir practice.",
+      "ko": "합창 연습하러 가는 거야."
+    },
+    {
+      "s": 39.3,
+      "e": 44.86,
+      "sp": "W",
+      "en": "My choir club is practicing after school every day to prepare for the school choir competition.",
+      "ko": "우리 합창 동아리가 교내 합창 대회를 준비하려고 매일 방과 후에 연습하고 있거든."
+    },
+    {
+      "s": 45.6,
+      "e": 46.18,
+      "sp": "M",
+      "en": "That's great.",
+      "ko": "대단하네."
+    },
+    {
+      "s": 47.04,
+      "e": 48.34,
+      "sp": "M",
+      "en": "I hope you win the contest.",
+      "ko": "대회에서 우승하길 바랄게."
+    },
+    {
+      "s": 49.08,
+      "e": 49.5,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "고마워."
+    }
+  ],
+  "glossary": {
+    "music room": "음악실",
+    "cell phone": "휴대전화",
+    "turn": "차례, 순서",
+    "clean": "청소하다",
+    "choir": "합창단",
+    "practice": "연습",
+    "after school": "방과 후에",
+    "prepare": "준비하다",
+    "competition": "대회, 경쟁",
+    "contest": "대회"
+  },
+  "vocab": [
+    {
+      "w": "same here",
+      "ko": "나도 마찬가지야"
+    },
+    {
+      "w": "one's turn",
+      "ko": "~의 차례"
+    },
+    {
+      "w": "choir",
+      "ko": "합창단"
+    },
+    {
+      "w": "after school",
+      "ko": "방과 후에"
+    },
+    {
+      "w": "prepare for",
+      "ko": "~을 준비하다"
+    },
+    {
+      "w": "competition",
+      "ko": "대회, 경연"
+    }
+  ],
+  "key": [
+    "music room",
+    "cell phone",
+    "clean",
+    "choir",
+    "practice",
+    "competition"
+  ],
+  "notes": [
+    "남자가 음악실에 가는 이유: 수업 후 두고 온 휴대전화를 찾기 위함.",
+    "여자가 음악실에 가는 이유: 교내 합창 대회를 준비하는 합창 동아리 연습.",
+    "음악실 청소는 여자가 이미 지난주에 완료했음."
+  ]
+}

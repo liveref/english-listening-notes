@@ -1,0 +1,200 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_13",
+  "category": "06회",
+  "name": "H1_edu_06_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__06회_H1_edu_06_13.mp3",
+  "title": "기차 지연으로 돌봄 부탁",
+  "lines": [
+    {
+      "s": 2.34,
+      "e": 9.78,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 14.71,
+      "e": 15.71,
+      "sp": "M",
+      "en": "Hey Lisa,",
+      "ko": "저기 리사,"
+    },
+    {
+      "s": 17.65,
+      "e": 22.29,
+      "sp": "M",
+      "en": "sorry, but could you stay with my grandmother a little longer?",
+      "ko": "미안한데 할머니랑 조금만 더 있어 줄 수 있을까?"
+    },
+    {
+      "s": 23.01,
+      "e": 24.27,
+      "sp": "W",
+      "en": "Is everything okay?",
+      "ko": "무슨 일 있어? 괜찮아?"
+    },
+    {
+      "s": 24.99,
+      "e": 25.65,
+      "sp": "M",
+      "en": "Not really.",
+      "ko": "아니, 좀 안 좋아."
+    },
+    {
+      "s": 26.53,
+      "e": 31.01,
+      "sp": "M",
+      "en": "I was on my way back home when my train suddenly stopped.",
+      "ko": "집으로 돌아가는 길에 기차가 갑자기 멈췄거든."
+    },
+    {
+      "s": 31.57,
+      "e": 34.11,
+      "sp": "M",
+      "en": "Because of an accident near the station.",
+      "ko": "역 근처에서 일어난 사고 때문이래."
+    },
+    {
+      "s": 34.11,
+      "e": 34.99,
+      "sp": "W",
+      "en": "Oh,",
+      "ko": "아,"
+    },
+    {
+      "s": 35.47,
+      "e": 36.71,
+      "sp": "W",
+      "en": "that sounds frustrating.",
+      "ko": "정말 답답하겠다."
+    },
+    {
+      "s": 37.83,
+      "e": 39.63,
+      "sp": "W",
+      "en": "How long will the delay be?",
+      "ko": "지연이 얼마나 될 거래?"
+    },
+    {
+      "s": 40.23,
+      "e": 42.97,
+      "sp": "M",
+      "en": "The announcement said at least an hour.",
+      "ko": "안내방송에서 최소 한 시간은 걸린대."
+    },
+    {
+      "s": 43.49,
+      "e": 43.89,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "알았어."
+    },
+    {
+      "s": 44.79,
+      "e": 45.37,
+      "sp": "W",
+      "en": "Don't worry.",
+      "ko": "걱정 마."
+    },
+    {
+      "s": 46.09,
+      "e": 51.11,
+      "sp": "W",
+      "en": "Your grandmother just fell asleep after having lunch and taking her medicine.",
+      "ko": "할머니께선 방금 점심 드시고 약 드신 뒤 주무셨어."
+    },
+    {
+      "s": 52.15,
+      "e": 52.57,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 53.49,
+      "e": 58.71,
+      "sp": "M",
+      "en": "By the way, aren't you supposed to pick up your kid from school soon?",
+      "ko": "그런데 곧 학교에서 아이 데리러 가야 하지 않아?"
+    },
+    {
+      "s": 58.71,
+      "e": 61.15,
+      "sp": "W",
+      "en": "My sister can do it.",
+      "ko": "내 여동생이 데리러 갈 수 있어."
+    },
+    {
+      "s": 61.83,
+      "e": 63.35,
+      "sp": "W",
+      "en": "I'll call her right away.",
+      "ko": "지금 바로 전화해 볼게."
+    },
+    {
+      "s": 64.03,
+      "e": 65.93,
+      "sp": "M",
+      "en": "I really appreciate it.",
+      "ko": "정말 고마워."
+    }
+  ],
+  "glossary": {
+    "grandmother": "할머니",
+    "suddenly": "갑자기",
+    "accident": "사고",
+    "frustrating": "답답한, 좌절감을 주는",
+    "delay": "지연",
+    "announcement": "안내방송",
+    "least": "최소한",
+    "medicine": "약",
+    "supposed": "~하기로 되어 있는",
+    "pick": "데리러 가다",
+    "immediately": "즉시",
+    "appreciate": "고마워하다"
+  },
+  "vocab": [
+    {
+      "w": "on one's way back home",
+      "ko": "집으로 돌아오는 길에"
+    },
+    {
+      "w": "frustrating",
+      "ko": "답답한"
+    },
+    {
+      "w": "delay",
+      "ko": "지연"
+    },
+    {
+      "w": "at least",
+      "ko": "적어도, 최소한"
+    },
+    {
+      "w": "be supposed to",
+      "ko": "~하기로 되어 있다"
+    },
+    {
+      "w": "pick up",
+      "ko": "데리러 가다"
+    },
+    {
+      "w": "right away",
+      "ko": "지금 바로"
+    }
+  ],
+  "key": [
+    "grandmother",
+    "train",
+    "accident",
+    "delay",
+    "hour",
+    "medicine",
+    "sister"
+  ],
+  "notes": [
+    "남자가 역 근처 사고로 기차가 최소 1시간 지연되어 귀가가 늦어짐.",
+    "여자에게 할머니 돌봄 연장을 부탁했고, 할머니는 식사·복약 후 취침 중임.",
+    "여자의 아이 하교 픽업은 여동생에게 대신 부탁하기로 함."
+  ]
+}

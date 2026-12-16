@@ -1,0 +1,190 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_02",
+  "category": "18회",
+  "name": "H1_edu_18_02.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_02.mp3",
+  "title": "농지 개발 반대와 식량 안보",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 9.39,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.25,
+      "e": 11.09,
+      "sp": "W",
+      "en": "Warren,",
+      "ko": "워런,"
+    },
+    {
+      "s": 11.77,
+      "e": 12.93,
+      "sp": "W",
+      "en": "look at this article.",
+      "ko": "이 기사 좀 봐."
+    },
+    {
+      "s": 13.93,
+      "e": 18.09,
+      "sp": "W",
+      "en": "The city will develop a commercial area on the remaining farmland.",
+      "ko": "시가 남은 농지에 상업 지구를 개발할 거래."
+    },
+    {
+      "s": 19.07,
+      "e": 19.29,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "어머,"
+    },
+    {
+      "s": 19.81,
+      "e": 21.51,
+      "sp": "M",
+      "en": "I hope they don't do that.",
+      "ko": "그러지 않았으면 좋겠는데."
+    },
+    {
+      "s": 22.17,
+      "e": 23.85,
+      "sp": "M",
+      "en": "We need to preserve the farmland.",
+      "ko": "우린 농지를 보존해야 해."
+    },
+    {
+      "s": 24.71,
+      "e": 25.15,
+      "sp": "W",
+      "en": "I know,",
+      "ko": "내 말이,"
+    },
+    {
+      "s": 25.61,
+      "e": 27.89,
+      "sp": "W",
+      "en": "once the farmland is developed,",
+      "ko": "일단 농지가 개발되면,"
+    },
+    {
+      "s": 28.57,
+      "e": 30.07,
+      "sp": "W",
+      "en": "there's no turning back.",
+      "ko": "되돌릴 수 없어."
+    },
+    {
+      "s": 30.07,
+      "e": 33.31,
+      "sp": "W",
+      "en": "Nothing will ever grow there again.",
+      "ko": "거기선 다시는 아무것도 자라지 않을 거야."
+    },
+    {
+      "s": 33.75,
+      "e": 34.25,
+      "sp": "M",
+      "en": "Exactly.",
+      "ko": "정확해."
+    },
+    {
+      "s": 35.31,
+      "e": 37.37,
+      "sp": "M",
+      "en": "What if we need more food in the future?",
+      "ko": "미래에 식량이 더 필요하면 어떡해?"
+    },
+    {
+      "s": 38.05,
+      "e": 40.19,
+      "sp": "W",
+      "en": "With less land to grow crops,",
+      "ko": "농작물을 키울 땅이 줄어들면,"
+    },
+    {
+      "s": 40.81,
+      "e": 42.97,
+      "sp": "W",
+      "en": "we could face serious danger.",
+      "ko": "심각한 위험에 처할 수 있어."
+    },
+    {
+      "s": 43.71,
+      "e": 48.99,
+      "sp": "M",
+      "en": "I know agriculture is not very popular these days, but this isn't right.",
+      "ko": "요즘 농업이 인기가 많지 않은 건 알지만, 이건 옳지 않아."
+    },
+    {
+      "s": 49.63,
+      "e": 50.05,
+      "sp": "W",
+      "en": "Yeah,",
+      "ko": "응,"
+    },
+    {
+      "s": 50.63,
+      "e": 55.09,
+      "sp": "W",
+      "en": "people should think more seriously about the future use of the land.",
+      "ko": "사람들은 땅의 미래 활용에 대해 더 진지하게 생각해야 해."
+    }
+  ],
+  "glossary": {
+    "article": "기사",
+    "develop": "개발하다",
+    "commercial": "상업적인",
+    "area": "지역, 지구",
+    "remaining": "남아 있는",
+    "farmland": "농지",
+    "preserve": "보존하다",
+    "future": "미래",
+    "crops": "농작물들",
+    "face": "직면하다",
+    "serious": "심각한",
+    "danger": "위험",
+    "agriculture": "농업",
+    "popular": "인기 있는",
+    "seriously": "진지하게"
+  },
+  "vocab": [
+    {
+      "w": "commercial area",
+      "ko": "상업 지구"
+    },
+    {
+      "w": "farmland",
+      "ko": "농지"
+    },
+    {
+      "w": "preserve",
+      "ko": "보존하다"
+    },
+    {
+      "w": "no turning back",
+      "ko": "되돌릴 수 없는 상태"
+    },
+    {
+      "w": "crop",
+      "ko": "농작물"
+    },
+    {
+      "w": "agriculture",
+      "ko": "농업"
+    }
+  ],
+  "key": [
+    "commercial",
+    "farmland",
+    "preserve",
+    "crops",
+    "danger",
+    "agriculture"
+  ],
+  "notes": [
+    "시가 남은 농지를 상업 지구로 개발한다는 기사에 대해 두 사람 모두 반대하고 있다.",
+    "농지는 한 번 개발하면 되돌릴 수 없으며 미래 식량 부족 위험을 초래할 수 있다고 우려한다."
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_08",
+  "category": "18회",
+  "name": "H1_edu_18_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_08.mp3",
+  "title": "경기 패배 후 주장 격려하기",
+  "lines": [
+    {
+      "s": 14.62,
+      "e": 17.8,
+      "sp": "M",
+      "en": "I'm sorry I messed up today's game.",
+      "ko": "오늘 경기를 망쳐서 죄송합니다."
+    },
+    {
+      "s": 18.26,
+      "e": 18.74,
+      "sp": "W",
+      "en": "No,",
+      "ko": "아니야,"
+    },
+    {
+      "s": 19.24,
+      "e": 21.5,
+      "sp": "W",
+      "en": "stop blaming everything on yourself.",
+      "ko": "모든 걸 네 탓으로 돌리지 마."
+    },
+    {
+      "s": 22.18,
+      "e": 24.02,
+      "sp": "M",
+      "en": "I should have made that last shot.",
+      "ko": "그 마지막 슛을 넣었어야 했는데."
+    },
+    {
+      "s": 24.84,
+      "e": 26.12,
+      "sp": "M",
+      "en": "We could have won the game.",
+      "ko": "우리가 이길 수도 있었어요."
+    },
+    {
+      "s": 26.8,
+      "e": 28.08,
+      "sp": "W",
+      "en": "Forget about it.",
+      "ko": "잊어버려."
+    },
+    {
+      "s": 28.08,
+      "e": 30.14,
+      "sp": "W",
+      "en": "We were just a bit unlucky.",
+      "ko": "그냥 운이 조금 없었을 뿐이야."
+    },
+    {
+      "s": 31.2,
+      "e": 35.16,
+      "sp": "M",
+      "en": "It feels like I let you down and the whole team as well.",
+      "ko": "코치님과 팀 전체를 실망시킨 기분이에요."
+    },
+    {
+      "s": 35.68,
+      "e": 37.18,
+      "sp": "W",
+      "en": "No, you didn't.",
+      "ko": "아니, 그렇지 않아."
+    },
+    {
+      "s": 37.7,
+      "e": 41.2,
+      "sp": "W",
+      "en": "You're the team captain and also my best player.",
+      "ko": "넌 팀 주장이고 내 최고의 선수야."
+    },
+    {
+      "s": 41.9,
+      "e": 43.64,
+      "sp": "W",
+      "en": "I want you to stay focused.",
+      "ko": "집중력을 유지해 줬으면 좋겠어."
+    },
+    {
+      "s": 44.34,
+      "e": 44.94,
+      "sp": "M",
+      "en": "You're right.",
+      "ko": "말씀이 맞아요."
+    },
+    {
+      "s": 45.54,
+      "e": 47.82,
+      "sp": "M",
+      "en": "We still have a long season ahead of us.",
+      "ko": "아직 긴 시즌이 남아 있잖아요."
+    },
+    {
+      "s": 48.5,
+      "e": 49.02,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "그래,"
+    },
+    {
+      "s": 49.62,
+      "e": 53.8,
+      "sp": "W",
+      "en": "let's forget about today's game and move on to the next one.",
+      "ko": "오늘 경기는 잊고 다음 경기로 나아가자."
+    },
+    {
+      "s": 54.24,
+      "e": 55.58,
+      "sp": "M",
+      "en": "Okay, I will.",
+      "ko": "네, 그렇게 할게요."
+    }
+  ],
+  "glossary": {
+    "sorry": "미안한",
+    "messed": "망쳤다",
+    "blaming": "탓하는 것",
+    "yourself": "네 자신",
+    "shot": "슛",
+    "forget": "잊다",
+    "unlucky": "운이 없는",
+    "captain": "주장",
+    "player": "선수",
+    "focused": "집중한",
+    "season": "시즌",
+    "ahead": "앞으로"
+  },
+  "vocab": [
+    {
+      "w": "mess up",
+      "ko": "망치다"
+    },
+    {
+      "w": "blame A on B",
+      "ko": "A를 B 탓으로 돌리다"
+    },
+    {
+      "w": "let someone down",
+      "ko": "~를 실망시키다"
+    },
+    {
+      "w": "team captain",
+      "ko": "팀 주장"
+    },
+    {
+      "w": "stay focused",
+      "ko": "집중을 유지하다"
+    },
+    {
+      "w": "move on to",
+      "ko": "~로 넘어가다"
+    }
+  ],
+  "key": [
+    "blaming",
+    "shot",
+    "unlucky",
+    "captain",
+    "focused",
+    "season"
+  ],
+  "notes": [
+    "마지막 슛을 놓쳐 자책하는 팀 주장에게 여자가 네 탓이 아니라며 위로하고 있다.",
+    "아직 시즌이 길게 남아 있으므로 오늘 경기는 잊고 다음 경기에 집중하기로 했다."
+  ]
+}

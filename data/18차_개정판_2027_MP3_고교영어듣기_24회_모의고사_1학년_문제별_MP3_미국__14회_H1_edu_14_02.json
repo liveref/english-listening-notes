@@ -1,0 +1,198 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_02",
+  "category": "14회",
+  "name": "H1_edu_14_02.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_02.mp3",
+  "title": "코골이 완화를 위한 조언",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 9.19,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.27,
+      "e": 10.95,
+      "sp": "W",
+      "en": "Sam,",
+      "ko": "샘,"
+    },
+    {
+      "s": 11.45,
+      "e": 12.57,
+      "sp": "W",
+      "en": "you look worried.",
+      "ko": "걱정스러워 보이네."
+    },
+    {
+      "s": 13.11,
+      "e": 13.67,
+      "sp": "W",
+      "en": "What's wrong?",
+      "ko": "무슨 일 있어?"
+    },
+    {
+      "s": 14.21,
+      "e": 14.77,
+      "sp": "M",
+      "en": "Hi, Cathy.",
+      "ko": "안녕, 캐시."
+    },
+    {
+      "s": 15.77,
+      "e": 20.85,
+      "sp": "M",
+      "en": "My wife is complaining that I snore so much at night that she can't sleep.",
+      "ko": "아내가 밤에 내가 코를 너무 많이 골아서 잠을 못 잔다고 불평하거든."
+    },
+    {
+      "s": 21.71,
+      "e": 22.25,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "그렇구나."
+    },
+    {
+      "s": 23.09,
+      "e": 25.27,
+      "sp": "W",
+      "en": "Have you tried sleeping on your side?",
+      "ko": "옆으로 누워 자는 건 해 봤어?"
+    },
+    {
+      "s": 25.85,
+      "e": 27.65,
+      "sp": "W",
+      "en": "That can help you stop snoring.",
+      "ko": "코골이를 멈추는 데 도움이 될 수 있거든."
+    },
+    {
+      "s": 27.65,
+      "e": 31.17,
+      "sp": "M",
+      "en": "I've tried that, but it didn't work for me.",
+      "ko": "해 봤는데 나한테는 효과가 없었어."
+    },
+    {
+      "s": 31.83,
+      "e": 33.33,
+      "sp": "W",
+      "en": "Do you have a stuffy nose?",
+      "ko": "코가 막혀 있어?"
+    },
+    {
+      "s": 34.11,
+      "e": 37.31,
+      "sp": "W",
+      "en": "If you breathe through your mouth while you're sleeping,",
+      "ko": "잘 때 입으로 숨을 쉬면,"
+    },
+    {
+      "s": 37.83,
+      "e": 38.73,
+      "sp": "W",
+      "en": "you'll snore a lot.",
+      "ko": "코를 많이 골게 되거든."
+    },
+    {
+      "s": 39.19,
+      "e": 40.17,
+      "sp": "M",
+      "en": "Oh, I see.",
+      "ko": "아, 그렇구나."
+    },
+    {
+      "s": 40.87,
+      "e": 41.47,
+      "sp": "M",
+      "en": "Actually,",
+      "ko": "사실,"
+    },
+    {
+      "s": 42.01,
+      "e": 44.99,
+      "sp": "M",
+      "en": "I do have a stuffy nose because of my allergies.",
+      "ko": "알레르기 때문에 코가 막혀 있어."
+    },
+    {
+      "s": 45.89,
+      "e": 51.73,
+      "sp": "W",
+      "en": "If you try using nasal strips or nasal tubes to increase airflow,",
+      "ko": "공기 흐름을 늘려 주는 비강 스트립이나 비강 튜브를 써 보면,"
+    },
+    {
+      "s": 52.47,
+      "e": 53.75,
+      "sp": "W",
+      "en": "that might also help.",
+      "ko": "그것도 도움이 될 수 있을 거야."
+    },
+    {
+      "s": 54.45,
+      "e": 55.51,
+      "sp": "M",
+      "en": "Thanks for your advice.",
+      "ko": "조언 고마워."
+    }
+  ],
+  "glossary": {
+    "worried": "걱정하는",
+    "complain": "불평하다",
+    "snore": "코를 골다",
+    "side": "옆",
+    "stuffy": "막힌",
+    "breathe": "숨을 쉬다",
+    "mouth": "입",
+    "allergy": "알레르기",
+    "nasal": "코의, 비강의",
+    "strip": "스트립, 띠",
+    "tube": "튜브",
+    "increase": "늘리다",
+    "airflow": "공기 흐름",
+    "advice": "조언"
+  },
+  "vocab": [
+    {
+      "w": "complain",
+      "ko": "불평하다"
+    },
+    {
+      "w": "snore",
+      "ko": "코를 골다"
+    },
+    {
+      "w": "sleep on your side",
+      "ko": "옆으로 누워 자다"
+    },
+    {
+      "w": "stuffy nose",
+      "ko": "코막힘"
+    },
+    {
+      "w": "nasal strip",
+      "ko": "비강 확장 밴드"
+    },
+    {
+      "w": "airflow",
+      "ko": "공기 흐름"
+    }
+  ],
+  "key": [
+    "snore",
+    "side",
+    "stuffy",
+    "breathe",
+    "allergies",
+    "nasal",
+    "airflow"
+  ],
+  "notes": [
+    "고민: 심한 코골이 때문에 아내가 수면을 방해받음",
+    "원인: 알레르기로 인한 코막힘 → 수면 중 구강 호흡 유발",
+    "해결책: 비강 스트립 또는 비강 튜브 사용 권장(옆으로 자기는 효과 없음)"
+  ]
+}

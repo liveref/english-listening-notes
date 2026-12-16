@@ -1,0 +1,136 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_16",
+  "category": "02회",
+  "name": "H1_edu_02_16.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_16.mp3",
+  "title": "전학 가는 친구 송별회 계획",
+  "lines": [
+    {
+      "s": 15.9,
+      "e": 19.5,
+      "sp": "M",
+      "en": "Yes, I heard she's leaving in two weeks.",
+      "ko": "응, 2주 뒤에 떠난다고 들었어."
+    },
+    {
+      "s": 20.38,
+      "e": 21.66,
+      "sp": "M",
+      "en": "I'm going to miss her.",
+      "ko": "많이 그리울 거야."
+    },
+    {
+      "s": 22.3,
+      "e": 22.9,
+      "sp": "W",
+      "en": "Me too.",
+      "ko": "나도 그래."
+    },
+    {
+      "s": 23.78,
+      "e": 29.06,
+      "sp": "W",
+      "en": "She said she wants to make more memories with her friends before she leaves.",
+      "ko": "떠나기 전에 친구들과 추억을 더 만들고 싶다고 했어."
+    },
+    {
+      "s": 29.06,
+      "e": 31.28,
+      "sp": "M",
+      "en": "That's a nice idea.",
+      "ko": "좋은 생각이네."
+    },
+    {
+      "s": 32.18,
+      "e": 33.78,
+      "sp": "M",
+      "en": "What can we do for her?",
+      "ko": "우리가 뭘 해 줄 수 있을까?"
+    },
+    {
+      "s": 34.32,
+      "e": 37.58,
+      "sp": "W",
+      "en": "We could throw her a small farewell party.",
+      "ko": "작은 송별회를 열어 줄 수 있잖아."
+    },
+    {
+      "s": 38.28,
+      "e": 39.22,
+      "sp": "M",
+      "en": "Sounds great.",
+      "ko": "좋은데."
+    },
+    {
+      "s": 40.08,
+      "e": 41.54,
+      "sp": "M",
+      "en": "She'll be really happy.",
+      "ko": "정말 기뻐할 거야."
+    },
+    {
+      "s": 42.4,
+      "e": 48.06,
+      "sp": "W",
+      "en": "I'm going to contact our classmates tomorrow and start preparing for it.",
+      "ko": "내일 반 친구들에게 연락해서 준비를 시작할 거야."
+    },
+    {
+      "s": 48.8,
+      "e": 49.86,
+      "sp": "W",
+      "en": "Can you help me?",
+      "ko": "나 좀 도와줄래?"
+    }
+  ],
+  "glossary": {
+    "leaving": "떠나는",
+    "weeks": "주",
+    "miss": "그리워하다",
+    "memories": "추억들",
+    "throw": "(파티를) 열다",
+    "farewell": "작별, 송별",
+    "party": "파티",
+    "contact": "연락하다",
+    "classmates": "반 친구들",
+    "preparing": "준비하는"
+  },
+  "vocab": [
+    {
+      "w": "miss",
+      "ko": "그리워하다"
+    },
+    {
+      "w": "make memories",
+      "ko": "추억을 만들다"
+    },
+    {
+      "w": "throw a party",
+      "ko": "파티를 열다"
+    },
+    {
+      "w": "farewell party",
+      "ko": "송별회"
+    },
+    {
+      "w": "contact",
+      "ko": "연락하다"
+    },
+    {
+      "w": "prepare for",
+      "ko": "~을 준비하다"
+    }
+  ],
+  "key": [
+    "leaving",
+    "two",
+    "weeks",
+    "memories",
+    "farewell",
+    "party"
+  ],
+  "notes": [
+    "친구 한 명이 2주 뒤에 떠날 예정이라 작은 송별회를 열어 주기로 한다.",
+    "여자는 내일 반 친구들에게 연락해 준비를 시작하겠다며 남자에게 도움을 요청한다."
+  ]
+}

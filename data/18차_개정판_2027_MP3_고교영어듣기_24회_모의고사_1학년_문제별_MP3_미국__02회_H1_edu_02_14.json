@@ -1,0 +1,152 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_14",
+  "category": "02회",
+  "name": "H1_edu_02_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_14.mp3",
+  "title": "미세플라스틱의 위험성 수업",
+  "lines": [
+    {
+      "s": 8.65,
+      "e": 11.49,
+      "sp": "W",
+      "en": "Good afternoon, class.",
+      "ko": "여러분 안녕하세요."
+    },
+    {
+      "s": 12.25,
+      "e": 14.99,
+      "sp": "W",
+      "en": "Let's talk about microplastics today.",
+      "ko": "오늘은 미세플라스틱에 대해 이야기해 봅시다."
+    },
+    {
+      "s": 15.79,
+      "e": 21.85,
+      "sp": "W",
+      "en": "Microplastics are tiny plastic particles that are environmental pollutants.",
+      "ko": "미세플라스틱은 환경 오염 물질인 아주 작은 플라스틱 입자입니다."
+    },
+    {
+      "s": 22.79,
+      "e": 32.47,
+      "sp": "W",
+      "en": "You may have heard that they are problematic, but you probably don't fully grasp just how serious a threat they are.",
+      "ko": "문제가 된다는 말은 들어 봤겠지만, 얼마나 심각한 위협인지는 아마 완전히 이해하지 못할 거예요."
+    },
+    {
+      "s": 33.47,
+      "e": 38.37,
+      "sp": "W",
+      "en": "Microplastics contain chemicals and are extremely persistent.",
+      "ko": "미세플라스틱은 화학 물질을 포함하고 있으며 매우 오래 남아 있습니다."
+    },
+    {
+      "s": 39.37,
+      "e": 39.91,
+      "sp": "W",
+      "en": "Therefore,",
+      "ko": "따라서,"
+    },
+    {
+      "s": 40.47,
+      "e": 47.87,
+      "sp": "W",
+      "en": "they can remain harmful to both the environment and human health for a very long time.",
+      "ko": "아주 오랜 기간 환경과 인간의 건강 모두에 해로운 상태로 남을 수 있습니다."
+    },
+    {
+      "s": 48.85,
+      "e": 52.13,
+      "sp": "W",
+      "en": "The real problem is that they are everywhere,",
+      "ko": "진짜 문제는 어디에나 존재한다는 점인데,"
+    },
+    {
+      "s": 52.81,
+      "e": 56.91,
+      "sp": "W",
+      "en": "including in everyday items, such as water bottles,",
+      "ko": "생수병이나,"
+    },
+    {
+      "s": 57.43,
+      "e": 57.83,
+      "sp": "W",
+      "en": "clothes,",
+      "ko": "옷,"
+    },
+    {
+      "s": 58.39,
+      "e": 58.69,
+      "sp": "W",
+      "en": "and cosmetics.",
+      "ko": "화장품 같은 일상용품에도 들어 있습니다."
+    },
+    {
+      "s": 60.13,
+      "e": 65.55,
+      "sp": "W",
+      "en": "We'll talk more about this issue after watching a short video clip.",
+      "ko": "짧은 영상을 본 뒤에 이 문제에 대해 더 이야기해 봅시다."
+    }
+  ],
+  "glossary": {
+    "microplastics": "미세플라스틱",
+    "tiny": "아주 작은",
+    "particles": "입자들",
+    "environmental": "환경의",
+    "pollutants": "오염 물질들",
+    "problematic": "문제가 있는",
+    "grasp": "이해하다, 파악하다",
+    "threat": "위협",
+    "contain": "포함하다",
+    "chemicals": "화학 물질들",
+    "extremely": "매우, 극도로",
+    "persistent": "지속적인, 오래가는",
+    "harmful": "해로운",
+    "everyday": "일상의",
+    "cosmetics": "화장품"
+  },
+  "vocab": [
+    {
+      "w": "microplastic",
+      "ko": "미세플라스틱"
+    },
+    {
+      "w": "particle",
+      "ko": "입자"
+    },
+    {
+      "w": "pollutant",
+      "ko": "오염 물질"
+    },
+    {
+      "w": "grasp",
+      "ko": "이해하다, 파악하다"
+    },
+    {
+      "w": "persistent",
+      "ko": "지속되는, 끈질긴"
+    },
+    {
+      "w": "harmful",
+      "ko": "해로운"
+    },
+    {
+      "w": "cosmetics",
+      "ko": "화장품"
+    }
+  ],
+  "key": [
+    "microplastics",
+    "particles",
+    "pollutants",
+    "chemicals",
+    "persistent",
+    "cosmetics"
+  ],
+  "notes": [
+    "미세플라스틱은 화학 물질을 포함하고 쉽게 사라지지 않아 환경과 인체에 오래 해를 끼친다.",
+    "생수병, 옷, 화장품 등 일상용품 어디에나 들어 있다."
+  ]
+}

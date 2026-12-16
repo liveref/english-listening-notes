@@ -1,0 +1,159 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_11",
+  "category": "07회",
+  "name": "H1_edu_07_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_11.mp3",
+  "title": "미술 동아리 날 안내",
+  "lines": [
+    {
+      "s": 10.17,
+      "e": 11.33,
+      "sp": "W",
+      "en": "Hello students,",
+      "ko": "안녕하세요, 학생 여러분."
+    },
+    {
+      "s": 11.85,
+      "e": 14.19,
+      "sp": "W",
+      "en": "I'm Denise Perlman from the Student Council.",
+      "ko": "학생회의 데니스 펄먼입니다."
+    },
+    {
+      "s": 15.17,
+      "e": 18.11,
+      "sp": "W",
+      "en": "We're going to have an art club day on Saturday,",
+      "ko": "토요일에 미술 동아리의 날을 열 예정입니다."
+    },
+    {
+      "s": 18.63,
+      "e": 19.91,
+      "sp": "W",
+      "en": "September 19th.",
+      "ko": "9월 19일이요."
+    },
+    {
+      "s": 20.51,
+      "e": 22.49,
+      "sp": "W",
+      "en": "It'll take place from 1 p.m.",
+      "ko": "오후 1시부터"
+    },
+    {
+      "s": 22.65,
+      "e": 23.67,
+      "sp": "W",
+      "en": "to 5 p.m.",
+      "ko": "오후 5시까지"
+    },
+    {
+      "s": 23.89,
+      "e": 25.15,
+      "sp": "W",
+      "en": "on our school grounds.",
+      "ko": "우리 학교 운동장에서 열립니다."
+    },
+    {
+      "s": 26.11,
+      "e": 28.37,
+      "sp": "W",
+      "en": "You will get to create clay sculptures,",
+      "ko": "점토 조각품을 만들고,"
+    },
+    {
+      "s": 29.27,
+      "e": 31.55,
+      "sp": "W",
+      "en": "hand-printing shirts, wall paintings,",
+      "ko": "핸드프린팅 티셔츠, 벽화 등"
+    },
+    {
+      "s": 32.05,
+      "e": 32.39,
+      "sp": "W",
+      "en": "and more.",
+      "ko": "다양한 활동을 할 수 있습니다."
+    },
+    {
+      "s": 33.25,
+      "e": 37.27,
+      "sp": "W",
+      "en": "Make sure to wear clothes and shoes that you don't mind getting dirty.",
+      "ko": "더러워져도 괜찮은 옷과 신발을 꼭 신고 오세요."
+    },
+    {
+      "s": 38.25,
+      "e": 41.69,
+      "sp": "W",
+      "en": "I hope many of you will show up and enjoy the activities.",
+      "ko": "많은 학생이 와서 활동을 즐기길 바랍니다."
+    },
+    {
+      "s": 42.75,
+      "e": 43.67,
+      "sp": "W",
+      "en": "Thank you for listening.",
+      "ko": "들어 주셔서 감사합니다."
+    }
+  ],
+  "glossary": {
+    "students": "학생들",
+    "council": "위원회/학생회",
+    "club": "동아리",
+    "saturday": "토요일",
+    "september": "9월",
+    "place": "장소/열리다",
+    "grounds": "운동장/부지",
+    "create": "만들다",
+    "clay": "점토",
+    "sculptures": "조각품",
+    "shirts": "티셔츠",
+    "wall": "벽",
+    "paintings": "그림",
+    "clothes": "옷",
+    "shoes": "신발",
+    "dirty": "더러운",
+    "activities": "활동들"
+  },
+  "vocab": [
+    {
+      "w": "Student Council",
+      "ko": "학생회"
+    },
+    {
+      "w": "take place",
+      "ko": "개최되다, 열리다"
+    },
+    {
+      "w": "school grounds",
+      "ko": "학교 운동장, 교정"
+    },
+    {
+      "w": "clay sculpture",
+      "ko": "점토 조각품"
+    },
+    {
+      "w": "make sure to",
+      "ko": "반드시 ~하다"
+    },
+    {
+      "w": "show up",
+      "ko": "나타나다, 참석하다"
+    }
+  ],
+  "key": [
+    "september",
+    "grounds",
+    "clay",
+    "sculptures",
+    "paintings",
+    "dirty"
+  ],
+  "notes": [
+    "일시: 9월 19일 토요일 오후 1시~5시",
+    "장소: 학교 운동장",
+    "활동: 점토 조각, 핸드프린팅 티셔츠, 벽화 등",
+    "유의 사항: 더러워져도 되는 옷과 신발 착용"
+  ]
+}

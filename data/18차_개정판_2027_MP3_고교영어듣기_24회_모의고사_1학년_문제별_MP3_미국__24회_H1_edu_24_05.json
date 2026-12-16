@@ -1,0 +1,161 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_05",
+  "category": "24회",
+  "name": "H1_edu_24_05.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_05.mp3",
+  "title": "댄스팀 연습 변경 연락 부탁",
+  "lines": [
+    {
+      "s": 1.17,
+      "e": 1.69,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 18.25,
+      "e": 26.91,
+      "sp": "W",
+      "en": "it's my mom's.",
+      "ko": "이거 엄마 휴대폰이야."
+    },
+    {
+      "s": 27.65,
+      "e": 31.19,
+      "sp": "W",
+      "en": "Mine is broken and I need to get it repaired.",
+      "ko": "내 건 고장 나서 수리해야 하거든."
+    },
+    {
+      "s": 31.19,
+      "e": 32.65,
+      "sp": "M",
+      "en": "I see.",
+      "ko": "그렇구나."
+    },
+    {
+      "s": 33.13,
+      "e": 34.43,
+      "sp": "M",
+      "en": "So what's up?",
+      "ko": "그런데 무슨 일이야?"
+    },
+    {
+      "s": 35.03,
+      "e": 39.53,
+      "sp": "W",
+      "en": "You know our dance team practice time has been changed, right?",
+      "ko": "우리 댄스팀 연습 시간이 바뀐 거 알지?"
+    },
+    {
+      "s": 40.49,
+      "e": 46.91,
+      "sp": "M",
+      "en": "Yes, I heard you were going to call the other members and let them know about it.",
+      "ko": "응, 네가 다른 멤버들에게 전화해서 알려 준다고 들었어."
+    },
+    {
+      "s": 47.41,
+      "e": 48.11,
+      "sp": "W",
+      "en": "That's right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 48.89,
+      "e": 54.21,
+      "sp": "W",
+      "en": "But now my phone's broken and I don't have access to their numbers.",
+      "ko": "그런데 지금 내 폰이 고장 나서 애들 전화번호를 볼 수가 없어."
+    },
+    {
+      "s": 54.99,
+      "e": 55.57,
+      "sp": "M",
+      "en": "I see.",
+      "ko": "알겠어."
+    },
+    {
+      "s": 56.33,
+      "e": 57.47,
+      "sp": "M",
+      "en": "Can I do something?",
+      "ko": "내가 도와줄 수 있는 게 있어?"
+    },
+    {
+      "s": 57.47,
+      "e": 58.51,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 59.13,
+      "e": 61.79,
+      "sp": "W",
+      "en": "Would you mind calling everyone for me?",
+      "ko": "나 대신 모두에게 전화 좀 돌려 줄 수 있어?"
+    },
+    {
+      "s": 62.27,
+      "e": 63.29,
+      "sp": "M",
+      "en": "That's no problem.",
+      "ko": "문제없어."
+    },
+    {
+      "s": 63.91,
+      "e": 64.57,
+      "sp": "M",
+      "en": "I'll do it.",
+      "ko": "내가 할게."
+    }
+  ],
+  "glossary": {
+    "broken": "고장 난",
+    "repair": "수리하다",
+    "practice": "연습",
+    "member": "부원, 멤버",
+    "access": "접근(권)",
+    "mind": "꺼리다"
+  },
+  "vocab": [
+    {
+      "w": "get ~ repaired",
+      "ko": "~을 수리받다"
+    },
+    {
+      "w": "dance team",
+      "ko": "댄스팀"
+    },
+    {
+      "w": "let ~ know",
+      "ko": "~에게 알려 주다"
+    },
+    {
+      "w": "have access to",
+      "ko": "~에 접근할 수 있다"
+    },
+    {
+      "w": "Would you mind ~ing",
+      "ko": "~해 주시겠어요?"
+    },
+    {
+      "w": "no problem",
+      "ko": "문제없다"
+    }
+  ],
+  "key": [
+    "broken",
+    "repaired",
+    "dance team",
+    "practice time",
+    "numbers",
+    "calling"
+  ],
+  "notes": [
+    "여자의 상황: 휴대폰 고장으로 엄마 휴대폰 사용 중",
+    "문제: 연락처 접근 불가로 댄스팀원들에게 연습 시간 변경 안내 불가",
+    "부탁 내용: 남자가 대신 모든 부원에게 전화 연락"
+  ]
+}

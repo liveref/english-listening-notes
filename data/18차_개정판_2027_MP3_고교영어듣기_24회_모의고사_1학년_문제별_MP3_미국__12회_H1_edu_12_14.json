@@ -1,0 +1,153 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_14",
+  "category": "12회",
+  "name": "H1_edu_12_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_14.mp3",
+  "title": "계단 걷기와 무릎 건강 주의",
+  "lines": [
+    {
+      "s": 9.93,
+      "e": 11.29,
+      "sp": "W",
+      "en": "Hello listeners,",
+      "ko": "안녕하세요, 청취자 여러분,"
+    },
+    {
+      "s": 11.85,
+      "e": 13.13,
+      "sp": "W",
+      "en": "it's Today's Health.",
+      "ko": "오늘의 건강입니다."
+    },
+    {
+      "s": 13.99,
+      "e": 17.41,
+      "sp": "W",
+      "en": "Many people walk up and down the stairs to keep fit,",
+      "ko": "많은 사람들이 건강을 유지하려고 계단을 오르내리지만,"
+    },
+    {
+      "s": 17.91,
+      "e": 20.33,
+      "sp": "W",
+      "en": "but is it really good for your health?",
+      "ko": "그게 정말 건강에 좋을까요?"
+    },
+    {
+      "s": 21.21,
+      "e": 21.95,
+      "sp": "W",
+      "en": "Here's the truth,",
+      "ko": "진실은 이렇습니다,"
+    },
+    {
+      "s": 22.55,
+      "e": 24.03,
+      "sp": "W",
+      "en": "when you walk up the stairs,",
+      "ko": "계단을 올라갈 때는,"
+    },
+    {
+      "s": 24.83,
+      "e": 29.81,
+      "sp": "W",
+      "en": "it puts three times more stress on your knees than a normal walk does,",
+      "ko": "평지 걷기보다 무릎에 3배 더 많은 부담이 가해지고,"
+    },
+    {
+      "s": 30.29,
+      "e": 31.53,
+      "sp": "W",
+      "en": "and when you go down,",
+      "ko": "내려갈 때는,"
+    },
+    {
+      "s": 32.13,
+      "e": 33.43,
+      "sp": "W",
+      "en": "it's five times more.",
+      "ko": "5배 더 많은 부담이 가해집니다."
+    },
+    {
+      "s": 34.23,
+      "e": 36.33,
+      "sp": "W",
+      "en": "So if your knee joints are weak,",
+      "ko": "그러니 무릎 관절이 약하다면,"
+    },
+    {
+      "s": 36.83,
+      "e": 41.17,
+      "sp": "W",
+      "en": "walking up and down the stairs might not be the best way to stay fit,",
+      "ko": "계단을 오르내리는 것이 최선의 운동법이 아닐 수 있으며,"
+    },
+    {
+      "s": 41.81,
+      "e": 45.01,
+      "sp": "W",
+      "en": "especially if you're a pregnant woman or elderly.",
+      "ko": "특히 임산부나 어르신들은 더욱 그렇습니다."
+    },
+    {
+      "s": 45.81,
+      "e": 50.75,
+      "sp": "W",
+      "en": "Avoid the stairs as much as possible because they might not be good for your knees.",
+      "ko": "무릎에 좋지 않을 수 있으니 가능한 한 계단 이용을 피하세요."
+    }
+  ],
+  "glossary": {
+    "stairs": "계단",
+    "fit": "건강한/탄탄한",
+    "truth": "진실",
+    "stress": "부담/압력",
+    "knee": "무릎",
+    "normal": "보통의",
+    "joint": "관절",
+    "weak": "약한",
+    "especially": "특히",
+    "pregnant": "임신한",
+    "elderly": "노약자의/연세 드신",
+    "avoid": "피하다"
+  },
+  "vocab": [
+    {
+      "w": "keep fit / stay fit",
+      "ko": "건강을 유지하다"
+    },
+    {
+      "w": "put stress on",
+      "ko": "~에 부담을 주다"
+    },
+    {
+      "w": "knee joint",
+      "ko": "무릎 관절"
+    },
+    {
+      "w": "pregnant woman",
+      "ko": "임산부"
+    },
+    {
+      "w": "elderly",
+      "ko": "어르신/노인"
+    },
+    {
+      "w": "as much as possible",
+      "ko": "가능한 한 많이"
+    }
+  ],
+  "key": [
+    "stairs",
+    "knees",
+    "three",
+    "five",
+    "joints",
+    "avoid"
+  ],
+  "notes": [
+    "무릎 부담: 평지 걷기 대비 올라갈 때 3배, 내려갈 때 5배",
+    "주의 대상: 무릎 관절이 약한 사람, 임산부, 어르신",
+    "권고: 무릎 보호를 위해 가능한 한 계단 이용을 피할 것"
+  ]
+}

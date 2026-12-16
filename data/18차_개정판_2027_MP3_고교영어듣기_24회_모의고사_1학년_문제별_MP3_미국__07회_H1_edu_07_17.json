@@ -1,0 +1,173 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_17",
+  "category": "07회",
+  "name": "H1_edu_07_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_17.mp3",
+  "title": "치어리딩 오디션 준비",
+  "lines": [
+    {
+      "s": 1.14,
+      "e": 10.6,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.34,
+      "e": 12.1,
+      "sp": "W",
+      "en": "Trevor,",
+      "ko": "트레버,"
+    },
+    {
+      "s": 12.7,
+      "e": 17.0,
+      "sp": "W",
+      "en": "you are a member of the school cheerleading squad, aren't you?",
+      "ko": "너 학교 치어리딩팀 부원이지, 그렇지?"
+    },
+    {
+      "s": 17.48,
+      "e": 18.62,
+      "sp": "M",
+      "en": "Yes, I am.",
+      "ko": "응, 맞아."
+    },
+    {
+      "s": 19.36,
+      "e": 20.18,
+      "sp": "M",
+      "en": "Why do you ask?",
+      "ko": "왜 물어봐?"
+    },
+    {
+      "s": 20.84,
+      "e": 25.84,
+      "sp": "W",
+      "en": "I heard that the squad is looking for someone to fill in for Sally.",
+      "ko": "팀에서 샐리 자리를 대신할 사람을 찾는다고 들었거든."
+    },
+    {
+      "s": 26.48,
+      "e": 27.96,
+      "sp": "M",
+      "en": "Yes, that's true.",
+      "ko": "응, 맞아."
+    },
+    {
+      "s": 27.96,
+      "e": 31.0,
+      "sp": "M",
+      "en": "Do you want to try out for the position?",
+      "ko": "그 자리 오디션 봐 보고 싶어?"
+    },
+    {
+      "s": 31.52,
+      "e": 38.44,
+      "sp": "W",
+      "en": "Yes, I know it will be hard to catch up, but I really want to give it a try.",
+      "ko": "응, 따라잡기 힘들겠지만 정말 한번 도전해 보고 싶어."
+    },
+    {
+      "s": 39.06,
+      "e": 40.58,
+      "sp": "M",
+      "en": "I'm glad you do, Brooke.",
+      "ko": "그렇게 말해 줘서 기쁘다, 브룩."
+    },
+    {
+      "s": 41.3,
+      "e": 43.1,
+      "sp": "M",
+      "en": "The tryout is a week away.",
+      "ko": "오디션이 일주일 남았어."
+    },
+    {
+      "s": 43.7,
+      "e": 44.94,
+      "sp": "M",
+      "en": "How much have you prepared?",
+      "ko": "얼마나 준비했어?"
+    },
+    {
+      "s": 45.74,
+      "e": 48.58,
+      "sp": "W",
+      "en": "I have only mastered the basic moves.",
+      "ko": "기본 동작만 익힌 상태야."
+    },
+    {
+      "s": 49.32,
+      "e": 51.26,
+      "sp": "M",
+      "en": "I'll send you our training video.",
+      "ko": "우리 연습 영상 보내 줄게."
+    },
+    {
+      "s": 51.92,
+      "e": 52.8,
+      "sp": "M",
+      "en": "How about that?",
+      "ko": "어때?"
+    }
+  ],
+  "glossary": {
+    "member": "부원/회원",
+    "cheerleading": "치어리딩",
+    "squad": "팀/분대",
+    "fill": "채우다",
+    "position": "자리/포지션",
+    "tryout": "오디션/선발전",
+    "catch": "따라잡다",
+    "prepared": "준비했다",
+    "mastered": "익혔다",
+    "basic": "기본적인",
+    "moves": "동작들",
+    "training": "연습/훈련",
+    "video": "영상"
+  },
+  "vocab": [
+    {
+      "w": "squad",
+      "ko": "팀, 선수단"
+    },
+    {
+      "w": "fill in for",
+      "ko": "~의 빈자리를 대신하다"
+    },
+    {
+      "w": "try out for",
+      "ko": "~에 지원하다, 오디션을 보다"
+    },
+    {
+      "w": "catch up",
+      "ko": "따라잡다"
+    },
+    {
+      "w": "give it a try",
+      "ko": "한번 해 보다"
+    },
+    {
+      "w": "tryout",
+      "ko": "선발전, 오디션"
+    },
+    {
+      "w": "master",
+      "ko": "숙달하다, 익히다"
+    }
+  ],
+  "key": [
+    "cheerleading",
+    "squad",
+    "tryout",
+    "basic",
+    "moves",
+    "training",
+    "video"
+  ],
+  "notes": [
+    "여자가 샐리의 빈자리를 채울 치어리딩팀 오디션에 관심 보임",
+    "오디션까지 일주일 남음, 기본 동작만 숙달한 상태",
+    "남자가 연습 영상을 보내 주기로 제안"
+  ]
+}

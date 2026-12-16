@@ -1,0 +1,228 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_10",
+  "category": "10회",
+  "name": "H1_edu_10_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_10.mp3",
+  "title": "헤어드라이어 구매 조건",
+  "lines": [
+    {
+      "s": 1.04,
+      "e": 12.82,
+      "sp": "W",
+      "en": "I think we should buy a new hairdryer.",
+      "ko": "우리 새 헤어드라이어 하나 사야 할 것 같아."
+    },
+    {
+      "s": 12.96,
+      "e": 16.62,
+      "sp": "W",
+      "en": "It's taking me ages to dry my hair with our current one.",
+      "ko": "지금 쓰는 걸로 머리 말리려면 한세월이야."
+    },
+    {
+      "s": 17.16,
+      "e": 17.52,
+      "sp": "M",
+      "en": "Funny,",
+      "ko": "신기하네,"
+    },
+    {
+      "s": 18.02,
+      "e": 19.72,
+      "sp": "M",
+      "en": "I was thinking the same thing.",
+      "ko": "나도 똑같은 생각 하고 있었거든."
+    },
+    {
+      "s": 20.18,
+      "e": 20.52,
+      "sp": "W",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 21.28,
+      "e": 23.02,
+      "sp": "W",
+      "en": "Then let's buy a new one right away.",
+      "ko": "그럼 바로 새 걸로 하나 사자."
+    },
+    {
+      "s": 23.7,
+      "e": 26.7,
+      "sp": "M",
+      "en": "These hairdryers are the best sellers on the internet.",
+      "ko": "이 헤어드라이어들이 인터넷에서 베스트셀러야."
+    },
+    {
+      "s": 27.68,
+      "e": 28.74,
+      "sp": "W",
+      "en": "Let's choose one together.",
+      "ko": "같이 하나 골라보자."
+    },
+    {
+      "s": 29.7,
+      "e": 32.26,
+      "sp": "M",
+      "en": "First of all, what about the wind speed?",
+      "ko": "우선, 바람 세기는 어때?"
+    },
+    {
+      "s": 33.08,
+      "e": 36.72,
+      "sp": "W",
+      "en": "Our current one has a wind speed of 10 meters per second.",
+      "ko": "지금 쓰는 건 풍속이 초속 10미터야."
+    },
+    {
+      "s": 37.48,
+      "e": 39.46,
+      "sp": "W",
+      "en": "Let's buy one that's stronger than that.",
+      "ko": "그것보다 더 센 걸로 사자."
+    },
+    {
+      "s": 39.78,
+      "e": 40.16,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "좋아."
+    },
+    {
+      "s": 40.94,
+      "e": 42.9,
+      "sp": "M",
+      "en": "How about the cold air function?",
+      "ko": "냉풍 기능은 어때?"
+    },
+    {
+      "s": 43.68,
+      "e": 47.58,
+      "sp": "M",
+      "en": "I heard drying your hair with cold air helps protect your scalp.",
+      "ko": "찬바람으로 말리면 두피 보호에 도움이 된대."
+    },
+    {
+      "s": 48.32,
+      "e": 48.86,
+      "sp": "W",
+      "en": "I agree.",
+      "ko": "동의해."
+    },
+    {
+      "s": 49.52,
+      "e": 51.76,
+      "sp": "W",
+      "en": "I think that would be a useful function.",
+      "ko": "유용한 기능일 것 같아."
+    },
+    {
+      "s": 52.42,
+      "e": 54.56,
+      "sp": "M",
+      "en": "Then we have two options left.",
+      "ko": "그럼 선택지가 두 개 남았네."
+    },
+    {
+      "s": 55.44,
+      "e": 56.3,
+      "sp": "M",
+      "en": "How about this one?",
+      "ko": "이건 어때?"
+    },
+    {
+      "s": 56.9,
+      "e": 58.08,
+      "sp": "W",
+      "en": "It's too expensive.",
+      "ko": "너무 비싸."
+    },
+    {
+      "s": 58.9,
+      "e": 62.94,
+      "sp": "W",
+      "en": "I think spending over $100 for a hairdryer is too much.",
+      "ko": "헤어드라이어에 100달러 넘게 쓰는 건 과한 것 같아."
+    },
+    {
+      "s": 63.6,
+      "e": 64.02,
+      "sp": "M",
+      "en": "I agree.",
+      "ko": "맞아."
+    },
+    {
+      "s": 64.9,
+      "e": 66.18,
+      "sp": "W",
+      "en": "Let's order the other one.",
+      "ko": "다른 걸로 주문하자."
+    }
+  ],
+  "glossary": {
+    "hairdryer": "헤어드라이어",
+    "ages": "아주 오랜 시간",
+    "current": "현재의",
+    "funny": "신기한, 재미있는",
+    "sellers": "판매 제품",
+    "internet": "인터넷",
+    "choose": "고르다",
+    "wind": "바람",
+    "speed": "속도",
+    "meters": "미터",
+    "second": "초",
+    "stronger": "더 강한",
+    "cold": "차가운",
+    "function": "기능",
+    "protect": "보호하다",
+    "scalp": "두피",
+    "useful": "유용한",
+    "options": "선택지",
+    "spending": "지출하는",
+    "order": "주문하다"
+  },
+  "vocab": [
+    {
+      "w": "take ages",
+      "ko": "시간이 무척 오래 걸리다"
+    },
+    {
+      "w": "current",
+      "ko": "현재의"
+    },
+    {
+      "w": "wind speed",
+      "ko": "풍속"
+    },
+    {
+      "w": "meters per second",
+      "ko": "초속 ~미터(m/s)"
+    },
+    {
+      "w": "protect",
+      "ko": "보호하다"
+    },
+    {
+      "w": "scalp",
+      "ko": "두피"
+    },
+    {
+      "w": "useful",
+      "ko": "유용한"
+    }
+  ],
+  "key": [
+    "hairdryer",
+    "wind",
+    "speed",
+    "cold",
+    "scalp",
+    "options"
+  ],
+  "notes": [
+    "현재 제품(초속 10m)보다 풍속이 더 강한 제품을 원함.",
+    "두피 보호를 위해 냉풍 기능이 포함되어야 함.",
+    "예산은 $100 이하로 설정해 남은 두 옵션 중 저렴한 것을 주문하기로 함."
+  ]
+}

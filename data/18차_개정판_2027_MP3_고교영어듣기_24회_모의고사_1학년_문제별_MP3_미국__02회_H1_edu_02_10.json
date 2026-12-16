@@ -1,0 +1,157 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_10",
+  "category": "02회",
+  "name": "H1_edu_02_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__02회_H1_edu_02_10.mp3",
+  "title": "야외 활동용 드론 고르기",
+  "lines": [
+    {
+      "s": 13.25,
+      "e": 18.75,
+      "sp": "W",
+      "en": "I'm thinking about getting a drone we can use for our outdoor activities.",
+      "ko": "야외 활동할 때 쓸 드론을 하나 살까 생각 중이야."
+    },
+    {
+      "s": 19.55,
+      "e": 20.81,
+      "sp": "W",
+      "en": "Let's choose one together.",
+      "ko": "같이 하나 고르자."
+    },
+    {
+      "s": 21.51,
+      "e": 22.65,
+      "sp": "M",
+      "en": "That sounds exciting.",
+      "ko": "신나겠는데."
+    },
+    {
+      "s": 23.55,
+      "e": 25.13,
+      "sp": "M",
+      "en": "What's our budget for the drone?",
+      "ko": "드론 예산이 얼마야?"
+    },
+    {
+      "s": 25.85,
+      "e": 28.79,
+      "sp": "W",
+      "en": "We can spend up to four hundred dollars.",
+      "ko": "최대 400달러까지 쓸 수 있어."
+    },
+    {
+      "s": 28.79,
+      "e": 29.83,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "좋아,"
+    },
+    {
+      "s": 30.49,
+      "e": 31.87,
+      "sp": "M",
+      "en": "flight time is important.",
+      "ko": "비행 시간이 중요하지."
+    },
+    {
+      "s": 32.93,
+      "e": 36.87,
+      "sp": "M",
+      "en": "We should aim for a drone that can fly for at least twenty minutes.",
+      "ko": "최소 20분 이상 날 수 있는 드론으로 고르자."
+    },
+    {
+      "s": 37.59,
+      "e": 40.37,
+      "sp": "W",
+      "en": "That leaves us with two options then.",
+      "ko": "그럼 선택지가 두 개로 좁혀지네."
+    },
+    {
+      "s": 41.07,
+      "e": 44.23,
+      "sp": "M",
+      "en": "We should get one that has a camera with a zoom lens.",
+      "ko": "줌 렌즈가 달린 카메라가 있는 걸로 사자."
+    },
+    {
+      "s": 45.21,
+      "e": 48.81,
+      "sp": "M",
+      "en": "Then we can take better photos of us from the sky.",
+      "ko": "그래야 하늘에서 우리 사진을 더 잘 찍을 수 있잖아."
+    },
+    {
+      "s": 49.69,
+      "e": 50.01,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "좋아."
+    },
+    {
+      "s": 50.79,
+      "e": 52.03,
+      "sp": "W",
+      "en": "Let's order this one.",
+      "ko": "이걸로 주문하자."
+    }
+  ],
+  "glossary": {
+    "drone": "드론",
+    "outdoor": "야외의",
+    "activities": "활동들",
+    "exciting": "신나는",
+    "budget": "예산",
+    "spend": "지출하다",
+    "flight": "비행",
+    "important": "중요한",
+    "aim": "목표로 하다",
+    "minutes": "분",
+    "options": "선택지들",
+    "camera": "카메라",
+    "zoom": "줌, 확대",
+    "lens": "렌즈",
+    "photos": "사진들",
+    "sky": "하늘"
+  },
+  "vocab": [
+    {
+      "w": "outdoor activities",
+      "ko": "야외 활동"
+    },
+    {
+      "w": "budget",
+      "ko": "예산"
+    },
+    {
+      "w": "up to",
+      "ko": "최대 ~까지"
+    },
+    {
+      "w": "flight time",
+      "ko": "비행 시간"
+    },
+    {
+      "w": "at least",
+      "ko": "적어도, 최소한"
+    },
+    {
+      "w": "zoom lens",
+      "ko": "줌 렌즈"
+    }
+  ],
+  "key": [
+    "drone",
+    "budget",
+    "four",
+    "twenty",
+    "zoom",
+    "lens"
+  ],
+  "notes": [
+    "예산: 최대 $400 이하.",
+    "비행 시간: 최소 20분 이상.",
+    "추가 조건: 줌 렌즈(zoom lens)가 장착된 카메라 포함."
+  ]
+}

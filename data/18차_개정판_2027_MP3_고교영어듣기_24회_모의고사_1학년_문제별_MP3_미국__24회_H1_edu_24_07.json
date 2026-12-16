@@ -1,0 +1,182 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_07",
+  "category": "24회",
+  "name": "H1_edu_24_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__24회_H1_edu_24_07.mp3",
+  "title": "버스 투어 티켓 할인 결제",
+  "lines": [
+    {
+      "s": 7.2,
+      "e": 14.4,
+      "sp": "W",
+      "en": "What about doing a guided one-day tour on the first day of our trip?",
+      "ko": "우리 여행 첫날에 가이드가 동행하는 일일 투어를 해 보는 건 어때요?"
+    },
+    {
+      "s": 15.28,
+      "e": 17.28,
+      "sp": "M",
+      "en": "I was thinking the same thing.",
+      "ko": "나도 똑같은 생각 중이었어."
+    },
+    {
+      "s": 17.9,
+      "e": 19.98,
+      "sp": "M",
+      "en": "Let's purchase the tickets now.",
+      "ko": "지금 표를 구매하자."
+    },
+    {
+      "s": 20.62,
+      "e": 21.28,
+      "sp": "W",
+      "en": "Good idea.",
+      "ko": "좋은 생각이에요."
+    },
+    {
+      "s": 22.14,
+      "e": 23.14,
+      "sp": "W",
+      "en": "How much are they?",
+      "ko": "얼마예요?"
+    },
+    {
+      "s": 23.75,
+      "e": 27.7,
+      "sp": "M",
+      "en": "The walking tour is $25 per person,",
+      "ko": "도보 투어는 1인당 25달러이고,"
+    },
+    {
+      "s": 28.24,
+      "e": 31.38,
+      "sp": "M",
+      "en": "and the bus tour is $30 each.",
+      "ko": "버스 투어는 1인당 30달러야."
+    },
+    {
+      "s": 32.31,
+      "e": 33.98,
+      "sp": "W",
+      "en": "Let's go for the bus tour.",
+      "ko": "버스 투어로 해요."
+    },
+    {
+      "s": 34.74,
+      "e": 38.1,
+      "sp": "W",
+      "en": "Walking around sounds tiring for the first day.",
+      "ko": "첫날부터 걸어 다니는 건 피곤할 것 같아요."
+    },
+    {
+      "s": 38.92,
+      "e": 42.2,
+      "sp": "M",
+      "en": "Okay, I'll buy two bus tour tickets.",
+      "ko": "좋아, 버스 투어 티켓 두 장 살게."
+    },
+    {
+      "s": 42.88,
+      "e": 43.2,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "좋아요."
+    },
+    {
+      "s": 44.04,
+      "e": 44.72,
+      "sp": "W",
+      "en": "Oh wait,",
+      "ko": "아, 잠깐만요,"
+    },
+    {
+      "s": 45.3,
+      "e": 46.84,
+      "sp": "W",
+      "en": "there are discount options.",
+      "ko": "할인 옵션이 있어요."
+    },
+    {
+      "s": 47.56,
+      "e": 48.96,
+      "sp": "M",
+      "en": "Yeah, you're right.",
+      "ko": "응, 맞네."
+    },
+    {
+      "s": 48.96,
+      "e": 56.84,
+      "sp": "M",
+      "en": "We can get a 10% discount if we purchase our tickets two weeks ahead of the tour date.",
+      "ko": "투어 날짜보다 2주 먼저 티켓을 구매하면 10% 할인을 받을 수 있어."
+    },
+    {
+      "s": 57.34,
+      "e": 58.12,
+      "sp": "W",
+      "en": "That's awesome.",
+      "ko": "멋지네요."
+    },
+    {
+      "s": 58.96,
+      "e": 60.56,
+      "sp": "M",
+      "en": "I'll make the payment now.",
+      "ko": "지금 결제할게."
+    }
+  ],
+  "glossary": {
+    "guided": "가이드가 있는",
+    "purchase": "구매하다",
+    "walking tour": "도보 투어",
+    "per person": "1인당",
+    "tiring": "피곤하게 만드는",
+    "discount": "할인",
+    "ahead of": "~보다 앞서",
+    "awesome": "멋진, 굉장한",
+    "payment": "결제"
+  },
+  "vocab": [
+    {
+      "w": "guided tour",
+      "ko": "가이드 동행 투어"
+    },
+    {
+      "w": "purchase",
+      "ko": "구매하다"
+    },
+    {
+      "w": "per person",
+      "ko": "1인당"
+    },
+    {
+      "w": "tiring",
+      "ko": "피곤한, 힘든"
+    },
+    {
+      "w": "discount",
+      "ko": "할인"
+    },
+    {
+      "w": "ahead of",
+      "ko": "~보다 미리, 앞서"
+    },
+    {
+      "w": "make the payment",
+      "ko": "결제하다"
+    }
+  ],
+  "key": [
+    "walking tour",
+    "$25",
+    "bus tour",
+    "$30",
+    "10% discount",
+    "two weeks"
+  ],
+  "notes": [
+    "선택 상품: 버스 투어 $30 × 2명 = $60 (도보 투어 $25 제외)",
+    "할인 조건: 2주 전 사전 구매 시 10% 할인 적용",
+    "최종 결제 금액 계산: $60 × 0.9 = $54"
+  ]
+}

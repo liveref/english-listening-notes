@@ -1,0 +1,151 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_06",
+  "category": "22회",
+  "name": "H1_edu_22_06.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_06.mp3",
+  "title": "시험 대비 실전 환경 연습",
+  "lines": [
+    {
+      "s": 0.82,
+      "e": 1.82,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 14.82,
+      "e": 17.14,
+      "sp": "M",
+      "en": "Your exam is a month away, right?",
+      "ko": "시험이 한 달 남았지, 그렇지?"
+    },
+    {
+      "s": 17.54,
+      "e": 18.16,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 18.84,
+      "e": 21.92,
+      "sp": "W",
+      "en": "How did you spend the last month before the exam?",
+      "ko": "넌 시험 전 마지막 한 달을 어떻게 보냈어?"
+    },
+    {
+      "s": 22.72,
+      "e": 29.84,
+      "sp": "M",
+      "en": "Well, I rehearsed the whole exam session in an environment similar to the one where the actual exam will take place.",
+      "ko": "음, 실제 시험이 치러질 곳과 비슷한 환경에서 시험 전체 과정을 예행연습했어."
+    },
+    {
+      "s": 29.84,
+      "e": 31.8,
+      "sp": "W",
+      "en": "I don't know what you mean.",
+      "ko": "무슨 말인지 잘 모르겠어."
+    },
+    {
+      "s": 32.44,
+      "e": 34.62,
+      "sp": "M",
+      "en": "If you want to do well on the test,",
+      "ko": "시험을 잘 보고 싶으면,"
+    },
+    {
+      "s": 35.24,
+      "e": 38.4,
+      "sp": "M",
+      "en": "find a place that's like the one where you will take the test.",
+      "ko": "시험 볼 곳과 비슷한 장소를 찾아."
+    },
+    {
+      "s": 39.14,
+      "e": 42.5,
+      "sp": "W",
+      "en": "And study there as if I am taking the real test?",
+      "ko": "그리고 거기서 진짜 시험을 보는 것처럼 공부하라고?"
+    },
+    {
+      "s": 43.18,
+      "e": 43.54,
+      "sp": "M",
+      "en": "Exactly.",
+      "ko": "정확해."
+    },
+    {
+      "s": 44.74,
+      "e": 50.32,
+      "sp": "M",
+      "en": "Experts say that such practice makes you less nervous and helps you recall information better.",
+      "ko": "전문가들은 그런 연습이 긴장을 덜 하게 해 주고 정보를 더 잘 떠올리도록 도와준다고 해."
+    },
+    {
+      "s": 50.32,
+      "e": 51.66,
+      "sp": "W",
+      "en": "Great advice.",
+      "ko": "정말 좋은 조언이네."
+    },
+    {
+      "s": 52.5,
+      "e": 53.08,
+      "sp": "W",
+      "en": "I'll try it.",
+      "ko": "해 볼게."
+    }
+  ],
+  "glossary": {
+    "exam": "시험",
+    "month": "달",
+    "rehearsed": "예행연습했다",
+    "session": "시간, 과정",
+    "environment": "환경",
+    "similar": "비슷한",
+    "actual": "실제의",
+    "experts": "전문가들",
+    "nervous": "긴장한",
+    "recall": "기억해 내다",
+    "advice": "조언"
+  },
+  "vocab": [
+    {
+      "w": "rehearse",
+      "ko": "예행연습하다"
+    },
+    {
+      "w": "environment",
+      "ko": "환경"
+    },
+    {
+      "w": "take place",
+      "ko": "열리다, 치러지다"
+    },
+    {
+      "w": "as if",
+      "ko": "마치 ~인 것처럼"
+    },
+    {
+      "w": "recall",
+      "ko": "떠올리다, 상기하다"
+    },
+    {
+      "w": "expert",
+      "ko": "전문가"
+    }
+  ],
+  "key": [
+    "rehearsed",
+    "environment",
+    "actual exam",
+    "less nervous",
+    "recall"
+  ],
+  "notes": [
+    "여자의 시험이 한 달 남았다.",
+    "남자는 실제 시험장과 비슷한 환경에서 실전처럼 예행연습하라고 조언한다.",
+    "효과: 긴장 완화 및 정보 기억력 향상"
+  ]
+}

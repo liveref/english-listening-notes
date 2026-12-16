@@ -1,0 +1,126 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_11",
+  "category": "23회",
+  "name": "H1_edu_23_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__23회_H1_edu_23_11.mp3",
+  "title": "영화 A Frozen World 소개",
+  "lines": [
+    {
+      "s": 8.96,
+      "e": 11.08,
+      "sp": "M",
+      "en": "Hello movie goers!",
+      "ko": "영화 팬 여러분 안녕하세요!"
+    },
+    {
+      "s": 11.62,
+      "e": 18.06,
+      "sp": "M",
+      "en": "Today I'd like to introduce a natural disaster movie called A Frozen World.",
+      "ko": "오늘은 <A Frozen World>라는 자연재해 영화를 소개해 드리려고 합니다."
+    },
+    {
+      "s": 19.04,
+      "e": 25.36,
+      "sp": "M",
+      "en": "This is a Hollywood blockbuster movie starring Sandra Golden and Jeff Bridges.",
+      "ko": "이 영화는 산드라 골든과 제프 브리지스가 주연한 할리우드 블록버스터입니다."
+    },
+    {
+      "s": 25.36,
+      "e": 33.0,
+      "sp": "M",
+      "en": "It is a remake of the 2000 film Ice Village directed by George Miller.",
+      "ko": "조지 밀러 감독의 2000년 영화 <Ice Village>를 리메이크한 작품이죠."
+    },
+    {
+      "s": 33.88,
+      "e": 36.24,
+      "sp": "M",
+      "en": "Due to advanced film technology,",
+      "ko": "발전된 영화 기술 덕분에,"
+    },
+    {
+      "s": 36.98,
+      "e": 40.78,
+      "sp": "M",
+      "en": "the movie is very realistic and dynamic.",
+      "ko": "영화가 매우 사실적이고 역동적입니다."
+    },
+    {
+      "s": 41.58,
+      "e": 51.06,
+      "sp": "M",
+      "en": "I bet you will not be able to take your eyes off the screen for the full 124 minutes of the movie.",
+      "ko": "장담하건대 124분의 러닝타임 내내 화면에서 눈을 떼지 못하실 겁니다."
+    },
+    {
+      "s": 51.06,
+      "e": 54.92,
+      "sp": "M",
+      "en": "You can now enjoy this film at the theater.",
+      "ko": "지금 바로 극장에서 이 영화를 즐기실 수 있습니다."
+    }
+  ],
+  "glossary": {
+    "natural disaster": "자연재해",
+    "introduce": "소개하다",
+    "blockbuster": "대작, 블록버스터",
+    "star": "주연하다",
+    "remake": "리메이크작",
+    "direct": "연출하다, 감독하다",
+    "due to": "~때문에",
+    "advanced": "발전된, 선진의",
+    "technology": "기술",
+    "realistic": "사실적인",
+    "dynamic": "역동적인",
+    "theater": "극장"
+  },
+  "vocab": [
+    {
+      "w": "natural disaster",
+      "ko": "자연재해"
+    },
+    {
+      "w": "star",
+      "ko": "(영화 등에) 주연으로 나오다"
+    },
+    {
+      "w": "remake",
+      "ko": "리메이크(작)"
+    },
+    {
+      "w": "due to",
+      "ko": "~덕분에, ~때문에"
+    },
+    {
+      "w": "advanced",
+      "ko": "발전된, 첨단의"
+    },
+    {
+      "w": "realistic",
+      "ko": "현실적인, 사실적인"
+    },
+    {
+      "w": "dynamic",
+      "ko": "역동적인"
+    },
+    {
+      "w": "take one's eyes off",
+      "ko": "~에서 눈을 떼다"
+    }
+  ],
+  "key": [
+    "natural disaster",
+    "A Frozen World",
+    "remake",
+    "2000",
+    "124 minutes"
+  ],
+  "notes": [
+    "장르 및 제목: 자연재해 영화 <A Frozen World>",
+    "주연: Sandra Golden, Jeff Bridges",
+    "원작: George Miller 감독의 2000년작 <Ice Village> 리메이크",
+    "상영 시간: 124분 (현재 극장 상영 중)"
+  ]
+}

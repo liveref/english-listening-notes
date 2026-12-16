@@ -1,0 +1,201 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_01",
+  "category": "22회",
+  "name": "H1_edu_22_01.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__22회_H1_edu_22_01.mp3",
+  "title": "침대 옆 작은 탁자 고르기",
+  "lines": [
+    {
+      "s": 0.78,
+      "e": 9.82,
+      "sp": "M",
+      "en": "Welcome to Homestyle Furniture.",
+      "ko": "홈스타일 가구에 오신 것을 환영합니다."
+    },
+    {
+      "s": 10.46,
+      "e": 11.4,
+      "sp": "M",
+      "en": "Can I help you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 11.88,
+      "e": 12.24,
+      "sp": "W",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 12.72,
+      "e": 16.28,
+      "sp": "W",
+      "en": "I'm looking for a small table to put next to my bed.",
+      "ko": "침대 옆에 둘 작은 탁자를 찾고 있어요."
+    },
+    {
+      "s": 17.16,
+      "e": 17.44,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 18.16,
+      "e": 20.78,
+      "sp": "M",
+      "en": "We have round ones and square ones.",
+      "ko": "둥근 것과 사각형 것이 있습니다."
+    },
+    {
+      "s": 21.7,
+      "e": 23.12,
+      "sp": "M",
+      "en": "Which shape do you prefer?",
+      "ko": "어떤 모양을 선호하세요?"
+    },
+    {
+      "s": 24.16,
+      "e": 27.24,
+      "sp": "W",
+      "en": "I think a round one would go well with my room.",
+      "ko": "둥근 것이 제 방에 잘 어울릴 것 같아요."
+    },
+    {
+      "s": 28.0,
+      "e": 28.58,
+      "sp": "M",
+      "en": "Good choice.",
+      "ko": "좋은 선택입니다."
+    },
+    {
+      "s": 29.46,
+      "e": 31.48,
+      "sp": "M",
+      "en": "Would you like one with three legs?",
+      "ko": "다리가 세 개인 걸로 하시겠어요?"
+    },
+    {
+      "s": 32.22,
+      "e": 32.68,
+      "sp": "W",
+      "en": "Oh yes.",
+      "ko": "아 네."
+    },
+    {
+      "s": 33.34,
+      "e": 35.24,
+      "sp": "W",
+      "en": "That style looks more unique.",
+      "ko": "그 스타일이 더 독특해 보이네요."
+    },
+    {
+      "s": 36.26,
+      "e": 38.46,
+      "sp": "W",
+      "en": "I'll take a table with three legs.",
+      "ko": "다리가 세 개인 탁자로 할게요."
+    },
+    {
+      "s": 39.22,
+      "e": 39.66,
+      "sp": "M",
+      "en": "Great.",
+      "ko": "좋습니다."
+    },
+    {
+      "s": 40.48,
+      "e": 44.12,
+      "sp": "M",
+      "en": "We also have tables with an extra shelf underneath.",
+      "ko": "아래에 추가 선반이 달린 탁자도 있습니다."
+    },
+    {
+      "s": 45.22,
+      "e": 46.08,
+      "sp": "M",
+      "en": "Would you like that?",
+      "ko": "그걸로 하시겠어요?"
+    },
+    {
+      "s": 46.58,
+      "e": 47.28,
+      "sp": "W",
+      "en": "Yes, please.",
+      "ko": "네, 주세요."
+    },
+    {
+      "s": 48.12,
+      "e": 50.24,
+      "sp": "W",
+      "en": "That'd be useful for storing my books.",
+      "ko": "책을 보관하는 데 유용할 것 같아요."
+    },
+    {
+      "s": 51.2,
+      "e": 51.58,
+      "sp": "M",
+      "en": "Perfect.",
+      "ko": "완벽합니다."
+    },
+    {
+      "s": 52.3,
+      "e": 53.92,
+      "sp": "M",
+      "en": "I'll get that ready for you.",
+      "ko": "준비해 드리겠습니다."
+    }
+  ],
+  "glossary": {
+    "furniture": "가구",
+    "round": "둥근",
+    "square": "사각형의",
+    "shape": "모양",
+    "prefer": "선호하다",
+    "legs": "다리들",
+    "unique": "독특한",
+    "extra": "추가의",
+    "shelf": "선반",
+    "underneath": "아래에",
+    "useful": "유용한",
+    "storing": "보관하는"
+  },
+  "vocab": [
+    {
+      "w": "go well with",
+      "ko": "~와 잘 어울리다"
+    },
+    {
+      "w": "prefer",
+      "ko": "선호하다"
+    },
+    {
+      "w": "unique",
+      "ko": "독특한"
+    },
+    {
+      "w": "extra shelf",
+      "ko": "추가 선반"
+    },
+    {
+      "w": "underneath",
+      "ko": "아래쪽에"
+    },
+    {
+      "w": "store",
+      "ko": "보관하다"
+    }
+  ],
+  "key": [
+    "round",
+    "three legs",
+    "unique",
+    "shelf",
+    "underneath",
+    "books"
+  ],
+  "notes": [
+    "여자는 침대 옆에 둘 작은 탁자를 고르고 있다.",
+    "조건: 둥근 모양(round), 다리 3개(three legs), 아래 추가 선반(extra shelf underneath) 포함"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_07",
+  "category": "03회",
+  "name": "H1_edu_03_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_07.mp3",
+  "title": "영화 티켓 예매와 할인",
+  "lines": [
+    {
+      "s": 10.79,
+      "e": 14.77,
+      "sp": "W",
+      "en": "I'd like to buy two tickets for the movie Birdman.",
+      "ko": "영화 ‘버드맨’ 티켓 두 장 사고 싶습니다."
+    },
+    {
+      "s": 15.39,
+      "e": 18.05,
+      "sp": "M",
+      "en": "There are two showings left for today.",
+      "ko": "오늘 상영은 두 번 남아 있습니다."
+    },
+    {
+      "s": 18.87,
+      "e": 22.75,
+      "sp": "M",
+      "en": "One is at 7pm and the other one is at 10pm.",
+      "ko": "하나는 오후 7시고 다른 하나는 오후 10시입니다."
+    },
+    {
+      "s": 23.79,
+      "e": 24.93,
+      "sp": "W",
+      "en": "How much are the tickets?",
+      "ko": "티켓은 얼마인가요?"
+    },
+    {
+      "s": 24.93,
+      "e": 31.19,
+      "sp": "M",
+      "en": "The 7pm showing is $20 and the 10pm showing is $15.",
+      "ko": "오후 7시 상영은 20달러이고 오후 10시 상영은 15달러입니다."
+    },
+    {
+      "s": 32.37,
+      "e": 35.17,
+      "sp": "W",
+      "en": "Why is 7pm showing more expensive?",
+      "ko": "왜 오후 7시 상영이 더 비싼가요?"
+    },
+    {
+      "s": 36.11,
+      "e": 38.93,
+      "sp": "M",
+      "en": "It is a peak time between 6 and 9pm.",
+      "ko": "오후 6시부터 9시 사이는 피크 타임이거든요."
+    },
+    {
+      "s": 39.55,
+      "e": 40.01,
+      "sp": "W",
+      "en": "Okay,",
+      "ko": "알겠습니다,"
+    },
+    {
+      "s": 40.55,
+      "e": 42.81,
+      "sp": "W",
+      "en": "I'll take two seats for 7pm.",
+      "ko": "오후 7시로 두 자리 주세요."
+    },
+    {
+      "s": 43.69,
+      "e": 46.21,
+      "sp": "W",
+      "en": "Can I use this 10% discount coupon?",
+      "ko": "이 10% 할인 쿠폰을 사용할 수 있나요?"
+    },
+    {
+      "s": 47.07,
+      "e": 47.49,
+      "sp": "M",
+      "en": "Of course.",
+      "ko": "물론이죠."
+    },
+    {
+      "s": 48.33,
+      "e": 53.89,
+      "sp": "M",
+      "en": "So that's two tickets for Birdman at 7pm with a 10% discount.",
+      "ko": "그럼 오후 7시 ‘버드맨’ 티켓 두 장에 10% 할인 적용됩니다."
+    },
+    {
+      "s": 53.89,
+      "e": 54.67,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "네,"
+    },
+    {
+      "s": 55.37,
+      "e": 56.69,
+      "sp": "W",
+      "en": "here's my credit card.",
+      "ko": "여기 제 신용카드입니다."
+    }
+  ],
+  "glossary": {
+    "tickets": "티켓, 표",
+    "movie": "영화",
+    "showings": "상영",
+    "left": "남은",
+    "expensive": "비싼",
+    "peak": "최고조의, 피크",
+    "between": "~ 사이에",
+    "seats": "좌석",
+    "discount": "할인",
+    "coupon": "쿠폰",
+    "credit": "신용",
+    "card": "카드"
+  },
+  "vocab": [
+    {
+      "w": "showing",
+      "ko": "(영화의) 상영"
+    },
+    {
+      "w": "peak time",
+      "ko": "혼잡 시간대, 피크 타임"
+    },
+    {
+      "w": "discount coupon",
+      "ko": "할인 쿠폰"
+    },
+    {
+      "w": "credit card",
+      "ko": "신용카드"
+    },
+    {
+      "w": "take seats",
+      "ko": "좌석을 구매/선택하다"
+    },
+    {
+      "w": "expensive",
+      "ko": "비싼"
+    }
+  ],
+  "key": [
+    "tickets",
+    "showings",
+    "expensive",
+    "peak",
+    "discount",
+    "coupon"
+  ],
+  "notes": [
+    "선택 영화 및 시간: Birdman, 오후 7시 상영 2장 (피크 타임 6~9시)",
+    "정가: 오후 7시 $20 × 2장 = $40 (오후 10시 상영은 $15)",
+    "할인 적용: 10% 할인 쿠폰 사용 → $40 - $4 = $36"
+  ]
+}

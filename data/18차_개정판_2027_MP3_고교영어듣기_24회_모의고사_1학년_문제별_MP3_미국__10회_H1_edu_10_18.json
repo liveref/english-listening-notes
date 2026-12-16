@@ -1,0 +1,185 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_18",
+  "category": "10회",
+  "name": "H1_edu_10_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__10회_H1_edu_10_18.mp3",
+  "title": "오랜만에 만난 친구의 근황",
+  "lines": [
+    {
+      "s": 4.24,
+      "e": 4.9,
+      "sp": "M",
+      "en": "Hey, Nancy.",
+      "ko": "안녕, 낸시."
+    },
+    {
+      "s": 13.02,
+      "e": 13.88,
+      "sp": "M",
+      "en": "Long time no see.",
+      "ko": "오랜만이야."
+    },
+    {
+      "s": 14.54,
+      "e": 15.12,
+      "sp": "M",
+      "en": "How have you been?",
+      "ko": "잘 지냈어?"
+    },
+    {
+      "s": 15.66,
+      "e": 15.98,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "아주 잘 지냈어."
+    },
+    {
+      "s": 16.76,
+      "e": 19.36,
+      "sp": "W",
+      "en": "It's been a long time since we last saw each other.",
+      "ko": "우리 마지막으로 본 지 정말 오래됐네."
+    },
+    {
+      "s": 20.0,
+      "e": 24.16,
+      "sp": "M",
+      "en": "Yeah, I think it was at graduation when we saw each other the last time.",
+      "ko": "응, 마지막으로 본 게 졸업식 때였던 것 같아."
+    },
+    {
+      "s": 24.7,
+      "e": 26.04,
+      "sp": "M",
+      "en": "What do you do these days?",
+      "ko": "요즘 뭐 하면서 지내?"
+    },
+    {
+      "s": 26.56,
+      "e": 27.34,
+      "sp": "M",
+      "en": "Did you get a job?",
+      "ko": "취직했어?"
+    },
+    {
+      "s": 28.0,
+      "e": 29.7,
+      "sp": "W",
+      "en": "I became a freelance writer.",
+      "ko": "나 프리랜서 작가가 됐어."
+    },
+    {
+      "s": 30.46,
+      "e": 32.2,
+      "sp": "W",
+      "en": "I write for Time and Newsweek.",
+      "ko": "타임지랑 뉴스위크에 기사를 써."
+    },
+    {
+      "s": 32.98,
+      "e": 33.98,
+      "sp": "W",
+      "en": "It's a lot of fun.",
+      "ko": "정말 재미있어."
+    },
+    {
+      "s": 34.46,
+      "e": 35.96,
+      "sp": "M",
+      "en": "That's very good for you.",
+      "ko": "정말 잘됐구나."
+    },
+    {
+      "s": 36.4,
+      "e": 38.44,
+      "sp": "M",
+      "en": "I always thought you'd be a writer someday.",
+      "ko": "넌 언젠가 꼭 작가가 될 줄 알았어."
+    },
+    {
+      "s": 39.06,
+      "e": 43.64,
+      "sp": "M",
+      "en": "You like books so much and won many writing competitions when we were in school.",
+      "ko": "학창 시절에 책도 정말 좋아하고 글짓기 대회에서 상도 많이 탔잖아."
+    },
+    {
+      "s": 44.26,
+      "e": 45.38,
+      "sp": "W",
+      "en": "What a surprise.",
+      "ko": "정말 놀랍네."
+    },
+    {
+      "s": 46.3,
+      "e": 48.56,
+      "sp": "W",
+      "en": "You remember many things about me, Dan.",
+      "ko": "댄, 너 나에 대해 많은 걸 기억하고 있구나."
+    },
+    {
+      "s": 49.36,
+      "e": 50.22,
+      "sp": "W",
+      "en": "How about you?",
+      "ko": "너는 어때?"
+    },
+    {
+      "s": 50.9,
+      "e": 52.18,
+      "sp": "W",
+      "en": "What do you do for a living?",
+      "ko": "무슨 일 하며 지내?"
+    }
+  ],
+  "glossary": {
+    "graduation": "졸업",
+    "job": "직업, 일자리",
+    "became": "되었다",
+    "freelance": "프리랜서의",
+    "writer": "작가, 기자",
+    "fun": "재미",
+    "someday": "언젠가",
+    "competitions": "대회",
+    "surprise": "놀라움",
+    "remember": "기억하다",
+    "living": "생계"
+  },
+  "vocab": [
+    {
+      "w": "long time no see",
+      "ko": "오랜만이야"
+    },
+    {
+      "w": "graduation",
+      "ko": "졸업"
+    },
+    {
+      "w": "freelance writer",
+      "ko": "프리랜서 작가"
+    },
+    {
+      "w": "competition",
+      "ko": "대회, 경쟁"
+    },
+    {
+      "w": "do for a living",
+      "ko": "생계로 ~을 하다(직업이 ~이다)"
+    },
+    {
+      "w": "what a surprise",
+      "ko": "정말 놀랍네"
+    }
+  ],
+  "key": [
+    "graduation",
+    "freelance",
+    "writer",
+    "competitions",
+    "living"
+  ],
+  "notes": [
+    "댄과 낸시가 졸업식 이후 오랜만에 만나 근황을 나눔.",
+    "낸시는 타임지와 뉴스위크에 기고하는 프리랜서 작가가 되었음."
+  ]
+}

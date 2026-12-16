@@ -1,0 +1,175 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_12",
+  "category": "13회",
+  "name": "H1_edu_13_12.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_12.mp3",
+  "title": "레인보우 캠핑장 이용 안내",
+  "lines": [
+    {
+      "s": 10.25,
+      "e": 14.91,
+      "sp": "W",
+      "en": "Are you looking for a campground for your family?",
+      "ko": "가족을 위한 캠핑장을 찾고 계신가요?"
+    },
+    {
+      "s": 15.77,
+      "e": 21.71,
+      "sp": "W",
+      "en": "Then Rainbow Campgrounds, which is only a one-hour drive from downtown,",
+      "ko": "그렇다면 시내에서 차로 단 1시간 거리에 있는 레인보우 캠핑장이,"
+    },
+    {
+      "s": 22.61,
+      "e": 24.29,
+      "sp": "W",
+      "en": "should be perfect for you.",
+      "ko": "여러분께 딱 맞을 것입니다."
+    },
+    {
+      "s": 24.8,
+      "e": 26.51,
+      "sp": "W",
+      "en": "If you are a beginner,",
+      "ko": "초보자이시라면,"
+    },
+    {
+      "s": 27.27,
+      "e": 30.79,
+      "sp": "W",
+      "en": "we can lend you everything you need for camping,",
+      "ko": "캠핑에 필요한 모든 것을 빌려 드릴 수 있습니다,"
+    },
+    {
+      "s": 31.59,
+      "e": 34.43,
+      "sp": "W",
+      "en": "including tents and sleeping bags.",
+      "ko": "텐트와 침낭을 포함해서요."
+    },
+    {
+      "s": 35.43,
+      "e": 37.79,
+      "sp": "W",
+      "en": "We also have a large pool,",
+      "ko": "큰 수영장도 갖추고 있어서,"
+    },
+    {
+      "s": 38.45,
+      "e": 40.43,
+      "sp": "W",
+      "en": "so kids will love it.",
+      "ko": "아이들이 정말 좋아할 겁니다."
+    },
+    {
+      "s": 41.17,
+      "e": 41.69,
+      "sp": "W",
+      "en": "Plus,",
+      "ko": "게다가,"
+    },
+    {
+      "s": 42.29,
+      "e": 44.73,
+      "sp": "W",
+      "en": "don't worry about barbecue gear,",
+      "ko": "바비큐 장비 걱정도 하지 마세요,"
+    },
+    {
+      "s": 45.29,
+      "e": 49.17,
+      "sp": "W",
+      "en": "because we'll provide everything you need for free.",
+      "ko": "필요한 모든 것을 무료로 제공해 드립니다."
+    },
+    {
+      "s": 50.06,
+      "e": 53.17,
+      "sp": "W",
+      "en": "Fees depend on the size of the campsite.",
+      "ko": "요금은 캠프 사이트 크기에 따라 달라집니다."
+    },
+    {
+      "s": 54.01,
+      "e": 58.77,
+      "sp": "W",
+      "en": "Small ones for a single family cost $50 per night,",
+      "ko": "한 가족용 소형 사이트는 1박에 50달러이고,"
+    },
+    {
+      "s": 59.75,
+      "e": 61.77,
+      "sp": "W",
+      "en": "and larger ones are $80.",
+      "ko": "더 큰 사이트는 80달러입니다."
+    },
+    {
+      "s": 62.69,
+      "e": 67.25,
+      "sp": "W",
+      "en": "We'll do our best to make your camping trip unforgettable.",
+      "ko": "여러분의 캠핑 여행이 잊지 못할 추억이 되도록 최선을 다하겠습니다."
+    },
+    {
+      "s": 68.81,
+      "e": 69.29,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "감사합니다."
+    }
+  ],
+  "glossary": {
+    "campground": "캠핑장",
+    "downtown": "시내",
+    "beginner": "초보자",
+    "lend": "빌려주다",
+    "tent": "텐트",
+    "pool": "수영장",
+    "barbecue": "바비큐",
+    "gear": "장비",
+    "provide": "제공하다",
+    "fee": "요금",
+    "depend": "달라지다",
+    "campsite": "캠프 사이트",
+    "unforgettable": "잊을 수 없는"
+  },
+  "vocab": [
+    {
+      "w": "campground",
+      "ko": "캠핑장"
+    },
+    {
+      "w": "sleeping bag",
+      "ko": "침낭"
+    },
+    {
+      "w": "barbecue gear",
+      "ko": "바비큐 장비"
+    },
+    {
+      "w": "for free",
+      "ko": "무료로"
+    },
+    {
+      "w": "depend on",
+      "ko": "~에 따라 달라지다"
+    },
+    {
+      "w": "unforgettable",
+      "ko": "잊을 수 없는"
+    }
+  ],
+  "key": [
+    "campground",
+    "downtown",
+    "beginner",
+    "pool",
+    "barbecue",
+    "campsite"
+  ],
+  "notes": [
+    "위치: 시내에서 차로 1시간 거리 (Rainbow Campgrounds)",
+    "제공/대여: 텐트·침낭 대여 가능, 바비큐 장비 무료 제공, 대형 수영장 보유",
+    "1박 요금: 소형(1가족용) $50, 대형 $80"
+  ]
+}

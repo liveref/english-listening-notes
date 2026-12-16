@@ -1,0 +1,186 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_09",
+  "category": "14회",
+  "name": "H1_edu_14_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_09.mp3",
+  "title": "5번 테이블 디저트 메뉴판 전달",
+  "lines": [
+    {
+      "s": 1.82,
+      "e": 10.76,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.76,
+      "e": 10.76,
+      "sp": "W",
+      "en": "Larry,",
+      "ko": "래리,"
+    },
+    {
+      "s": 11.56,
+      "e": 14.04,
+      "sp": "W",
+      "en": "did you serve coffee at Table 3?",
+      "ko": "3번 테이블에 커피 서빙했어?"
+    },
+    {
+      "s": 14.54,
+      "e": 15.08,
+      "sp": "M",
+      "en": "I did.",
+      "ko": "했어."
+    },
+    {
+      "s": 15.82,
+      "e": 18.14,
+      "sp": "M",
+      "en": "I think they'll ask for the bill soon.",
+      "ko": "곧 계산서를 요청할 것 같아."
+    },
+    {
+      "s": 18.74,
+      "e": 19.04,
+      "sp": "W",
+      "en": "Good.",
+      "ko": "좋아."
+    },
+    {
+      "s": 19.92,
+      "e": 21.36,
+      "sp": "W",
+      "en": "Do you have a second then?",
+      "ko": "그럼 잠깐 시간 있어?"
+    },
+    {
+      "s": 21.68,
+      "e": 21.92,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 22.64,
+      "e": 23.08,
+      "sp": "M",
+      "en": "What's up?",
+      "ko": "무슨 일이야?"
+    },
+    {
+      "s": 23.6,
+      "e": 26.4,
+      "sp": "W",
+      "en": "I need to take care of an online order,",
+      "ko": "온라인 주문을 처리해야 하는데,"
+    },
+    {
+      "s": 26.86,
+      "e": 29.24,
+      "sp": "W",
+      "en": "but the customers at Table 5 are waiting.",
+      "ko": "5번 테이블 손님들이 기다리고 계셔."
+    },
+    {
+      "s": 29.92,
+      "e": 32.04,
+      "sp": "M",
+      "en": "Do you want me to take their order?",
+      "ko": "주문을 받아 줄까?"
+    },
+    {
+      "s": 32.86,
+      "e": 34.76,
+      "sp": "W",
+      "en": "Actually, I already got it.",
+      "ko": "사실 이미 받았어."
+    },
+    {
+      "s": 35.6,
+      "e": 37.08,
+      "sp": "W",
+      "en": "Could you just bring them the menu?",
+      "ko": "메뉴판만 좀 갖다 줄래?"
+    },
+    {
+      "s": 37.88,
+      "e": 40.24,
+      "sp": "W",
+      "en": "They want to see the dessert options again.",
+      "ko": "디저트 옵션을 다시 보고 싶어 하셔."
+    },
+    {
+      "s": 40.82,
+      "e": 41.38,
+      "sp": "M",
+      "en": "Got it.",
+      "ko": "알았어."
+    },
+    {
+      "s": 42.1,
+      "e": 44.5,
+      "sp": "M",
+      "en": "I'll take the menu to them right now.",
+      "ko": "지금 바로 메뉴판 갖다 드릴게."
+    },
+    {
+      "s": 45.16,
+      "e": 45.74,
+      "sp": "W",
+      "en": "Thank you.",
+      "ko": "고마워."
+    }
+  ],
+  "glossary": {
+    "serve": "서빙하다",
+    "bill": "계산서",
+    "second": "잠깐, 초",
+    "online": "온라인",
+    "order": "주문",
+    "customer": "손님",
+    "already": "이미",
+    "menu": "메뉴판",
+    "dessert": "디저트",
+    "option": "선택지"
+  },
+  "vocab": [
+    {
+      "w": "serve",
+      "ko": "음식을 제공하다, 서빙하다"
+    },
+    {
+      "w": "ask for the bill",
+      "ko": "계산서를 요청하다"
+    },
+    {
+      "w": "take care of",
+      "ko": "처리하다"
+    },
+    {
+      "w": "take an order",
+      "ko": "주문을 받다"
+    },
+    {
+      "w": "dessert option",
+      "ko": "디저트 선택 메뉴"
+    },
+    {
+      "w": "have a second",
+      "ko": "잠깐 시간 있다"
+    }
+  ],
+  "key": [
+    "serve",
+    "bill",
+    "online",
+    "table",
+    "menu",
+    "dessert"
+  ],
+  "notes": [
+    "3번 테이블: 커피 서빙 완료(곧 계산서 요청 예상)",
+    "여자 할 일: 온라인 주문 처리",
+    "남자 할 일: 5번 테이블에 메뉴판 갖다주기(디저트 메뉴 재확인용)"
+  ]
+}

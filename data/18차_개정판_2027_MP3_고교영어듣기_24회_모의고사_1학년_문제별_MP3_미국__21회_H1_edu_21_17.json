@@ -1,0 +1,172 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_17",
+  "category": "21회",
+  "name": "H1_edu_21_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__21회_H1_edu_21_17.mp3",
+  "title": "과학 보고서와 발표 연습",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 10.15,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.09,
+      "e": 11.93,
+      "sp": "W",
+      "en": "Hi, Eric.",
+      "ko": "안녕, 에릭."
+    },
+    {
+      "s": 12.65,
+      "e": 14.67,
+      "sp": "W",
+      "en": "Have you finished your science report?",
+      "ko": "과학 보고서 다 끝냈어?"
+    },
+    {
+      "s": 15.37,
+      "e": 15.83,
+      "sp": "M",
+      "en": "Almost.",
+      "ko": "거의 다."
+    },
+    {
+      "s": 16.73,
+      "e": 19.21,
+      "sp": "M",
+      "en": "I just need to add the final charts.",
+      "ko": "마지막 도표들만 추가하면 돼."
+    },
+    {
+      "s": 20.25,
+      "e": 24.77,
+      "sp": "W",
+      "en": "I think it's unfair to ask us to give a presentation as well.",
+      "ko": "우리에게 발표까지 시키는 건 불공평한 것 같아."
+    },
+    {
+      "s": 25.47,
+      "e": 26.41,
+      "sp": "M",
+      "en": "Isn't it, though?",
+      "ko": "그치, 안 그래?"
+    },
+    {
+      "s": 27.09,
+      "e": 30.25,
+      "sp": "M",
+      "en": "We did experiments and are writing reports.",
+      "ko": "실험도 하고 보고서도 쓰고 있는데."
+    },
+    {
+      "s": 31.19,
+      "e": 33.61,
+      "sp": "M",
+      "en": "And now we have to do a presentation,",
+      "ko": "이제 발표까지 해야 하잖아,"
+    },
+    {
+      "s": 34.41,
+      "e": 34.57,
+      "sp": "M",
+      "en": "too.",
+      "ko": "말이야."
+    },
+    {
+      "s": 35.17,
+      "e": 37.67,
+      "sp": "W",
+      "en": "It's too much work for one subject.",
+      "ko": "한 과목 치고는 할 일이 너무 많아."
+    },
+    {
+      "s": 38.59,
+      "e": 39.15,
+      "sp": "M",
+      "en": "I agree.",
+      "ko": "동의해."
+    },
+    {
+      "s": 39.95,
+      "e": 40.37,
+      "sp": "M",
+      "en": "Anyway,",
+      "ko": "어쨌든,"
+    },
+    {
+      "s": 40.91,
+      "e": 45.51,
+      "sp": "M",
+      "en": "I'm going to practice my presentation after finishing the report.",
+      "ko": "보고서 끝내면 발표 연습할 거야."
+    },
+    {
+      "s": 46.17,
+      "e": 46.77,
+      "sp": "W",
+      "en": "Me, too.",
+      "ko": "나도."
+    },
+    {
+      "s": 47.59,
+      "e": 51.33,
+      "sp": "W",
+      "en": "Would you like to practice together and give each other feedback?",
+      "ko": "같이 연습하면서 서로 피드백해 줄래?"
+    }
+  ],
+  "glossary": {
+    "science": "과학",
+    "report": "보고서",
+    "almost": "거의",
+    "charts": "도표, 차트",
+    "unfair": "불공평한",
+    "presentation": "발표",
+    "experiments": "실험들",
+    "subject": "과목",
+    "practice": "연습하다",
+    "feedback": "피드백, 의견"
+  },
+  "vocab": [
+    {
+      "w": "unfair",
+      "ko": "불공평한"
+    },
+    {
+      "w": "give a presentation",
+      "ko": "발표를 하다"
+    },
+    {
+      "w": "experiment",
+      "ko": "실험"
+    },
+    {
+      "w": "subject",
+      "ko": "과목"
+    },
+    {
+      "w": "each other",
+      "ko": "서로"
+    },
+    {
+      "w": "give feedback",
+      "ko": "피드백을 주다"
+    }
+  ],
+  "key": [
+    "report",
+    "charts",
+    "unfair",
+    "experiments",
+    "presentation",
+    "feedback"
+  ],
+  "notes": [
+    "남자는 과학 보고서에 마지막 도표만 추가하면 끝난다.",
+    "두 사람은 실험, 보고서, 발표까지 한 과목 치고 너무 많다고 불평한다.",
+    "여자가 함께 발표를 연습하고 서로 피드백을 주자고 제안한다."
+  ]
+}

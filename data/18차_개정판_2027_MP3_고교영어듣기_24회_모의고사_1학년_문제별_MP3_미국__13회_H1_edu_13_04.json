@@ -1,0 +1,150 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_04",
+  "category": "13회",
+  "name": "H1_edu_13_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_04.mp3",
+  "title": "수강 신청을 위한 컴퓨터 사용",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 7.47,
+      "sp": "W",
+      "en": "Sorry, Dad,",
+      "ko": "죄송해요, 아빠."
+    },
+    {
+      "s": 15.07,
+      "e": 16.33,
+      "sp": "W",
+      "en": "I have to use it now.",
+      "ko": "지금 제가 써야 해요."
+    },
+    {
+      "s": 16.99,
+      "e": 18.75,
+      "sp": "W",
+      "en": "Can you wait about half an hour?",
+      "ko": "30분 정도만 기다려 주실 수 있어요?"
+    },
+    {
+      "s": 19.25,
+      "e": 21.17,
+      "sp": "M",
+      "en": "Sure, it's nothing urgent.",
+      "ko": "물론이지, 급한 일 아니야."
+    },
+    {
+      "s": 22.09,
+      "e": 23.17,
+      "sp": "M",
+      "en": "Are you doing your homework?",
+      "ko": "숙제하는 중이니?"
+    },
+    {
+      "s": 23.99,
+      "e": 28.03,
+      "sp": "W",
+      "en": "No, I need to register for a class for next year.",
+      "ko": "아니요, 내년에 들을 수업 수강 신청을 해야 해요."
+    },
+    {
+      "s": 28.03,
+      "e": 30.91,
+      "sp": "W",
+      "en": "Registration opens in five minutes.",
+      "ko": "5분 뒤에 수강 신청이 열려요."
+    },
+    {
+      "s": 31.53,
+      "e": 33.43,
+      "sp": "M",
+      "en": "I guess it's a popular class.",
+      "ko": "인기 있는 수업인가 보구나."
+    },
+    {
+      "s": 34.11,
+      "e": 34.67,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "네,"
+    },
+    {
+      "s": 35.31,
+      "e": 38.75,
+      "sp": "W",
+      "en": "the teacher is amazing, so everyone wants to take it.",
+      "ko": "선생님이 정말 대단하셔서 모두가 듣고 싶어 해요."
+    },
+    {
+      "s": 39.25,
+      "e": 39.71,
+      "sp": "M",
+      "en": "I see.",
+      "ko": "그렇구나."
+    },
+    {
+      "s": 40.35,
+      "e": 41.89,
+      "sp": "M",
+      "en": "I hope you can take the class.",
+      "ko": "네가 그 수업을 들을 수 있으면 좋겠다."
+    },
+    {
+      "s": 42.57,
+      "e": 43.23,
+      "sp": "W",
+      "en": "Thanks, Dad.",
+      "ko": "고마워요, 아빠."
+    }
+  ],
+  "glossary": {
+    "wait": "기다리다",
+    "urgent": "급한",
+    "homework": "숙제",
+    "register": "등록하다",
+    "registration": "수강 신청, 등록",
+    "open": "열리다",
+    "popular": "인기 있는",
+    "amazing": "놀라운",
+    "take": "수강하다",
+    "hope": "바라다"
+  },
+  "vocab": [
+    {
+      "w": "half an hour",
+      "ko": "30분"
+    },
+    {
+      "w": "urgent",
+      "ko": "긴급한, 급한"
+    },
+    {
+      "w": "register for",
+      "ko": "~에 등록하다, 수강 신청하다"
+    },
+    {
+      "w": "registration",
+      "ko": "등록, 수강 신청"
+    },
+    {
+      "w": "in five minutes",
+      "ko": "5분 후에"
+    },
+    {
+      "w": "take a class",
+      "ko": "수업을 듣다"
+    }
+  ],
+  "key": [
+    "urgent",
+    "register",
+    "registration",
+    "popular",
+    "amazing"
+  ],
+  "notes": [
+    "대기 요청 시간: 약 30분(half an hour)",
+    "목적: 내년 수업 수강 신청(5분 뒤 오픈)",
+    "인기 이유: 선생님이 훌륭해서 모두가 듣고 싶어 함"
+  ]
+}

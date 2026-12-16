@@ -1,0 +1,206 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_01",
+  "category": "16회",
+  "name": "H1_edu_16_01.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__16회_H1_edu_16_01.mp3",
+  "title": "전신 거울 고르기",
+  "lines": [
+    {
+      "s": 0.75,
+      "e": 1.71,
+      "sp": "M",
+      "en": "Hello.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 9.01,
+      "e": 10.15,
+      "sp": "M",
+      "en": "How can I help you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 10.81,
+      "e": 13.49,
+      "sp": "W",
+      "en": "I'd like to buy a mirror for my room.",
+      "ko": "제 방에 둘 거울을 하나 사고 싶어요."
+    },
+    {
+      "s": 14.21,
+      "e": 14.69,
+      "sp": "M",
+      "en": "I see.",
+      "ko": "알겠습니다."
+    },
+    {
+      "s": 15.41,
+      "e": 17.53,
+      "sp": "M",
+      "en": "What kind of mirror are you looking for?",
+      "ko": "어떤 종류의 거울을 찾고 계신가요?"
+    },
+    {
+      "s": 18.13,
+      "e": 18.71,
+      "sp": "M",
+      "en": "A floor mirror?",
+      "ko": "스탠드(전신) 거울인가요?"
+    },
+    {
+      "s": 19.61,
+      "e": 20.21,
+      "sp": "M",
+      "en": "Or desk mirror?",
+      "ko": "아니면 탁상용 거울인가요?"
+    },
+    {
+      "s": 20.97,
+      "e": 22.83,
+      "sp": "W",
+      "en": "I'd prefer a floor mirror.",
+      "ko": "전신 거울이 더 좋겠어요."
+    },
+    {
+      "s": 23.55,
+      "e": 27.45,
+      "sp": "W",
+      "en": "I want to be able to check out my outfit before I go out.",
+      "ko": "외출 전에 제 옷차림을 확인할 수 있으면 해서요."
+    },
+    {
+      "s": 27.45,
+      "e": 28.33,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "네."
+    },
+    {
+      "s": 28.97,
+      "e": 31.11,
+      "sp": "M",
+      "en": "There are two types of floor mirrors.",
+      "ko": "전신 거울은 두 종류가 있습니다."
+    },
+    {
+      "s": 32.21,
+      "e": 35.07,
+      "sp": "M",
+      "en": "One is oval and the other one is rectangular.",
+      "ko": "하나는 타원형이고 다른 하나는 직사각형이에요."
+    },
+    {
+      "s": 36.09,
+      "e": 36.65,
+      "sp": "W",
+      "en": "Um,",
+      "ko": "음,"
+    },
+    {
+      "s": 37.23,
+      "e": 39.59,
+      "sp": "W",
+      "en": "I think the rectangular one looks better.",
+      "ko": "직사각형 거울이 더 예뻐 보이네요."
+    },
+    {
+      "s": 40.45,
+      "e": 42.09,
+      "sp": "W",
+      "en": "What's on the sides of the mirror?",
+      "ko": "거울 양옆에 있는 건 뭔가요?"
+    },
+    {
+      "s": 42.89,
+      "e": 43.87,
+      "sp": "M",
+      "en": "Those are light bulbs.",
+      "ko": "전구들입니다."
+    },
+    {
+      "s": 44.79,
+      "e": 47.89,
+      "sp": "M",
+      "en": "This mirror has light bulbs and the other doesn't.",
+      "ko": "이 거울에는 전구가 달려 있고, 다른 거울에는 없습니다."
+    },
+    {
+      "s": 48.45,
+      "e": 50.25,
+      "sp": "W",
+      "en": "I'll take the one with light bulbs.",
+      "ko": "전구가 달린 걸로 할게요."
+    },
+    {
+      "s": 50.99,
+      "e": 51.87,
+      "sp": "W",
+      "en": "That might be useful.",
+      "ko": "유용할 것 같아요."
+    },
+    {
+      "s": 52.77,
+      "e": 53.13,
+      "sp": "M",
+      "en": "Good choice.",
+      "ko": "좋은 선택이십니다."
+    }
+  ],
+  "glossary": {
+    "mirror": "거울",
+    "floor mirror": "전신 거울, 스탠드 거울",
+    "desk mirror": "탁상 거울",
+    "prefer": "선호하다",
+    "outfit": "옷차림, 복장",
+    "type": "종류",
+    "oval": "타원형의",
+    "rectangular": "직사각형의",
+    "side": "옆면, 측면",
+    "light bulb": "전구",
+    "useful": "유용한",
+    "choice": "선택"
+  },
+  "vocab": [
+    {
+      "w": "floor mirror",
+      "ko": "전신 거울, 스탠드 거울"
+    },
+    {
+      "w": "prefer",
+      "ko": "더 선호하다"
+    },
+    {
+      "w": "check out",
+      "ko": "확인하다, 살펴보다"
+    },
+    {
+      "w": "outfit",
+      "ko": "옷차림, 의상"
+    },
+    {
+      "w": "oval",
+      "ko": "타원형의"
+    },
+    {
+      "w": "rectangular",
+      "ko": "직사각형의"
+    },
+    {
+      "w": "light bulb",
+      "ko": "전구"
+    }
+  ],
+  "key": [
+    "mirror",
+    "floor mirror",
+    "outfit",
+    "rectangular",
+    "light bulbs",
+    "useful"
+  ],
+  "notes": [
+    "종류: 외출 전 옷차림 확인용 전신 거울(floor mirror).",
+    "모양: 타원형(oval)과 직사각형(rectangular) 중 직사각형 선택.",
+    "특징: 양옆에 전구(light bulbs)가 달린 제품을 구매하기로 함."
+  ]
+}

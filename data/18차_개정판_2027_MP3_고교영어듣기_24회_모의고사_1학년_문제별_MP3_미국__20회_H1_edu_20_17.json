@@ -1,0 +1,203 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_17",
+  "category": "20회",
+  "name": "H1_edu_20_17.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__20회_H1_edu_20_17.mp3",
+  "title": "저녁 장보기와 배달 결정",
+  "lines": [
+    {
+      "s": 9.01,
+      "e": 9.57,
+      "sp": "W",
+      "en": "Oh,",
+      "ko": "어머,"
+    },
+    {
+      "s": 11.07,
+      "e": 11.29,
+      "sp": "W",
+      "en": "honey,",
+      "ko": "여보,"
+    },
+    {
+      "s": 11.77,
+      "e": 13.43,
+      "sp": "W",
+      "en": "we forgot to go grocery shopping.",
+      "ko": "우리 장 보는 걸 깜빡했어."
+    },
+    {
+      "s": 13.97,
+      "e": 15.63,
+      "sp": "W",
+      "en": "We don't have anything for dinner.",
+      "ko": "저녁으로 먹을 게 아무것도 없네."
+    },
+    {
+      "s": 16.31,
+      "e": 16.73,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 17.57,
+      "e": 19.23,
+      "sp": "M",
+      "en": "Then shall we order some food?",
+      "ko": "그럼 음식 좀 시켜 먹을까?"
+    },
+    {
+      "s": 20.23,
+      "e": 21.05,
+      "sp": "M",
+      "en": "How about a pizza?",
+      "ko": "피자 어때?"
+    },
+    {
+      "s": 21.95,
+      "e": 23.13,
+      "sp": "W",
+      "en": "We can have pizza,",
+      "ko": "피자 먹어도 좋긴 한데,"
+    },
+    {
+      "s": 23.61,
+      "e": 25.19,
+      "sp": "W",
+      "en": "but I want to make it at home.",
+      "ko": "집에서 직접 만들고 싶어."
+    },
+    {
+      "s": 25.79,
+      "e": 27.29,
+      "sp": "W",
+      "en": "Can we go grocery shopping now?",
+      "ko": "지금 장 보러 갈 수 있을까?"
+    },
+    {
+      "s": 27.79,
+      "e": 29.53,
+      "sp": "M",
+      "en": "I'm too tired for that.",
+      "ko": "그러기엔 너무 피곤해."
+    },
+    {
+      "s": 29.53,
+      "e": 33.13,
+      "sp": "M",
+      "en": "How about using the online delivery service?",
+      "ko": "온라인 배달 서비스를 이용하는 건 어때?"
+    },
+    {
+      "s": 33.87,
+      "e": 34.31,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "알았어."
+    },
+    {
+      "s": 34.99,
+      "e": 37.77,
+      "sp": "W",
+      "en": "Can you check if we can get the groceries in time for dinner?",
+      "ko": "저녁 시간에 맞춰 식료품이 올 수 있는지 확인해 줄래?"
+    },
+    {
+      "s": 38.45,
+      "e": 38.81,
+      "sp": "M",
+      "en": "Sure.",
+      "ko": "그래."
+    },
+    {
+      "s": 39.89,
+      "e": 43.75,
+      "sp": "M",
+      "en": "Well, it looks like we won't be able to get our order today.",
+      "ko": "음, 오늘은 주문한 걸 못 받을 것 같아."
+    },
+    {
+      "s": 44.49,
+      "e": 47.19,
+      "sp": "M",
+      "en": "The earliest delivery will be tomorrow morning.",
+      "ko": "가장 빠른 배송이 내일 아침이야."
+    },
+    {
+      "s": 47.91,
+      "e": 48.45,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "그렇구나."
+    },
+    {
+      "s": 49.37,
+      "e": 51.57,
+      "sp": "W",
+      "en": "Then, since you do look very tired,",
+      "ko": "그럼 당신도 정말 피곤해 보이니까,"
+    },
+    {
+      "s": 52.05,
+      "e": 54.75,
+      "sp": "W",
+      "en": "I'll give up on having a homemade dinner for tonight.",
+      "ko": "오늘 밤 집밥은 포기할게."
+    }
+  ],
+  "glossary": {
+    "grocery": "식료품",
+    "shopping": "장보기",
+    "dinner": "저녁 식사",
+    "order": "주문하다",
+    "pizza": "피자",
+    "tired": "피곤한",
+    "online": "온라인",
+    "delivery": "배달",
+    "service": "서비스",
+    "earliest": "가장 빠른",
+    "tomorrow": "내일",
+    "homemade": "직접 만든",
+    "tonight": "오늘 밤"
+  },
+  "vocab": [
+    {
+      "w": "grocery shopping",
+      "ko": "장보기"
+    },
+    {
+      "w": "in time for",
+      "ko": "~에 제시간에 맞춰"
+    },
+    {
+      "w": "delivery",
+      "ko": "배송, 배달"
+    },
+    {
+      "w": "earliest",
+      "ko": "가장 빠른"
+    },
+    {
+      "w": "give up on",
+      "ko": "~을 포기하다"
+    },
+    {
+      "w": "homemade",
+      "ko": "집에서 만든"
+    }
+  ],
+  "key": [
+    "grocery",
+    "order",
+    "tired",
+    "delivery",
+    "earliest",
+    "homemade"
+  ],
+  "notes": [
+    "상황: 장보기를 깜빡해 저녁 식재료가 없음",
+    "제약: 남자가 피곤해 직접 장보기 어렵고, 온라인 배송은 내일 아침이 가장 빠름",
+    "결정: 오늘 밤은 집에서 요리하는 걸 포기하기로 함"
+  ]
+}

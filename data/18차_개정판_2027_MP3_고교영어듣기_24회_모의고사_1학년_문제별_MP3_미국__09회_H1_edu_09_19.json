@@ -1,0 +1,211 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_19",
+  "category": "09회",
+  "name": "H1_edu_09_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_19.mp3",
+  "title": "지연된 새우 배송 해결",
+  "lines": [
+    {
+      "s": 1.23,
+      "e": 10.19,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 15.92,
+      "e": 16.94,
+      "sp": "M",
+      "en": "Brown Seafood,",
+      "ko": "브라운 해산물입니다,"
+    },
+    {
+      "s": 17.6,
+      "e": 18.62,
+      "sp": "M",
+      "en": "how can I help you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 19.2,
+      "e": 19.58,
+      "sp": "W",
+      "en": "Mr.",
+      "ko": "미스터"
+    },
+    {
+      "s": 19.88,
+      "e": 19.88,
+      "sp": "W",
+      "en": "Brown?",
+      "ko": "브라운이신가요?"
+    },
+    {
+      "s": 20.46,
+      "e": 21.76,
+      "sp": "W",
+      "en": "This is Allison Wheeler.",
+      "ko": "앨리슨 휠러입니다."
+    },
+    {
+      "s": 22.66,
+      "e": 26.3,
+      "sp": "W",
+      "en": "A box of shrimp I ordered yesterday hasn't arrived yet.",
+      "ko": "어제 주문한 새우 한 상자가 아직 도착하지 않았어요."
+    },
+    {
+      "s": 26.94,
+      "e": 27.32,
+      "sp": "M",
+      "en": "What?",
+      "ko": "네?"
+    },
+    {
+      "s": 27.92,
+      "e": 30.46,
+      "sp": "M",
+      "en": "It was to be delivered early in the morning.",
+      "ko": "아침 일찍 배송될 예정이었는데요."
+    },
+    {
+      "s": 31.1,
+      "e": 31.64,
+      "sp": "W",
+      "en": "I know.",
+      "ko": "그러니까요."
+    },
+    {
+      "s": 32.2,
+      "e": 34.82,
+      "sp": "W",
+      "en": "I need to use it in my restaurant today.",
+      "ko": "오늘 식당에서 써야 하거든요."
+    },
+    {
+      "s": 35.52,
+      "e": 36.96,
+      "sp": "M",
+      "en": "Give me a second, Allison.",
+      "ko": "잠시만 기다려 주세요, 앨리슨."
+    },
+    {
+      "s": 40.41,
+      "e": 42.97,
+      "sp": "M",
+      "en": "Okay, the truck departed on time.",
+      "ko": "확인해 보니 트럭은 제시간에 출발했네요."
+    },
+    {
+      "s": 43.55,
+      "e": 45.29,
+      "sp": "W",
+      "en": "It's already 10 a.m.",
+      "ko": "벌써 오전 10시예요."
+    },
+    {
+      "s": 45.79,
+      "e": 48.53,
+      "sp": "W",
+      "en": "I have to open the restaurant by 12.",
+      "ko": "12시까지 식당 문을 열어야 해요."
+    },
+    {
+      "s": 48.85,
+      "e": 51.93,
+      "sp": "M",
+      "en": "Alright, I'll deliver it myself right now.",
+      "ko": "알겠습니다, 지금 제가 직접 갖다 드릴게요."
+    },
+    {
+      "s": 52.41,
+      "e": 53.73,
+      "sp": "W",
+      "en": "Can you really do that?",
+      "ko": "정말 그렇게 해주시겠어요?"
+    },
+    {
+      "s": 54.31,
+      "e": 56.05,
+      "sp": "W",
+      "en": "I know you are terribly busy.",
+      "ko": "무척 바쁘실 텐데요."
+    },
+    {
+      "s": 56.55,
+      "e": 59.49,
+      "sp": "M",
+      "en": "You are one of my best clients and friends.",
+      "ko": "당신은 제 최고의 고객이자 친구인걸요."
+    },
+    {
+      "s": 59.49,
+      "e": 60.97,
+      "sp": "M",
+      "en": "Give me half an hour.",
+      "ko": "30분만 기다려 주세요."
+    }
+  ],
+  "glossary": {
+    "seafood": "해산물",
+    "shrimp": "새우",
+    "ordered": "주문했다",
+    "arrived": "도착했다",
+    "delivered": "배송된",
+    "early": "일찍",
+    "morning": "아침",
+    "restaurant": "식당",
+    "truck": "트럭",
+    "departed": "출발했다",
+    "already": "벌써",
+    "terribly": "몹시, 대단히",
+    "clients": "고객들",
+    "hour": "시간"
+  },
+  "vocab": [
+    {
+      "w": "seafood",
+      "ko": "해산물"
+    },
+    {
+      "w": "shrimp",
+      "ko": "새우"
+    },
+    {
+      "w": "be to be delivered",
+      "ko": "배송될 예정이다"
+    },
+    {
+      "w": "depart",
+      "ko": "출발하다"
+    },
+    {
+      "w": "on time",
+      "ko": "제시간에"
+    },
+    {
+      "w": "terribly",
+      "ko": "몹시, 무척"
+    },
+    {
+      "w": "client",
+      "ko": "고객, 거래처"
+    },
+    {
+      "w": "half an hour",
+      "ko": "30분"
+    }
+  ],
+  "key": [
+    "shrimp",
+    "delivered",
+    "truck",
+    "departed",
+    "clients",
+    "hour"
+  ],
+  "notes": [
+    "앨리슨은 오전 10시 현재 어제 주문한 새우 상자를 받지 못해 전화함.",
+    "12시까지 식당을 열어야 하므로 브라운이 직접 30분 내로 배송하기로 함."
+  ]
+}

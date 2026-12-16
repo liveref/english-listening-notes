@@ -1,0 +1,186 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_09",
+  "category": "12회",
+  "name": "H1_edu_12_09.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__12회_H1_edu_12_09.mp3",
+  "title": "프로그래밍 동아리 가입과 책 대여",
+  "lines": [
+    {
+      "s": 1.01,
+      "e": 9.75,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.63,
+      "e": 11.61,
+      "sp": "W",
+      "en": "Hey, Chuck.",
+      "ko": "안녕, 척."
+    },
+    {
+      "s": 12.49,
+      "e": 13.51,
+      "sp": "W",
+      "en": "Did you see the poster?",
+      "ko": "포스터 봤어?"
+    },
+    {
+      "s": 14.33,
+      "e": 16.77,
+      "sp": "W",
+      "en": "There's a programming club at this school.",
+      "ko": "우리 학교에 프로그래밍 동아리가 있대."
+    },
+    {
+      "s": 17.37,
+      "e": 17.89,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 18.43,
+      "e": 21.13,
+      "sp": "M",
+      "en": "I have always wanted to learn programming.",
+      "ko": "나 항상 프로그래밍 배우고 싶었거든."
+    },
+    {
+      "s": 22.15,
+      "e": 22.47,
+      "sp": "W",
+      "en": "I know.",
+      "ko": "알아."
+    },
+    {
+      "s": 23.05,
+      "e": 26.15,
+      "sp": "W",
+      "en": "You need to apply by the end of this week.",
+      "ko": "이번 주 말까지 신청해야 해."
+    },
+    {
+      "s": 26.15,
+      "e": 28.89,
+      "sp": "M",
+      "en": "I know nothing about programming.",
+      "ko": "난 프로그래밍에 대해 아는 게 하나도 없어."
+    },
+    {
+      "s": 29.77,
+      "e": 31.79,
+      "sp": "M",
+      "en": "Do you think they'll still take me in?",
+      "ko": "그래도 나를 받아줄까?"
+    },
+    {
+      "s": 32.25,
+      "e": 32.99,
+      "sp": "W",
+      "en": "Why not?",
+      "ko": "왜 안 되겠어?"
+    },
+    {
+      "s": 33.71,
+      "e": 35.87,
+      "sp": "W",
+      "en": "They'll start with the basic stuff.",
+      "ko": "기초부터 시작할 거야."
+    },
+    {
+      "s": 36.57,
+      "e": 36.99,
+      "sp": "M",
+      "en": "Still,",
+      "ko": "그래도,"
+    },
+    {
+      "s": 37.47,
+      "e": 39.33,
+      "sp": "M",
+      "en": "I think I should be prepared.",
+      "ko": "준비하는 게 좋을 것 같아."
+    },
+    {
+      "s": 40.09,
+      "e": 42.49,
+      "sp": "M",
+      "en": "Can you lend me the book that you talked about?",
+      "ko": "네가 말했던 그 책 좀 빌려줄 수 있어?"
+    },
+    {
+      "s": 43.05,
+      "e": 44.47,
+      "sp": "W",
+      "en": "The book about programming?",
+      "ko": "프로그래밍 책 말이야?"
+    },
+    {
+      "s": 45.61,
+      "e": 45.75,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 46.47,
+      "e": 46.87,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "고마워."
+    }
+  ],
+  "glossary": {
+    "poster": "포스터",
+    "programming": "프로그래밍",
+    "club": "동아리",
+    "learn": "배우다",
+    "apply": "신청하다",
+    "nothing": "아무것도",
+    "basic": "기초의",
+    "stuff": "것/내용",
+    "prepared": "준비된",
+    "lend": "빌려주다"
+  },
+  "vocab": [
+    {
+      "w": "apply by the end of",
+      "ko": "~말까지 신청하다"
+    },
+    {
+      "w": "take someone in",
+      "ko": "~을 받아들이다"
+    },
+    {
+      "w": "basic stuff",
+      "ko": "기초적인 내용"
+    },
+    {
+      "w": "be prepared",
+      "ko": "준비되어 있다"
+    },
+    {
+      "w": "lend A to B",
+      "ko": "B에게 A를 빌려주다"
+    },
+    {
+      "w": "programming club",
+      "ko": "프로그래밍 동아리"
+    }
+  ],
+  "key": [
+    "programming",
+    "club",
+    "apply",
+    "basic",
+    "lend",
+    "book"
+  ],
+  "notes": [
+    "신청 기한: 이번 주 말까지(프로그래밍 동아리)",
+    "특징: 기초부터 시작하므로 초보자도 지원 가능",
+    "요청 사항: 남자가 여자에게 프로그래밍 관련 책 대여 요청 → 승낙"
+  ]
+}

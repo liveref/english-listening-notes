@@ -1,0 +1,168 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_13",
+  "category": "17회",
+  "name": "H1_edu_17_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_13.mp3",
+  "title": "기내 수하물 무게 줄이기",
+  "lines": [
+    {
+      "s": 6.3,
+      "e": 7.34,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 15.72,
+      "e": 20.96,
+      "sp": "M",
+      "en": "I finished planning our trip based on some reviews I found online.",
+      "ko": "온라인에서 찾은 후기들을 참고해서 여행 계획을 다 세웠어."
+    },
+    {
+      "s": 21.6,
+      "e": 22.12,
+      "sp": "W",
+      "en": "Perfect.",
+      "ko": "완벽해."
+    },
+    {
+      "s": 22.86,
+      "e": 26.66,
+      "sp": "W",
+      "en": "I exchanged some cash at the bank this afternoon.",
+      "ko": "난 오늘 오후에 은행에서 현금을 좀 환전했어."
+    },
+    {
+      "s": 27.5,
+      "e": 32.1,
+      "sp": "M",
+      "en": "Oh, I should check the weight of our carry-on luggage then.",
+      "ko": "아, 그럼 기내 수하물 무게를 확인해 봐야겠다."
+    },
+    {
+      "s": 32.56,
+      "e": 33.14,
+      "sp": "W",
+      "en": "Good idea.",
+      "ko": "좋은 생각이야."
+    },
+    {
+      "s": 33.96,
+      "e": 35.86,
+      "sp": "W",
+      "en": "It can't be over 10 kilograms.",
+      "ko": "10킬로그램을 넘으면 안 돼."
+    },
+    {
+      "s": 37.1,
+      "e": 37.74,
+      "sp": "M",
+      "en": "Oh no.",
+      "ko": "어머나."
+    },
+    {
+      "s": 38.5,
+      "e": 40.38,
+      "sp": "M",
+      "en": "Our luggage is too heavy.",
+      "ko": "짐이 너무 무거워."
+    },
+    {
+      "s": 41.22,
+      "e": 43.78,
+      "sp": "M",
+      "en": "I think we need to take some things out.",
+      "ko": "물건을 좀 빼야 할 것 같아."
+    },
+    {
+      "s": 44.4,
+      "e": 49.04,
+      "sp": "W",
+      "en": "I'll go through it and remove any unnecessary items now.",
+      "ko": "내가 지금 살펴보고 불필요한 물건들을 뺄게."
+    },
+    {
+      "s": 49.74,
+      "e": 50.24,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "고마워."
+    },
+    {
+      "s": 50.76,
+      "e": 54.1,
+      "sp": "M",
+      "en": "I'll pack some basic travel medicine right away.",
+      "ko": "난 바로 기본적인 여행용 상비약을 챙길게."
+    },
+    {
+      "s": 54.1,
+      "e": 54.96,
+      "sp": "W",
+      "en": "Right.",
+      "ko": "그래."
+    },
+    {
+      "s": 55.8,
+      "e": 59.48,
+      "sp": "W",
+      "en": "It's always good to have some on hand when traveling.",
+      "ko": "여행할 때는 늘 조금 챙겨 두는 게 좋지."
+    }
+  ],
+  "glossary": {
+    "planning": "계획하는 것",
+    "trip": "여행",
+    "reviews": "후기들",
+    "exchanged": "환전했다",
+    "cash": "현금",
+    "weight": "무게",
+    "carryon": "기내 반입용의",
+    "luggage": "수하물, 짐",
+    "heavy": "무거운",
+    "remove": "제거하다, 빼다",
+    "unnecessary": "불필요한",
+    "pack": "챙기다, 싸다",
+    "basic": "기본적인",
+    "medicine": "약",
+    "traveling": "여행하는 것"
+  },
+  "vocab": [
+    {
+      "w": "exchange cash",
+      "ko": "현금을 환전하다"
+    },
+    {
+      "w": "carry-on luggage",
+      "ko": "기내 수하물"
+    },
+    {
+      "w": "go through",
+      "ko": "살펴보다, 뒤지다"
+    },
+    {
+      "w": "unnecessary",
+      "ko": "불필요한"
+    },
+    {
+      "w": "travel medicine",
+      "ko": "여행용 상비약"
+    },
+    {
+      "w": "on hand",
+      "ko": "손닿는 곳에, 준비된"
+    }
+  ],
+  "key": [
+    "exchanged",
+    "luggage",
+    "kilograms",
+    "unnecessary",
+    "medicine"
+  ],
+  "notes": [
+    "기내 수하물 무게 제한은 10kg인데 현재 짐이 너무 무겁다.",
+    "여자는 불필요한 물건을 빼고, 남자는 기본적인 여행용 상비약을 바로 챙기기로 했다."
+  ]
+}

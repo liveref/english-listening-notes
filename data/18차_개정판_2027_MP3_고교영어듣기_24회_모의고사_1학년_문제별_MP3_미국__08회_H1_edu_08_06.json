@@ -1,0 +1,170 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_06",
+  "category": "08회",
+  "name": "H1_edu_08_06.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_06.mp3",
+  "title": "공공장소 쓰레기통 부족",
+  "lines": [
+    {
+      "s": 13.0,
+      "e": 15.96,
+      "sp": "W",
+      "en": "It's a wonderful city, isn't it?",
+      "ko": "정말 멋진 도시네, 그렇지?"
+    },
+    {
+      "s": 16.52,
+      "e": 18.78,
+      "sp": "M",
+      "en": "I just looked around the old palace.",
+      "ko": "방금 옛 궁궐을 둘러봤어."
+    },
+    {
+      "s": 19.5,
+      "e": 20.08,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "좋았겠다."
+    },
+    {
+      "s": 20.96,
+      "e": 23.76,
+      "sp": "W",
+      "en": "Hey, what do you have in your hand?",
+      "ko": "야, 손에 들고 있는 거 뭐야?"
+    },
+    {
+      "s": 23.76,
+      "e": 24.62,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "아,"
+    },
+    {
+      "s": 25.2,
+      "e": 26.44,
+      "sp": "M",
+      "en": "it's an empty cup.",
+      "ko": "빈 컵이야."
+    },
+    {
+      "s": 27.14,
+      "e": 32.2,
+      "sp": "M",
+      "en": "I finished the coffee half an hour ago, but I couldn't find a trash bin.",
+      "ko": "30분 전에 커피 다 마셨는데 쓰레기통을 못 찾았어."
+    },
+    {
+      "s": 32.78,
+      "e": 35.72,
+      "sp": "W",
+      "en": "You've been carrying it for half an hour?",
+      "ko": "30분 동안 그걸 들고 다닌 거야?"
+    },
+    {
+      "s": 36.16,
+      "e": 39.18,
+      "sp": "M",
+      "en": "Well, I can't just throw it on the street.",
+      "ko": "그렇다고 그냥 길에 버릴 순 없잖아."
+    },
+    {
+      "s": 40.06,
+      "e": 43.82,
+      "sp": "W",
+      "en": "The city needs many more trash bins, really.",
+      "ko": "정말 이 도시에 쓰레기통이 훨씬 더 많이 필요해."
+    },
+    {
+      "s": 44.56,
+      "e": 48.8,
+      "sp": "W",
+      "en": "I don’t understand why they are being so stingy about this.",
+      "ko": "왜 이 문제에 그렇게 인색한지 이해가 안 돼."
+    },
+    {
+      "s": 48.8,
+      "e": 53.68,
+      "sp": "M",
+      "en": "I noticed that there aren't many trash bins in public places.",
+      "ko": "공공장소에 쓰레기통이 많지 않다는 걸 나도 느꼈어."
+    },
+    {
+      "s": 54.28,
+      "e": 54.84,
+      "sp": "W",
+      "en": "I know.",
+      "ko": "내 말이."
+    },
+    {
+      "s": 55.42,
+      "e": 56.6,
+      "sp": "W",
+      "en": "It's a real problem.",
+      "ko": "정말 큰 문제야."
+    },
+    {
+      "s": 57.2,
+      "e": 58.14,
+      "sp": "W",
+      "en": "It should be changed.",
+      "ko": "바뀌어야 해."
+    }
+  ],
+  "glossary": {
+    "wonderful": "멋진",
+    "palace": "궁궐",
+    "empty": "빈",
+    "cup": "컵",
+    "finished": "다 마셨다",
+    "trash": "쓰레기",
+    "bin": "통",
+    "carrying": "들고 다니는",
+    "street": "거리",
+    "stingy": "인색한",
+    "noticed": "알아차렸다",
+    "public": "공공의",
+    "places": "장소들",
+    "problem": "문제",
+    "changed": "바뀐"
+  },
+  "vocab": [
+    {
+      "w": "look around",
+      "ko": "둘러보다"
+    },
+    {
+      "w": "half an hour",
+      "ko": "30분"
+    },
+    {
+      "w": "trash bin",
+      "ko": "쓰레기통"
+    },
+    {
+      "w": "stingy",
+      "ko": "인색한"
+    },
+    {
+      "w": "public place",
+      "ko": "공공장소"
+    },
+    {
+      "w": "notice",
+      "ko": "알아차리다"
+    }
+  ],
+  "key": [
+    "empty",
+    "cup",
+    "trash",
+    "bin",
+    "stingy",
+    "public",
+    "places"
+  ],
+  "notes": [
+    "남자가 커피 빈 컵을 버릴 쓰레기통을 못 찾아 30분간 들고 다님",
+    "두 사람 모두 공공장소에 쓰레기통이 부족해 개선이 필요하다고 공감"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_10",
+  "category": "18회",
+  "name": "H1_edu_18_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_10.mp3",
+  "title": "공포 영화 예매 조건 고르기",
+  "lines": [
+    {
+      "s": 2.15,
+      "e": 11.61,
+      "sp": "W",
+      "en": "Why don't we book our movie tickets online?",
+      "ko": "영화표 온라인으로 예매하는 게 어때?"
+    },
+    {
+      "s": 12.47,
+      "e": 15.51,
+      "sp": "W",
+      "en": "Here's the schedule for the movie theater near our house.",
+      "ko": "우리 집 근처 영화관 상영 시간표야."
+    },
+    {
+      "s": 15.89,
+      "e": 16.59,
+      "sp": "M",
+      "en": "Great idea.",
+      "ko": "좋은 생각이야."
+    },
+    {
+      "s": 17.45,
+      "e": 18.01,
+      "sp": "M",
+      "en": "Let's see.",
+      "ko": "어디 보자."
+    },
+    {
+      "s": 18.89,
+      "e": 21.55,
+      "sp": "M",
+      "en": "I prefer horror films to comedies.",
+      "ko": "나는 코미디보다 공포 영화를 더 좋아해."
+    },
+    {
+      "s": 21.87,
+      "e": 22.69,
+      "sp": "M",
+      "en": "How about you?",
+      "ko": "너는 어때?"
+    },
+    {
+      "s": 23.29,
+      "e": 29.05,
+      "sp": "W",
+      "en": "I feel like watching a horror movie too, but the running time shouldn't be too long.",
+      "ko": "나도 공포 영화 보고 싶긴 한데 상영 시간이 너무 길지 않았으면 좋겠어."
+    },
+    {
+      "s": 30.45,
+      "e": 31.15,
+      "sp": "M",
+      "en": "I...",
+      "ko": "난..."
+    },
+    {
+      "s": 33.27,
+      "e": 36.29,
+      "sp": "M",
+      "en": "Then I guess we're down to two choices.",
+      "ko": "그럼 선택지가 두 개로 좁혀졌네."
+    },
+    {
+      "s": 36.89,
+      "e": 39.77,
+      "sp": "W",
+      "en": "Well, I don't want to wear 3D glasses.",
+      "ko": "음, 나는 3D 안경은 쓰고 싶지 않아."
+    },
+    {
+      "s": 40.51,
+      "e": 42.35,
+      "sp": "W",
+      "en": "They always get on my nerves.",
+      "ko": "그건 항상 거슬리더라고."
+    },
+    {
+      "s": 42.93,
+      "e": 43.29,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "알겠어."
+    },
+    {
+      "s": 43.81,
+      "e": 46.89,
+      "sp": "M",
+      "en": "Then I guess we'll have to book this movie then.",
+      "ko": "그럼 이 영화로 예매해야겠네."
+    },
+    {
+      "s": 47.33,
+      "e": 48.13,
+      "sp": "W",
+      "en": "It looks good.",
+      "ko": "괜찮아 보여."
+    }
+  ],
+  "glossary": {
+    "book": "예매하다",
+    "schedule": "시간표, 일정",
+    "theater": "극장",
+    "prefer": "선호하다",
+    "horror": "공포",
+    "films": "영화들",
+    "comedies": "코미디",
+    "running": "상영하는",
+    "choices": "선택지들",
+    "glasses": "안경",
+    "nerves": "신경"
+  },
+  "vocab": [
+    {
+      "w": "prefer A to B",
+      "ko": "B보다 A를 선호하다"
+    },
+    {
+      "w": "horror film",
+      "ko": "공포 영화"
+    },
+    {
+      "w": "running time",
+      "ko": "상영 시간"
+    },
+    {
+      "w": "be down to",
+      "ko": "~로 좁혀지다"
+    },
+    {
+      "w": "get on one's nerves",
+      "ko": "신경을 거스르다, 짜증 나게 하다"
+    },
+    {
+      "w": "book",
+      "ko": "예매하다, 예약하다"
+    }
+  ],
+  "key": [
+    "schedule",
+    "horror",
+    "comedies",
+    "running",
+    "choices",
+    "glasses"
+  ],
+  "notes": [
+    "선택 조건: 코미디가 아닌 공포 영화(horror), 너무 길지 않은 상영 시간(running time).",
+    "마지막 조건: 3D 안경을 쓰는 영화는 제외한다."
+  ]
+}

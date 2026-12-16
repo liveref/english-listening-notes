@@ -1,0 +1,186 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_10",
+  "category": "14회",
+  "name": "H1_edu_14_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_10.mp3",
+  "title": "밝은 색 서류가방형 노트북 가방",
+  "lines": [
+    {
+      "s": 10.07,
+      "e": 12.33,
+      "sp": "M",
+      "en": "Hello, how may I help you?",
+      "ko": "안녕하세요, 무엇을 도와드릴까요?"
+    },
+    {
+      "s": 12.77,
+      "e": 13.25,
+      "sp": "W",
+      "en": "Hello,",
+      "ko": "안녕하세요,"
+    },
+    {
+      "s": 13.73,
+      "e": 15.57,
+      "sp": "W",
+      "en": "I'm looking for a laptop bag.",
+      "ko": "노트북 가방을 찾고 있어요."
+    },
+    {
+      "s": 16.19,
+      "e": 17.67,
+      "sp": "M",
+      "en": "We have two types,",
+      "ko": "두 가지 유형이 있습니다,"
+    },
+    {
+      "s": 18.41,
+      "e": 21.13,
+      "sp": "M",
+      "en": "a briefcase shoulder bag and a backpack.",
+      "ko": "서류가방형 숄더백과 백팩이요."
+    },
+    {
+      "s": 22.19,
+      "e": 23.49,
+      "sp": "M",
+      "en": "Which one do you prefer?",
+      "ko": "어느 쪽을 선호하시나요?"
+    },
+    {
+      "s": 24.33,
+      "e": 26.03,
+      "sp": "W",
+      "en": "I prefer the briefcase type.",
+      "ko": "서류가방형을 선호해요."
+    },
+    {
+      "s": 26.69,
+      "e": 28.31,
+      "sp": "W",
+      "en": "I need to look rather formal.",
+      "ko": "좀 격식 있어 보여야 하거든요."
+    },
+    {
+      "s": 28.31,
+      "e": 29.41,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "알겠습니다,"
+    },
+    {
+      "s": 29.91,
+      "e": 31.77,
+      "sp": "M",
+      "en": "there are three briefcase models.",
+      "ko": "서류가방 모델이 세 가지 있습니다."
+    },
+    {
+      "s": 32.87,
+      "e": 34.33,
+      "sp": "M",
+      "en": "How about this black one?",
+      "ko": "이 검은색 제품은 어떠세요?"
+    },
+    {
+      "s": 34.99,
+      "e": 37.31,
+      "sp": "W",
+      "en": "Actually, I don't like the color black.",
+      "ko": "사실 검은색은 좋아하지 않아요."
+    },
+    {
+      "s": 37.89,
+      "e": 39.13,
+      "sp": "W",
+      "en": "I prefer lighter colors.",
+      "ko": "더 밝은 색을 선호해요."
+    },
+    {
+      "s": 40.11,
+      "e": 40.35,
+      "sp": "M",
+      "en": "Then,",
+      "ko": "그러면,"
+    },
+    {
+      "s": 40.85,
+      "e": 42.71,
+      "sp": "M",
+      "en": "there are only two models left.",
+      "ko": "모델이 두 개만 남네요."
+    },
+    {
+      "s": 43.65,
+      "e": 45.91,
+      "sp": "W",
+      "en": "In that case, I'll take the cheaper one.",
+      "ko": "그렇다면 더 저렴한 걸로 할게요."
+    },
+    {
+      "s": 46.49,
+      "e": 46.77,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "네,"
+    },
+    {
+      "s": 47.35,
+      "e": 47.95,
+      "sp": "M",
+      "en": "good choice.",
+      "ko": "좋은 선택이십니다."
+    }
+  ],
+  "glossary": {
+    "laptop": "노트북",
+    "briefcase": "서류가방",
+    "shoulder": "어깨",
+    "backpack": "백팩",
+    "prefer": "선호하다",
+    "rather": "다소",
+    "formal": "격식을 차린",
+    "model": "모델",
+    "lighter": "더 밝은",
+    "cheaper": "더 저렴한"
+  },
+  "vocab": [
+    {
+      "w": "laptop bag",
+      "ko": "노트북 가방"
+    },
+    {
+      "w": "briefcase",
+      "ko": "서류가방"
+    },
+    {
+      "w": "prefer",
+      "ko": "선호하다"
+    },
+    {
+      "w": "rather formal",
+      "ko": "꽤 격식 있는"
+    },
+    {
+      "w": "in that case",
+      "ko": "그렇다면"
+    },
+    {
+      "w": "shoulder bag",
+      "ko": "숄더백"
+    }
+  ],
+  "key": [
+    "laptop",
+    "briefcase",
+    "backpack",
+    "formal",
+    "lighter",
+    "cheaper"
+  ],
+  "notes": [
+    "유형: 백팩 대신 격식 있어 보이는 서류가방형(briefcase) 선택",
+    "색상: 검은색 제외, 더 밝은 색(lighter colors)",
+    "가격: 남은 두 모델 중 더 저렴한(cheaper) 제품 선택"
+  ]
+}

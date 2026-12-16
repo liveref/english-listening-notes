@@ -1,0 +1,190 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_06",
+  "category": "07회",
+  "name": "H1_edu_07_06.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__07회_H1_edu_07_06.mp3",
+  "title": "취침 전 간식 섭취",
+  "lines": [
+    {
+      "s": 8.46,
+      "e": 11.62,
+      "sp": "W",
+      "en": "Why are you buying so many crackers?",
+      "ko": "크래커를 왜 그렇게 많이 사?"
+    },
+    {
+      "s": 12.0,
+      "e": 13.54,
+      "sp": "W",
+      "en": "Are you throwing a party or something?",
+      "ko": "파티라도 여는 거야?"
+    },
+    {
+      "s": 14.12,
+      "e": 14.48,
+      "sp": "M",
+      "en": "No,",
+      "ko": "아니,"
+    },
+    {
+      "s": 14.94,
+      "e": 16.48,
+      "sp": "M",
+      "en": "these are my bedtime snacks.",
+      "ko": "이건 내 자기 전 간식이야."
+    },
+    {
+      "s": 17.32,
+      "e": 18.28,
+      "sp": "W",
+      "en": "Bedtime snacks?",
+      "ko": "자기 전 간식?"
+    },
+    {
+      "s": 19.06,
+      "e": 21.0,
+      "sp": "W",
+      "en": "Do you have food before going to bed?",
+      "ko": "자기 전에 음식을 먹어?"
+    },
+    {
+      "s": 21.54,
+      "e": 24.12,
+      "sp": "M",
+      "en": "Yes, it helps me fall asleep faster.",
+      "ko": "응, 그게 잠을 더 빨리 들게 도와줘."
+    },
+    {
+      "s": 24.84,
+      "e": 27.34,
+      "sp": "M",
+      "en": "You shouldn't sleep on an empty stomach, you know.",
+      "ko": "빈속으로 자면 안 되잖아."
+    },
+    {
+      "s": 27.78,
+      "e": 29.08,
+      "sp": "W",
+      "en": "That might be true.",
+      "ko": "그럴지도 모르지."
+    },
+    {
+      "s": 29.08,
+      "e": 32.46,
+      "sp": "W",
+      "en": "But I don't think you should eat food right before bed.",
+      "ko": "하지만 자기 직전에 음식을 먹는 건 안 좋다고 생각해."
+    },
+    {
+      "s": 33.06,
+      "e": 34.28,
+      "sp": "W",
+      "en": "It could disrupt your sleep.",
+      "ko": "수면을 방해할 수 있어."
+    },
+    {
+      "s": 34.74,
+      "e": 35.18,
+      "sp": "M",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 35.82,
+      "e": 37.84,
+      "sp": "M",
+      "en": "It's just a handful of crackers.",
+      "ko": "크래커 한 줌뿐인데."
+    },
+    {
+      "s": 38.36,
+      "e": 39.24,
+      "sp": "W",
+      "en": "Even so,",
+      "ko": "그렇다 해도,"
+    },
+    {
+      "s": 39.76,
+      "e": 45.52,
+      "sp": "W",
+      "en": "your organs have to work to process the food, so you cannot actually get a deep sleep.",
+      "ko": "장기가 음식을 소화하느라 일해야 해서 실제로는 깊은 잠을 잘 수 없어."
+    },
+    {
+      "s": 46.12,
+      "e": 46.34,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "오,"
+    },
+    {
+      "s": 46.96,
+      "e": 48.24,
+      "sp": "M",
+      "en": "I hadn't thought of that.",
+      "ko": "거기까진 생각 못 했네."
+    }
+  ],
+  "glossary": {
+    "crackers": "크래커",
+    "throwing": "여는",
+    "party": "파티",
+    "bedtime": "취침 시간",
+    "snacks": "간식",
+    "asleep": "잠든",
+    "faster": "더 빨리",
+    "empty": "빈",
+    "stomach": "배/위",
+    "disrupt": "방해하다",
+    "sleep": "수면",
+    "handful": "한 줌",
+    "organs": "장기",
+    "process": "소화하다/처리하다",
+    "actually": "실제로",
+    "deep": "깊은"
+  },
+  "vocab": [
+    {
+      "w": "throw a party",
+      "ko": "파티를 열다"
+    },
+    {
+      "w": "fall asleep",
+      "ko": "잠들다"
+    },
+    {
+      "w": "on an empty stomach",
+      "ko": "빈속으로"
+    },
+    {
+      "w": "disrupt",
+      "ko": "방해하다"
+    },
+    {
+      "w": "a handful of",
+      "ko": "한 줌의"
+    },
+    {
+      "w": "organ",
+      "ko": "장기, 기관"
+    },
+    {
+      "w": "deep sleep",
+      "ko": "깊은 수면"
+    }
+  ],
+  "key": [
+    "bedtime",
+    "snacks",
+    "empty",
+    "stomach",
+    "disrupt",
+    "organs",
+    "deep",
+    "sleep"
+  ],
+  "notes": [
+    "남자: 빈속으로 자지 않으려 취침 전 크래커를 먹음",
+    "여자 의견: 소량이라도 장기가 소화하느라 깊은 잠을 방해함"
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_10",
+  "category": "01회",
+  "name": "H1_edu_01_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_10.mp3",
+  "title": "공부용 타이머 고르기",
+  "lines": [
+    {
+      "s": 0.88,
+      "e": 14.4,
+      "sp": "M",
+      "en": "What are you looking at on your tablet?",
+      "ko": "태블릿으로 뭐 보고 있어?"
+    },
+    {
+      "s": 15.2,
+      "e": 18.72,
+      "sp": "W",
+      "en": "I'm shopping for a timer to help me study.",
+      "ko": "공부할 때 쓸 타이머를 고르고 있어."
+    },
+    {
+      "s": 19.28,
+      "e": 19.84,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "오,"
+    },
+    {
+      "s": 20.34,
+      "e": 22.46,
+      "sp": "M",
+      "en": "have you found any good timers?",
+      "ko": "괜찮은 타이머 좀 찾았어?"
+    },
+    {
+      "s": 23.06,
+      "e": 26.16,
+      "sp": "W",
+      "en": "Yes, I've found these five models.",
+      "ko": "응, 이 다섯 가지 모델을 찾았어."
+    },
+    {
+      "s": 26.16,
+      "e": 27.78,
+      "sp": "W",
+      "en": "For the display,",
+      "ko": "화면 표시 방식은,"
+    },
+    {
+      "s": 28.52,
+      "e": 31.26,
+      "sp": "W",
+      "en": "there are analog and digital types.",
+      "ko": "아날로그형이랑 디지털형이 있어."
+    },
+    {
+      "s": 32.08,
+      "e": 35.68,
+      "sp": "M",
+      "en": "Digital ones are harder to read at a glance.",
+      "ko": "디지털형은 한눈에 보기 어렵잖아."
+    },
+    {
+      "s": 36.66,
+      "e": 39.62,
+      "sp": "M",
+      "en": "You'd better choose the other kind of display.",
+      "ko": "다른 쪽 화면 표시 방식으로 고르는 게 낫겠어."
+    },
+    {
+      "s": 40.46,
+      "e": 41.08,
+      "sp": "W",
+      "en": "You're right.",
+      "ko": "맞아."
+    },
+    {
+      "s": 42.02,
+      "e": 43.26,
+      "sp": "W",
+      "en": "What about the type?",
+      "ko": "형태는 어떤 게 좋을까?"
+    },
+    {
+      "s": 44.2,
+      "e": 46.84,
+      "sp": "W",
+      "en": "I'm thinking of buying one with a stand.",
+      "ko": "스탠드가 있는 걸 살까 생각 중이야."
+    },
+    {
+      "s": 47.7,
+      "e": 50.96,
+      "sp": "M",
+      "en": "Yes, that would work better on your desk.",
+      "ko": "응, 책상 위에서 쓰기엔 그게 더 낫겠어."
+    },
+    {
+      "s": 50.96,
+      "e": 52.08,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "좋아."
+    },
+    {
+      "s": 52.9,
+      "e": 55.7,
+      "sp": "W",
+      "en": "Should I get one with a silent mode?",
+      "ko": "무음 모드가 있는 걸로 살까?"
+    },
+    {
+      "s": 56.48,
+      "e": 57.12,
+      "sp": "M",
+      "en": "Definitely.",
+      "ko": "당연하지."
+    },
+    {
+      "s": 58.0,
+      "e": 63.94,
+      "sp": "M",
+      "en": "Then you can use it at the library without bothering the people around you.",
+      "ko": "그러면 도서관에서도 주변 사람들 방해하지 않고 쓸 수 있잖아."
+    },
+    {
+      "s": 64.5,
+      "e": 65.66,
+      "sp": "W",
+      "en": "That's a good point.",
+      "ko": "좋은 지적이야."
+    },
+    {
+      "s": 66.48,
+      "e": 67.72,
+      "sp": "W",
+      "en": "I'll order this one.",
+      "ko": "이걸로 주문할게."
+    }
+  ],
+  "glossary": {
+    "tablet": "태블릿",
+    "timer": "타이머",
+    "models": "모델들",
+    "display": "화면, 표시 방식",
+    "analog": "아날로그의",
+    "digital": "디지털의",
+    "glance": "흘끗 봄",
+    "choose": "선택하다",
+    "stand": "거치대, 스탠드",
+    "desk": "책상",
+    "silent": "조용한, 무음의",
+    "mode": "모드",
+    "definitely": "분명히, 꼭",
+    "library": "도서관",
+    "bothering": "방해하는",
+    "order": "주문하다"
+  },
+  "vocab": [
+    {
+      "w": "at a glance",
+      "ko": "한눈에"
+    },
+    {
+      "w": "had better",
+      "ko": "~하는 편이 낫다"
+    },
+    {
+      "w": "silent mode",
+      "ko": "무음 모드"
+    },
+    {
+      "w": "definitely",
+      "ko": "물론, 반드시"
+    },
+    {
+      "w": "bother",
+      "ko": "방해하다, 성가시게 하다"
+    },
+    {
+      "w": "good point",
+      "ko": "좋은 지적"
+    }
+  ],
+  "key": [
+    "timer",
+    "analog",
+    "digital",
+    "stand",
+    "silent",
+    "library"
+  ],
+  "notes": [
+    "조건 1: 한눈에 보기 어려운 디지털 대신 아날로그(analog) 디스플레이 선택.",
+    "조건 2: 책상에서 쓰기 좋은 스탠드형(with a stand) 선택.",
+    "조건 3: 도서관 사용을 위해 무음 모드(silent mode) 포함 제품 주문."
+  ]
+}

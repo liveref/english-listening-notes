@@ -1,0 +1,176 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_11",
+  "category": "05회",
+  "name": "H1_edu_05_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__05회_H1_edu_05_11.mp3",
+  "title": "파인 스피커 미니 홍보",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 9.16,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 10.12,
+      "e": 11.14,
+      "sp": "W",
+      "en": "Hello listeners,",
+      "ko": "청취자 여러분, 안녕하세요,"
+    },
+    {
+      "s": 11.8,
+      "e": 16.0,
+      "sp": "W",
+      "en": "I'm happy to share some information about our latest product,",
+      "ko": "저희의 최신 제품에 대한 정보를 공유하게 되어 기쁩니다,"
+    },
+    {
+      "s": 16.68,
+      "e": 18.26,
+      "sp": "W",
+      "en": "the Pine Speaker Mini.",
+      "ko": "바로 파인 스피커 미니입니다."
+    },
+    {
+      "s": 19.3,
+      "e": 20.38,
+      "sp": "W",
+      "en": "As the name suggests,",
+      "ko": "이름에서 알 수 있듯이,"
+    },
+    {
+      "s": 21.2,
+      "e": 21.78,
+      "sp": "W",
+      "en": "it's compact,",
+      "ko": "작고,"
+    },
+    {
+      "s": 22.6,
+      "e": 22.92,
+      "sp": "W",
+      "en": "lightweight,",
+      "ko": "가벼우며,"
+    },
+    {
+      "s": 24.0,
+      "e": 25.28,
+      "sp": "W",
+      "en": "and easy to carry.",
+      "ko": "휴대하기 쉽습니다."
+    },
+    {
+      "s": 25.28,
+      "e": 33.44,
+      "sp": "W",
+      "en": "It supports a wireless connection so you can easily pair it with your smartphone or laptop.",
+      "ko": "무선 연결을 지원해 스마트폰이나 노트북과 쉽게 페어링할 수 있습니다."
+    },
+    {
+      "s": 34.48,
+      "e": 40.26,
+      "sp": "W",
+      "en": "What makes it special is that it's made from 100% recycled materials,",
+      "ko": "특별한 점은 100% 재활용 소재로 만들어졌다는 것인데,"
+    },
+    {
+      "s": 41.12,
+      "e": 43.5,
+      "sp": "W",
+      "en": "making it an eco-friendly choice.",
+      "ko": "이는 친환경적인 선택이 됩니다."
+    },
+    {
+      "s": 44.52,
+      "e": 50.28,
+      "sp": "W",
+      "en": "The sound quality is unmatchable with its deeper bass and clearer vocals.",
+      "ko": "더 깊은 저음과 더 선명한 보컬로 비교할 수 없는 음질을 자랑합니다."
+    },
+    {
+      "s": 51.25,
+      "e": 54.82,
+      "sp": "W",
+      "en": "It's perfect for both indoor and outdoor use.",
+      "ko": "실내와 실외 모두에서 사용하기에 완벽합니다."
+    },
+    {
+      "s": 55.9,
+      "e": 59.02,
+      "sp": "W",
+      "en": "A one-month free trial is available now.",
+      "ko": "지금 한 달 무료 체험이 가능합니다."
+    }
+  ],
+  "glossary": {
+    "listener": "청취자",
+    "share": "공유하다",
+    "latest": "최신의",
+    "product": "제품",
+    "suggest": "시사하다, 나타내다",
+    "compact": "소형의, 콤팩트한",
+    "lightweight": "가벼운",
+    "support": "지원하다",
+    "wireless": "무선의",
+    "connection": "연결",
+    "pair": "연결하다, 페어링하다",
+    "laptop": "노트북",
+    "recycled": "재활용된",
+    "material": "소재, 재료",
+    "eco-friendly": "친환경적인",
+    "unmatchable": "비교할 수 없는",
+    "indoor": "실내의",
+    "outdoor": "실외의",
+    "trial": "체험, 시도",
+    "available": "이용 가능한"
+  },
+  "vocab": [
+    {
+      "w": "latest product",
+      "ko": "최신 제품"
+    },
+    {
+      "w": "compact",
+      "ko": "소형의, 아담한"
+    },
+    {
+      "w": "lightweight",
+      "ko": "가벼운"
+    },
+    {
+      "w": "wireless connection",
+      "ko": "무선 연결"
+    },
+    {
+      "w": "recycled materials",
+      "ko": "재활용 소재"
+    },
+    {
+      "w": "eco-friendly",
+      "ko": "친환경적인"
+    },
+    {
+      "w": "unmatchable",
+      "ko": "타의 추종을 불허하는"
+    },
+    {
+      "w": "free trial",
+      "ko": "무료 체험"
+    }
+  ],
+  "key": [
+    "compact",
+    "lightweight",
+    "wireless",
+    "recycled",
+    "eco-friendly",
+    "trial"
+  ],
+  "notes": [
+    "제품명: Pine Speaker Mini (작고 가벼운 휴대용 무선 스피커).",
+    "100% 재활용 소재로 만든 친환경 제품이며 실내·외 겸용임.",
+    "현재 한 달 무료 체험(one-month free trial) 이용 가능."
+  ]
+}

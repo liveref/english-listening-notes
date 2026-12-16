@@ -1,0 +1,218 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_02",
+  "category": "19회",
+  "name": "H1_edu_19_02.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_02.mp3",
+  "title": "아이스팩 분리배출 방법",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 8.87,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.83,
+      "e": 10.51,
+      "sp": "W",
+      "en": "William,",
+      "ko": "윌리엄,"
+    },
+    {
+      "s": 11.29,
+      "e": 13.83,
+      "sp": "W",
+      "en": "you can't throw away ice packs like that.",
+      "ko": "아이스팩을 그렇게 버리면 안 돼."
+    },
+    {
+      "s": 14.25,
+      "e": 15.27,
+      "sp": "M",
+      "en": "What do you mean?",
+      "ko": "무슨 말이야?"
+    },
+    {
+      "s": 15.97,
+      "e": 18.05,
+      "sp": "W",
+      "en": "These packs are made of paper, see?",
+      "ko": "이 팩들은 종이로 만들어졌잖아, 보이지?"
+    },
+    {
+      "s": 18.75,
+      "e": 20.83,
+      "sp": "W",
+      "en": "You can't put them in with the plastic waste.",
+      "ko": "플라스틱 쓰레기에 같이 넣으면 안 돼."
+    },
+    {
+      "s": 21.51,
+      "e": 21.87,
+      "sp": "M",
+      "en": "Oh,",
+      "ko": "아,"
+    },
+    {
+      "s": 22.47,
+      "e": 25.25,
+      "sp": "M",
+      "en": "I thought all ice packs were made of plastic.",
+      "ko": "난 모든 아이스팩이 플라스틱으로 만들어지는 줄 알았어."
+    },
+    {
+      "s": 26.01,
+      "e": 29.05,
+      "sp": "W",
+      "en": "No, some of them are paper and recyclable.",
+      "ko": "아니, 어떤 건 종이 재질이라 재활용할 수 있어."
+    },
+    {
+      "s": 29.55,
+      "e": 30.25,
+      "sp": "M",
+      "en": "I see.",
+      "ko": "그렇구나."
+    },
+    {
+      "s": 31.09,
+      "e": 34.69,
+      "sp": "M",
+      "en": "I should read the labels more carefully from now on.",
+      "ko": "앞으로는 라벨을 더 꼼꼼히 읽어야겠다."
+    },
+    {
+      "s": 35.23,
+      "e": 35.85,
+      "sp": "W",
+      "en": "Good idea.",
+      "ko": "좋은 생각이야."
+    },
+    {
+      "s": 36.77,
+      "e": 37.13,
+      "sp": "W",
+      "en": "Also,",
+      "ko": "게다가,"
+    },
+    {
+      "s": 37.65,
+      "e": 40.19,
+      "sp": "W",
+      "en": "the content of the ice packs can be different.",
+      "ko": "아이스팩의 내용물도 다를 수 있어."
+    },
+    {
+      "s": 40.87,
+      "e": 43.59,
+      "sp": "W",
+      "en": "Some you shouldn't empty, and some you should.",
+      "ko": "비우면 안 되는 것도 있고, 비워야 하는 것도 있거든."
+    },
+    {
+      "s": 44.23,
+      "e": 48.87,
+      "sp": "M",
+      "en": "I heard the gel type ice packs should not be opened and emptied.",
+      "ko": "젤 형태 아이스팩은 뜯어서 비우면 안 된다고 들었어."
+    },
+    {
+      "s": 49.51,
+      "e": 50.03,
+      "sp": "W",
+      "en": "That's correct.",
+      "ko": "맞아."
+    },
+    {
+      "s": 50.93,
+      "e": 51.73,
+      "sp": "W",
+      "en": "But in this case,",
+      "ko": "하지만 이 경우에는,"
+    },
+    {
+      "s": 52.19,
+      "e": 54.13,
+      "sp": "W",
+      "en": "the label says the content is water,",
+      "ko": "라벨에 내용물이 물이라고 적혀 있으니까,"
+    },
+    {
+      "s": 54.59,
+      "e": 55.83,
+      "sp": "W",
+      "en": "so you should empty it.",
+      "ko": "물을 비워서 버려야 해."
+    },
+    {
+      "s": 56.23,
+      "e": 57.23,
+      "sp": "M",
+      "en": "Now I get it.",
+      "ko": "이제 알겠어."
+    }
+  ],
+  "glossary": {
+    "throw": "버리다",
+    "paper": "종이",
+    "plastic": "플라스틱",
+    "waste": "쓰레기",
+    "recyclable": "재활용 가능한",
+    "labels": "라벨",
+    "carefully": "꼼꼼히",
+    "content": "내용물",
+    "different": "다른",
+    "empty": "비우다",
+    "gel": "젤",
+    "type": "유형",
+    "opened": "열린",
+    "correct": "맞는",
+    "case": "경우",
+    "water": "물"
+  },
+  "vocab": [
+    {
+      "w": "throw away",
+      "ko": "버리다"
+    },
+    {
+      "w": "be made of",
+      "ko": "~로 만들어지다"
+    },
+    {
+      "w": "plastic waste",
+      "ko": "플라스틱 쓰레기"
+    },
+    {
+      "w": "recyclable",
+      "ko": "재활용 가능한"
+    },
+    {
+      "w": "from now on",
+      "ko": "앞으로"
+    },
+    {
+      "w": "content",
+      "ko": "내용물"
+    },
+    {
+      "w": "empty",
+      "ko": "비우다"
+    }
+  ],
+  "key": [
+    "paper",
+    "plastic",
+    "recyclable",
+    "labels",
+    "content",
+    "empty",
+    "water"
+  ],
+  "notes": [
+    "재질: 종이 아이스팩은 플라스틱이 아니라 재활용 가능",
+    "내용물: 젤(gel) 타입은 뜯어서 비우면 안 됨",
+    "해당 아이스팩: 내용물이 물(water)이므로 비운 뒤 배출해야 함"
+  ]
+}

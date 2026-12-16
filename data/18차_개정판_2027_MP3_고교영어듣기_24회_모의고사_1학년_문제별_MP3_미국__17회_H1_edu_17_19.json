@@ -1,0 +1,215 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_19",
+  "category": "17회",
+  "name": "H1_edu_17_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__17회_H1_edu_17_19.mp3",
+  "title": "영양제보다 음식의 영양소",
+  "lines": [
+    {
+      "s": 10.69,
+      "e": 13.81,
+      "sp": "M",
+      "en": "You're taking so many pills.",
+      "ko": "알약을 정말 많이 먹네."
+    },
+    {
+      "s": 14.49,
+      "e": 15.37,
+      "sp": "W",
+      "en": "Oh, James,",
+      "ko": "아, 제임스,"
+    },
+    {
+      "s": 15.87,
+      "e": 16.41,
+      "sp": "W",
+      "en": "don't worry,",
+      "ko": "걱정 마,"
+    },
+    {
+      "s": 17.01,
+      "e": 18.63,
+      "sp": "W",
+      "en": "I'm just taking my vitamins.",
+      "ko": "그냥 비타민 먹는 거야."
+    },
+    {
+      "s": 19.47,
+      "e": 22.25,
+      "sp": "M",
+      "en": "Did you get them prescribed by a doctor?",
+      "ko": "의사한테 처방받은 거야?"
+    },
+    {
+      "s": 22.85,
+      "e": 23.31,
+      "sp": "W",
+      "en": "No,",
+      "ko": "아니,"
+    },
+    {
+      "s": 23.83,
+      "e": 26.53,
+      "sp": "W",
+      "en": "these supplements don't require a prescription.",
+      "ko": "이 영양제들은 처방전이 필요 없어."
+    },
+    {
+      "s": 26.53,
+      "e": 27.71,
+      "sp": "M",
+      "en": "Hmm,",
+      "ko": "음,"
+    },
+    {
+      "s": 28.39,
+      "e": 31.73,
+      "sp": "M",
+      "en": "if you are not advised to do so by a doctor,",
+      "ko": "의사의 권고가 있었던 것도 아닌데,"
+    },
+    {
+      "s": 32.19,
+      "e": 34.63,
+      "sp": "M",
+      "en": "why are you taking so many of them?",
+      "ko": "왜 그렇게 많이 먹는 거야?"
+    },
+    {
+      "s": 35.13,
+      "e": 39.53,
+      "sp": "W",
+      "en": "I'm always busy and have a hard time preparing balanced meals.",
+      "ko": "항상 바빠서 균형 잡힌 식사를 챙기기가 어렵거든."
+    },
+    {
+      "s": 40.23,
+      "e": 40.83,
+      "sp": "M",
+      "en": "I see.",
+      "ko": "알겠어."
+    },
+    {
+      "s": 41.57,
+      "e": 45.55,
+      "sp": "M",
+      "en": "So you're making up for what you think you're lacking in nutrients?",
+      "ko": "그래서 부족하다고 생각하는 영양소를 채우는 거구나?"
+    },
+    {
+      "s": 46.27,
+      "e": 46.69,
+      "sp": "W",
+      "en": "Yes,",
+      "ko": "응,"
+    },
+    {
+      "s": 47.35,
+      "e": 50.65,
+      "sp": "W",
+      "en": "and it makes me feel like I'm taking care of my health.",
+      "ko": "그리고 건강을 챙기고 있다는 느낌도 들고."
+    },
+    {
+      "s": 50.65,
+      "e": 51.69,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "알겠어,"
+    },
+    {
+      "s": 52.23,
+      "e": 59.21,
+      "sp": "M",
+      "en": "but did you know that the nutrients obtained from food work differently from the ones you get from supplements?",
+      "ko": "그런데 음식에서 얻는 영양소와 영양제에서 얻는 영양소가 다르게 작용한다는 거 알고 있었어?"
+    },
+    {
+      "s": 60.07,
+      "e": 60.75,
+      "sp": "W",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 61.45,
+      "e": 62.79,
+      "sp": "W",
+      "en": "I didn't know that.",
+      "ko": "그건 몰랐네."
+    },
+    {
+      "s": 63.31,
+      "e": 65.67,
+      "sp": "M",
+      "en": "Even if the same amounts are taken,",
+      "ko": "같은 양을 섭취하더라도,"
+    },
+    {
+      "s": 66.35,
+      "e": 70.79,
+      "sp": "M",
+      "en": "those from supplements don't work as effectively as those from food.",
+      "ko": "영양제에서 얻은 영양소는 음식에서 얻은 것만큼 효과적으로 작용하지 않아."
+    }
+  ],
+  "glossary": {
+    "pills": "알약들",
+    "vitamins": "비타민",
+    "prescribed": "처방된",
+    "supplements": "영양제, 보충제",
+    "require": "요구하다",
+    "prescription": "처방전",
+    "advised": "조언받은",
+    "balanced": "균형 잡힌",
+    "meals": "식사들",
+    "lacking": "부족한",
+    "nutrients": "영양소들",
+    "obtained": "얻어진",
+    "differently": "다르게",
+    "amounts": "양",
+    "effectively": "효과적으로"
+  },
+  "vocab": [
+    {
+      "w": "prescribe",
+      "ko": "처방하다"
+    },
+    {
+      "w": "supplement",
+      "ko": "영양제, 보충제"
+    },
+    {
+      "w": "prescription",
+      "ko": "처방전"
+    },
+    {
+      "w": "balanced meal",
+      "ko": "균형 잡힌 식사"
+    },
+    {
+      "w": "make up for",
+      "ko": "보충하다, 만회하다"
+    },
+    {
+      "w": "obtain",
+      "ko": "얻다"
+    },
+    {
+      "w": "effectively",
+      "ko": "효과적으로"
+    }
+  ],
+  "key": [
+    "supplements",
+    "prescription",
+    "balanced",
+    "nutrients",
+    "obtained",
+    "effectively"
+  ],
+  "notes": [
+    "여자는 바빠서 균형 잡힌 식사를 하기 어려워 처방 없이 많은 영양제를 먹고 있다.",
+    "남자는 같은 양을 섭취해도 영양제 속 영양소는 음식에서 얻는 것만큼 효과적이지 않다고 지적했다."
+  ]
+}

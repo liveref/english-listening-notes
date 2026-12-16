@@ -1,0 +1,188 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_15",
+  "category": "09회",
+  "name": "H1_edu_09_15.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_15.mp3",
+  "title": "수영장에서의 짧은 대화들",
+  "lines": [
+    {
+      "s": 8.63,
+      "e": 10.89,
+      "sp": "M",
+      "en": "I've lost my bathing cap.",
+      "ko": "수영모를 잃어버렸어요."
+    },
+    {
+      "s": 11.45,
+      "e": 12.43,
+      "sp": "M",
+      "en": "Can you help me?",
+      "ko": "도와주실 수 있나요?"
+    },
+    {
+      "s": 13.23,
+      "e": 15.45,
+      "sp": "W",
+      "en": "I'll ask the lifeguard over there.",
+      "ko": "저기 있는 안전요원에게 물어볼게요."
+    },
+    {
+      "s": 15.95,
+      "e": 16.75,
+      "sp": "N",
+      "en": "2.",
+      "ko": "2번."
+    },
+    {
+      "s": 17.21,
+      "e": 20.15,
+      "sp": "M",
+      "en": "This pool doesn't have a water slide.",
+      "ko": "이 수영장에는 워터슬라이드가 없네."
+    },
+    {
+      "s": 20.81,
+      "e": 21.21,
+      "sp": "W",
+      "en": "Oh, no,",
+      "ko": "아, 이런,"
+    },
+    {
+      "s": 21.89,
+      "e": 23.85,
+      "sp": "W",
+      "en": "I really wanted to go on one.",
+      "ko": "정말 타보고 싶었는데."
+    },
+    {
+      "s": 24.81,
+      "e": 25.61,
+      "sp": "N",
+      "en": "3.",
+      "ko": "3번."
+    },
+    {
+      "s": 26.09,
+      "e": 29.15,
+      "sp": "M",
+      "en": "This swimming pool is so crowded nowadays.",
+      "ko": "요즘 이 수영장은 정말 붐비네요."
+    },
+    {
+      "s": 30.19,
+      "e": 30.89,
+      "sp": "W",
+      "en": "That's why",
+      "ko": "그래서"
+    },
+    {
+      "s": 30.89,
+      "e": 32.83,
+      "sp": "W",
+      "en": "I never swim here anymore.",
+      "ko": "전 더 이상 여기서 수영 안 해요."
+    },
+    {
+      "s": 33.93,
+      "e": 34.59,
+      "sp": "N",
+      "en": "4.",
+      "ko": "4번."
+    },
+    {
+      "s": 35.43,
+      "e": 37.85,
+      "sp": "M",
+      "en": "You must wear a bathing cap in the pool.",
+      "ko": "수영장에서는 수영모를 쓰셔야 합니다."
+    },
+    {
+      "s": 38.47,
+      "e": 40.53,
+      "sp": "W",
+      "en": "Oh, I left it in my locker.",
+      "ko": "아, 사물함에 두고 왔어요."
+    },
+    {
+      "s": 41.85,
+      "e": 42.51,
+      "sp": "N",
+      "en": "5.",
+      "ko": "5번."
+    },
+    {
+      "s": 43.05,
+      "e": 46.09,
+      "sp": "M",
+      "en": "I think this bathing cap really suits you.",
+      "ko": "이 수영모가 정말 잘 어울리네요."
+    },
+    {
+      "s": 46.63,
+      "e": 47.03,
+      "sp": "W",
+      "en": "Really?",
+      "ko": "정말요?"
+    },
+    {
+      "s": 47.93,
+      "e": 48.95,
+      "sp": "W",
+      "en": "Then I'll take it.",
+      "ko": "그럼 이걸로 살게요."
+    }
+  ],
+  "glossary": {
+    "lost": "잃어버렸다",
+    "bathing": "수영, 목욕",
+    "cap": "모자",
+    "lifeguard": "안전요원",
+    "pool": "수영장",
+    "slide": "미끄럼틀",
+    "crowded": "붐비는",
+    "nowadays": "요즘",
+    "anymore": "더 이상",
+    "wear": "쓰다, 착용하다",
+    "locker": "사물함",
+    "suits": "어울리다"
+  },
+  "vocab": [
+    {
+      "w": "bathing cap",
+      "ko": "수영모"
+    },
+    {
+      "w": "lifeguard",
+      "ko": "안전요원, 인명구조원"
+    },
+    {
+      "w": "water slide",
+      "ko": "워터슬라이드"
+    },
+    {
+      "w": "crowded",
+      "ko": "붐비는, 혼잡한"
+    },
+    {
+      "w": "locker",
+      "ko": "사물함"
+    },
+    {
+      "w": "suit someone",
+      "ko": "~에게 잘 어울리다"
+    }
+  ],
+  "key": [
+    "bathing",
+    "cap",
+    "lifeguard",
+    "slide",
+    "crowded",
+    "locker",
+    "suits"
+  ],
+  "notes": [
+    "수영장을 배경으로 한 5개의 짧은 상황 대화로 구성됨.",
+    "수영모 분실, 워터슬라이드 부재, 혼잡함, 착용 규정, 수영모 구매 상황을 다룸."
+  ]
+}

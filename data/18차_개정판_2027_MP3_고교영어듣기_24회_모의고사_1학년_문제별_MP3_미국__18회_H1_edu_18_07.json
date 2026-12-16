@@ -1,0 +1,176 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_07",
+  "category": "18회",
+  "name": "H1_edu_18_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_07.mp3",
+  "title": "부산행 항공권 가격 비교",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 1.44,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 1.44,
+      "e": 2.62,
+      "sp": "W",
+      "en": "Honey,",
+      "ko": "여보,"
+    },
+    {
+      "s": 8.38,
+      "e": 9.26,
+      "sp": "W",
+      "en": "what are you doing?",
+      "ko": "뭐 하고 있어요?"
+    },
+    {
+      "s": 9.86,
+      "e": 13.2,
+      "sp": "M",
+      "en": "I'm looking for plane tickets for our trip to Busan.",
+      "ko": "우리 부산 여행 항공권 알아보고 있어요."
+    },
+    {
+      "s": 13.78,
+      "e": 14.96,
+      "sp": "W",
+      "en": "How much are they?",
+      "ko": "얼마예요?"
+    },
+    {
+      "s": 15.7,
+      "e": 24.62,
+      "sp": "M",
+      "en": "J Airlines Economy Return Ticket is $120 per person and K Airlines is $80 per person.",
+      "ko": "J항공 이코노미 왕복권은 1인당 120달러고, K항공은 1인당 80달러예요."
+    },
+    {
+      "s": 25.22,
+      "e": 28.82,
+      "sp": "W",
+      "en": "Why is K Airlines' ticket price so much cheaper?",
+      "ko": "왜 K항공 티켓 가격이 그렇게 훨씬 저렴해요?"
+    },
+    {
+      "s": 28.82,
+      "e": 33.12,
+      "sp": "M",
+      "en": "K airline charges additional fees for checked baggage.",
+      "ko": "K항공은 위탁 수하물에 추가 요금을 부과해요."
+    },
+    {
+      "s": 33.88,
+      "e": 34.6,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "그렇군요."
+    },
+    {
+      "s": 35.18,
+      "e": 36.86,
+      "sp": "W",
+      "en": "How much is the baggage charge?",
+      "ko": "수하물 요금은 얼마예요?"
+    },
+    {
+      "s": 37.64,
+      "e": 44.8,
+      "sp": "M",
+      "en": "It's $40 for a 20 kilogram bag, but I think 20 kilograms will be enough for the two of us.",
+      "ko": "20킬로그램 가방 하나에 40달러인데, 우리 둘이서 20킬로그램이면 충분할 것 같아요."
+    },
+    {
+      "s": 45.2,
+      "e": 45.82,
+      "sp": "W",
+      "en": "You're right.",
+      "ko": "맞아요."
+    },
+    {
+      "s": 46.74,
+      "e": 52.3,
+      "sp": "W",
+      "en": "Let's buy two tickets from K airline and add just one 20 kilogram bag.",
+      "ko": "K항공 티켓 두 장에 20킬로그램 가방 하나만 추가해서 사요."
+    },
+    {
+      "s": 52.92,
+      "e": 53.92,
+      "sp": "W",
+      "en": "Then we can save money.",
+      "ko": "그럼 돈을 아낄 수 있겠네요."
+    },
+    {
+      "s": 54.4,
+      "e": 56.24,
+      "sp": "M",
+      "en": "That's exactly what I was thinking.",
+      "ko": "저도 딱 그렇게 생각했어요."
+    },
+    {
+      "s": 56.86,
+      "e": 58.56,
+      "sp": "M",
+      "en": "I'll pay for the tickets now.",
+      "ko": "지금 바로 항공권 결제할게요."
+    }
+  ],
+  "glossary": {
+    "tickets": "항공권, 표",
+    "trip": "여행",
+    "economy": "이코노미석",
+    "return": "왕복",
+    "person": "사람, 인당",
+    "cheaper": "더 저렴한",
+    "charges": "부과하다",
+    "additional": "추가적인",
+    "fees": "요금",
+    "checked": "위탁된",
+    "baggage": "수하물",
+    "kilogram": "킬로그램",
+    "enough": "충분한",
+    "save": "절약하다"
+  },
+  "vocab": [
+    {
+      "w": "return ticket",
+      "ko": "왕복 항공권"
+    },
+    {
+      "w": "per person",
+      "ko": "1인당"
+    },
+    {
+      "w": "additional fee",
+      "ko": "추가 요금"
+    },
+    {
+      "w": "checked baggage",
+      "ko": "위탁 수하물"
+    },
+    {
+      "w": "save money",
+      "ko": "돈을 절약하다"
+    },
+    {
+      "w": "pay for",
+      "ko": "~의 값을 지불하다"
+    }
+  ],
+  "key": [
+    "airlines",
+    "economy",
+    "return",
+    "additional",
+    "baggage",
+    "save"
+  ],
+  "notes": [
+    "J항공: 1인당 $120 × 2명 = $240.",
+    "K항공 선택: 티켓 2장($80 × 2 = $160) + 20kg 위탁 수하물 1개($40) = 총 $200.",
+    "K항공으로 예매하면 J항공 대비 $40 절약할 수 있다."
+  ]
+}

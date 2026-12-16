@@ -1,0 +1,208 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_15",
+  "category": "14회",
+  "name": "H1_edu_14_15.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_15.mp3",
+  "title": "운전·교통 상황별 짧은 대화",
+  "lines": [
+    {
+      "s": 9.43,
+      "e": 14.01,
+      "sp": "W",
+      "en": "Hi, I'm here to take my driving test to get my license.",
+      "ko": "안녕하세요, 면허를 따려고 운전면허 시험을 보러 왔어요."
+    },
+    {
+      "s": 14.59,
+      "e": 18.11,
+      "sp": "M",
+      "en": "Okay, please take a number and wait here.",
+      "ko": "네, 번호표를 뽑고 여기서 기다리세요."
+    },
+    {
+      "s": 18.97,
+      "e": 19.77,
+      "sp": "N",
+      "en": "2.",
+      "ko": "2번."
+    },
+    {
+      "s": 20.89,
+      "e": 20.89,
+      "sp": "W",
+      "en": "Dad,",
+      "ko": "아빠,"
+    },
+    {
+      "s": 21.35,
+      "e": 23.81,
+      "sp": "W",
+      "en": "how much longer until we get home?",
+      "ko": "집에 가려면 얼마나 더 있어야 해요?"
+    },
+    {
+      "s": 24.41,
+      "e": 24.91,
+      "sp": "M",
+      "en": "Be patient.",
+      "ko": "조금만 참으렴."
+    },
+    {
+      "s": 25.81,
+      "e": 26.79,
+      "sp": "M",
+      "en": "We're almost there.",
+      "ko": "거의 다 왔어."
+    },
+    {
+      "s": 26.79,
+      "e": 27.61,
+      "sp": "N",
+      "en": "3.",
+      "ko": "3번."
+    },
+    {
+      "s": 29.13,
+      "e": 30.89,
+      "sp": "W",
+      "en": "Thanks for driving, Mr.",
+      "ko": "태워 주셔서 감사해요,"
+    },
+    {
+      "s": 31.05,
+      "e": 31.29,
+      "sp": "W",
+      "en": "Oris.",
+      "ko": "오리스 씨."
+    },
+    {
+      "s": 31.75,
+      "e": 32.51,
+      "sp": "M",
+      "en": "No problem.",
+      "ko": "별말씀을요."
+    },
+    {
+      "s": 33.25,
+      "e": 35.71,
+      "sp": "M",
+      "en": "Our houses are in the same neighborhood anyway.",
+      "ko": "어차피 우리 집이 같은 동네인데요."
+    },
+    {
+      "s": 37.05,
+      "e": 37.69,
+      "sp": "N",
+      "en": "4.",
+      "ko": "4번."
+    },
+    {
+      "s": 38.49,
+      "e": 38.83,
+      "sp": "W",
+      "en": "Dad,",
+      "ko": "아빠,"
+    },
+    {
+      "s": 39.33,
+      "e": 40.99,
+      "sp": "W",
+      "en": "I need to go to the restroom.",
+      "ko": "화장실에 가야 해요."
+    },
+    {
+      "s": 41.87,
+      "e": 43.95,
+      "sp": "W",
+      "en": "Can we stop at the next rest area?",
+      "ko": "다음 휴게소에 들를 수 있어요?"
+    },
+    {
+      "s": 44.43,
+      "e": 44.81,
+      "sp": "M",
+      "en": "Of course.",
+      "ko": "물론이지."
+    },
+    {
+      "s": 45.63,
+      "e": 46.87,
+      "sp": "M",
+      "en": "Let's take a break there.",
+      "ko": "거기서 좀 쉬자."
+    },
+    {
+      "s": 48.19,
+      "e": 48.83,
+      "sp": "N",
+      "en": "5.",
+      "ko": "5번."
+    },
+    {
+      "s": 49.39,
+      "e": 52.41,
+      "sp": "W",
+      "en": "Why is there so much traffic on the highway?",
+      "ko": "고속도로에 왜 이렇게 차가 많이 막혀요?"
+    },
+    {
+      "s": 53.05,
+      "e": 54.67,
+      "sp": "M",
+      "en": "There must have been an accident.",
+      "ko": "사고가 났나 보구나."
+    }
+  ],
+  "glossary": {
+    "driving": "운전",
+    "license": "면허",
+    "patient": "인내심 있는",
+    "neighborhood": "동네",
+    "restroom": "화장실",
+    "rest": "휴식",
+    "area": "구역",
+    "traffic": "교통",
+    "highway": "고속도로",
+    "accident": "사고"
+  },
+  "vocab": [
+    {
+      "w": "driving test",
+      "ko": "운전면허 시험"
+    },
+    {
+      "w": "be patient",
+      "ko": "참을성을 가지다"
+    },
+    {
+      "w": "neighborhood",
+      "ko": "동네, 이웃"
+    },
+    {
+      "w": "rest area",
+      "ko": "휴게소"
+    },
+    {
+      "w": "highway",
+      "ko": "고속도로"
+    },
+    {
+      "w": "accident",
+      "ko": "사고"
+    }
+  ],
+  "key": [
+    "license",
+    "patient",
+    "neighborhood",
+    "restroom",
+    "traffic",
+    "highway",
+    "accident"
+  ],
+  "notes": [
+    "1~2번: 운전면허 시험 접수(번호표) / 귀가 길에 얼마나 남았는지 질문",
+    "3~4번: 같은 동네 이웃 카풀 감사 / 고속도로 휴게소 정차 요청",
+    "5번: 고속도로 정체 원인(사고 추정)"
+  ]
+}

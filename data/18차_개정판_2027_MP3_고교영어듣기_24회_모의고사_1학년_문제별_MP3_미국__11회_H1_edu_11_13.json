@@ -1,0 +1,160 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_13",
+  "category": "11회",
+  "name": "H1_edu_11_13.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__11회_H1_edu_11_13.mp3",
+  "title": "교통체증으로 인한 면접 시간 조정",
+  "lines": [
+    {
+      "s": 15.8,
+      "e": 17.16,
+      "sp": "M",
+      "en": "I'm sorry,",
+      "ko": "미안해,"
+    },
+    {
+      "s": 18.1,
+      "e": 22.92,
+      "sp": "M",
+      "en": "but can you wait with Nate a little longer?",
+      "ko": "네이트랑 조금만 더 기다려 줄 수 있어?"
+    },
+    {
+      "s": 23.62,
+      "e": 24.76,
+      "sp": "W",
+      "en": "Is there a problem?",
+      "ko": "무슨 문제 있어?"
+    },
+    {
+      "s": 25.6,
+      "e": 30.82,
+      "sp": "M",
+      "en": "A delivery truck broke down on the main road, and I'm stuck in traffic.",
+      "ko": "큰길에서 배달 트럭이 고장 나서 교통체증에 갇혔어."
+    },
+    {
+      "s": 31.58,
+      "e": 32.74,
+      "sp": "W",
+      "en": "That's too bad.",
+      "ko": "안됐네."
+    },
+    {
+      "s": 32.74,
+      "e": 34.12,
+      "sp": "W",
+      "en": "Don't worry,",
+      "ko": "걱정 마,"
+    },
+    {
+      "s": 34.62,
+      "e": 37.1,
+      "sp": "W",
+      "en": "our son is having fun with his toys.",
+      "ko": "우리 아들은 장난감 가지고 잘 놀고 있어."
+    },
+    {
+      "s": 38.02,
+      "e": 40.98,
+      "sp": "M",
+      "en": "But you have a job interview this afternoon,",
+      "ko": "하지만 당신 오늘 오후에 취업 면접이 있잖아,"
+    },
+    {
+      "s": 41.78,
+      "e": 43.68,
+      "sp": "M",
+      "en": "and we can't leave Nate alone.",
+      "ko": "네이트를 혼자 둘 수는 없잖아."
+    },
+    {
+      "s": 44.38,
+      "e": 45.4,
+      "sp": "W",
+      "en": "There's still time.",
+      "ko": "아직 시간이 있어."
+    },
+    {
+      "s": 46.12,
+      "e": 48.08,
+      "sp": "W",
+      "en": "I'll call the company right away,",
+      "ko": "당장 회사에 전화해서,"
+    },
+    {
+      "s": 48.7,
+      "e": 53.24,
+      "sp": "W",
+      "en": "and ask if I can switch to the later interview slot just in case.",
+      "ko": "혹시 모르니 더 늦은 면접 시간으로 바꿀 수 있는지 물어볼게."
+    },
+    {
+      "s": 54.14,
+      "e": 54.5,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "알겠어,"
+    },
+    {
+      "s": 54.98,
+      "e": 56.88,
+      "sp": "M",
+      "en": "I'll be there as soon as possible.",
+      "ko": "가능한 한 빨리 갈게."
+    }
+  ],
+  "glossary": {
+    "delivery": "배달",
+    "truck": "트럭",
+    "road": "도로",
+    "stuck": "갇힌/움직이지 못하는",
+    "traffic": "교통(체증)",
+    "toys": "장난감",
+    "interview": "면접",
+    "alone": "혼자",
+    "company": "회사",
+    "switch": "바꾸다",
+    "slot": "시간대",
+    "possible": "가능한"
+  },
+  "vocab": [
+    {
+      "w": "break down",
+      "ko": "고장 나다"
+    },
+    {
+      "w": "be stuck in traffic",
+      "ko": "교통체증에 갇히다"
+    },
+    {
+      "w": "job interview",
+      "ko": "취업 면접"
+    },
+    {
+      "w": "switch to",
+      "ko": "~로 바꾸다"
+    },
+    {
+      "w": "just in case",
+      "ko": "혹시 모르니"
+    },
+    {
+      "w": "as soon as possible",
+      "ko": "가능한 한 빨리"
+    }
+  ],
+  "key": [
+    "delivery",
+    "traffic",
+    "interview",
+    "company",
+    "switch",
+    "slot"
+  ],
+  "notes": [
+    "상황: 큰길 배달 트럭 고장으로 남편이 교통체증에 갇힘",
+    "문제: 아내가 오늘 오후 취업 면접이 있고 아들(Nate)을 혼자 둘 수 없음",
+    "조치: 아내가 회사에 전화해 더 늦은 면접 시간대로 변경 가능한지 문의 예정"
+  ]
+}

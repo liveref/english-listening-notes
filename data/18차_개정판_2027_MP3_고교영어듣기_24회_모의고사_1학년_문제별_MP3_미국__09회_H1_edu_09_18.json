@@ -1,0 +1,187 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_18",
+  "category": "09회",
+  "name": "H1_edu_09_18.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_18.mp3",
+  "title": "상영 시간에 맞는 영화 고르기",
+  "lines": [
+    {
+      "s": 10.14,
+      "e": 13.54,
+      "sp": "M",
+      "en": "Let's pick a movie to watch, Diane.",
+      "ko": "다이앤, 볼 영화를 하나 고르자."
+    },
+    {
+      "s": 14.5,
+      "e": 18.8,
+      "sp": "M",
+      "en": "Highway Story and Eraser Man are both playing now.",
+      "ko": "'하이웨이 스토리'랑 '이레이저 맨'이 지금 둘 다 상영 중이야."
+    },
+    {
+      "s": 19.54,
+      "e": 23.36,
+      "sp": "W",
+      "en": "I heard my favorite actor is starring in Highway Story.",
+      "ko": "내가 제일 좋아하는 배우가 '하이웨이 스토리'에 주연으로 나온다고 들었어."
+    },
+    {
+      "s": 24.14,
+      "e": 26.46,
+      "sp": "W",
+      "en": "I'd really love to see that one.",
+      "ko": "그걸 정말 보고 싶어."
+    },
+    {
+      "s": 26.86,
+      "e": 28.0,
+      "sp": "M",
+      "en": "Sounds good.",
+      "ko": "좋아."
+    },
+    {
+      "s": 28.0,
+      "e": 31.1,
+      "sp": "M",
+      "en": "Let's choose Highway Story then.",
+      "ko": "그럼 '하이웨이 스토리'로 고르자."
+    },
+    {
+      "s": 32.32,
+      "e": 33.14,
+      "sp": "M",
+      "en": "Oh, wait.",
+      "ko": "어, 잠깐만."
+    },
+    {
+      "s": 33.92,
+      "e": 37.28,
+      "sp": "M",
+      "en": "The next showtime is three hours from now.",
+      "ko": "다음 상영 시간이 3시간 뒤네."
+    },
+    {
+      "s": 37.8,
+      "e": 38.7,
+      "sp": "W",
+      "en": "Three hours?",
+      "ko": "3시간이나?"
+    },
+    {
+      "s": 39.4,
+      "e": 40.36,
+      "sp": "W",
+      "en": "That's too late.",
+      "ko": "너무 늦어."
+    },
+    {
+      "s": 41.38,
+      "e": 42.98,
+      "sp": "W",
+      "en": "What about Eraser Man?",
+      "ko": "'이레이저 맨'은 어때?"
+    },
+    {
+      "s": 43.88,
+      "e": 45.5,
+      "sp": "M",
+      "en": "It starts in 30 minutes,",
+      "ko": "30분 뒤에 시작하고,"
+    },
+    {
+      "s": 46.06,
+      "e": 48.78,
+      "sp": "M",
+      "en": "and there are still good seats available.",
+      "ko": "아직 좋은 자리도 남아 있어."
+    },
+    {
+      "s": 49.6,
+      "e": 50.02,
+      "sp": "W",
+      "en": "Terrific.",
+      "ko": "훌륭하네."
+    },
+    {
+      "s": 50.9,
+      "e": 53.44,
+      "sp": "W",
+      "en": "Eraser Man is the perfect choice then.",
+      "ko": "그럼 '이레이저 맨'이 완벽한 선택이겠네."
+    },
+    {
+      "s": 54.2,
+      "e": 54.52,
+      "sp": "M",
+      "en": "Great.",
+      "ko": "좋아."
+    },
+    {
+      "s": 55.38,
+      "e": 59.76,
+      "sp": "M",
+      "en": "Should we book the tickets online or buy them at the counter?",
+      "ko": "표를 온라인으로 예매할까, 아니면 매표소에서 살까?"
+    }
+  ],
+  "glossary": {
+    "pick": "고르다",
+    "movie": "영화",
+    "playing": "상영 중인",
+    "favorite": "가장 좋아하는",
+    "actor": "배우",
+    "starring": "주연을 맡은",
+    "choose": "선택하다",
+    "showtime": "상영 시간",
+    "hours": "시간",
+    "late": "늦은",
+    "minutes": "분",
+    "seats": "좌석",
+    "available": "이용 가능한",
+    "terrific": "아주 좋은",
+    "perfect": "완벽한",
+    "online": "온라인으로",
+    "counter": "매표소, 카운터"
+  },
+  "vocab": [
+    {
+      "w": "star in",
+      "ko": "~에 주연으로 출연하다"
+    },
+    {
+      "w": "showtime",
+      "ko": "상영 시간"
+    },
+    {
+      "w": "available",
+      "ko": "이용 가능한, 남아 있는"
+    },
+    {
+      "w": "terrific",
+      "ko": "아주 좋은, 멋진"
+    },
+    {
+      "w": "book online",
+      "ko": "온라인으로 예매하다"
+    },
+    {
+      "w": "counter",
+      "ko": "매표소, 카운터"
+    }
+  ],
+  "key": [
+    "highway",
+    "eraser",
+    "showtime",
+    "hours",
+    "minutes",
+    "seats",
+    "counter"
+  ],
+  "notes": [
+    "'하이웨이 스토리'는 좋아하는 배우가 나오지만 다음 상영이 3시간 뒤임.",
+    "'이레이저 맨'은 30분 뒤 시작하며 좋은 좌석이 남아 있어 최종 선택됨.",
+    "남자가 온라인 예매와 매표소 구매 중 어떻게 할지 물어봄."
+  ]
+}

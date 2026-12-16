@@ -1,0 +1,187 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_14",
+  "category": "15회",
+  "name": "H1_edu_15_14.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_14.mp3",
+  "title": "왼손잡이용 제품과 발명",
+  "lines": [
+    {
+      "s": 6.72,
+      "e": 11.2,
+      "sp": "M",
+      "en": "Are you left-handed or right-handed?",
+      "ko": "여러분은 왼손잡이인가요, 오른손잡이인가요?"
+    },
+    {
+      "s": 12.04,
+      "e": 17.02,
+      "sp": "M",
+      "en": "About 92 % of the people in the world are right-handed.",
+      "ko": "전 세계 인구의 약 92%가 오른손잡이입니다."
+    },
+    {
+      "s": 17.7,
+      "e": 19.2,
+      "sp": "M",
+      "en": "For a long time,",
+      "ko": "오랜 기간 동안,"
+    },
+    {
+      "s": 19.66,
+      "e": 23.54,
+      "sp": "M",
+      "en": "almost everything manufactured was made for them.",
+      "ko": "제조된 거의 모든 물건이 그들을 위해 만들어졌습니다."
+    },
+    {
+      "s": 24.48,
+      "e": 24.8,
+      "sp": "M",
+      "en": "Then,",
+      "ko": "그러다가,"
+    },
+    {
+      "s": 25.26,
+      "e": 26.94,
+      "sp": "M",
+      "en": "some changes took place.",
+      "ko": "몇 가지 변화가 일어났습니다."
+    },
+    {
+      "s": 27.78,
+      "e": 30.2,
+      "sp": "M",
+      "en": "There are now left-handed golf clubs,",
+      "ko": "이제는 왼손잡이용 골프채,"
+    },
+    {
+      "s": 30.96,
+      "e": 31.28,
+      "sp": "M",
+      "en": "scissors,",
+      "ko": "가위,"
+    },
+    {
+      "s": 32.26,
+      "e": 33.16,
+      "sp": "M",
+      "en": "and fishing reels.",
+      "ko": "그리고 낚싯대 릴이 있습니다."
+    },
+    {
+      "s": 34.12,
+      "e": 35.8,
+      "sp": "M",
+      "en": "There are also other items,",
+      "ko": "다른 물건들도 있습니다,"
+    },
+    {
+      "s": 36.7,
+      "e": 37.04,
+      "sp": "M",
+      "en": "knives,",
+      "ko": "칼,"
+    },
+    {
+      "s": 37.76,
+      "e": 38.46,
+      "sp": "M",
+      "en": "spoons,",
+      "ko": "숟가락,"
+    },
+    {
+      "s": 39.06,
+      "e": 39.98,
+      "sp": "M",
+      "en": "baseball gloves,",
+      "ko": "야구 글러브,"
+    },
+    {
+      "s": 40.6,
+      "e": 42.04,
+      "sp": "M",
+      "en": "and buttons on coats.",
+      "ko": "그리고 코트 단추까지요."
+    },
+    {
+      "s": 43.12,
+      "e": 50.04,
+      "sp": "M",
+      "en": "New inventions are constantly making life more comfortable for the other 8 % of the world.",
+      "ko": "새로운 발명품들은 전 세계 나머지 8% 사람들의 삶을 끊임없이 더 편리하게 만들고 있습니다."
+    },
+    {
+      "s": 50.04,
+      "e": 56.5,
+      "sp": "M",
+      "en": "Although we still live in a world where most people are right-handed,",
+      "ko": "비록 우리가 여전히 대부분이 오른손잡이인 세상에 살고 있지만,"
+    },
+    {
+      "s": 57.16,
+      "e": 60.38,
+      "sp": "M",
+      "en": "the left-handed people are not forgotten.",
+      "ko": "왼손잡이들은 잊혀지지 않고 있습니다."
+    }
+  ],
+  "glossary": {
+    "left-handed": "왼손잡이의",
+    "right-handed": "오른손잡이의",
+    "manufacture": "제조하다",
+    "golf club": "골프채",
+    "scissors": "가위",
+    "fishing reel": "낚싯대 릴",
+    "knife": "칼",
+    "spoon": "숟가락",
+    "baseball glove": "야구 글러브",
+    "button": "단추",
+    "invention": "발명품",
+    "constantly": "끊임없이",
+    "comfortable": "편리한, 편안한",
+    "forget": "잊다"
+  },
+  "vocab": [
+    {
+      "w": "left-handed",
+      "ko": "왼손잡이의"
+    },
+    {
+      "w": "manufacture",
+      "ko": "제조하다, 생산하다"
+    },
+    {
+      "w": "take place",
+      "ko": "일어나다, 발생하다"
+    },
+    {
+      "w": "invention",
+      "ko": "발명품"
+    },
+    {
+      "w": "constantly",
+      "ko": "끊임없이, 지속적으로"
+    },
+    {
+      "w": "comfortable",
+      "ko": "편안한, 편리한"
+    },
+    {
+      "w": "forgotten",
+      "ko": "잊힌"
+    }
+  ],
+  "key": [
+    "left-handed",
+    "right-handed",
+    "manufactured",
+    "scissors",
+    "inventions",
+    "comfortable"
+  ],
+  "notes": [
+    "전 세계 인구의 약 92%가 오른손잡이, 나머지 약 8%가 왼손잡이.",
+    "언급된 왼손잡이용 제품: 골프채, 가위, 낚싯대 릴, 칼, 숟가락, 야구 글러브, 코트 단추.",
+    "새로운 발명품들 덕분에 왼손잡이의 삶이 점점 더 편리해지고 있음."
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_15",
+  "category": "13회",
+  "name": "H1_edu_13_15.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__13회_H1_edu_13_15.mp3",
+  "title": "그림 상황별 짧은 대화",
+  "lines": [
+    {
+      "s": 0.94,
+      "e": 6.72,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 7.4,
+      "e": 8.24,
+      "sp": "N",
+      "en": "1.",
+      "ko": "1번."
+    },
+    {
+      "s": 9.12,
+      "e": 9.52,
+      "sp": "M",
+      "en": "Mom,",
+      "ko": "엄마,"
+    },
+    {
+      "s": 10.08,
+      "e": 12.12,
+      "sp": "M",
+      "en": "I think the dishwasher is broken.",
+      "ko": "식기세척기가 고장 난 것 같아요."
+    },
+    {
+      "s": 12.9,
+      "e": 13.56,
+      "sp": "W",
+      "en": "Oh no,",
+      "ko": "이런,"
+    },
+    {
+      "s": 14.32,
+      "e": 16.12,
+      "sp": "W",
+      "en": "I'll call the repairman tomorrow.",
+      "ko": "내일 수리기사를 불러야겠네."
+    },
+    {
+      "s": 17.66,
+      "e": 18.5,
+      "sp": "N",
+      "en": "2.",
+      "ko": "2번."
+    },
+    {
+      "s": 18.5,
+      "e": 20.58,
+      "sp": "M",
+      "en": "Let's take a break for lunch.",
+      "ko": "점심 먹으러 좀 쉽시다."
+    },
+    {
+      "s": 21.26,
+      "e": 22.7,
+      "sp": "W",
+      "en": "That is a good idea.",
+      "ko": "좋은 생각이에요."
+    },
+    {
+      "s": 24.2,
+      "e": 25.04,
+      "sp": "N",
+      "en": "3.",
+      "ko": "3번."
+    },
+    {
+      "s": 25.04,
+      "e": 27.38,
+      "sp": "M",
+      "en": "What should I do to make pancakes?",
+      "ko": "팬케이크 만들려면 어떻게 해야 해요?"
+    },
+    {
+      "s": 28.12,
+      "e": 31.86,
+      "sp": "W",
+      "en": "First, you need to break two eggs in a bowl.",
+      "ko": "먼저 그릇에 달걀 두 개를 깨 넣어야 해."
+    },
+    {
+      "s": 32.96,
+      "e": 33.64,
+      "sp": "N",
+      "en": "4.",
+      "ko": "4번."
+    },
+    {
+      "s": 34.38,
+      "e": 35.62,
+      "sp": "M",
+      "en": "I'm sorry, Mom.",
+      "ko": "죄송해요, 엄마."
+    },
+    {
+      "s": 36.36,
+      "e": 39.02,
+      "sp": "M",
+      "en": "I broke your favorite cup while washing it.",
+      "ko": "설거지하다가 엄마가 가장 좋아하시는 컵을 깼어요."
+    },
+    {
+      "s": 39.58,
+      "e": 40.2,
+      "sp": "W",
+      "en": "That's okay.",
+      "ko": "괜찮아."
+    },
+    {
+      "s": 40.86,
+      "e": 43.22,
+      "sp": "W",
+      "en": "It's a relief that you didn't get hurt.",
+      "ko": "안 다쳐서 다행이야."
+    },
+    {
+      "s": 44.36,
+      "e": 45.04,
+      "sp": "N",
+      "en": "5.",
+      "ko": "5번."
+    },
+    {
+      "s": 45.5,
+      "e": 48.2,
+      "sp": "M",
+      "en": "Why is the window broken in the kitchen?",
+      "ko": "주방 창문이 왜 깨져 있어?"
+    },
+    {
+      "s": 48.96,
+      "e": 51.76,
+      "sp": "W",
+      "en": "Someone threw a ball and broke it yesterday.",
+      "ko": "어제 누군가 공을 던져서 깼어요."
+    }
+  ],
+  "glossary": {
+    "dishwasher": "식기세척기",
+    "broken": "고장 난, 깨진",
+    "repairman": "수리기사",
+    "break": "휴식, 깨다",
+    "lunch": "점심",
+    "pancake": "팬케이크",
+    "egg": "달걀",
+    "bowl": "그릇",
+    "favorite": "가장 좋아하는",
+    "relief": "안도",
+    "hurt": "다치다",
+    "window": "창문",
+    "kitchen": "주방",
+    "threw": "던졌다"
+  },
+  "vocab": [
+    {
+      "w": "repairman",
+      "ko": "수리기사"
+    },
+    {
+      "w": "take a break",
+      "ko": "휴식을 취하다"
+    },
+    {
+      "w": "bowl",
+      "ko": "그릇, 볼"
+    },
+    {
+      "w": "relief",
+      "ko": "안도, 다행"
+    },
+    {
+      "w": "get hurt",
+      "ko": "다치다"
+    },
+    {
+      "w": "broken",
+      "ko": "고장 난, 깨진"
+    }
+  ],
+  "key": [
+    "dishwasher",
+    "repairman",
+    "pancakes",
+    "cup",
+    "hurt",
+    "window"
+  ],
+  "notes": [
+    "1~2번: 식기세척기 고장(수리기사 호출) / 점심 휴식 제안",
+    "3~4번: 팬케이크 만들기(달걀 2개) / 설거지 중 컵 파손(안 다쳐서 다행)",
+    "5번: 어제 공에 맞아 깨진 주방 창문"
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_03",
+  "category": "04회",
+  "name": "H1_edu_04_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_03.mp3",
+  "title": "베트남 식당 점심 약속",
+  "lines": [
+    {
+      "s": 0.98,
+      "e": 7.86,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 8.72,
+      "e": 9.68,
+      "sp": "M",
+      "en": "Hey Rachel,",
+      "ko": "안녕 레이첼,"
+    },
+    {
+      "s": 10.64,
+      "e": 16.46,
+      "sp": "M",
+      "en": "you know that a new Vietnamese restaurant will open across from our office next week, right?",
+      "ko": "다음 주에 우리 사무실 맞은편에 새 베트남 식당이 문 여는 거 알지?"
+    },
+    {
+      "s": 16.9,
+      "e": 18.7,
+      "sp": "W",
+      "en": "Yes, what about it?",
+      "ko": "응, 왜?"
+    },
+    {
+      "s": 19.36,
+      "e": 21.6,
+      "sp": "M",
+      "en": "They're having a grand opening special,",
+      "ko": "개업 기념 특별 행사를 하는데,"
+    },
+    {
+      "s": 22.16,
+      "e": 24.02,
+      "sp": "M",
+      "en": "where if you order rice noodles,",
+      "ko": "쌀국수를 주문하면"
+    },
+    {
+      "s": 24.8,
+      "e": 26.84,
+      "sp": "M",
+      "en": "you get a free shrimp croquette.",
+      "ko": "새우 크로켓을 무료로 준대."
+    },
+    {
+      "s": 27.3,
+      "e": 28.02,
+      "sp": "W",
+      "en": "Really?",
+      "ko": "정말?"
+    },
+    {
+      "s": 28.52,
+      "e": 29.0,
+      "sp": "W",
+      "en": "For how long?",
+      "ko": "얼마나 동안?"
+    },
+    {
+      "s": 29.0,
+      "e": 32.62,
+      "sp": "M",
+      "en": "Only for five days, from Monday to Friday.",
+      "ko": "월요일부터 금요일까지 딱 5일간만."
+    },
+    {
+      "s": 33.46,
+      "e": 37.16,
+      "sp": "M",
+      "en": "Why don't we go there for lunch before the special offer ends?",
+      "ko": "특별 행사 끝나기 전에 거기 점심 먹으러 가는 게 어때?"
+    },
+    {
+      "s": 37.7,
+      "e": 38.28,
+      "sp": "W",
+      "en": "Sure,",
+      "ko": "좋아,"
+    },
+    {
+      "s": 38.82,
+      "e": 41.1,
+      "sp": "W",
+      "en": "let's go on Monday right when it opens.",
+      "ko": "문 여는 바로 월요일에 가자."
+    },
+    {
+      "s": 41.88,
+      "e": 44.4,
+      "sp": "M",
+      "en": "I think it'll be too crowded on the first day.",
+      "ko": "첫날에는 너무 붐빌 것 같아."
+    },
+    {
+      "s": 45.26,
+      "e": 47.2,
+      "sp": "M",
+      "en": "How about Wednesday or Thursday?",
+      "ko": "수요일이나 목요일은 어때?"
+    },
+    {
+      "s": 48.06,
+      "e": 50.32,
+      "sp": "W",
+      "en": "I'll be out for a business meeting on Thursday,",
+      "ko": "나는 목요일에 외부 업무 미팅이 있어서,"
+    },
+    {
+      "s": 50.98,
+      "e": 52.34,
+      "sp": "W",
+      "en": "so Wednesday sounds good.",
+      "ko": "수요일이 좋겠다."
+    },
+    {
+      "s": 52.72,
+      "e": 53.06,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "좋아,"
+    },
+    {
+      "s": 53.76,
+      "e": 55.38,
+      "sp": "M",
+      "en": "then let's go on that day.",
+      "ko": "그럼 그날에 가자."
+    }
+  ],
+  "glossary": {
+    "vietnamese": "베트남의",
+    "restaurant": "식당",
+    "office": "사무실",
+    "special": "특별 행사",
+    "order": "주문하다",
+    "noodles": "국수",
+    "shrimp": "새우",
+    "croquette": "크로켓",
+    "lunch": "점심",
+    "ends": "끝나다",
+    "crowded": "붐비는",
+    "wednesday": "수요일",
+    "thursday": "목요일",
+    "business": "업무",
+    "meeting": "회의"
+  },
+  "vocab": [
+    {
+      "w": "across from",
+      "ko": "~ 맞은편에"
+    },
+    {
+      "w": "grand opening",
+      "ko": "성대한 개업"
+    },
+    {
+      "w": "rice noodles",
+      "ko": "쌀국수"
+    },
+    {
+      "w": "special offer",
+      "ko": "특별 할인/증정 행사"
+    },
+    {
+      "w": "crowded",
+      "ko": "혼잡한, 붐비는"
+    },
+    {
+      "w": "business meeting",
+      "ko": "업무 회의"
+    }
+  ],
+  "key": [
+    "vietnamese",
+    "opening",
+    "noodles",
+    "croquette",
+    "crowded",
+    "wednesday",
+    "thursday"
+  ],
+  "notes": [
+    "행사 내용: 개업 기념 월~금 5일간 쌀국수 주문 시 새우 크로켓 무료 증정",
+    "요일 조율: 월요일은 혼잡 예상(남자), 목요일은 외부 회의(여자)",
+    "확정 일정: 다음 주 수요일 점심 방문"
+  ]
+}

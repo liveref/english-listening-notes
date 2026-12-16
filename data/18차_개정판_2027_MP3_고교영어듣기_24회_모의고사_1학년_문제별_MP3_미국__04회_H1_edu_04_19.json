@@ -1,0 +1,154 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_19",
+  "category": "04회",
+  "name": "H1_edu_04_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_19.mp3",
+  "title": "분실한 체육복 찾기",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 14.91,
+      "sp": "M",
+      "en": "I think I lost my gym clothes.",
+      "ko": "체육복을 잃어버린 것 같아."
+    },
+    {
+      "s": 15.67,
+      "e": 16.31,
+      "sp": "W",
+      "en": "Oh really?",
+      "ko": "어머, 정말?"
+    },
+    {
+      "s": 17.23,
+      "e": 19.37,
+      "sp": "W",
+      "en": "Did you check your locker carefully?",
+      "ko": "사물함을 꼼꼼히 확인해 봤어?"
+    },
+    {
+      "s": 19.85,
+      "e": 22.81,
+      "sp": "M",
+      "en": "Yes, but I couldn't find them there at all.",
+      "ko": "응, 그런데 거기선 전혀 못 찾았어."
+    },
+    {
+      "s": 23.29,
+      "e": 26.79,
+      "sp": "W",
+      "en": "Did you look in the changing room too, just in case?",
+      "ko": "혹시 모르니까 탈의실도 찾아봤어?"
+    },
+    {
+      "s": 26.79,
+      "e": 29.57,
+      "sp": "M",
+      "en": "Yes, I checked there after class,",
+      "ko": "응, 수업 끝나고 거기도 확인했는데"
+    },
+    {
+      "s": 30.09,
+      "e": 31.89,
+      "sp": "M",
+      "en": "but didn't see them anywhere.",
+      "ko": "어디에도 없었어."
+    },
+    {
+      "s": 32.53,
+      "e": 36.21,
+      "sp": "W",
+      "en": "Well, when exactly did you last see them?",
+      "ko": "음, 정확히 언제 마지막으로 봤어?"
+    },
+    {
+      "s": 36.63,
+      "e": 39.63,
+      "sp": "M",
+      "en": "I wore them during PE class yesterday,",
+      "ko": "어제 체육 수업 시간에 입었어,"
+    },
+    {
+      "s": 40.23,
+      "e": 41.05,
+      "sp": "M",
+      "en": "as usual.",
+      "ko": "평소처럼."
+    },
+    {
+      "s": 41.85,
+      "e": 44.07,
+      "sp": "W",
+      "en": "Maybe someone took them by mistake.",
+      "ko": "아마 누가 실수로 가져갔을지도 몰라."
+    },
+    {
+      "s": 44.85,
+      "e": 45.53,
+      "sp": "W",
+      "en": "That's possible.",
+      "ko": "그럴 수도 있겠네."
+    },
+    {
+      "s": 46.57,
+      "e": 48.97,
+      "sp": "M",
+      "en": "Should I ask the PE teacher about it?",
+      "ko": "체육 선생님께 여쭤봐야 할까?"
+    }
+  ],
+  "glossary": {
+    "lost": "잃어버린",
+    "gym": "체육",
+    "clothes": "옷",
+    "locker": "사물함",
+    "carefully": "꼼꼼히",
+    "changing": "갈아입는",
+    "exactly": "정확히",
+    "last": "마지막으로",
+    "wore": "입었다",
+    "yesterday": "어제",
+    "usual": "평소의",
+    "mistake": "실수",
+    "possible": "가능한"
+  },
+  "vocab": [
+    {
+      "w": "gym clothes",
+      "ko": "체육복"
+    },
+    {
+      "w": "changing room",
+      "ko": "탈의실"
+    },
+    {
+      "w": "just in case",
+      "ko": "혹시 몰라서"
+    },
+    {
+      "w": "PE class",
+      "ko": "체육 수업 (Physical Education)"
+    },
+    {
+      "w": "as usual",
+      "ko": "평소처럼"
+    },
+    {
+      "w": "by mistake",
+      "ko": "실수로"
+    }
+  ],
+  "key": [
+    "locker",
+    "changing",
+    "exactly",
+    "yesterday",
+    "mistake",
+    "possible"
+  ],
+  "notes": [
+    "분실물: 남자의 체육복 (마지막 목격: 어제 체육 수업)",
+    "확인한 곳: 사물함과 탈의실 모두 없음",
+    "추측 및 계획: 누군가 실수로 가져갔을 가능성 → 체육 선생님께 문의 고려"
+  ]
+}

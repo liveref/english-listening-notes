@@ -1,0 +1,194 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_02",
+  "category": "09회",
+  "name": "H1_edu_09_02.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_02.mp3",
+  "title": "AI의 환경적 영향",
+  "lines": [
+    {
+      "s": 9.05,
+      "e": 14.85,
+      "sp": "W",
+      "en": "Then, how was your presentation on the environmental impacts of AI?",
+      "ko": "그럼, AI의 환경적 영향에 대한 발표는 어땠니?"
+    },
+    {
+      "s": 15.75,
+      "e": 16.45,
+      "sp": "M",
+      "en": "Great, Mom,",
+      "ko": "좋았어요, 엄마,"
+    },
+    {
+      "s": 17.05,
+      "e": 22.35,
+      "sp": "M",
+      "en": "my classmates were shocked by the amount of resources AI consumes.",
+      "ko": "반 친구들이 AI가 소비하는 자원의 양에 충격을 받았어요."
+    },
+    {
+      "s": 23.25,
+      "e": 27.35,
+      "sp": "W",
+      "en": "I guess people usually consider AI's digital benefits,",
+      "ko": "사람들은 보통 AI의 디지털 이점만 생각하곤 하니까,"
+    },
+    {
+      "s": 27.91,
+      "e": 30.47,
+      "sp": "W",
+      "en": "rather than its material impacts.",
+      "ko": "물리적인 영향보다는 말이야."
+    },
+    {
+      "s": 30.47,
+      "e": 31.61,
+      "sp": "M",
+      "en": "Yeah,",
+      "ko": "네,"
+    },
+    {
+      "s": 32.45,
+      "e": 40.27,
+      "sp": "M",
+      "en": "they didn't know that millions of gallons of water are used daily just to cool down AI data centers,",
+      "ko": "AI 데이터 센터를 식히는 데만 매일 수백만 갤런의 물이 사용된다는 걸 몰랐대요,"
+    },
+    {
+      "s": 40.73,
+      "e": 46.77,
+      "sp": "M",
+      "en": "since they demand loads of energy and generate an immense amount of heat.",
+      "ko": "막대한 에너지를 필요로 하고 엄청난 양의 열을 발생시키기 때문이죠."
+    },
+    {
+      "s": 47.19,
+      "e": 47.59,
+      "sp": "W",
+      "en": "Oh,",
+      "ko": "아,"
+    },
+    {
+      "s": 48.05,
+      "e": 49.87,
+      "sp": "W",
+      "en": "I didn't know that either.",
+      "ko": "나도 그건 몰랐구나."
+    },
+    {
+      "s": 50.71,
+      "e": 51.79,
+      "sp": "M",
+      "en": "It's a lot, right?",
+      "ko": "정말 많죠?"
+    },
+    {
+      "s": 51.79,
+      "e": 60.75,
+      "sp": "M",
+      "en": "In fact, scientists estimate that each AI prompt uses about 500 milliliters of water.",
+      "ko": "사실, 과학자들은 AI 프롬프트 하나당 약 500밀리리터의 물이 사용된다고 추정해요."
+    },
+    {
+      "s": 61.15,
+      "e": 61.67,
+      "sp": "W",
+      "en": "Wow,",
+      "ko": "와,"
+    },
+    {
+      "s": 62.37,
+      "e": 66.47,
+      "sp": "W",
+      "en": "considering billions of people use AI every day,",
+      "ko": "매일 수십억 명이 AI를 사용한다는 걸 생각하면,"
+    },
+    {
+      "s": 67.17,
+      "e": 68.47,
+      "sp": "W",
+      "en": "that's incredibly wasteful.",
+      "ko": "엄청난 낭비구나."
+    }
+  ],
+  "glossary": {
+    "presentation": "발표",
+    "environmental": "환경적인",
+    "impacts": "영향",
+    "classmates": "반 친구들",
+    "shocked": "충격받은",
+    "amount": "양",
+    "resources": "자원",
+    "consumes": "소비하다",
+    "consider": "고려하다",
+    "benefits": "이점",
+    "material": "물질적인",
+    "millions": "수백만",
+    "gallons": "갤런",
+    "daily": "매일",
+    "cool": "식히다",
+    "demand": "요구하다",
+    "energy": "에너지",
+    "generate": "발생시키다",
+    "immense": "엄청난",
+    "heat": "열",
+    "estimate": "추정하다",
+    "prompt": "프롬프트, 입력",
+    "milliliters": "밀리리터",
+    "billions": "수십억",
+    "wasteful": "낭비적인"
+  },
+  "vocab": [
+    {
+      "w": "environmental impact",
+      "ko": "환경적 영향"
+    },
+    {
+      "w": "consume",
+      "ko": "소비하다"
+    },
+    {
+      "w": "rather than",
+      "ko": "~보다는"
+    },
+    {
+      "w": "cool down",
+      "ko": "식히다, 냉각하다"
+    },
+    {
+      "w": "loads of",
+      "ko": "많은, 막대한"
+    },
+    {
+      "w": "generate",
+      "ko": "발생시키다"
+    },
+    {
+      "w": "immense",
+      "ko": "엄청난, 막대한"
+    },
+    {
+      "w": "estimate",
+      "ko": "추정하다"
+    },
+    {
+      "w": "wasteful",
+      "ko": "낭비적인"
+    }
+  ],
+  "key": [
+    "environmental",
+    "resources",
+    "consumes",
+    "data",
+    "centers",
+    "water",
+    "prompt",
+    "wasteful"
+  ],
+  "notes": [
+    "아들이 AI의 환경적 영향에 대해 발표한 후 엄마와 대화를 나눔.",
+    "AI 데이터 센터는 막대한 에너지 소비와 열 발생으로 매일 수백만 갤런의 냉각수를 사용함.",
+    "과학자들은 AI 프롬프트 1회당 약 500mL의 물이 소비되는 것으로 추정함."
+  ]
+}

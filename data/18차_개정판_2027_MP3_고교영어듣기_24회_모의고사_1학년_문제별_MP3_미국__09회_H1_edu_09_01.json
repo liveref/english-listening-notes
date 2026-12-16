@@ -1,0 +1,190 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_01",
+  "category": "09회",
+  "name": "H1_edu_09_01.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__09회_H1_edu_09_01.mp3",
+  "title": "딸을 위한 텀블러 고르기",
+  "lines": [
+    {
+      "s": 1.07,
+      "e": 7.69,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.01,
+      "e": 9.67,
+      "sp": "M",
+      "en": "Good afternoon.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 10.37,
+      "e": 11.37,
+      "sp": "M",
+      "en": "How may I help you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 11.93,
+      "e": 14.55,
+      "sp": "W",
+      "en": "I'm looking for a tumbler for my daughter.",
+      "ko": "딸에게 줄 텀블러를 찾고 있어요."
+    },
+    {
+      "s": 15.23,
+      "e": 16.85,
+      "sp": "M",
+      "en": "How about one with a print?",
+      "ko": "무늬가 들어간 제품은 어떠세요?"
+    },
+    {
+      "s": 17.67,
+      "e": 20.81,
+      "sp": "M",
+      "en": "These tree and polar bear prints are popular.",
+      "ko": "이 나무와 북극곰 무늬가 인기가 많습니다."
+    },
+    {
+      "s": 21.79,
+      "e": 24.33,
+      "sp": "W",
+      "en": "I think my daughter would like the polar bear.",
+      "ko": "딸이 북극곰 무늬를 좋아할 것 같아요."
+    },
+    {
+      "s": 24.91,
+      "e": 26.65,
+      "sp": "M",
+      "en": "It comes in two types.",
+      "ko": "두 가지 종류로 나옵니다."
+    },
+    {
+      "s": 27.25,
+      "e": 29.73,
+      "sp": "M",
+      "en": "One has the word nature on it,",
+      "ko": "하나는 'nature'라는 글자가 적혀 있고,"
+    },
+    {
+      "s": 29.73,
+      "e": 31.51,
+      "sp": "M",
+      "en": "and the other doesn't.",
+      "ko": "다른 하나는 없습니다."
+    },
+    {
+      "s": 31.93,
+      "e": 33.97,
+      "sp": "W",
+      "en": "I'll take the one without the word.",
+      "ko": "글자가 없는 것으로 할게요."
+    },
+    {
+      "s": 34.69,
+      "e": 35.11,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "알겠습니다,"
+    },
+    {
+      "s": 35.61,
+      "e": 36.95,
+      "sp": "M",
+      "en": "for a dollar more,",
+      "ko": "1달러를 추가하시면,"
+    },
+    {
+      "s": 37.45,
+      "e": 38.71,
+      "sp": "M",
+      "en": "it comes with a straw.",
+      "ko": "빨대가 함께 제공됩니다."
+    },
+    {
+      "s": 39.57,
+      "e": 41.37,
+      "sp": "W",
+      "en": "I'll take the one with a straw.",
+      "ko": "빨대가 있는 것으로 할게요."
+    },
+    {
+      "s": 42.05,
+      "e": 42.89,
+      "sp": "M",
+      "en": "Excellent choice.",
+      "ko": "탁월한 선택이십니다."
+    }
+  ],
+  "glossary": {
+    "afternoon": "오후",
+    "help": "돕다",
+    "looking": "찾는",
+    "tumbler": "텀블러",
+    "daughter": "딸",
+    "print": "무늬, 인쇄",
+    "tree": "나무",
+    "polar": "북극의",
+    "bear": "곰",
+    "popular": "인기 있는",
+    "types": "종류",
+    "word": "단어, 글자",
+    "nature": "자연",
+    "without": "~없이",
+    "dollar": "달러",
+    "more": "더",
+    "straw": "빨대",
+    "excellent": "훌륭한",
+    "choice": "선택"
+  },
+  "vocab": [
+    {
+      "w": "look for",
+      "ko": "~을 찾다"
+    },
+    {
+      "w": "tumbler",
+      "ko": "텀블러, 보온컵"
+    },
+    {
+      "w": "polar bear",
+      "ko": "북극곰"
+    },
+    {
+      "w": "popular",
+      "ko": "인기 있는"
+    },
+    {
+      "w": "come in",
+      "ko": "(상품이) ~한 종류로 나오다"
+    },
+    {
+      "w": "straw",
+      "ko": "빨대"
+    },
+    {
+      "w": "for a dollar more",
+      "ko": "1달러만 추가하면"
+    },
+    {
+      "w": "excellent choice",
+      "ko": "탁월한 선택"
+    }
+  ],
+  "key": [
+    "tumbler",
+    "polar",
+    "bear",
+    "nature",
+    "without",
+    "straw",
+    "dollar"
+  ],
+  "notes": [
+    "여자는 딸을 위해 북극곰 무늬가 그려진 텀블러를 선택함.",
+    "'nature'라는 글자가 없는 디자인을 원함.",
+    "1달러를 추가하여 빨대가 포함된 옵션을 구매하기로 결정함."
+  ]
+}

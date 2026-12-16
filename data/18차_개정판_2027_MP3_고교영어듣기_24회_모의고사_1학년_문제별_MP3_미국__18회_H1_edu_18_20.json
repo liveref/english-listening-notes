@@ -1,0 +1,168 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_20",
+  "category": "18회",
+  "name": "H1_edu_18_20.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__18회_H1_edu_18_20.mp3",
+  "title": "코피 흘린 학생 안심시키기",
+  "lines": [
+    {
+      "s": 2.36,
+      "e": 9.76,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 12.12,
+      "e": 14.56,
+      "sp": "W",
+      "en": "Shannon is a high school nurse.",
+      "ko": "섀넌은 고등학교 보건교사입니다."
+    },
+    {
+      "s": 15.5,
+      "e": 16.1,
+      "sp": "W",
+      "en": "One day,",
+      "ko": "어느 날,"
+    },
+    {
+      "s": 16.62,
+      "e": 21.7,
+      "sp": "W",
+      "en": "she receives a visit in the middle of class from a second-year student, Charlie,",
+      "ko": "수업 도중에 2학년 학생 찰리가 그녀를 찾아옵니다."
+    },
+    {
+      "s": 22.46,
+      "e": 23.66,
+      "sp": "W",
+      "en": "whose nose is bleeding.",
+      "ko": "찰리는 코피를 흘리고 있었습니다."
+    },
+    {
+      "s": 24.56,
+      "e": 30.56,
+      "sp": "W",
+      "en": "He seems very nervous and says that it has never happened to him before.",
+      "ko": "그는 매우 긴장한 모습으로 이런 일이 전에는 한 번도 없었다고 말합니다."
+    },
+    {
+      "s": 31.64,
+      "e": 34.56,
+      "sp": "W",
+      "en": "The bleeding stops thanks to Shannon's treatment,",
+      "ko": "섀넌의 처치 덕분에 출혈은 멈췄지만,"
+    },
+    {
+      "s": 35.34,
+      "e": 37.96,
+      "sp": "W",
+      "en": "but Charlie still seems very worried.",
+      "ko": "찰리는 여전히 매우 걱정하는 것처럼 보입니다."
+    },
+    {
+      "s": 38.82,
+      "e": 46.94,
+      "sp": "W",
+      "en": "He tells her that his father has become very ill recently and he is afraid that he might have the same thing.",
+      "ko": "그는 아버지가 최근 많이 편찮으신데 자신도 같은 병에 걸린 건 아닐까 두렵다고 말합니다."
+    },
+    {
+      "s": 46.94,
+      "e": 50.2,
+      "sp": "W",
+      "en": "She understands his concern,",
+      "ko": "그녀는 그의 걱정을 이해하지만,"
+    },
+    {
+      "s": 50.98,
+      "e": 57.28,
+      "sp": "W",
+      "en": "but knows that having a bleeding nose on one occasion doesn't necessitate much concern.",
+      "ko": "한 번 코피를 흘렸다고 해서 크게 걱정할 필요는 없다는 것을 알고 있습니다."
+    },
+    {
+      "s": 58.26,
+      "e": 58.76,
+      "sp": "W",
+      "en": "So,",
+      "ko": "그래서,"
+    },
+    {
+      "s": 59.28,
+      "e": 63.14,
+      "sp": "W",
+      "en": "Shannon wants to tell Charlie not to worry so much.",
+      "ko": "섀넌은 찰리에게 너무 걱정하지 말라고 말하고 싶습니다."
+    },
+    {
+      "s": 64.0,
+      "e": 65.04,
+      "sp": "W",
+      "en": "In this situation,",
+      "ko": "이 상황에서,"
+    },
+    {
+      "s": 65.78,
+      "e": 68.82,
+      "sp": "W",
+      "en": "what would Shannon most likely say to Charlie?",
+      "ko": "섀넌은 찰리에게 어떤 말을 가장 할 것 같나요?"
+    }
+  ],
+  "glossary": {
+    "nurse": "보건교사, 간호사",
+    "receives": "받는다",
+    "bleeding": "피가 나는",
+    "nervous": "긴장한",
+    "treatment": "처치, 치료",
+    "worried": "걱정하는",
+    "ill": "아픈",
+    "recently": "최근에",
+    "afraid": "두려워하는",
+    "understands": "이해한다",
+    "concern": "걱정, 우려",
+    "occasion": "경우, 때",
+    "necessitate": "필요로 하다",
+    "situation": "상황"
+  },
+  "vocab": [
+    {
+      "w": "in the middle of",
+      "ko": "~의 도중에"
+    },
+    {
+      "w": "bleed",
+      "ko": "피를 흘리다"
+    },
+    {
+      "w": "treatment",
+      "ko": "처치, 치료"
+    },
+    {
+      "w": "concern",
+      "ko": "걱정, 우려"
+    },
+    {
+      "w": "on one occasion",
+      "ko": "한 번의 경우에"
+    },
+    {
+      "w": "necessitate",
+      "ko": "~을 필요로 하다"
+    }
+  ],
+  "key": [
+    "nurse",
+    "bleeding",
+    "treatment",
+    "father",
+    "concern",
+    "necessitate"
+  ],
+  "notes": [
+    "보건교사 섀넌의 처치로 코피는 멈췄으나, 찰리는 아픈 아버지 때문에 자신도 같은 병일까 봐 걱정한다.",
+    "섀넌은 한 번 코피가 난 것은 큰 걱정이 필요 없으므로 너무 염려하지 말라고 말하려 한다."
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_04",
+  "category": "14회",
+  "name": "H1_edu_14_04.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__14회_H1_edu_14_04.mp3",
+  "title": "여동생과 함께 살기 위한 이사",
+  "lines": [
+    {
+      "s": 1.04,
+      "e": 1.78,
+      "sp": "M",
+      "en": "Hi, Joanne.",
+      "ko": "안녕, 조앤."
+    },
+    {
+      "s": 9.24,
+      "e": 11.6,
+      "sp": "M",
+      "en": "I heard you're looking for a new apartment.",
+      "ko": "새 아파트를 찾고 있다고 들었어."
+    },
+    {
+      "s": 12.28,
+      "e": 12.82,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "응."
+    },
+    {
+      "s": 13.68,
+      "e": 16.98,
+      "sp": "M",
+      "en": "You've lived in your old apartment for three years.",
+      "ko": "기존 아파트에서 3년 동안 살았잖아."
+    },
+    {
+      "s": 17.54,
+      "e": 20.1,
+      "sp": "M",
+      "en": "I thought you were satisfied with it.",
+      "ko": "그 집에 만족하고 있다고 생각했는데."
+    },
+    {
+      "s": 20.76,
+      "e": 23.54,
+      "sp": "W",
+      "en": "With a library and a shopping mall nearby,",
+      "ko": "도서관이랑 쇼핑몰이 근처에 있어서,"
+    },
+    {
+      "s": 24.1,
+      "e": 26.02,
+      "sp": "W",
+      "en": "it is quite a good place to live.",
+      "ko": "살기 꽤 좋은 곳이긴 해."
+    },
+    {
+      "s": 26.78,
+      "e": 27.06,
+      "sp": "M",
+      "en": "Then,",
+      "ko": "그러면,"
+    },
+    {
+      "s": 27.56,
+      "e": 29.2,
+      "sp": "M",
+      "en": "why are you moving out?",
+      "ko": "왜 이사하는 거야?"
+    },
+    {
+      "s": 29.2,
+      "e": 32.58,
+      "sp": "W",
+      "en": "My sister is moving in with me next month,",
+      "ko": "다음 달에 내 여동생이 같이 살러 들어오거든,"
+    },
+    {
+      "s": 33.1,
+      "e": 35.0,
+      "sp": "W",
+      "en": "so I need a bigger place.",
+      "ko": "그래서 더 넓은 집이 필요해."
+    },
+    {
+      "s": 35.38,
+      "e": 36.2,
+      "sp": "M",
+      "en": "How nice.",
+      "ko": "정말 좋겠다."
+    },
+    {
+      "s": 36.94,
+      "e": 39.6,
+      "sp": "M",
+      "en": "You've always wanted to live with your sister.",
+      "ko": "넌 항상 동생이랑 같이 살고 싶어 했잖아."
+    },
+    {
+      "s": 40.4,
+      "e": 41.98,
+      "sp": "M",
+      "en": "Give me a call when she arrives.",
+      "ko": "동생이 오면 전화해 줘."
+    },
+    {
+      "s": 43.14,
+      "e": 44.54,
+      "sp": "M",
+      "en": "Let's have dinner together.",
+      "ko": "같이 저녁 먹자."
+    },
+    {
+      "s": 45.3,
+      "e": 45.68,
+      "sp": "W",
+      "en": "Okay.",
+      "ko": "좋아."
+    },
+    {
+      "s": 46.16,
+      "e": 47.92,
+      "sp": "W",
+      "en": "I'll make sure to give you a call.",
+      "ko": "꼭 전화할게."
+    }
+  ],
+  "glossary": {
+    "apartment": "아파트",
+    "satisfied": "만족하는",
+    "library": "도서관",
+    "shopping": "쇼핑",
+    "mall": "쇼핑몰",
+    "nearby": "근처에",
+    "quite": "꽤",
+    "move": "이사하다",
+    "bigger": "더 큰",
+    "arrive": "도착하다",
+    "dinner": "저녁 식사"
+  },
+  "vocab": [
+    {
+      "w": "be satisfied with",
+      "ko": "~에 만족하다"
+    },
+    {
+      "w": "nearby",
+      "ko": "근처에"
+    },
+    {
+      "w": "move out",
+      "ko": "이사 나가다"
+    },
+    {
+      "w": "move in with",
+      "ko": "~와 함께 살러 들어오다"
+    },
+    {
+      "w": "make sure to",
+      "ko": "반드시 ~하다"
+    },
+    {
+      "w": "look for",
+      "ko": "~을 찾다"
+    }
+  ],
+  "key": [
+    "apartment",
+    "satisfied",
+    "library",
+    "moving",
+    "sister",
+    "bigger"
+  ],
+  "notes": [
+    "기존 아파트: 3년간 거주, 도서관과 쇼핑몰이 근처에 있어 만족함",
+    "이사 이유: 다음 달 여동생(sister)이 합류하여 더 큰 집이 필요",
+    "약속: 여동생 도착 후 전화해서 함께 저녁 식사"
+  ]
+}

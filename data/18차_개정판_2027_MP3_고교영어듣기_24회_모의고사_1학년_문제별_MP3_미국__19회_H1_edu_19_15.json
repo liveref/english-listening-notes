@@ -1,0 +1,189 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_15",
+  "category": "19회",
+  "name": "H1_edu_19_15.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_15.mp3",
+  "title": "마트에서의 짧은 대화 모음",
+  "lines": [
+    {
+      "s": 1.1,
+      "e": 1.76,
+      "sp": "N",
+      "en": "1.",
+      "ko": "1번."
+    },
+    {
+      "s": 8.72,
+      "e": 10.84,
+      "sp": "M",
+      "en": "These apples are fresh.",
+      "ko": "이 사과들 신선하네."
+    },
+    {
+      "s": 11.74,
+      "e": 12.64,
+      "sp": "M",
+      "en": "Let's buy some.",
+      "ko": "좀 사자."
+    },
+    {
+      "s": 13.08,
+      "e": 15.24,
+      "sp": "W",
+      "en": "We still have a lot at home.",
+      "ko": "집에 아직 많이 있어."
+    },
+    {
+      "s": 16.1,
+      "e": 16.9,
+      "sp": "N",
+      "en": "2.",
+      "ko": "2번."
+    },
+    {
+      "s": 17.24,
+      "e": 20.48,
+      "sp": "M",
+      "en": "I can't pull out this shopping cart.",
+      "ko": "이 쇼핑 카트를 못 빼겠어."
+    },
+    {
+      "s": 21.0,
+      "e": 22.42,
+      "sp": "W",
+      "en": "Put a coin in first.",
+      "ko": "먼저 동전을 넣어."
+    },
+    {
+      "s": 23.52,
+      "e": 24.32,
+      "sp": "N",
+      "en": "3.",
+      "ko": "3번."
+    },
+    {
+      "s": 24.8,
+      "e": 26.9,
+      "sp": "W",
+      "en": "Where should I put this cart?",
+      "ko": "이 카트는 어디에 두어야 하나요?"
+    },
+    {
+      "s": 26.9,
+      "e": 30.54,
+      "sp": "W",
+      "en": "There is a return area near the entrance.",
+      "ko": "입구 근처에 반납 구역이 있습니다."
+    },
+    {
+      "s": 31.54,
+      "e": 32.34,
+      "sp": "N",
+      "en": "4.",
+      "ko": "4번."
+    },
+    {
+      "s": 33.0,
+      "e": 36.42,
+      "sp": "M",
+      "en": "The line at the checkout counter is so long.",
+      "ko": "계산대 줄이 정말 기네."
+    },
+    {
+      "s": 37.1,
+      "e": 39.36,
+      "sp": "W",
+      "en": "Let's use self-checkout then.",
+      "ko": "그럼 무인 계산대를 쓰자."
+    },
+    {
+      "s": 40.42,
+      "e": 41.22,
+      "sp": "N",
+      "en": "5.",
+      "ko": "5번."
+    },
+    {
+      "s": 41.94,
+      "e": 42.24,
+      "sp": "W",
+      "en": "Honey,",
+      "ko": "여보,"
+    },
+    {
+      "s": 43.1,
+      "e": 44.78,
+      "sp": "M",
+      "en": "should we get a shopping cart?",
+      "ko": "우리 쇼핑 카트 가져갈까?"
+    },
+    {
+      "s": 45.4,
+      "e": 45.84,
+      "sp": "W",
+      "en": "Absolutely.",
+      "ko": "당연하지."
+    },
+    {
+      "s": 47.02,
+      "e": 48.26,
+      "sp": "W",
+      "en": "We have a lot to buy.",
+      "ko": "살 게 많잖아."
+    }
+  ],
+  "glossary": {
+    "apples": "사과",
+    "fresh": "신선한",
+    "pull": "당기다",
+    "shopping": "쇼핑",
+    "cart": "카트",
+    "coin": "동전",
+    "return": "반납",
+    "area": "구역",
+    "entrance": "입구",
+    "line": "줄",
+    "checkout": "계산대",
+    "counter": "카운터",
+    "absolutely": "물론이지"
+  },
+  "vocab": [
+    {
+      "w": "fresh",
+      "ko": "신선한"
+    },
+    {
+      "w": "pull out",
+      "ko": "꺼내다, 빼다"
+    },
+    {
+      "w": "return area",
+      "ko": "반납 구역"
+    },
+    {
+      "w": "entrance",
+      "ko": "입구"
+    },
+    {
+      "w": "checkout counter",
+      "ko": "계산대"
+    },
+    {
+      "w": "absolutely",
+      "ko": "당연하지, 물론"
+    }
+  ],
+  "key": [
+    "fresh",
+    "cart",
+    "coin",
+    "entrance",
+    "checkout",
+    "absolutely"
+  ],
+  "notes": [
+    "1번: 사과 구매 여부 / 2번: 동전 넣어 카트 빼기",
+    "3번: 입구 근처 카트 반납 구역 안내 / 4번: 무인 계산대 이용 제안",
+    "5번: 살 것이 많아 쇼핑 카트 사용하기로 함"
+  ]
+}

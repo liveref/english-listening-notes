@@ -1,0 +1,201 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_03",
+  "category": "03회",
+  "name": "H1_edu_03_03.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__03회_H1_edu_03_03.mp3",
+  "title": "뮤지컬 관람 요일 정하기",
+  "lines": [
+    {
+      "s": 0.91,
+      "e": 7.71,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 8.69,
+      "e": 9.69,
+      "sp": "W",
+      "en": "Hey, Matt,",
+      "ko": "안녕, 맷,"
+    },
+    {
+      "s": 10.25,
+      "e": 12.11,
+      "sp": "W",
+      "en": "are you busy after work next week?",
+      "ko": "다음 주 퇴근 후에 바빠?"
+    },
+    {
+      "s": 12.61,
+      "e": 15.35,
+      "sp": "M",
+      "en": "No, I've got no plans after work.",
+      "ko": "아니, 퇴근 후에는 별 계획 없어."
+    },
+    {
+      "s": 15.99,
+      "e": 16.29,
+      "sp": "M",
+      "en": "Why?",
+      "ko": "왜?"
+    },
+    {
+      "s": 17.07,
+      "e": 18.71,
+      "sp": "W",
+      "en": "Ticket sales for the musical,",
+      "ko": "우리가 보고 싶어 하던 뮤지컬"
+    },
+    {
+      "s": 19.29,
+      "e": 22.91,
+      "sp": "W",
+      "en": "The Heart, that we've been waiting to see started last Thursday.",
+      "ko": "‘더 하트’ 티켓 판매가 지난 목요일에 시작됐어."
+    },
+    {
+      "s": 23.41,
+      "e": 24.37,
+      "sp": "M",
+      "en": "Have they finally?",
+      "ko": "드디어 시작했어?"
+    },
+    {
+      "s": 25.01,
+      "e": 26.81,
+      "sp": "M",
+      "en": "How soon can we see it?",
+      "ko": "언제부터 볼 수 있는데?"
+    },
+    {
+      "s": 26.81,
+      "e": 29.03,
+      "sp": "W",
+      "en": "The show starts next Wednesday.",
+      "ko": "다음 주 수요일부터 공연해."
+    },
+    {
+      "s": 30.11,
+      "e": 31.89,
+      "sp": "W",
+      "en": "Do you want to go on Wednesday?",
+      "ko": "수요일에 갈래?"
+    },
+    {
+      "s": 32.65,
+      "e": 34.61,
+      "sp": "M",
+      "en": "Let me check the cast first.",
+      "ko": "먼저 출연진 좀 확인해 볼게."
+    },
+    {
+      "s": 35.95,
+      "e": 36.61,
+      "sp": "M",
+      "en": "No,",
+      "ko": "안 되겠어,"
+    },
+    {
+      "s": 37.17,
+      "e": 39.77,
+      "sp": "M",
+      "en": "I want to see Kim Sung-woo in the main role.",
+      "ko": "나는 주연으로 김성우 배우가 나오는 걸 보고 싶어."
+    },
+    {
+      "s": 40.67,
+      "e": 43.67,
+      "sp": "M",
+      "en": "How's Friday or Sunday when he will be on stage?",
+      "ko": "그가 무대에 오르는 금요일이나 일요일은 어때?"
+    },
+    {
+      "s": 44.61,
+      "e": 47.13,
+      "sp": "W",
+      "en": "I'm visiting my grandparents over the weekend,",
+      "ko": "주말에 조부모님 댁에 갈 예정이라"
+    },
+    {
+      "s": 47.79,
+      "e": 48.89,
+      "sp": "W",
+      "en": "so Sunday won't do.",
+      "ko": "일요일은 안 돼."
+    },
+    {
+      "s": 49.69,
+      "e": 50.93,
+      "sp": "M",
+      "en": "Then Friday it is.",
+      "ko": "그럼 금요일로 정하자."
+    },
+    {
+      "s": 51.69,
+      "e": 53.25,
+      "sp": "M",
+      "en": "Let's book our tickets now.",
+      "ko": "지금 바로 표 예매하자."
+    }
+  ],
+  "glossary": {
+    "busy": "바쁜",
+    "plans": "계획",
+    "ticket": "표, 티켓",
+    "sales": "판매",
+    "musical": "뮤지컬",
+    "waiting": "기다리는",
+    "started": "시작했다",
+    "finally": "마침내, 드디어",
+    "soon": "곧, 빨리",
+    "cast": "출연진",
+    "main": "주요한, 주연의",
+    "role": "역할, 배역",
+    "stage": "무대",
+    "visiting": "방문하는",
+    "grandparents": "조부모님",
+    "weekend": "주말",
+    "book": "예매하다"
+  },
+  "vocab": [
+    {
+      "w": "ticket sales",
+      "ko": "티켓 판매"
+    },
+    {
+      "w": "cast",
+      "ko": "출연진"
+    },
+    {
+      "w": "main role",
+      "ko": "주연"
+    },
+    {
+      "w": "on stage",
+      "ko": "무대에 오르는"
+    },
+    {
+      "w": "won't do",
+      "ko": "안 된다, 적합하지 않다"
+    },
+    {
+      "w": "book tickets",
+      "ko": "티켓을 예매하다"
+    }
+  ],
+  "key": [
+    "musical",
+    "wednesday",
+    "cast",
+    "friday",
+    "sunday",
+    "grandparents",
+    "book"
+  ],
+  "notes": [
+    "공연명: 뮤지컬 ‘The Heart’ (지난 목요일 티켓 판매 시작, 다음 주 수요일 개막)",
+    "남자 조건: 주연 배우 김성우 출연일(금요일 또는 일요일) 희망",
+    "여자 제약: 주말 조부모님 방문으로 일요일 불가 → 금요일로 확정"
+  ]
+}

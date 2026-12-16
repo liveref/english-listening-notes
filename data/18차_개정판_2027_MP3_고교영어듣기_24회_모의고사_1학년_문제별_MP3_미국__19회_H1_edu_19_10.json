@@ -1,0 +1,217 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_10",
+  "category": "19회",
+  "name": "H1_edu_19_10.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_10.mp3",
+  "title": "식탁 고르기",
+  "lines": [
+    {
+      "s": 0.75,
+      "e": 8.75,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 9.63,
+      "e": 14.87,
+      "sp": "M",
+      "en": "Honey, can you come over here and help me choose a dining table?",
+      "ko": "여보, 이리 와서 식탁 고르는 것 좀 도와줄래?"
+    },
+    {
+      "s": 15.29,
+      "e": 18.57,
+      "sp": "W",
+      "en": "Yes, we do need to buy a new one.",
+      "ko": "응, 새 식탁 하나 사긴 해야 해."
+    },
+    {
+      "s": 19.41,
+      "e": 20.39,
+      "sp": "W",
+      "en": "Let me see.",
+      "ko": "어디 보자."
+    },
+    {
+      "s": 21.03,
+      "e": 24.07,
+      "sp": "M",
+      "en": "First of all, we should decide on a shape.",
+      "ko": "우선 모양부터 정해야겠어."
+    },
+    {
+      "s": 24.99,
+      "e": 26.11,
+      "sp": "M",
+      "en": "Which do you prefer,",
+      "ko": "어떤 게 더 좋아,"
+    },
+    {
+      "s": 26.67,
+      "e": 27.99,
+      "sp": "M",
+      "en": "round or rectangular?",
+      "ko": "원형 아니면 직사각형?"
+    },
+    {
+      "s": 27.99,
+      "e": 30.65,
+      "sp": "W",
+      "en": "I prefer a round table.",
+      "ko": "나는 원형 테이블이 더 좋아."
+    },
+    {
+      "s": 31.53,
+      "e": 36.05,
+      "sp": "W",
+      "en": "The four sharp corners of a rectangular table could be dangerous.",
+      "ko": "직사각형 식탁의 뾰족한 네 모서리는 위험할 수 있잖아."
+    },
+    {
+      "s": 37.03,
+      "e": 37.53,
+      "sp": "M",
+      "en": "Okay,",
+      "ko": "알았어,"
+    },
+    {
+      "s": 38.11,
+      "e": 39.43,
+      "sp": "M",
+      "en": "how about the material,",
+      "ko": "재질은 어때,"
+    },
+    {
+      "s": 40.07,
+      "e": 41.13,
+      "sp": "M",
+      "en": "wood or metal?",
+      "ko": "나무 아니면 금속?"
+    },
+    {
+      "s": 41.71,
+      "e": 43.85,
+      "sp": "W",
+      "en": "Our old one was wooden.",
+      "ko": "예전에 쓰던 게 나무였잖아."
+    },
+    {
+      "s": 44.71,
+      "e": 47.93,
+      "sp": "W",
+      "en": "Why don't we try a metal table this time?",
+      "ko": "이번엔 금속 식탁을 써보는 게 어때?"
+    },
+    {
+      "s": 48.69,
+      "e": 51.99,
+      "sp": "M",
+      "en": "Sure, now we have two options left.",
+      "ko": "그래, 이제 선택지가 두 개 남았네."
+    },
+    {
+      "s": 52.83,
+      "e": 55.05,
+      "sp": "M",
+      "en": "Shall we buy one for four people?",
+      "ko": "4인용으로 살까?"
+    },
+    {
+      "s": 55.05,
+      "e": 57.69,
+      "sp": "M",
+      "en": "We don't need a big table.",
+      "ko": "큰 식탁은 필요 없잖아."
+    },
+    {
+      "s": 58.21,
+      "e": 60.67,
+      "sp": "W",
+      "en": "I think we should buy a bigger one.",
+      "ko": "난 더 큰 걸 사야 할 것 같아."
+    },
+    {
+      "s": 61.13,
+      "e": 63.51,
+      "sp": "W",
+      "en": "So we have enough room for guests.",
+      "ko": "손님들이 왔을 때 자리가 넉넉하도록 말이야."
+    },
+    {
+      "s": 64.63,
+      "e": 65.63,
+      "sp": "M",
+      "en": "I guess you're right.",
+      "ko": "당신 말이 맞는 것 같아."
+    },
+    {
+      "s": 66.35,
+      "e": 67.93,
+      "sp": "M",
+      "en": "Let's buy this model then.",
+      "ko": "그럼 이 모델로 사자."
+    }
+  ],
+  "glossary": {
+    "dining": "식사용",
+    "table": "탁자",
+    "decide": "결정하다",
+    "shape": "모양",
+    "round": "둥근",
+    "rectangular": "직사각형의",
+    "sharp": "뾰족한",
+    "corners": "모서리",
+    "dangerous": "위험한",
+    "material": "재질",
+    "wood": "나무",
+    "metal": "금속",
+    "wooden": "목재의",
+    "options": "선택지",
+    "guests": "손님",
+    "model": "모델"
+  },
+  "vocab": [
+    {
+      "w": "decide on",
+      "ko": "~을 결정하다"
+    },
+    {
+      "w": "rectangular",
+      "ko": "직사각형의"
+    },
+    {
+      "w": "sharp corner",
+      "ko": "뾰족한 모서리"
+    },
+    {
+      "w": "material",
+      "ko": "재질, 재료"
+    },
+    {
+      "w": "wooden",
+      "ko": "나무로 된"
+    },
+    {
+      "w": "option",
+      "ko": "선택지"
+    },
+    {
+      "w": "room",
+      "ko": "공간, 자리"
+    }
+  ],
+  "key": [
+    "round",
+    "rectangular",
+    "material",
+    "metal",
+    "bigger",
+    "guests"
+  ],
+  "notes": [
+    "모양: 모서리가 위험하지 않은 원형(round)",
+    "재질: 기존 나무 대신 금속(metal)",
+    "크기: 손님용 공간을 고려해 4인용보다 더 큰 것 선택"
+  ]
+}

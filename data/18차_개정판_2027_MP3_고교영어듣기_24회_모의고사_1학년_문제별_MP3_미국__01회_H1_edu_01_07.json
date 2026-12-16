@@ -1,0 +1,198 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_07",
+  "category": "01회",
+  "name": "H1_edu_01_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__01회_H1_edu_01_07.mp3",
+  "title": "어린이 자전거 대여 요금",
+  "lines": [
+    {
+      "s": 0.85,
+      "e": 10.19,
+      "sp": "W",
+      "en": "Welcome to Sunny Bicycle Rental.",
+      "ko": "서니 자전거 대여점에 오신 것을 환영합니다."
+    },
+    {
+      "s": 10.97,
+      "e": 11.99,
+      "sp": "W",
+      "en": "How can I help you?",
+      "ko": "무엇을 도와드릴까요?"
+    },
+    {
+      "s": 12.49,
+      "e": 12.75,
+      "sp": "M",
+      "en": "Hi.",
+      "ko": "안녕하세요."
+    },
+    {
+      "s": 13.51,
+      "e": 16.23,
+      "sp": "M",
+      "en": "I want to rent a bicycle for my kid.",
+      "ko": "아이용 자전거를 빌리고 싶어요."
+    },
+    {
+      "s": 16.69,
+      "e": 17.07,
+      "sp": "W",
+      "en": "Sure.",
+      "ko": "네."
+    },
+    {
+      "s": 17.93,
+      "e": 20.13,
+      "sp": "W",
+      "en": "Would you like to rent a helmet too?",
+      "ko": "헬멧도 함께 빌리시겠어요?"
+    },
+    {
+      "s": 20.67,
+      "e": 21.47,
+      "sp": "M",
+      "en": "Yes, please.",
+      "ko": "네, 주세요."
+    },
+    {
+      "s": 22.53,
+      "e": 24.25,
+      "sp": "M",
+      "en": "How much does each cost?",
+      "ko": "각각 얼마인가요?"
+    },
+    {
+      "s": 24.25,
+      "e": 32.19,
+      "sp": "W",
+      "en": "A bicycle for children is $8 per hour and a helmet is $2 per hour.",
+      "ko": "어린이 자전거는 시간당 8달러이고 헬멧은 시간당 2달러입니다."
+    },
+    {
+      "s": 32.63,
+      "e": 33.17,
+      "sp": "M",
+      "en": "Okay.",
+      "ko": "알겠어요."
+    },
+    {
+      "s": 33.87,
+      "e": 37.19,
+      "sp": "M",
+      "en": "I'll rent both for two and a half hours.",
+      "ko": "둘 다 2시간 반 동안 빌릴게요."
+    },
+    {
+      "s": 37.95,
+      "e": 41.63,
+      "sp": "M",
+      "en": "That means I have to pay for three hours, right?",
+      "ko": "그러면 3시간 요금을 내야 하는 거죠?"
+    },
+    {
+      "s": 42.09,
+      "e": 42.55,
+      "sp": "W",
+      "en": "Yes.",
+      "ko": "네."
+    },
+    {
+      "s": 43.17,
+      "e": 44.65,
+      "sp": "W",
+      "en": "The fee is charged hourly.",
+      "ko": "요금은 시간 단위로 부과됩니다."
+    },
+    {
+      "s": 45.57,
+      "e": 48.25,
+      "sp": "W",
+      "en": "But if you rent for three hours or more,",
+      "ko": "하지만 3시간 이상 빌리시면,"
+    },
+    {
+      "s": 48.83,
+      "e": 51.53,
+      "sp": "W",
+      "en": "you get 10% off the total cost.",
+      "ko": "총액에서 10% 할인됩니다."
+    },
+    {
+      "s": 51.53,
+      "e": 53.39,
+      "sp": "M",
+      "en": "That sounds great.",
+      "ko": "정말 좋네요."
+    },
+    {
+      "s": 54.29,
+      "e": 61.43,
+      "sp": "W",
+      "en": "So let me confirm one bicycle and one helmet for three hours each, right?",
+      "ko": "자전거 한 대와 헬멧 하나를 각각 3시간씩 빌리시는 거 맞죠?"
+    },
+    {
+      "s": 61.93,
+      "e": 62.81,
+      "sp": "M",
+      "en": "That's right.",
+      "ko": "네, 맞습니다."
+    }
+  ],
+  "glossary": {
+    "rental": "대여",
+    "rent": "빌리다",
+    "bicycle": "자전거",
+    "kid": "아이",
+    "helmet": "헬멧",
+    "cost": "비용이 들다",
+    "children": "어린이들",
+    "hour": "시간",
+    "half": "절반",
+    "pay": "지불하다",
+    "fee": "요금",
+    "charged": "부과된다",
+    "hourly": "시간 단위로",
+    "total": "총",
+    "confirm": "확인하다"
+  },
+  "vocab": [
+    {
+      "w": "per hour",
+      "ko": "시간당"
+    },
+    {
+      "w": "two and a half hours",
+      "ko": "2시간 반"
+    },
+    {
+      "w": "charge hourly",
+      "ko": "시간 단위로 요금을 부과하다"
+    },
+    {
+      "w": "total cost",
+      "ko": "총 비용"
+    },
+    {
+      "w": "confirm",
+      "ko": "확인하다"
+    },
+    {
+      "w": "10% off",
+      "ko": "10% 할인"
+    }
+  ],
+  "key": [
+    "bicycle",
+    "helmet",
+    "three",
+    "hours",
+    "hourly",
+    "10%"
+  ],
+  "notes": [
+    "단가: 어린이 자전거 시간당 $8, 헬멧 시간당 $2.",
+    "2시간 반 대여 시 시간 단위 부과로 3시간 요금 적용: ($8 + $2) × 3 = $30.",
+    "3시간 이상 대여 시 총액 10% 할인 적용: $30 × 0.9 = $27."
+  ]
+}

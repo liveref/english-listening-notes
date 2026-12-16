@@ -1,0 +1,156 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_11",
+  "category": "08회",
+  "name": "H1_edu_08_11.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__08회_H1_edu_08_11.mp3",
+  "title": "여름학교 프로그램 안내",
+  "lines": [
+    {
+      "s": 9.82,
+      "e": 13.7,
+      "sp": "W",
+      "en": "I'd like to tell you about our summer school programs.",
+      "ko": "여름학교 프로그램에 대해 안내해 드리겠습니다."
+    },
+    {
+      "s": 14.34,
+      "e": 17.36,
+      "sp": "W",
+      "en": "If you think you are falling behind,",
+      "ko": "수업을 뒤처지고 있다고 생각된다면,"
+    },
+    {
+      "s": 17.98,
+      "e": 21.54,
+      "sp": "W",
+      "en": "this is a good opportunity to catch up.",
+      "ko": "따라잡을 수 있는 좋은 기회입니다."
+    },
+    {
+      "s": 22.5,
+      "e": 27.92,
+      "sp": "W",
+      "en": "The programs will run from July 28th to August 22nd.",
+      "ko": "프로그램은 7월 28일부터 8월 22일까지 운영됩니다."
+    },
+    {
+      "s": 27.92,
+      "e": 29.16,
+      "sp": "W",
+      "en": "Subjects,",
+      "ko": "과목은,"
+    },
+    {
+      "s": 29.62,
+      "e": 30.76,
+      "sp": "W",
+      "en": "including English,",
+      "ko": "영어,"
+    },
+    {
+      "s": 31.8,
+      "e": 31.8,
+      "sp": "W",
+      "en": "history,",
+      "ko": "역사,"
+    },
+    {
+      "s": 32.88,
+      "e": 32.88,
+      "sp": "W",
+      "en": "mathematics,",
+      "ko": "수학,"
+    },
+    {
+      "s": 33.68,
+      "e": 35.78,
+      "sp": "W",
+      "en": "and science will be offered.",
+      "ko": "그리고 과학이 개설됩니다."
+    },
+    {
+      "s": 37.62,
+      "e": 40.32,
+      "sp": "W",
+      "en": "Registration ends on July 15th.",
+      "ko": "등록은 7월 15일에 마감됩니다."
+    },
+    {
+      "s": 41.5,
+      "e": 45.44,
+      "sp": "W",
+      "en": "Classes with less than eight students enrolled will be cancelled.",
+      "ko": "등록 학생이 8명 미만인 강좌는 폐강됩니다."
+    },
+    {
+      "s": 46.86,
+      "e": 47.66,
+      "sp": "W",
+      "en": "For more information,",
+      "ko": "더 자세한 정보는,"
+    },
+    {
+      "s": 48.4,
+      "e": 50.02,
+      "sp": "W",
+      "en": "please visit the school website.",
+      "ko": "학교 웹사이트를 방문해 주세요."
+    }
+  ],
+  "glossary": {
+    "summer": "여름",
+    "opportunity": "기회",
+    "july": "7월",
+    "august": "8월",
+    "subjects": "과목들",
+    "including": "포함하여",
+    "history": "역사",
+    "mathematics": "수학",
+    "science": "과학",
+    "offered": "제공된",
+    "registration": "등록",
+    "ends": "끝나다",
+    "enrolled": "등록한",
+    "cancelled": "취소/폐강된",
+    "website": "웹사이트"
+  },
+  "vocab": [
+    {
+      "w": "fall behind",
+      "ko": "뒤처지다"
+    },
+    {
+      "w": "catch up",
+      "ko": "따라잡다"
+    },
+    {
+      "w": "opportunity",
+      "ko": "기회"
+    },
+    {
+      "w": "registration",
+      "ko": "등록, 접수"
+    },
+    {
+      "w": "enroll",
+      "ko": "등록하다"
+    },
+    {
+      "w": "be cancelled",
+      "ko": "취소되다, 폐강되다"
+    }
+  ],
+  "key": [
+    "summer",
+    "july",
+    "august",
+    "registration",
+    "enrolled",
+    "cancelled"
+  ],
+  "notes": [
+    "운영 기간: 7월 28일 ~ 8월 22일",
+    "과목: 영어, 역사, 수학, 과학",
+    "등록 마감: 7월 15일 (8명 미만 폐강)"
+  ]
+}

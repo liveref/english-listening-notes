@@ -1,0 +1,168 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_07",
+  "category": "19회",
+  "name": "H1_edu_19_07.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__19회_H1_edu_19_07.mp3",
+  "title": "재즈 페스티벌 티켓 예매",
+  "lines": [
+    {
+      "s": 1.1,
+      "e": 8.06,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 8.44,
+      "e": 12.02,
+      "sp": "M",
+      "en": "Have you booked your ticket for the upcoming jazz festival?",
+      "ko": "다가오는 재즈 페스티벌 티켓 예매했어?"
+    },
+    {
+      "s": 12.58,
+      "e": 13.1,
+      "sp": "W",
+      "en": "No,",
+      "ko": "아니,"
+    },
+    {
+      "s": 13.76,
+      "e": 16.48,
+      "sp": "W",
+      "en": "actually I don't think I'm going to go.",
+      "ko": "사실 안 갈 것 같아."
+    },
+    {
+      "s": 17.18,
+      "e": 22.02,
+      "sp": "W",
+      "en": "Don't you think $100 is too expensive for a ticket?",
+      "ko": "티켓 한 장에 100달러는 너무 비싸다고 생각하지 않아?"
+    },
+    {
+      "s": 22.84,
+      "e": 23.16,
+      "sp": "M",
+      "en": "Yeah,",
+      "ko": "응,"
+    },
+    {
+      "s": 23.7,
+      "e": 27.74,
+      "sp": "M",
+      "en": "but you can get a 20% discount on their website.",
+      "ko": "하지만 웹사이트에서 예매하면 20% 할인받을 수 있어."
+    },
+    {
+      "s": 27.74,
+      "e": 29.26,
+      "sp": "W",
+      "en": "Oh, really?",
+      "ko": "아, 정말?"
+    },
+    {
+      "s": 30.16,
+      "e": 31.16,
+      "sp": "W",
+      "en": "I'll check it out.",
+      "ko": "한번 확인해 봐야겠다."
+    },
+    {
+      "s": 31.86,
+      "e": 32.24,
+      "sp": "M",
+      "en": "Or,",
+      "ko": "아니면,"
+    },
+    {
+      "s": 32.72,
+      "e": 36.28,
+      "sp": "M",
+      "en": "if you book your ticket using their smartphone app,",
+      "ko": "스마트폰 앱으로 예매하면,"
+    },
+    {
+      "s": 37.02,
+      "e": 39.36,
+      "sp": "M",
+      "en": "you can get a 30% discount.",
+      "ko": "30% 할인을 받을 수 있어."
+    },
+    {
+      "s": 39.76,
+      "e": 40.22,
+      "sp": "W",
+      "en": "Great.",
+      "ko": "잘됐다."
+    },
+    {
+      "s": 41.12,
+      "e": 46.6,
+      "sp": "W",
+      "en": "I think I'll book tickets for me and my boyfriend using the smartphone app.",
+      "ko": "스마트폰 앱으로 나랑 남자친구 티켓 두 장을 예매해야겠어."
+    },
+    {
+      "s": 47.3,
+      "e": 47.52,
+      "sp": "M",
+      "en": "Good.",
+      "ko": "좋아."
+    }
+  ],
+  "glossary": {
+    "booked": "예매했다",
+    "upcoming": "다가오는",
+    "festival": "축제",
+    "actually": "사실",
+    "expensive": "비싼",
+    "discount": "할인",
+    "website": "웹사이트",
+    "smartphone": "스마트폰",
+    "boyfriend": "남자친구",
+    "ticket": "티켓",
+    "jazz": "재즈",
+    "check": "확인하다"
+  },
+  "vocab": [
+    {
+      "w": "book",
+      "ko": "예약하다, 예매하다"
+    },
+    {
+      "w": "upcoming",
+      "ko": "다가오는"
+    },
+    {
+      "w": "expensive",
+      "ko": "비싼"
+    },
+    {
+      "w": "discount",
+      "ko": "할인"
+    },
+    {
+      "w": "check out",
+      "ko": "확인해 보다"
+    },
+    {
+      "w": "using",
+      "ko": "~을 이용하여"
+    }
+  ],
+  "key": [
+    "ticket",
+    "festival",
+    "discount",
+    "website",
+    "smartphone",
+    "boyfriend"
+  ],
+  "notes": [
+    "정가: 티켓 1장당 $100",
+    "할인: 웹사이트 20%, 스마트폰 앱 30%",
+    "구매 수량: 본인 + 남자친구 = 2장 (앱 30% 할인 적용)",
+    "결제 금액: $100 × 2 × 0.7 = $140"
+  ]
+}

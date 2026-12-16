@@ -1,0 +1,174 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_19",
+  "category": "15회",
+  "name": "H1_edu_15_19.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__15회_H1_edu_15_19.mp3",
+  "title": "수영모와 수경 쇼핑몰 구매",
+  "lines": [
+    {
+      "s": 1.01,
+      "e": 10.95,
+      "sp": "N",
+      "en": "",
+      "ko": "(한국어 안내)"
+    },
+    {
+      "s": 11.91,
+      "e": 16.27,
+      "sp": "W",
+      "en": "Mom, have my swimming cap and swimming goggles arrived?",
+      "ko": "엄마, 제 수영모랑 수경 도착했어요?"
+    },
+    {
+      "s": 17.07,
+      "e": 18.39,
+      "sp": "W",
+      "en": "Your cap and goggles?",
+      "ko": "수영모랑 수경?"
+    },
+    {
+      "s": 19.13,
+      "e": 19.69,
+      "sp": "W",
+      "en": "Mom,",
+      "ko": "엄마,"
+    },
+    {
+      "s": 20.29,
+      "e": 22.75,
+      "sp": "W",
+      "en": "don't tell me you forgot to order them online.",
+      "ko": "설마 온라인으로 주문하는 걸 깜빡하신 건 아니죠?"
+    },
+    {
+      "s": 23.85,
+      "e": 24.77,
+      "sp": "W",
+      "en": "Oh, Erin,",
+      "ko": "아, 에린,"
+    },
+    {
+      "s": 25.49,
+      "e": 27.31,
+      "sp": "W",
+      "en": "it totally slipped my mind.",
+      "ko": "완전히 까먹었구나."
+    },
+    {
+      "s": 27.94,
+      "e": 30.91,
+      "sp": "W",
+      "en": "You're going swimming tomorrow with your friends, right?",
+      "ko": "너 내일 친구들이랑 수영하러 가기로 했지, 그렇지?"
+    },
+    {
+      "s": 31.33,
+      "e": 32.17,
+      "sp": "W",
+      "en": "Yes, Mom.",
+      "ko": "네, 엄마."
+    },
+    {
+      "s": 32.83,
+      "e": 36.61,
+      "sp": "W",
+      "en": "Since my swimming cap and swimming goggles are so old,",
+      "ko": "제 수영모랑 수경이 너무 낡아서,"
+    },
+    {
+      "s": 37.09,
+      "e": 39.35,
+      "sp": "W",
+      "en": "you said you were going to buy me new ones.",
+      "ko": "새 걸로 사 주신다고 했잖아요."
+    },
+    {
+      "s": 40.03,
+      "e": 41.45,
+      "sp": "W",
+      "en": "I'm so sorry.",
+      "ko": "정말 미안해."
+    },
+    {
+      "s": 41.89,
+      "e": 43.55,
+      "sp": "W",
+      "en": "Let's go out and buy them now.",
+      "ko": "지금 나가서 사자."
+    },
+    {
+      "s": 44.05,
+      "e": 47.01,
+      "sp": "W",
+      "en": "But you said it is much cheaper to buy them online.",
+      "ko": "하지만 온라인으로 사는 게 훨씬 싸다고 하셨잖아요."
+    },
+    {
+      "s": 47.89,
+      "e": 51.63,
+      "sp": "W",
+      "en": "It's too late for that, and it's entirely my fault.",
+      "ko": "그러기엔 너무 늦었고, 온전히 내 잘못이야."
+    },
+    {
+      "s": 52.13,
+      "e": 54.23,
+      "sp": "W",
+      "en": "I will buy you new ones at the mall.",
+      "ko": "쇼핑몰에서 새 걸로 사 줄게."
+    }
+  ],
+  "glossary": {
+    "swimming cap": "수영모",
+    "goggles": "수경, 고글",
+    "arrive": "도착하다",
+    "order": "주문하다",
+    "online": "온라인으로",
+    "old": "오래된, 낡은",
+    "cheaper": "더 저렴한",
+    "entirely": "완전히, 전적으로",
+    "fault": "잘못, 실수",
+    "mall": "쇼핑몰",
+    "slip": "잊다, 미끄러지다",
+    "mind": "마음, 기억"
+  },
+  "vocab": [
+    {
+      "w": "swimming cap",
+      "ko": "수영모"
+    },
+    {
+      "w": "swimming goggles",
+      "ko": "수경"
+    },
+    {
+      "w": "slip one's mind",
+      "ko": "깜빡 잊어버리다"
+    },
+    {
+      "w": "entirely",
+      "ko": "전적으로, 온전히"
+    },
+    {
+      "w": "my fault",
+      "ko": "내 잘못"
+    },
+    {
+      "w": "mall",
+      "ko": "쇼핑몰"
+    }
+  ],
+  "key": [
+    "swimming cap",
+    "goggles",
+    "online",
+    "slipped",
+    "cheaper",
+    "mall"
+  ],
+  "notes": [
+    "딸 에린이 내일 친구들과 수영하러 가야 하는데 수영모와 수경이 낡았음.",
+    "엄마가 온라인 주문을 깜빡 잊어버림.",
+    "배송이 늦어지므로 엄마가 쇼핑몰에 가서 직접 새 것으로 사 주기로 함."
+  ]
+}

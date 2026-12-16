@@ -1,0 +1,204 @@
+{
+  "id": "18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_08",
+  "category": "04회",
+  "name": "H1_edu_04_08.mp3",
+  "src": "audio/18차_개정판_2027_MP3_고교영어듣기_24회_모의고사_1학년_문제별_MP3_미국__04회_H1_edu_04_08.mp3",
+  "title": "베이비시터에게 주의사항 전달",
+  "lines": [
+    {
+      "s": 8.18,
+      "e": 9.42,
+      "sp": "W",
+      "en": "When's bedtime?",
+      "ko": "취침 시간은 언제인가요?"
+    },
+    {
+      "s": 9.92,
+      "e": 12.16,
+      "sp": "M",
+      "en": "Bedtime should be at 9 o'clock.",
+      "ko": "취침 시간은 9시로 해 주세요."
+    },
+    {
+      "s": 12.9,
+      "e": 14.38,
+      "sp": "M",
+      "en": "It's lights out by then.",
+      "ko": "그때까지 소등합니다."
+    },
+    {
+      "s": 14.9,
+      "e": 16.96,
+      "sp": "W",
+      "en": "And what about TV and snacks?",
+      "ko": "그럼 TV랑 간식은요?"
+    },
+    {
+      "s": 18.12,
+      "e": 20.52,
+      "sp": "M",
+      "en": "Some TV stations are blocked,",
+      "ko": "일부 TV 채널은 차단되어 있고,"
+    },
+    {
+      "s": 21.12,
+      "e": 24.46,
+      "sp": "M",
+      "en": "and there are snacks in the fridge and pantry.",
+      "ko": "냉장고와 식료품 저장실에 간식이 있어요."
+    },
+    {
+      "s": 25.08,
+      "e": 28.96,
+      "sp": "M",
+      "en": "Feel free to help yourself to whatever you'd like.",
+      "ko": "드시고 싶은 건 뭐든 편하게 드세요."
+    },
+    {
+      "s": 28.96,
+      "e": 30.08,
+      "sp": "W",
+      "en": "I see.",
+      "ko": "알겠어요."
+    },
+    {
+      "s": 31.02,
+      "e": 33.06,
+      "sp": "W",
+      "en": "So where are the little angels?",
+      "ko": "그런데 꼬마 천사들은 어디 있나요?"
+    },
+    {
+      "s": 33.96,
+      "e": 36.38,
+      "sp": "M",
+      "en": "They're still on their way from school.",
+      "ko": "아직 학교에서 오는 중이에요."
+    },
+    {
+      "s": 37.2,
+      "e": 39.64,
+      "sp": "W",
+      "en": "And may I ask where you and the Mrs.",
+      "ko": "그리고 사모님과 두 분이 어디 가시는지"
+    },
+    {
+      "s": 39.74,
+      "e": 40.34,
+      "sp": "W",
+      "en": "are going?",
+      "ko": "여쭤봐도 될까요?"
+    },
+    {
+      "s": 40.78,
+      "e": 43.12,
+      "sp": "M",
+      "en": "We have to attend a reunion.",
+      "ko": "동창회에 참석해야 해요."
+    },
+    {
+      "s": 43.94,
+      "e": 46.56,
+      "sp": "M",
+      "en": "I've left our contact numbers by the phone,",
+      "ko": "전화기 옆에 저희 연락처를 남겨 두었어요,"
+    },
+    {
+      "s": 47.06,
+      "e": 48.2,
+      "sp": "M",
+      "en": "just in case.",
+      "ko": "만약을 대비해서요."
+    },
+    {
+      "s": 48.8,
+      "e": 49.72,
+      "sp": "W",
+      "en": "Sounds great.",
+      "ko": "좋아요."
+    },
+    {
+      "s": 50.46,
+      "e": 51.54,
+      "sp": "W",
+      "en": "I hope you have fun.",
+      "ko": "즐거운 시간 보내세요."
+    },
+    {
+      "s": 52.12,
+      "e": 52.36,
+      "sp": "M",
+      "en": "Thanks.",
+      "ko": "고맙습니다."
+    },
+    {
+      "s": 53.32,
+      "e": 53.48,
+      "sp": "W",
+      "en": "Oh,",
+      "ko": "어머,"
+    },
+    {
+      "s": 54.08,
+      "e": 55.14,
+      "sp": "W",
+      "en": "here they are now.",
+      "ko": "지금 막 애들이 왔네요."
+    }
+  ],
+  "glossary": {
+    "bedtime": "취침 시간",
+    "lights": "조명, 불",
+    "snacks": "간식",
+    "stations": "방송국, 채널",
+    "blocked": "차단된",
+    "fridge": "냉장고",
+    "pantry": "식료품 저장실",
+    "whatever": "무엇이든",
+    "angels": "천사",
+    "attend": "참석하다",
+    "reunion": "동창회, 모임",
+    "contact": "연락처",
+    "phone": "전화기"
+  },
+  "vocab": [
+    {
+      "w": "lights out",
+      "ko": "소등"
+    },
+    {
+      "w": "pantry",
+      "ko": "식료품 저장실"
+    },
+    {
+      "w": "help oneself to",
+      "ko": "마음껏 먹다/이용하다"
+    },
+    {
+      "w": "on one's way",
+      "ko": "오는/가는 길에"
+    },
+    {
+      "w": "reunion",
+      "ko": "동창회, 재회"
+    },
+    {
+      "w": "just in case",
+      "ko": "만약의 경우에 대비하여"
+    }
+  ],
+  "key": [
+    "bedtime",
+    "snacks",
+    "blocked",
+    "fridge",
+    "pantry",
+    "reunion",
+    "contact"
+  ],
+  "notes": [
+    "두 사람의 관계: 부모(남자)와 베이비시터(여자)",
+    "지시 사항: 취침 및 소등 9시, 일부 TV 채널 차단, 냉장고/식료품 저장실 간식 자유 이용",
+    "부모 외출 사유: 동창회 참석 (전화기 옆에 비상 연락처 비치)"
+  ]
+}
